@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dotnet-vault"
+version = "0.1.0"
+description = "Preserve .NET release lines and build shared-layout Debian packages and signed APT archives"
+requires-python = ">=3.12"
+
+[project.scripts]
+dotnet-vault = "vault.cli:main"
+
+[tool.setuptools]
+packages = ["vault", "vault.site_assets"]
+
+[tool.setuptools.package-dir]
+"vault.site_assets" = "site"
+
+[tool.setuptools.package-data]
+vault = ["data/*.py", "data/*.json"]
+"vault.site_assets" = ["homepage.html", "site.css", "site.js", "install.sh", "dependency-handoff.webp", "favicon.ico"]

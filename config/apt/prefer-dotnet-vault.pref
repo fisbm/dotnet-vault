@@ -1,0 +1,14 @@
+# Opt in only after adding the authenticated Dotnet Vault source.
+# 1001 also permits replacing a numerically newer distro rebuild with our version.
+Package: dotnet[0-9]* dotnet-* aspnetcore-* netstandard-targeting-pack-*
+Pin: release o=Dotnet Vault
+Pin-Priority: 1001
+
+# Keep unrelated distribution packages at their normal priorities.
+Package: dotnet[0-9]* dotnet-* aspnetcore-* netstandard-targeting-pack-*
+Pin: release o=Ubuntu
+Pin-Priority: 1
+
+Package: dotnet[0-9]* dotnet-* aspnetcore-* netstandard-targeting-pack-*
+Pin: release o=Debian
+Pin-Priority: 1

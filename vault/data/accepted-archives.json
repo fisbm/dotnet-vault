@@ -1,0 +1,28 @@
+{
+  "accepted_on": "2026-11-19",
+  "reason": "Explicit operator waiver for retained SDK 1.0.4 archives. Local SHA-512 identifies accepted bytes; it is not an upstream checksum.",
+  "archives": [
+    {
+      "artifact": {
+        "architecture": "amd64",
+        "name": "dotnet-dev-debian-x64.tar.gz",
+        "rid": "debian-x64",
+        "sha512": null,
+        "upstream_hash": "eeb1baff3999e48e725ad22d7fac800363acec56b122369c37979f87730961a5",
+        "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/1.0.4/dotnet-dev-debian-x64.1.0.4.tar.gz"
+      },
+      "local_sha512": "bab43c788affd283a342cc3367887b62a182bbdec7bee934eb44e83537f0d720ea4c9e3b33a578ab9a1d58012524d7a80fd6a27e4a3bcb65d7922fe52437edf0"
+    },
+    {
+      "artifact": {
+        "architecture": "amd64",
+        "name": "dotnet-dev-ubuntu.16.04-x64.tar.gz",
+        "rid": "ubuntu.16.04-x64",
+        "sha512": null,
+        "upstream_hash": "6fb4ec609b00bd65881f864249741d6486ba19da5b76cfcb60d03df8799b6ab7",
+        "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/1.0.4/dotnet-dev-ubuntu.16.04-x64.1.0.4.tar.gz"
+      },
+      "local_sha512": "8f440eb730aa783371dbde65fc083bc68a2821a57d6c18a96662ef1955703d825c0093f660134b04ffafb67accf5bab568dc0d4c4111d87b786bc87f45871807"
+    }
+  ]
+}

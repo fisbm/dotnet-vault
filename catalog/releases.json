@@ -1,0 +1,2351 @@
+{
+  "as_of": "2026-11-24",
+  "excluded_products": [],
+  "products": [
+    {
+      "admission": "official-upstream",
+      "artifacts": [],
+      "compatibility": "unverified",
+      "eol_date": "2019-06-27",
+      "lifecycle": "eol",
+      "line": "1.0",
+      "product": "aspnetcore-runtime",
+      "release_date": "2019-05-14",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "1.0",
+          "eol_date": "2019-06-27",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/1.0/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "version": "1.0.16"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [],
+      "compatibility": "unverified",
+      "eol_date": "2019-06-27",
+      "lifecycle": "eol",
+      "line": "1.1",
+      "product": "aspnetcore-runtime",
+      "release_date": "2019-05-14",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "1.1",
+          "eol_date": "2019-06-27",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/1.1/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "version": "1.1.13"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "amd64",
+          "name": "aspnetcore-store-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "7724637f1c37a0ab6b3535acdb38583e248fb06f59e25630f45107c6affd32b1397db2f6e3a91a7ab07a42c3d7e4ff45cd50bf9c406029ca50f07491007b64e2",
+          "upstream_hash": "7724637f1c37a0ab6b3535acdb38583e248fb06f59e25630f45107c6affd32b1397db2f6e3a91a7ab07a42c3d7e4ff45cd50bf9c406029ca50f07491007b64e2",
+          "url": "https://download.microsoft.com/download/3/a/3/3a3bda26-560d-4d8e-922e-6f6bc4553a84/aspnetcore-store-2.0.9-linux-x64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-hosting-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "9d99d6a44ec5ce01f994d770195d4ff602116c7c79a183e6077fc6837bedafd1353668fb8f3912caaf04413887a42359f4b1b9eec89d992b97cf1a4ea7fa1f43",
+          "upstream_hash": "9d99d6a44ec5ce01f994d770195d4ff602116c7c79a183e6077fc6837bedafd1353668fb8f3912caaf04413887a42359f4b1b9eec89d992b97cf1a4ea7fa1f43",
+          "url": "https://download.microsoft.com/download/3/a/3/3a3bda26-560d-4d8e-922e-6f6bc4553a84/dotnet-hosting-2.0.9-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2018-10-01",
+      "lifecycle": "eol",
+      "line": "2.0",
+      "product": "aspnetcore-runtime",
+      "release_date": "2018-07-10",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "2.0",
+          "eol_date": "2018-10-01",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/2.0/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "version": "2.0.9"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "aspnetcore-runtime-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "a696a868955ef7bf31c830382e646e8c07040abfe50b49da345f22fa8b45576673aee36a0d4a836dbb987f138b19f856e979b0e5dab8f05c04feced0031a3b46",
+          "upstream_hash": "a696a868955ef7bf31c830382e646e8c07040abfe50b49da345f22fa8b45576673aee36a0d4a836dbb987f138b19f856e979b0e5dab8f05c04feced0031a3b46",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/2.1.30/aspnetcore-runtime-2.1.30-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "aspnetcore-runtime-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "60f65e2e37bb9af54f809ef0f4fe814c4c0dd9c969dea1aa81e94c0dc2433c5011cde39118196310ffac4e248b24924a2c154534194e70a8cdae40dfc81fe3d1",
+          "upstream_hash": "60f65e2e37bb9af54f809ef0f4fe814c4c0dd9c969dea1aa81e94c0dc2433c5011cde39118196310ffac4e248b24924a2c154534194e70a8cdae40dfc81fe3d1",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/2.1.30/aspnetcore-runtime-2.1.30-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2021-08-21",
+      "lifecycle": "eol",
+      "line": "2.1",
+      "product": "aspnetcore-runtime",
+      "release_date": "2021-08-19",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "2.1",
+          "eol_date": "2021-08-21",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/2.1/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "version": "2.1.30"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "aspnetcore-runtime-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "fab9a1d9d101716337bb153af2ac36429fc387230c0c0bf2d639b31fb7f787bc8dbaaa31f28f9cbe69f117ffc78d8ddb5a5968da0e77785d3c12c6814ef50f7b",
+          "upstream_hash": "fab9a1d9d101716337bb153af2ac36429fc387230c0c0bf2d639b31fb7f787bc8dbaaa31f28f9cbe69f117ffc78d8ddb5a5968da0e77785d3c12c6814ef50f7b",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/2.2.8/aspnetcore-runtime-2.2.8-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "aspnetcore-runtime-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "954072376698be69acb7e277df2c243f931e10529def21dcbf9ce277609b30d462126bf8b8b3cab36476bec3d63a927b8e44e59e4d4cade23eef45956fba1ffd",
+          "upstream_hash": "954072376698be69acb7e277df2c243f931e10529def21dcbf9ce277609b30d462126bf8b8b3cab36476bec3d63a927b8e44e59e4d4cade23eef45956fba1ffd",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/2.2.8/aspnetcore-runtime-2.2.8-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2019-12-23",
+      "lifecycle": "eol",
+      "line": "2.2",
+      "product": "aspnetcore-runtime",
+      "release_date": "2019-11-19",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "2.2",
+          "eol_date": "2019-12-23",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/2.2/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "version": "2.2.8"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "aspnetcore-runtime-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "f63f29877a02f9467b4016f6802315d7c9c29fbcededca458b50670af4bcb8cc16ce08568a82371ddf7dc67fb17f9f399888a15d9a5d608bf6102c551531c3fb",
+          "upstream_hash": "f63f29877a02f9467b4016f6802315d7c9c29fbcededca458b50670af4bcb8cc16ce08568a82371ddf7dc67fb17f9f399888a15d9a5d608bf6102c551531c3fb",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/3.0.3/aspnetcore-runtime-3.0.3-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "aspnetcore-runtime-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "6edf8b2afa39228ffc39e92b712791e9a32152fa06faf78a2d15909057bf1c8e21bcd42d49511bd4614f173773a0d97248967a23d999f94d1a2e0b46089337bb",
+          "upstream_hash": "6edf8b2afa39228ffc39e92b712791e9a32152fa06faf78a2d15909057bf1c8e21bcd42d49511bd4614f173773a0d97248967a23d999f94d1a2e0b46089337bb",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/3.0.3/aspnetcore-runtime-3.0.3-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "aspnetcore-runtime-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "d88366ac20204c5acb4b80bc40396d608d6c067b25baeef54204e77dde48fb515bd463743745a0982ba8c9182fc751306a4e796f91060b2d013ffbea7d9a2dc8",
+          "upstream_hash": "d88366ac20204c5acb4b80bc40396d608d6c067b25baeef54204e77dde48fb515bd463743745a0982ba8c9182fc751306a4e796f91060b2d013ffbea7d9a2dc8",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/3.0.3/aspnetcore-runtime-3.0.3-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2020-03-03",
+      "lifecycle": "eol",
+      "line": "3.0",
+      "product": "aspnetcore-runtime",
+      "release_date": "2020-02-18",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "3.0",
+          "eol_date": "2020-03-03",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/3.0/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "version": "3.0.3"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "aspnetcore-runtime-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "f984a6bf0d0c917fc74bee1d03af79a7e6ca6ce3bd722b14c0cf82641fdadb2d48014ea30989239f5082e4320668172409ee8a99c4acf7d9db155405187d7578",
+          "upstream_hash": "f984a6bf0d0c917fc74bee1d03af79a7e6ca6ce3bd722b14c0cf82641fdadb2d48014ea30989239f5082e4320668172409ee8a99c4acf7d9db155405187d7578",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/3.1.32/aspnetcore-runtime-3.1.32-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "aspnetcore-runtime-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "34b9ec241cd0047cb23f0b8416d3a009476e511c3dd5854636c11cfd078117faf095f32f06e7c97d810af94fde43621117414f983d3b2041ad40260f50dc330d",
+          "upstream_hash": "34b9ec241cd0047cb23f0b8416d3a009476e511c3dd5854636c11cfd078117faf095f32f06e7c97d810af94fde43621117414f983d3b2041ad40260f50dc330d",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/3.1.32/aspnetcore-runtime-3.1.32-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "aspnetcore-runtime-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "0aa2aceda3d0b9f6bf02456d4e4b917c221c4f18eff30c8b6418e7514681baa9bb9ccc6b8c78949a92664922db4fb2b2a0dac9da11f775aaef618d9c491bb319",
+          "upstream_hash": "0aa2aceda3d0b9f6bf02456d4e4b917c221c4f18eff30c8b6418e7514681baa9bb9ccc6b8c78949a92664922db4fb2b2a0dac9da11f775aaef618d9c491bb319",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/3.1.32/aspnetcore-runtime-3.1.32-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2022-12-13",
+      "lifecycle": "eol",
+      "line": "3.1",
+      "product": "aspnetcore-runtime",
+      "release_date": "2022-12-13",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "3.1",
+          "eol_date": "2022-12-13",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/3.1/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "version": "3.1.32"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "aspnetcore-runtime-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "466e5600e52551e31ef30b326a6a98e569edaca4d5fd7772a5d1f02a847e6192dc3f9aab4632aa27e63d85e4c53081139ecab4ffca65e9820a72a84916fd5065",
+          "upstream_hash": "466e5600e52551e31ef30b326a6a98e569edaca4d5fd7772a5d1f02a847e6192dc3f9aab4632aa27e63d85e4c53081139ecab4ffca65e9820a72a84916fd5065",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/5.0.17/aspnetcore-runtime-5.0.17-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "aspnetcore-runtime-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "ac1a9d89f1b730dfdca9c2e48373ef21f8f9316014eefbe6b11516f8195d3b3efc4e482883774b74ea2ff1cb77174a2cb471bd1157ab5b7d71621e3026c38e9b",
+          "upstream_hash": "ac1a9d89f1b730dfdca9c2e48373ef21f8f9316014eefbe6b11516f8195d3b3efc4e482883774b74ea2ff1cb77174a2cb471bd1157ab5b7d71621e3026c38e9b",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/5.0.17/aspnetcore-runtime-5.0.17-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "aspnetcore-runtime-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "d8e87804e9e86273c6512785bd5a6f0e834ff3f4bbebc11c4fcdf16ab4fdfabd0d981a756955267c1aa9bbeec596de3728ce9b2e6415d2d80daef0d999a5df6d",
+          "upstream_hash": "d8e87804e9e86273c6512785bd5a6f0e834ff3f4bbebc11c4fcdf16ab4fdfabd0d981a756955267c1aa9bbeec596de3728ce9b2e6415d2d80daef0d999a5df6d",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/5.0.17/aspnetcore-runtime-5.0.17-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2022-05-10",
+      "lifecycle": "eol",
+      "line": "5.0",
+      "product": "aspnetcore-runtime",
+      "release_date": "2022-05-10",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "5.0",
+          "eol_date": "2022-05-10",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/5.0/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "version": "5.0.17"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "aspnetcore-runtime-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "5186c654fbd649af0760bfb3be29328df280e04f2128c53157e6c550d06b31970a508ac25cc038c9e1b129dc2a3c002599739c8fadd381cb888f6abbd188ce5c",
+          "upstream_hash": "5186c654fbd649af0760bfb3be29328df280e04f2128c53157e6c550d06b31970a508ac25cc038c9e1b129dc2a3c002599739c8fadd381cb888f6abbd188ce5c",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/6.0.36/aspnetcore-runtime-6.0.36-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "aspnetcore-runtime-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "2a6a2dde7ba3aeee9145686ee32f1901a7aa6238ae8395ea3bad51770e227069272be83959b711d238210c377b66661e3cf039965f019b58cd44c08a982404a2",
+          "upstream_hash": "2a6a2dde7ba3aeee9145686ee32f1901a7aa6238ae8395ea3bad51770e227069272be83959b711d238210c377b66661e3cf039965f019b58cd44c08a982404a2",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/6.0.36/aspnetcore-runtime-6.0.36-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "aspnetcore-runtime-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "0e3d1dcc715bffbcb8ab8cb4fd72accbeed79ac40b7fd517961797a168f4301505044d2c1494a49b0e68103940bd6c178c8ae7bacf75f4b40ce82cc85624f6bd",
+          "upstream_hash": "0e3d1dcc715bffbcb8ab8cb4fd72accbeed79ac40b7fd517961797a168f4301505044d2c1494a49b0e68103940bd6c178c8ae7bacf75f4b40ce82cc85624f6bd",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/6.0.36/aspnetcore-runtime-6.0.36-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2024-11-12",
+      "lifecycle": "eol",
+      "line": "6.0",
+      "product": "aspnetcore-runtime",
+      "release_date": "2024-11-12",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "6.0",
+          "eol_date": "2024-11-12",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/6.0/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "version": "6.0.36"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "aspnetcore-runtime-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "e82bb0f1d52d91fea6bed419a18561282ed0e9de36e564e641e296c917f7f65fc7555ccc046fed675ad67b4e7c50a70f0f48e8559ff4f2a9bbad2bc62dcf6ab3",
+          "upstream_hash": "e82bb0f1d52d91fea6bed419a18561282ed0e9de36e564e641e296c917f7f65fc7555ccc046fed675ad67b4e7c50a70f0f48e8559ff4f2a9bbad2bc62dcf6ab3",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/7.0.20/aspnetcore-runtime-7.0.20-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "aspnetcore-runtime-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "dfb1c1bef4d826defd3d995599a5c03e1bf1a64c65d98b675d6c05dbb7380d98233953e68d53fc5ebec60ad4ef75417073fb1fb3256a0176bb964f0e01161f6c",
+          "upstream_hash": "dfb1c1bef4d826defd3d995599a5c03e1bf1a64c65d98b675d6c05dbb7380d98233953e68d53fc5ebec60ad4ef75417073fb1fb3256a0176bb964f0e01161f6c",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/7.0.20/aspnetcore-runtime-7.0.20-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "aspnetcore-runtime-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "62ed9743972043a72e48d5aa2f7fdf3483cf684a32b051315004d1c778e9712bf66e5e7a97a5a53993fa8e92daf5bacaf2cdb3eae44bb9a9e25532b9a80f4f70",
+          "upstream_hash": "62ed9743972043a72e48d5aa2f7fdf3483cf684a32b051315004d1c778e9712bf66e5e7a97a5a53993fa8e92daf5bacaf2cdb3eae44bb9a9e25532b9a80f4f70",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/7.0.20/aspnetcore-runtime-7.0.20-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2024-05-14",
+      "lifecycle": "eol",
+      "line": "7.0",
+      "product": "aspnetcore-runtime",
+      "release_date": "2024-05-28",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "7.0",
+          "eol_date": "2024-05-14",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/7.0/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "version": "7.0.20"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "aspnetcore-runtime-composite-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "4d4d7bb9350ea29f1f04c59bf3d8c964ca15e07bf9d00dbfe2000becc4928b4db8c001410d9f17d8a87647c41d7bbd68312042d6669aded03462ee97153b7535",
+          "upstream_hash": "4d4d7bb9350ea29f1f04c59bf3d8c964ca15e07bf9d00dbfe2000becc4928b4db8c001410d9f17d8a87647c41d7bbd68312042d6669aded03462ee97153b7535",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/8.0.34/aspnetcore-runtime-composite-8.0.34-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "armhf",
+          "name": "aspnetcore-runtime-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "9db0dab35d7583454d006cfb9bf72f95d7ec601a93012c48d60054fb73d3d2d2770445602886c93e9802e840f68653d10ee24d8878577b8a0ef5e13a85338940",
+          "upstream_hash": "9db0dab35d7583454d006cfb9bf72f95d7ec601a93012c48d60054fb73d3d2d2770445602886c93e9802e840f68653d10ee24d8878577b8a0ef5e13a85338940",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/8.0.34/aspnetcore-runtime-8.0.34-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "aspnetcore-runtime-composite-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "ee202c2662445313e2e513573b33a4072bd94dd1804a3aab0adc5380260dd1b6036b9d2617da01b2929f02b2e7e1b1a07f16facdb877a7418d57b6484139f6a5",
+          "upstream_hash": "ee202c2662445313e2e513573b33a4072bd94dd1804a3aab0adc5380260dd1b6036b9d2617da01b2929f02b2e7e1b1a07f16facdb877a7418d57b6484139f6a5",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/8.0.34/aspnetcore-runtime-composite-8.0.34-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "aspnetcore-runtime-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "347c0bf1e5c1e500c15a7e45bddd2f7a54aea1965b0aae187a5f0f21483e365d8dcadd1c6166916bcc88561ef59a808b09e0c0e8ca894e6f946df0ba668fb92e",
+          "upstream_hash": "347c0bf1e5c1e500c15a7e45bddd2f7a54aea1965b0aae187a5f0f21483e365d8dcadd1c6166916bcc88561ef59a808b09e0c0e8ca894e6f946df0ba668fb92e",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/8.0.34/aspnetcore-runtime-8.0.34-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "aspnetcore-runtime-composite-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "d51d77cad6c202ac2d091deb35f779d87b7db1849d7c47afda5e615a13bc0170a9f59b728e846767f7881030fdace83ec2b68008ca9269c1ffedec3e2a649c4d",
+          "upstream_hash": "d51d77cad6c202ac2d091deb35f779d87b7db1849d7c47afda5e615a13bc0170a9f59b728e846767f7881030fdace83ec2b68008ca9269c1ffedec3e2a649c4d",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/8.0.34/aspnetcore-runtime-composite-8.0.34-linux-x64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "aspnetcore-runtime-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "ecf5b14d8a7ec32a3662f131e74c40f9003534e98b24c682c07c0d68f653d08fb1d67c9b3497efdd3d2790179cbeda9fc80b1f88736964411719d94feada9533",
+          "upstream_hash": "ecf5b14d8a7ec32a3662f131e74c40f9003534e98b24c682c07c0d68f653d08fb1d67c9b3497efdd3d2790179cbeda9fc80b1f88736964411719d94feada9533",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/8.0.34/aspnetcore-runtime-8.0.34-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2026-11-10",
+      "lifecycle": "eol",
+      "line": "8.0",
+      "product": "aspnetcore-runtime",
+      "release_date": "2026-11-10",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "8.0",
+          "eol_date": "2026-11-10",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/8.0/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "version": "8.0.34"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "aspnetcore-runtime-composite-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "bf48a8934a014da6c6fe59a3e188c4bf8df7c07e0fe92dff7af44e08a74f3e2aa7f833c1d9bbb91f14291b144f1f8652b4d54512deb855dcaeedf8892b239af0",
+          "upstream_hash": "bf48a8934a014da6c6fe59a3e188c4bf8df7c07e0fe92dff7af44e08a74f3e2aa7f833c1d9bbb91f14291b144f1f8652b4d54512deb855dcaeedf8892b239af0",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/9.0.23/aspnetcore-runtime-composite-9.0.23-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "armhf",
+          "name": "aspnetcore-runtime-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "e1098b899bf8954d7ec946f1128c63aef399c9d8714232ff5736ca23a56eaca31f5054f037f0b7410bac167431603fa98610bb047e512072066166fa9cf7558e",
+          "upstream_hash": "e1098b899bf8954d7ec946f1128c63aef399c9d8714232ff5736ca23a56eaca31f5054f037f0b7410bac167431603fa98610bb047e512072066166fa9cf7558e",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/9.0.23/aspnetcore-runtime-9.0.23-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "aspnetcore-runtime-composite-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "2bb9eea720c1cfdab95d85580eddb67549c3f23c4cea472724689307f0d4ba2ade56817c594d8272f017b27889e4f2df063c6fc2a45e529f37eef7a69d734974",
+          "upstream_hash": "2bb9eea720c1cfdab95d85580eddb67549c3f23c4cea472724689307f0d4ba2ade56817c594d8272f017b27889e4f2df063c6fc2a45e529f37eef7a69d734974",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/9.0.23/aspnetcore-runtime-composite-9.0.23-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "aspnetcore-runtime-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "eda0d6a5c58019f83284f428b2c0d15c7689fb141c452f58f30adcb04366ebe499a5996000c6cd1f7b4979989e8e2671eddcac0a90d86323a62848dd6c681b0b",
+          "upstream_hash": "eda0d6a5c58019f83284f428b2c0d15c7689fb141c452f58f30adcb04366ebe499a5996000c6cd1f7b4979989e8e2671eddcac0a90d86323a62848dd6c681b0b",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/9.0.23/aspnetcore-runtime-9.0.23-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "aspnetcore-runtime-composite-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "78bbf577e0fea138c15f948baf02611ca5e25eec2c9b810aa81c27b8fb0a9451ac3b74e7ad3524c8757e3aedef61c06e58d517a5a41730f6389d096a42a03bab",
+          "upstream_hash": "78bbf577e0fea138c15f948baf02611ca5e25eec2c9b810aa81c27b8fb0a9451ac3b74e7ad3524c8757e3aedef61c06e58d517a5a41730f6389d096a42a03bab",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/9.0.23/aspnetcore-runtime-composite-9.0.23-linux-x64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "aspnetcore-runtime-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "d4f5d2e3c7296c3736817dbd39b4942a8a8ab2137032856389f533e93c94275b11e206b580f3d2e27dfa2dabf96a5ec7eb9dba9120f97a1285e6df543874b21b",
+          "upstream_hash": "d4f5d2e3c7296c3736817dbd39b4942a8a8ab2137032856389f533e93c94275b11e206b580f3d2e27dfa2dabf96a5ec7eb9dba9120f97a1285e6df543874b21b",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/9.0.23/aspnetcore-runtime-9.0.23-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2026-11-10",
+      "lifecycle": "eol",
+      "line": "9.0",
+      "product": "aspnetcore-runtime",
+      "release_date": "2026-11-10",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "9.0",
+          "eol_date": "2026-11-10",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/9.0/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "version": "9.0.23"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "aspnetcore-runtime-composite-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "c8b07867c761ba1116ff3950e4faefff4bd22482285208fa38a066c4c6d41d5aaf818785a1024041bbaf55e8e74f2273f5cc33a5c1712dbdcbc2c10fdd6cdc3d",
+          "upstream_hash": "c8b07867c761ba1116ff3950e4faefff4bd22482285208fa38a066c4c6d41d5aaf818785a1024041bbaf55e8e74f2273f5cc33a5c1712dbdcbc2c10fdd6cdc3d",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/10.0.15/aspnetcore-runtime-composite-10.0.15-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "armhf",
+          "name": "aspnetcore-runtime-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "487a707e8e16080424e239fb8eeabccaa9d91a520197322d28de8d1dc15ed21edcce2de15f77ee8fa776e27f14708afdc5fa2dfabc75cef459872197de60a589",
+          "upstream_hash": "487a707e8e16080424e239fb8eeabccaa9d91a520197322d28de8d1dc15ed21edcce2de15f77ee8fa776e27f14708afdc5fa2dfabc75cef459872197de60a589",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/10.0.15/aspnetcore-runtime-10.0.15-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "aspnetcore-runtime-composite-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "c3091a45f71e6bb1e0a5ba1a741157f48a9e5ed4d113d96730b373e7e92dc8b3c5485387bba4aa2e3ace2bcfa99994b5903e1ee4b06f6b882cfd03b83dfb8319",
+          "upstream_hash": "c3091a45f71e6bb1e0a5ba1a741157f48a9e5ed4d113d96730b373e7e92dc8b3c5485387bba4aa2e3ace2bcfa99994b5903e1ee4b06f6b882cfd03b83dfb8319",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/10.0.15/aspnetcore-runtime-composite-10.0.15-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "aspnetcore-runtime-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "1d82a6822871c0e750d2d3d3b9b27657d24a2083eb999c2f78b39b0cd10862178cb2c6d21f941579cd521baf5738a78d3378e5754c5895a93d7546135eb40ec6",
+          "upstream_hash": "1d82a6822871c0e750d2d3d3b9b27657d24a2083eb999c2f78b39b0cd10862178cb2c6d21f941579cd521baf5738a78d3378e5754c5895a93d7546135eb40ec6",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/10.0.15/aspnetcore-runtime-10.0.15-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "aspnetcore-runtime-composite-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "1dbe313babebf04019b18c1b7bb5b560caf8d7bf04df165e587875fa24be84705697471bf7be134c52f9ee88f67b351ea4e26895049223c5057d7bca43da74df",
+          "upstream_hash": "1dbe313babebf04019b18c1b7bb5b560caf8d7bf04df165e587875fa24be84705697471bf7be134c52f9ee88f67b351ea4e26895049223c5057d7bca43da74df",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/10.0.15/aspnetcore-runtime-composite-10.0.15-linux-x64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "aspnetcore-runtime-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "704751c6d671b720935a18849e8f10cdb6938549e9cf25493050ebc838a95eb5cb1caa9936d2edae3b85c5975778ed926e9b736e3a2582d861411babba3229c3",
+          "upstream_hash": "704751c6d671b720935a18849e8f10cdb6938549e9cf25493050ebc838a95eb5cb1caa9936d2edae3b85c5975778ed926e9b736e3a2582d861411babba3229c3",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/10.0.15/aspnetcore-runtime-10.0.15-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2028-11-14",
+      "lifecycle": "active",
+      "line": "10.0",
+      "product": "aspnetcore-runtime",
+      "release_date": "2026-11-10",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "10.0",
+          "eol_date": "2028-11-14",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/10.0/releases.json",
+          "support_phase": "active"
+        }
+      ],
+      "version": "10.0.15"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "aspnetcore-runtime-composite-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "718d83923f359583cf7ecf655e3a0b250dd2980505915d69284124dfb723cb7c4a0954339270e686486265721d2559b1d2cf2197b9dd3318507021e5aeff4bd4",
+          "upstream_hash": "718d83923f359583cf7ecf655e3a0b250dd2980505915d69284124dfb723cb7c4a0954339270e686486265721d2559b1d2cf2197b9dd3318507021e5aeff4bd4",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/11.0.0/aspnetcore-runtime-composite-11.0.0-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "armhf",
+          "name": "aspnetcore-runtime-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "5a38a8168c6b24822c7755d282fcfeb81d6028ed475912b8cac100499b9bdd75b1ecb625042ee7236091d0eab5a370f8deb31ebee84e847ef84e5f5be4d400de",
+          "upstream_hash": "5a38a8168c6b24822c7755d282fcfeb81d6028ed475912b8cac100499b9bdd75b1ecb625042ee7236091d0eab5a370f8deb31ebee84e847ef84e5f5be4d400de",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/11.0.0/aspnetcore-runtime-11.0.0-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "aspnetcore-runtime-composite-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "f6b2aa17717387d93484a30185102dee92c34e5efc0b78ebff07c7301b4f1c9bedb5ad0cb5f8f25175526e79dd1f0ccd76bfac5f10a21d4bdf4ae23a67bfbf21",
+          "upstream_hash": "f6b2aa17717387d93484a30185102dee92c34e5efc0b78ebff07c7301b4f1c9bedb5ad0cb5f8f25175526e79dd1f0ccd76bfac5f10a21d4bdf4ae23a67bfbf21",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/11.0.0/aspnetcore-runtime-composite-11.0.0-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "aspnetcore-runtime-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "11a625c5a16627cfb301795670f3ee21deb40b0d1f16aca401251b3b5ab10205cb5ef84cdaa2725a4e6a9a627ecb9ee582318b76081503975fedab884ef7ea48",
+          "upstream_hash": "11a625c5a16627cfb301795670f3ee21deb40b0d1f16aca401251b3b5ab10205cb5ef84cdaa2725a4e6a9a627ecb9ee582318b76081503975fedab884ef7ea48",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/11.0.0/aspnetcore-runtime-11.0.0-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "aspnetcore-runtime-composite-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "944f7737ad1ba27ac057e503bbefd36652c46560bda5d97c4914da5d43e1c21998b6670fa37a2b4cf77e98a9579b04a1f5c41591a5aa1a89b60cb7ad62ea7b60",
+          "upstream_hash": "944f7737ad1ba27ac057e503bbefd36652c46560bda5d97c4914da5d43e1c21998b6670fa37a2b4cf77e98a9579b04a1f5c41591a5aa1a89b60cb7ad62ea7b60",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/11.0.0/aspnetcore-runtime-composite-11.0.0-linux-x64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "aspnetcore-runtime-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "4f94d65a7c534b82d25153e1c740d1a87d9bcbc9187935d69fb14f9dde5fb284e69302bde3fe2818ff96e9ac0c62d4385aaa68d8f6f3cb6002aa39c859a252f3",
+          "upstream_hash": "4f94d65a7c534b82d25153e1c740d1a87d9bcbc9187935d69fb14f9dde5fb284e69302bde3fe2818ff96e9ac0c62d4385aaa68d8f6f3cb6002aa39c859a252f3",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/11.0.0/aspnetcore-runtime-11.0.0-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2028-11-14",
+      "lifecycle": "active",
+      "line": "11.0",
+      "product": "aspnetcore-runtime",
+      "release_date": "2026-11-10",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "11.0",
+          "eol_date": "2028-11-14",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/11.0/releases.json",
+          "support_phase": "active"
+        }
+      ],
+      "version": "11.0.0"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "amd64",
+          "name": "dotnet-ubuntu-x64.tar.gz",
+          "rid": "ubuntu-x64",
+          "sha512": "366e08b5cbc6a3b4ee692244f23c3240a5fff1b8ca9f560f2faed0b0720ddd14002d29796d12fbd7e6059880dfa602dc268f97968206837a5a233c85c308f408",
+          "upstream_hash": "366e08b5cbc6a3b4ee692244f23c3240a5fff1b8ca9f560f2faed0b0720ddd14002d29796d12fbd7e6059880dfa602dc268f97968206837a5a233c85c308f408",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/1.0.16/dotnet-ubuntu-x64.1.0.16.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-ubuntu.16.04-x64.tar.gz",
+          "rid": "ubuntu.16.04-x64",
+          "sha512": "35c2692009b44e66cbe45160303f42e6ef99c847a8509224e2ff3831562919c4fcafef812482ced119dbfbca2714239d182f49349607eb15b0a0dab2cdf8d0be",
+          "upstream_hash": "35c2692009b44e66cbe45160303f42e6ef99c847a8509224e2ff3831562919c4fcafef812482ced119dbfbca2714239d182f49349607eb15b0a0dab2cdf8d0be",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/1.0.16/dotnet-ubuntu.16.04-x64.1.0.16.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2019-06-27",
+      "lifecycle": "eol",
+      "line": "1.0",
+      "product": "runtime",
+      "release_date": "2019-05-14",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "1.0",
+          "eol_date": "2019-06-27",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/1.0/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "version": "1.0.16"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "amd64",
+          "name": "dotnet-debian.9-x64.tar.gz",
+          "rid": "debian.9-x64",
+          "sha512": "4f238a83d522e7d97a0e8dc575f78cdbe7b5b3759f0a01588a71cdd8bfc9d02a299a42c77288e1abeced9c541b988378c3d300f959760ff85b5cff9426ac46d3",
+          "upstream_hash": "4f238a83d522e7d97a0e8dc575f78cdbe7b5b3759f0a01588a71cdd8bfc9d02a299a42c77288e1abeced9c541b988378c3d300f959760ff85b5cff9426ac46d3",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/1.1.13/dotnet-debian.9-x64.1.1.13.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-ubuntu-x64.tar.gz",
+          "rid": "ubuntu-x64",
+          "sha512": "76c283ae933556932d7891c4bc399ca3209319ba41da1858797705f12e7b62233b00892956ae842a1fc3a75f5754ef30d0ac881631853433dea3a6f181bc6782",
+          "upstream_hash": "76c283ae933556932d7891c4bc399ca3209319ba41da1858797705f12e7b62233b00892956ae842a1fc3a75f5754ef30d0ac881631853433dea3a6f181bc6782",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/1.1.13/dotnet-ubuntu-x64.1.1.13.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-ubuntu.16.04-x64.tar.gz",
+          "rid": "ubuntu.16.04-x64",
+          "sha512": "611812d5689f54db1196f86af512f762d86e5ec03893871f29c71d3343638cfc440befcd2ec44fdc8be5643b8164e9863d87af8806b4babccd05a01fea3ec1c6",
+          "upstream_hash": "611812d5689f54db1196f86af512f762d86e5ec03893871f29c71d3343638cfc440befcd2ec44fdc8be5643b8164e9863d87af8806b4babccd05a01fea3ec1c6",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/1.1.13/dotnet-ubuntu.16.04-x64.1.1.13.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-ubuntu.18.04-x64.tar.gz",
+          "rid": "ubuntu.18.04-x64",
+          "sha512": "ff3ee02d1d66c1b0920ed91da3dbaa9a9d48983bce210319ecd57ce41ccb16a92efad3c9b5c39f1d15beb3bba273bfd78e988b49c94f30a1e9d268d7141a90d7",
+          "upstream_hash": "ff3ee02d1d66c1b0920ed91da3dbaa9a9d48983bce210319ecd57ce41ccb16a92efad3c9b5c39f1d15beb3bba273bfd78e988b49c94f30a1e9d268d7141a90d7",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/1.1.13/dotnet-ubuntu.18.04-x64.1.1.13.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2019-06-27",
+      "lifecycle": "eol",
+      "line": "1.1",
+      "product": "runtime",
+      "release_date": "2019-05-14",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "1.1",
+          "eol_date": "2019-06-27",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/1.1/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "version": "1.1.13"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "amd64",
+          "name": "dotnet-runtime-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "2b49b24ef712fbfc056e0fda95ff18037b4ec938ca8bb41f4c336b6a50870e922f5093684ac92c4bb8e1155b03c36d132d7f90817793f31c9ade5267fff6629a",
+          "upstream_hash": "2b49b24ef712fbfc056e0fda95ff18037b4ec938ca8bb41f4c336b6a50870e922f5093684ac92c4bb8e1155b03c36d132d7f90817793f31c9ade5267fff6629a",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/2.0.9/dotnet-runtime-2.0.9-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2018-10-01",
+      "lifecycle": "eol",
+      "line": "2.0",
+      "product": "runtime",
+      "release_date": "2018-07-10",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "2.0",
+          "eol_date": "2018-10-01",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/2.0/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "version": "2.0.9"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "dotnet-runtime-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "908b79c876984288fda9c853c9ab460aad6ae2747dac4efc1ce01d950393fce69160dae411cf3fa0bde821afc56da04cc49902c6dfea3d4bdcb447d2488a2955",
+          "upstream_hash": "908b79c876984288fda9c853c9ab460aad6ae2747dac4efc1ce01d950393fce69160dae411cf3fa0bde821afc56da04cc49902c6dfea3d4bdcb447d2488a2955",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/2.1.30/dotnet-runtime-2.1.30-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "dotnet-runtime-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "41aef859a9065b6adc1df04819b7079b6385c370a9c603f351c0826773ee43d52ecb565191a3ae5dddb043fde6e8f47c244e896360055f8271c63ecb719c302f",
+          "upstream_hash": "41aef859a9065b6adc1df04819b7079b6385c370a9c603f351c0826773ee43d52ecb565191a3ae5dddb043fde6e8f47c244e896360055f8271c63ecb719c302f",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/2.1.30/dotnet-runtime-2.1.30-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-runtime-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "b7433c9f03f7363759a044b50d8cca9486cfe402fdf62163696ba6a172e9839a140553e3d3298bb75c89dda2f6f4bec294847411f3fc2796fa4881a2b01a7178",
+          "upstream_hash": "b7433c9f03f7363759a044b50d8cca9486cfe402fdf62163696ba6a172e9839a140553e3d3298bb75c89dda2f6f4bec294847411f3fc2796fa4881a2b01a7178",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/2.1.30/dotnet-runtime-2.1.30-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2021-08-21",
+      "lifecycle": "eol",
+      "line": "2.1",
+      "product": "runtime",
+      "release_date": "2021-08-19",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "2.1",
+          "eol_date": "2021-08-21",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/2.1/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "version": "2.1.30"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "dotnet-runtime-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "a3fb720504821eca64ec507e4ae2e321b3119c90f7b14844db85026d386047e1cfdf6f24b07f5fae6f19af9ed7ccbe49e46a39ad16d0c3838d9e9589bf2d5ef9",
+          "upstream_hash": "a3fb720504821eca64ec507e4ae2e321b3119c90f7b14844db85026d386047e1cfdf6f24b07f5fae6f19af9ed7ccbe49e46a39ad16d0c3838d9e9589bf2d5ef9",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/2.2.8/dotnet-runtime-2.2.8-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "dotnet-runtime-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "097e94db6a7cf2d78588825aea663ebbe6fdd51275bcb9cee4d6d00c8274532a3474f95d506267e38b1b45bf1fa3fa2d255ba532afffe9f5bce17c8092c24766",
+          "upstream_hash": "097e94db6a7cf2d78588825aea663ebbe6fdd51275bcb9cee4d6d00c8274532a3474f95d506267e38b1b45bf1fa3fa2d255ba532afffe9f5bce17c8092c24766",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/2.2.8/dotnet-runtime-2.2.8-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-runtime-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "b818557b0090ec047be0fb2e5ffee212e23e8417e1b0164f455e3a880bf5b94967dc4c86d6ed82397af9acc1f7415674904f6225a1abff85d28d2a6d5de8073b",
+          "upstream_hash": "b818557b0090ec047be0fb2e5ffee212e23e8417e1b0164f455e3a880bf5b94967dc4c86d6ed82397af9acc1f7415674904f6225a1abff85d28d2a6d5de8073b",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/2.2.8/dotnet-runtime-2.2.8-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2019-12-23",
+      "lifecycle": "eol",
+      "line": "2.2",
+      "product": "runtime",
+      "release_date": "2019-11-19",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "2.2",
+          "eol_date": "2019-12-23",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/2.2/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "version": "2.2.8"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "dotnet-runtime-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "129b8af023c541986ac74367b63337363949c2307452246aa61ef05dd33969576db8fd5e515373f14da9bd23428037e60aa7d9000743dce6c75186de065e61e7",
+          "upstream_hash": "129b8af023c541986ac74367b63337363949c2307452246aa61ef05dd33969576db8fd5e515373f14da9bd23428037e60aa7d9000743dce6c75186de065e61e7",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/3.0.3/dotnet-runtime-3.0.3-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "dotnet-runtime-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "cfdb6132a3759a6fe67e4140f01d59089bf8e72b87ed5792cd9892ee9819234ab21888fb73abbf673354b5258d97cbf47a8801d4a302f6d3952d4b3b36367469",
+          "upstream_hash": "cfdb6132a3759a6fe67e4140f01d59089bf8e72b87ed5792cd9892ee9819234ab21888fb73abbf673354b5258d97cbf47a8801d4a302f6d3952d4b3b36367469",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/3.0.3/dotnet-runtime-3.0.3-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-runtime-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "3d1f0ba2f293f43e087a8940a0f4736561f43b9f28bc5beda79a61f887e258543aea4dc71e88414a7c6e271dcda984a989afb62fc659a72223707a179cdde9c5",
+          "upstream_hash": "3d1f0ba2f293f43e087a8940a0f4736561f43b9f28bc5beda79a61f887e258543aea4dc71e88414a7c6e271dcda984a989afb62fc659a72223707a179cdde9c5",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/3.0.3/dotnet-runtime-3.0.3-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2020-03-03",
+      "lifecycle": "eol",
+      "line": "3.0",
+      "product": "runtime",
+      "release_date": "2020-02-18",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "3.0",
+          "eol_date": "2020-03-03",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/3.0/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "version": "3.0.3"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "dotnet-runtime-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "eaa5e439e9a70ca72a1de731e4b2b7b97e59c8d60bc694e0a08c8da6246aaecc3498dc14729c83140039a285a8cda8fcd334bdc81e507d97c2f92b9dffcf0140",
+          "upstream_hash": "eaa5e439e9a70ca72a1de731e4b2b7b97e59c8d60bc694e0a08c8da6246aaecc3498dc14729c83140039a285a8cda8fcd334bdc81e507d97c2f92b9dffcf0140",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/3.1.32/dotnet-runtime-3.1.32-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "dotnet-runtime-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "ff311df0db488f3b5cc03c7f6724f8442de7e60fa0a503ec8f536361ce7a357ad26d09d2499d68c50ebdfa751a5520bba4aaa77a38b191c892d5a018561ce422",
+          "upstream_hash": "ff311df0db488f3b5cc03c7f6724f8442de7e60fa0a503ec8f536361ce7a357ad26d09d2499d68c50ebdfa751a5520bba4aaa77a38b191c892d5a018561ce422",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/3.1.32/dotnet-runtime-3.1.32-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-runtime-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "a1de9bbc3d2e3a4f5f52b7742c678b182a58a724d36232997511e390027044d60144a7e010a29d6ee016ec91f2911daef28ac5712a827fff8bdde73314b7e002",
+          "upstream_hash": "a1de9bbc3d2e3a4f5f52b7742c678b182a58a724d36232997511e390027044d60144a7e010a29d6ee016ec91f2911daef28ac5712a827fff8bdde73314b7e002",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/3.1.32/dotnet-runtime-3.1.32-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2022-12-13",
+      "lifecycle": "eol",
+      "line": "3.1",
+      "product": "runtime",
+      "release_date": "2022-12-13",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "3.1",
+          "eol_date": "2022-12-13",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/3.1/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "version": "3.1.32"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "dotnet-runtime-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "b91bec9749838f31f0aa04d8f9c3ebbbb4dcce4ee4ceb30cfd1b901534bbe2c187ae9ed7bd0de64405c4fae99df839836fe68b9d9a2493d52301d7b16d6f3ba6",
+          "upstream_hash": "b91bec9749838f31f0aa04d8f9c3ebbbb4dcce4ee4ceb30cfd1b901534bbe2c187ae9ed7bd0de64405c4fae99df839836fe68b9d9a2493d52301d7b16d6f3ba6",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/5.0.17/dotnet-runtime-5.0.17-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "dotnet-runtime-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "99cb11871924d3abedcc9c8079c54bc0c550203c7cbe4e349ed70d4355f40e4620b68d90b797e6461d898c06bed6953580e2cd4ad01483e5de107ca5a3409610",
+          "upstream_hash": "99cb11871924d3abedcc9c8079c54bc0c550203c7cbe4e349ed70d4355f40e4620b68d90b797e6461d898c06bed6953580e2cd4ad01483e5de107ca5a3409610",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/5.0.17/dotnet-runtime-5.0.17-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-runtime-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "a9c4784930a977abbc42aff1337dda06ec588c1ec4769a59f9fcab4d5df4fc9efe65f8e61e5433db078f67a94ea2dfe870c32c482a50d4c16283ffacacff4261",
+          "upstream_hash": "a9c4784930a977abbc42aff1337dda06ec588c1ec4769a59f9fcab4d5df4fc9efe65f8e61e5433db078f67a94ea2dfe870c32c482a50d4c16283ffacacff4261",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/5.0.17/dotnet-runtime-5.0.17-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2022-05-10",
+      "lifecycle": "eol",
+      "line": "5.0",
+      "product": "runtime",
+      "release_date": "2022-05-10",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "5.0",
+          "eol_date": "2022-05-10",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/5.0/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "version": "5.0.17"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "dotnet-runtime-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "f3f9199a97db81d3e3ed249e0e9b8f17afb785e8b9ebad00016576382d3d0f2029a31eaf760be2509fde796a42efeb727b156488a42f48cc08013f87479cacfd",
+          "upstream_hash": "f3f9199a97db81d3e3ed249e0e9b8f17afb785e8b9ebad00016576382d3d0f2029a31eaf760be2509fde796a42efeb727b156488a42f48cc08013f87479cacfd",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/6.0.36/dotnet-runtime-6.0.36-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "dotnet-runtime-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "aa9a35f181204199ac6c44863c4773f8967b25adce218e23ce2822b40b26c38edc1e4e2ff323dabb81ae049bc187f14d209ef1365e68970fd6c32af21f0a1d44",
+          "upstream_hash": "aa9a35f181204199ac6c44863c4773f8967b25adce218e23ce2822b40b26c38edc1e4e2ff323dabb81ae049bc187f14d209ef1365e68970fd6c32af21f0a1d44",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/6.0.36/dotnet-runtime-6.0.36-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-runtime-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "afb6018fcabec468ccd7ae2f1131d8c9de7f4de7645b8f0c223efbbdbfdc515fb0642a399ebfe372c02044416c4cae463c9c802cd156b9da4181efff0e33ee94",
+          "upstream_hash": "afb6018fcabec468ccd7ae2f1131d8c9de7f4de7645b8f0c223efbbdbfdc515fb0642a399ebfe372c02044416c4cae463c9c802cd156b9da4181efff0e33ee94",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/6.0.36/dotnet-runtime-6.0.36-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2024-11-12",
+      "lifecycle": "eol",
+      "line": "6.0",
+      "product": "runtime",
+      "release_date": "2024-11-12",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "6.0",
+          "eol_date": "2024-11-12",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/6.0/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "version": "6.0.36"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "dotnet-runtime-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "a24aa7afe478e62af4e76c40e63e5e5e8324ab01d9ad9cff3183245cdeb70861ffc118c9abda9f2f2fed423735ca27aac15bec8cc5fc352f05bd5b726265849a",
+          "upstream_hash": "a24aa7afe478e62af4e76c40e63e5e5e8324ab01d9ad9cff3183245cdeb70861ffc118c9abda9f2f2fed423735ca27aac15bec8cc5fc352f05bd5b726265849a",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/7.0.20/dotnet-runtime-7.0.20-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "dotnet-runtime-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "c245125ee2708252119a1544556e1aa9e00aa18b2303de69877da10c6c17e3f25024b749ca93b53be76ee0e8e4a75d403f7019b8bc2e50ed1278f656cb2f7e06",
+          "upstream_hash": "c245125ee2708252119a1544556e1aa9e00aa18b2303de69877da10c6c17e3f25024b749ca93b53be76ee0e8e4a75d403f7019b8bc2e50ed1278f656cb2f7e06",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/7.0.20/dotnet-runtime-7.0.20-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-runtime-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "87855297338555a7b577d7e314e5dbf2c2350f8c867a489cd1e535634bad5c123a1871464d37fc9421837ff5d426c2eadecbe0f60bbf3fd32bc2461f47790a40",
+          "upstream_hash": "87855297338555a7b577d7e314e5dbf2c2350f8c867a489cd1e535634bad5c123a1871464d37fc9421837ff5d426c2eadecbe0f60bbf3fd32bc2461f47790a40",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/7.0.20/dotnet-runtime-7.0.20-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2024-05-14",
+      "lifecycle": "eol",
+      "line": "7.0",
+      "product": "runtime",
+      "release_date": "2024-05-28",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "7.0",
+          "eol_date": "2024-05-14",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/7.0/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "version": "7.0.20"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "dotnet-runtime-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "14414e089ca0d89b9bd9eb763acdeb54ad0dda9a2d4fc424811dc461d2380969f08d56c0148773956df1432812abe9fc05da1ea582887ebcdd28bacd3ecec11a",
+          "upstream_hash": "14414e089ca0d89b9bd9eb763acdeb54ad0dda9a2d4fc424811dc461d2380969f08d56c0148773956df1432812abe9fc05da1ea582887ebcdd28bacd3ecec11a",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/8.0.34/dotnet-runtime-8.0.34-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "dotnet-runtime-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "55a87aaf098481bc73082422a6bbbea0f796347076cfb74c8992685cb75d9a1d334313c9b013d726886086c22be11a234596edc43ecbb5057f585042acbc621d",
+          "upstream_hash": "55a87aaf098481bc73082422a6bbbea0f796347076cfb74c8992685cb75d9a1d334313c9b013d726886086c22be11a234596edc43ecbb5057f585042acbc621d",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/8.0.34/dotnet-runtime-8.0.34-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-runtime-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "3949c533b04b0f2b8ed7f6a595409806857891de07eca5ff2795c3ffecc5c373c8977ce296ea1124cef0890f8afeb3365a3bb8514d11a91ba79adb5c47c27ddb",
+          "upstream_hash": "3949c533b04b0f2b8ed7f6a595409806857891de07eca5ff2795c3ffecc5c373c8977ce296ea1124cef0890f8afeb3365a3bb8514d11a91ba79adb5c47c27ddb",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/8.0.34/dotnet-runtime-8.0.34-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2026-11-10",
+      "lifecycle": "eol",
+      "line": "8.0",
+      "product": "runtime",
+      "release_date": "2026-11-10",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "8.0",
+          "eol_date": "2026-11-10",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/8.0/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "version": "8.0.34"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "dotnet-runtime-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "a27ff0a03fcbd7da3630beb7187ff2af856d2e1e870d4fa3dcd4c504e586911352ec03b4465b2eaf3c626e45884549715122e52ea4cd170328781a6f920c0d4b",
+          "upstream_hash": "a27ff0a03fcbd7da3630beb7187ff2af856d2e1e870d4fa3dcd4c504e586911352ec03b4465b2eaf3c626e45884549715122e52ea4cd170328781a6f920c0d4b",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/9.0.23/dotnet-runtime-9.0.23-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "dotnet-runtime-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "0606e212e46a7fe4d2a4a11cdb52f2be4a18e68d2bd564a724abecc624a8b347b6d0ce976b94f60b7863277fee74b416d89e8c4a50b74e3addb324ee36489fc9",
+          "upstream_hash": "0606e212e46a7fe4d2a4a11cdb52f2be4a18e68d2bd564a724abecc624a8b347b6d0ce976b94f60b7863277fee74b416d89e8c4a50b74e3addb324ee36489fc9",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/9.0.23/dotnet-runtime-9.0.23-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-runtime-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "6a80895a9f43d36ff95ee79103b6006d803d2aae9d82c6df14962e6ad2e7f8843bf31b9440baa9d44a3d931b805698d3944f8a5573dac2f33e339a55cf2cd370",
+          "upstream_hash": "6a80895a9f43d36ff95ee79103b6006d803d2aae9d82c6df14962e6ad2e7f8843bf31b9440baa9d44a3d931b805698d3944f8a5573dac2f33e339a55cf2cd370",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/9.0.23/dotnet-runtime-9.0.23-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2026-11-10",
+      "lifecycle": "eol",
+      "line": "9.0",
+      "product": "runtime",
+      "release_date": "2026-11-10",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "9.0",
+          "eol_date": "2026-11-10",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/9.0/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "version": "9.0.23"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "dotnet-runtime-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "ebf84de352f3e390888266e75ce4057dee1cd0fc57dc0cb0fecc850e1bc9e3b7bdbf955cb4b20f997ee59260a878926f9149b6d637850ccfe050cba5312fd678",
+          "upstream_hash": "ebf84de352f3e390888266e75ce4057dee1cd0fc57dc0cb0fecc850e1bc9e3b7bdbf955cb4b20f997ee59260a878926f9149b6d637850ccfe050cba5312fd678",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/10.0.15/dotnet-runtime-10.0.15-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "dotnet-runtime-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "e2e8b907d9eb6c239cccf5c1fe67fd9a72c56fddccedca9ba41c8a53ff034293b335fdd9f7ab504f09bf7b3f165e0d14e34fc9ea1f06cc0e86d0dfb06d274b6a",
+          "upstream_hash": "e2e8b907d9eb6c239cccf5c1fe67fd9a72c56fddccedca9ba41c8a53ff034293b335fdd9f7ab504f09bf7b3f165e0d14e34fc9ea1f06cc0e86d0dfb06d274b6a",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/10.0.15/dotnet-runtime-10.0.15-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-runtime-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "a90177d75bc891f71aa814dde3bcf76a356f5a506824669f1891754457954a3d13b72f3ca04c98fa0fe588514a5a781f8a87b17930ee802105c14f9edb28318a",
+          "upstream_hash": "a90177d75bc891f71aa814dde3bcf76a356f5a506824669f1891754457954a3d13b72f3ca04c98fa0fe588514a5a781f8a87b17930ee802105c14f9edb28318a",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/10.0.15/dotnet-runtime-10.0.15-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2028-11-14",
+      "lifecycle": "active",
+      "line": "10.0",
+      "product": "runtime",
+      "release_date": "2026-11-10",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "10.0",
+          "eol_date": "2028-11-14",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/10.0/releases.json",
+          "support_phase": "active"
+        }
+      ],
+      "version": "10.0.15"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "dotnet-runtime-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "4857a8f2c4ec2f21381916923b2c6a0e94d69ad0380abff9a53f7f99a80b52a00b2a2438c86500b27551047233b1d416ada85ead25b9637c80e9b822274008ee",
+          "upstream_hash": "4857a8f2c4ec2f21381916923b2c6a0e94d69ad0380abff9a53f7f99a80b52a00b2a2438c86500b27551047233b1d416ada85ead25b9637c80e9b822274008ee",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/11.0.0/dotnet-runtime-11.0.0-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "dotnet-runtime-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "b624e647c72e8f62a0d186aa96aad1b113732e8c39f010be6f95ec026feb2633187e33f24c3af5168daaa1d9b4bb0bb9c396f6d172d18660b9673bb507fa9f45",
+          "upstream_hash": "b624e647c72e8f62a0d186aa96aad1b113732e8c39f010be6f95ec026feb2633187e33f24c3af5168daaa1d9b4bb0bb9c396f6d172d18660b9673bb507fa9f45",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/11.0.0/dotnet-runtime-11.0.0-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-runtime-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "d0846e7ad4a6b07fe3fb7c033a381e6938ec16afbe0b7f7454ff2f9b58247cbbc35758cc785af424385c4572c801060cbd656a822ef624f4907d3cc10a16a080",
+          "upstream_hash": "d0846e7ad4a6b07fe3fb7c033a381e6938ec16afbe0b7f7454ff2f9b58247cbbc35758cc785af424385c4572c801060cbd656a822ef624f4907d3cc10a16a080",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/11.0.0/dotnet-runtime-11.0.0-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2028-11-14",
+      "lifecycle": "active",
+      "line": "11.0",
+      "product": "runtime",
+      "release_date": "2026-11-10",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "11.0",
+          "eol_date": "2028-11-14",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/11.0/releases.json",
+          "support_phase": "active"
+        }
+      ],
+      "version": "11.0.0"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "amd64",
+          "name": "dotnet-dev-debian-x64.tar.gz",
+          "rid": "debian-x64",
+          "sha512": null,
+          "upstream_hash": "eeb1baff3999e48e725ad22d7fac800363acec56b122369c37979f87730961a5",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/1.0.4/dotnet-dev-debian-x64.1.0.4.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-dev-ubuntu-x64.tar.gz",
+          "rid": "ubuntu-x64",
+          "sha512": null,
+          "upstream_hash": "e3823b9f964d27d1434f0e52b93fb1b6a65e83fb275e01f65ecbe63a4242fbe5",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/1.0.4/dotnet-dev-ubuntu-x64.1.0.4.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-dev-ubuntu.16.04-x64.tar.gz",
+          "rid": "ubuntu.16.04-x64",
+          "sha512": null,
+          "upstream_hash": "6fb4ec609b00bd65881f864249741d6486ba19da5b76cfcb60d03df8799b6ab7",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/1.0.4/dotnet-dev-ubuntu.16.04-x64.1.0.4.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-dev-ubuntu.16.10-x64.tar.gz",
+          "rid": "ubuntu.16.10-x64",
+          "sha512": null,
+          "upstream_hash": "9e784b554a9cb68df9ce541cc220dafcb71b185837e05420c182e4a496b68f47",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/1.0.4/dotnet-dev-ubuntu.16.10-x64.1.0.4.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2019-06-27",
+      "lifecycle": "eol",
+      "line": "1.0",
+      "product": "sdk",
+      "release_date": "2017-05-09",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "1.1",
+          "eol_date": "2019-06-27",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/1.1/releases.json",
+          "support_phase": "eol"
+        },
+        {
+          "channel": "1.0",
+          "eol_date": "2019-06-27",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/1.0/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "track": "baseline",
+      "track_policy": "historical-single",
+      "version": "1.0.4"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "amd64",
+          "name": "dotnet-dev-debian.9-x64.tar.gz",
+          "rid": "debian.9-x64",
+          "sha512": "e36aa4b278b936e1e2989b5e556f4ec3aef2cb1ebb5abd1bd6011d511873fc3e72101d035cf4daf1563c7a3c43c193863d38cbf24288d375dd143ab42afae524",
+          "upstream_hash": "e36aa4b278b936e1e2989b5e556f4ec3aef2cb1ebb5abd1bd6011d511873fc3e72101d035cf4daf1563c7a3c43c193863d38cbf24288d375dd143ab42afae524",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/1.1.14/dotnet-dev-debian.9-x64.1.1.14.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-dev-ubuntu-x64.tar.gz",
+          "rid": "ubuntu-x64",
+          "sha512": "49a5c90afe895c2929078e9d57e1ecdfb66629ea59555b44804ac4fe4130672eddf776395fa6039bfb9d6b009ca625a5a695496c569efbf441ebfc9b422f1ca4",
+          "upstream_hash": "49a5c90afe895c2929078e9d57e1ecdfb66629ea59555b44804ac4fe4130672eddf776395fa6039bfb9d6b009ca625a5a695496c569efbf441ebfc9b422f1ca4",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/1.1.14/dotnet-dev-ubuntu-x64.1.1.14.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-dev-ubuntu.16.04-x64.tar.gz",
+          "rid": "ubuntu.16.04-x64",
+          "sha512": "9b993dd05952c2de38420293c4376c9a2d8430d5deb37283344e3b0b807da588c45ac48fc6ac3a0a8110dcd175cd5344c696644b94cabbcc55849e553887f170",
+          "upstream_hash": "9b993dd05952c2de38420293c4376c9a2d8430d5deb37283344e3b0b807da588c45ac48fc6ac3a0a8110dcd175cd5344c696644b94cabbcc55849e553887f170",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/1.1.14/dotnet-dev-ubuntu.16.04-x64.1.1.14.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-dev-ubuntu.18.04-x64.tar.gz",
+          "rid": "ubuntu.18.04-x64",
+          "sha512": "70a6b710366079c654ce0b82bef93743d0271d4739d0b1547d110ba079a3f2e2fbddbb6ec5345df593f6b1e6485f1d5a6cfa3064bf312245b67507434e8d5d0b",
+          "upstream_hash": "70a6b710366079c654ce0b82bef93743d0271d4739d0b1547d110ba079a3f2e2fbddbb6ec5345df593f6b1e6485f1d5a6cfa3064bf312245b67507434e8d5d0b",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/1.1.14/dotnet-dev-ubuntu.18.04-x64.1.1.14.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2019-06-27",
+      "lifecycle": "eol",
+      "line": "1.1",
+      "product": "sdk",
+      "release_date": "2019-05-14",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "1.1",
+          "eol_date": "2019-06-27",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/1.1/releases.json",
+          "support_phase": "eol"
+        },
+        {
+          "channel": "1.0",
+          "eol_date": "2019-06-27",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/1.0/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "track": "baseline",
+      "track_policy": "historical-single",
+      "version": "1.1.14"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "amd64",
+          "name": "dotnet-sdk-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "74a0741d4261d6769f29a5f1ba3e8ff44c79f17bbfed5e240c59c0aa104f92e93f5e76b1a262bdfab3769f3366e33ea47603d9d725617a75cad839274ebc5f2b",
+          "upstream_hash": "74a0741d4261d6769f29a5f1ba3e8ff44c79f17bbfed5e240c59c0aa104f92e93f5e76b1a262bdfab3769f3366e33ea47603d9d725617a75cad839274ebc5f2b",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/2.0.3/dotnet-sdk-2.0.3-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2018-10-01",
+      "lifecycle": "eol",
+      "line": "2.0",
+      "product": "sdk",
+      "release_date": "2017-11-14",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "2.0",
+          "eol_date": "2018-10-01",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/2.0/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "track": "baseline",
+      "track_policy": "historical-single",
+      "version": "2.0.3"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "dotnet-sdk-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "3aac9149980b33b3ceaf147dbb380aa3e1a0ea5e11af88a17a0dde79f2ec40c52bcdc2c95c66928dac65796524066c2b5e127c82388f6c19abcedebd8fe0de1c",
+          "upstream_hash": "3aac9149980b33b3ceaf147dbb380aa3e1a0ea5e11af88a17a0dde79f2ec40c52bcdc2c95c66928dac65796524066c2b5e127c82388f6c19abcedebd8fe0de1c",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/2.1.818/dotnet-sdk-2.1.818-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "dotnet-sdk-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "4a8dfb282ba5c8b286e3b09c100a738a43df41fef371d0f6e7b3341aafb8ff00436658d1139175ec0a545e49a15aedda0efc6a4b97b7324c3cef5cdab8ff0451",
+          "upstream_hash": "4a8dfb282ba5c8b286e3b09c100a738a43df41fef371d0f6e7b3341aafb8ff00436658d1139175ec0a545e49a15aedda0efc6a4b97b7324c3cef5cdab8ff0451",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/2.1.818/dotnet-sdk-2.1.818-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-sdk-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "0975301378d1238e55285d37aed4ab10df242e0884c0e3bb2eaf2e96af7bf6d554f5df1e653abddabf23ed8f1ea1665c452de42ad912ca84cd71760171416ecd",
+          "upstream_hash": "0975301378d1238e55285d37aed4ab10df242e0884c0e3bb2eaf2e96af7bf6d554f5df1e653abddabf23ed8f1ea1665c452de42ad912ca84cd71760171416ecd",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/2.1.818/dotnet-sdk-2.1.818-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2021-08-21",
+      "lifecycle": "eol",
+      "line": "2.1",
+      "product": "sdk",
+      "release_date": "2021-08-19",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "2.1",
+          "eol_date": "2021-08-21",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/2.1/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "track": "baseline",
+      "track_policy": "historical-single",
+      "version": "2.1.818"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "dotnet-sdk-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "b8f240acff5c0371ccffa483172bd98ea2f202eb884b7aa0c244efc8ff648193bb565470d51ab74af56b293989f1d3030bf128caef2c8f1c31f30b999c92f244",
+          "upstream_hash": "b8f240acff5c0371ccffa483172bd98ea2f202eb884b7aa0c244efc8ff648193bb565470d51ab74af56b293989f1d3030bf128caef2c8f1c31f30b999c92f244",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/2.2.402/dotnet-sdk-2.2.402-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "dotnet-sdk-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "5da659fe3dc2cef7b6447c8947a8974ca2dcebfc6b785ec5491d87acd9f81a47b2950ea7ee5a43831bbd7277df3a83a366f384c5c7b7a2c54f3ba6142da7ad11",
+          "upstream_hash": "5da659fe3dc2cef7b6447c8947a8974ca2dcebfc6b785ec5491d87acd9f81a47b2950ea7ee5a43831bbd7277df3a83a366f384c5c7b7a2c54f3ba6142da7ad11",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/2.2.402/dotnet-sdk-2.2.402-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-sdk-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "81937de0874ee837e3b42e36d1cf9e04bd9deff6ba60d0162ae7ca9336a78f733e624136d27f559728df3f681a72a669869bf91d02db47c5331398c0cfda9b44",
+          "upstream_hash": "81937de0874ee837e3b42e36d1cf9e04bd9deff6ba60d0162ae7ca9336a78f733e624136d27f559728df3f681a72a669869bf91d02db47c5331398c0cfda9b44",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/2.2.402/dotnet-sdk-2.2.402-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2019-12-23",
+      "lifecycle": "eol",
+      "line": "2.2",
+      "product": "sdk",
+      "release_date": "2019-09-10",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "2.2",
+          "eol_date": "2019-12-23",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/2.2/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "track": "baseline",
+      "track_policy": "historical-single",
+      "version": "2.2.402"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "dotnet-sdk-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "c4836970b33813f5de36ba6b92cbce2b2ecb9bfd23101cb20af194824ef7b2c899d9d550284616036f546804032aeabc93d5edf5471f9bea73060c341a813a2a",
+          "upstream_hash": "c4836970b33813f5de36ba6b92cbce2b2ecb9bfd23101cb20af194824ef7b2c899d9d550284616036f546804032aeabc93d5edf5471f9bea73060c341a813a2a",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/3.0.103/dotnet-sdk-3.0.103-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "dotnet-sdk-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "ceeea4f5590dab0ccc8f016f61db72515bfe1b0d2308a1065696ec654088993f2fbfa7e5b12a486a229c9fbbda657be9f80e03879d9e3038b2d78ea4020f82c4",
+          "upstream_hash": "ceeea4f5590dab0ccc8f016f61db72515bfe1b0d2308a1065696ec654088993f2fbfa7e5b12a486a229c9fbbda657be9f80e03879d9e3038b2d78ea4020f82c4",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/3.0.103/dotnet-sdk-3.0.103-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-sdk-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "22acd337c1f837c586b9d0e3581feeba828c7d6dc64e4c6c9b24bdc6159c635eb7019c3fb0534edeb4f84971e9c3584c7e3a4d80854cf5664d2792ee8fde189b",
+          "upstream_hash": "22acd337c1f837c586b9d0e3581feeba828c7d6dc64e4c6c9b24bdc6159c635eb7019c3fb0534edeb4f84971e9c3584c7e3a4d80854cf5664d2792ee8fde189b",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/3.0.103/dotnet-sdk-3.0.103-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2020-03-03",
+      "feature_band": "3.0.100",
+      "lifecycle": "eol",
+      "line": "3.0",
+      "product": "sdk",
+      "release_date": "2020-02-18",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "3.0",
+          "eol_date": "2020-03-03",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/3.0/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "track": "baseline",
+      "track_policy": "1xx-and-latest",
+      "version": "3.0.103"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "dotnet-sdk-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "b82c36dac8a6aeba87e7015775bdffb1ed381abc86ed51a251d508f670015b8c720e65781b39566931dd7948f56735175c176445efb14ef36b82f7b620219746",
+          "upstream_hash": "b82c36dac8a6aeba87e7015775bdffb1ed381abc86ed51a251d508f670015b8c720e65781b39566931dd7948f56735175c176445efb14ef36b82f7b620219746",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/3.1.120/dotnet-sdk-3.1.120-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "dotnet-sdk-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "507c5cade364a71b52c7c9c45ab4ee098b56ec24676ce960a092ba8497a10cacdd4d48184d24d88fd20c20698cf8bb9d0d409b02e706a7440351b37ebbc7de26",
+          "upstream_hash": "507c5cade364a71b52c7c9c45ab4ee098b56ec24676ce960a092ba8497a10cacdd4d48184d24d88fd20c20698cf8bb9d0d409b02e706a7440351b37ebbc7de26",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/3.1.120/dotnet-sdk-3.1.120-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-sdk-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "88da58541add83696e87d66c480b672baca6590511e58052157c1f1cf84557648385c0529ae8fa13bd30b4eaead682bb38cf512cf5055776cec0fc01ea59626a",
+          "upstream_hash": "88da58541add83696e87d66c480b672baca6590511e58052157c1f1cf84557648385c0529ae8fa13bd30b4eaead682bb38cf512cf5055776cec0fc01ea59626a",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/3.1.120/dotnet-sdk-3.1.120-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2022-12-13",
+      "feature_band": "3.1.100",
+      "lifecycle": "eol",
+      "line": "3.1",
+      "product": "sdk",
+      "release_date": "2021-10-12",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "3.1",
+          "eol_date": "2022-12-13",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/3.1/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "track": "baseline",
+      "track_policy": "1xx-and-latest",
+      "version": "3.1.120"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "dotnet-sdk-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "dd357fa62f486cc9c3855230753b34c070d06c8d3e887753866886dda3c931533c780e02f94fe8e73e66ef504e11dd7fb63a004f5914beeccb36b4ce48f50914",
+          "upstream_hash": "dd357fa62f486cc9c3855230753b34c070d06c8d3e887753866886dda3c931533c780e02f94fe8e73e66ef504e11dd7fb63a004f5914beeccb36b4ce48f50914",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/3.1.426/dotnet-sdk-3.1.426-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "dotnet-sdk-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "300e154fba3123644910bbb89a6e61f67569677efa359aa110871cbbb62afad059709dc362f0af27ece0b9a30bc3e6ef57c3cb7c6f75377b20d48636605f30f7",
+          "upstream_hash": "300e154fba3123644910bbb89a6e61f67569677efa359aa110871cbbb62afad059709dc362f0af27ece0b9a30bc3e6ef57c3cb7c6f75377b20d48636605f30f7",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/3.1.426/dotnet-sdk-3.1.426-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-sdk-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "6c3f9541557feb5d5b93f5c10b28264878948e8540f2b8bb7fb966c32bd38191e6b310dcb5f87a4a8f7c67a7046fa932cde3cce9dc8341c1365ae6c9fcc481ec",
+          "upstream_hash": "6c3f9541557feb5d5b93f5c10b28264878948e8540f2b8bb7fb966c32bd38191e6b310dcb5f87a4a8f7c67a7046fa932cde3cce9dc8341c1365ae6c9fcc481ec",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/3.1.426/dotnet-sdk-3.1.426-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2022-12-13",
+      "feature_band": "3.1.400",
+      "lifecycle": "eol",
+      "line": "3.1",
+      "product": "sdk",
+      "release_date": "2022-12-13",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "3.1",
+          "eol_date": "2022-12-13",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/3.1/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "track": "feature",
+      "track_policy": "1xx-and-latest",
+      "version": "3.1.426"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "dotnet-sdk-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "56405b06f95fb493e7dd5df40f4a7b0dcdd7019335de5722d4032396f554e56cc727c4ad811cfb45abdd41558775880a25114f29ac6f44e8a1e4463f2c6cce7d",
+          "upstream_hash": "56405b06f95fb493e7dd5df40f4a7b0dcdd7019335de5722d4032396f554e56cc727c4ad811cfb45abdd41558775880a25114f29ac6f44e8a1e4463f2c6cce7d",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/5.0.104/dotnet-sdk-5.0.104-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "dotnet-sdk-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "9f0cb4bdc70245bde541b26c67e4beb679923e9a68ba27585d9733f4a9f46c41bf0962c4bcd20027188f367ac6427e16e51ff6475f3be79deb1d9f734ecb7a8b",
+          "upstream_hash": "9f0cb4bdc70245bde541b26c67e4beb679923e9a68ba27585d9733f4a9f46c41bf0962c4bcd20027188f367ac6427e16e51ff6475f3be79deb1d9f734ecb7a8b",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/5.0.104/dotnet-sdk-5.0.104-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-sdk-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "7b76e0b3a67e0febdc04085b3b73c6a8799290ec935bafefe699c43f8a499c1d3d80d18090e62410d45e49620cfbb1c898259139a0f34e4a9c4db6307324cf7e",
+          "upstream_hash": "7b76e0b3a67e0febdc04085b3b73c6a8799290ec935bafefe699c43f8a499c1d3d80d18090e62410d45e49620cfbb1c898259139a0f34e4a9c4db6307324cf7e",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/5.0.104/dotnet-sdk-5.0.104-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2022-05-10",
+      "feature_band": "5.0.100",
+      "lifecycle": "eol",
+      "line": "5.0",
+      "product": "sdk",
+      "release_date": "2021-03-09",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "5.0",
+          "eol_date": "2022-05-10",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/5.0/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "track": "baseline",
+      "track_policy": "1xx-and-latest",
+      "version": "5.0.104"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "dotnet-sdk-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "4f12b2c6cc242666450eb5f892430a956ff34b2ab30aa63ee444565327fbad569152506e153a550b4a45cad6d8346f37ca7bcca68e9d46540c7f170e24b26296",
+          "upstream_hash": "4f12b2c6cc242666450eb5f892430a956ff34b2ab30aa63ee444565327fbad569152506e153a550b4a45cad6d8346f37ca7bcca68e9d46540c7f170e24b26296",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/5.0.408/dotnet-sdk-5.0.408-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "dotnet-sdk-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "50f23d7aca91051d8b7c37f1a76b1eb51e6fe73e017d98558d757a6b9699e4237d401ce81515c1601b8c21eb62fee4e0b4f0bbed8967eefa3ceba75fc242f01b",
+          "upstream_hash": "50f23d7aca91051d8b7c37f1a76b1eb51e6fe73e017d98558d757a6b9699e4237d401ce81515c1601b8c21eb62fee4e0b4f0bbed8967eefa3ceba75fc242f01b",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/5.0.408/dotnet-sdk-5.0.408-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-sdk-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "abbf22c420df2d8398d1616efa3d31e1b8f96130697746c45ad68668676d12e65ec3b4dd75f28a5dc7607da58b6e369693c0e658def15ce2431303c28e99db55",
+          "upstream_hash": "abbf22c420df2d8398d1616efa3d31e1b8f96130697746c45ad68668676d12e65ec3b4dd75f28a5dc7607da58b6e369693c0e658def15ce2431303c28e99db55",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/5.0.408/dotnet-sdk-5.0.408-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2022-05-10",
+      "feature_band": "5.0.400",
+      "lifecycle": "eol",
+      "line": "5.0",
+      "product": "sdk",
+      "release_date": "2022-05-10",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "5.0",
+          "eol_date": "2022-05-10",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/5.0/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "track": "feature",
+      "track_policy": "1xx-and-latest",
+      "version": "5.0.408"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "dotnet-sdk-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "f4e5fe2abd475c22ed484c59480eb60d7a82666f9b71a4ca35abb0824db637901aaf62a7deff50e669d9e60f800b827396c5b1bbab29b209455914396c07a647",
+          "upstream_hash": "f4e5fe2abd475c22ed484c59480eb60d7a82666f9b71a4ca35abb0824db637901aaf62a7deff50e669d9e60f800b827396c5b1bbab29b209455914396c07a647",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/6.0.136/dotnet-sdk-6.0.136-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "dotnet-sdk-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "516824d8272ade670fcc2dd0ee33154a00738b5eeab2de1532ee3e0529f670a6e5b30a55423ae75f02bd4aab9a75264bddecf735be0305d3b7e7fb6697ec8f17",
+          "upstream_hash": "516824d8272ade670fcc2dd0ee33154a00738b5eeab2de1532ee3e0529f670a6e5b30a55423ae75f02bd4aab9a75264bddecf735be0305d3b7e7fb6697ec8f17",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/6.0.136/dotnet-sdk-6.0.136-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-sdk-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "bf9d5a4a8868f6806e7c4a2b13d081fc9c0a1475b52751ca211bc85faa2003fbf63e658e1158911ff1fe25fe3aab691e5a2181b14da919c9114ffdcb9b3c90be",
+          "upstream_hash": "bf9d5a4a8868f6806e7c4a2b13d081fc9c0a1475b52751ca211bc85faa2003fbf63e658e1158911ff1fe25fe3aab691e5a2181b14da919c9114ffdcb9b3c90be",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/6.0.136/dotnet-sdk-6.0.136-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2024-11-12",
+      "feature_band": "6.0.100",
+      "lifecycle": "eol",
+      "line": "6.0",
+      "product": "sdk",
+      "release_date": "2024-11-12",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "6.0",
+          "eol_date": "2024-11-12",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/6.0/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "track": "baseline",
+      "track_policy": "1xx-and-latest",
+      "version": "6.0.136"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "dotnet-sdk-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "c751881dd27ef098428e616b99a9c16e8bf82526484f76987dac1efcb5177534749c8f943f6d9daacc3a91bb086c9cb9c8d535c9881c0be3dc19c647065968fe",
+          "upstream_hash": "c751881dd27ef098428e616b99a9c16e8bf82526484f76987dac1efcb5177534749c8f943f6d9daacc3a91bb086c9cb9c8d535c9881c0be3dc19c647065968fe",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/6.0.428/dotnet-sdk-6.0.428-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "dotnet-sdk-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "cb8454865ecb99ce557bd0a5741d3dc84657a45ea00f9b2a0f0593e94e4e661e898a5690df90cf0175bf5982973c19985a168998aaa975b7ac7a3bef2ecd05d2",
+          "upstream_hash": "cb8454865ecb99ce557bd0a5741d3dc84657a45ea00f9b2a0f0593e94e4e661e898a5690df90cf0175bf5982973c19985a168998aaa975b7ac7a3bef2ecd05d2",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/6.0.428/dotnet-sdk-6.0.428-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-sdk-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "04395f991ab50e4755ce1ae53e23592a7420b71b82160883bae3194dd1dfd5dcaed78743e4e0b4dd51ea43c49ec84b5643630707b3854f1471265dc98490d2f9",
+          "upstream_hash": "04395f991ab50e4755ce1ae53e23592a7420b71b82160883bae3194dd1dfd5dcaed78743e4e0b4dd51ea43c49ec84b5643630707b3854f1471265dc98490d2f9",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/6.0.428/dotnet-sdk-6.0.428-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2024-11-12",
+      "feature_band": "6.0.400",
+      "lifecycle": "eol",
+      "line": "6.0",
+      "product": "sdk",
+      "release_date": "2024-11-12",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "6.0",
+          "eol_date": "2024-11-12",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/6.0/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "track": "feature",
+      "track_policy": "1xx-and-latest",
+      "version": "6.0.428"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "dotnet-sdk-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "7a9648de3c31f8d1257d98982f4ae2bd3bac32440bcfcb8040275285990934aee8719012a2ca3f5646546e566d2963f63bf89d19b568addc4d324ce974ea4bc7",
+          "upstream_hash": "7a9648de3c31f8d1257d98982f4ae2bd3bac32440bcfcb8040275285990934aee8719012a2ca3f5646546e566d2963f63bf89d19b568addc4d324ce974ea4bc7",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/7.0.120/dotnet-sdk-7.0.120-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "dotnet-sdk-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "f530f794afe3c3b9bd87b8ed509a1a13b1c8fe6f2bc6e6cce3e8cd6b56327c0ff27fc138122c2dad68770cc5015737e007ef5706599c189ef0cc7521cbf0b654",
+          "upstream_hash": "f530f794afe3c3b9bd87b8ed509a1a13b1c8fe6f2bc6e6cce3e8cd6b56327c0ff27fc138122c2dad68770cc5015737e007ef5706599c189ef0cc7521cbf0b654",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/7.0.120/dotnet-sdk-7.0.120-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-sdk-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "cb9faba83ab276c935ef35b31f016ca4617f0d967c5b4bf1e993c2159992fb59d1dd25dce09928915b9ff586ead7acf92ec1dd96937c93317a99ca0c92b616c9",
+          "upstream_hash": "cb9faba83ab276c935ef35b31f016ca4617f0d967c5b4bf1e993c2159992fb59d1dd25dce09928915b9ff586ead7acf92ec1dd96937c93317a99ca0c92b616c9",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/7.0.120/dotnet-sdk-7.0.120-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2024-05-14",
+      "feature_band": "7.0.100",
+      "lifecycle": "eol",
+      "line": "7.0",
+      "product": "sdk",
+      "release_date": "2024-05-28",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "7.0",
+          "eol_date": "2024-05-14",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/7.0/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "track": "baseline",
+      "track_policy": "1xx-and-latest",
+      "version": "7.0.120"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "dotnet-sdk-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "95b639a1475d9b7637d41a14c0cab3993b3a2b4be63dbf251ffef840461c51d9d5ecd78ef09c857fe28399155f7a40449e08c7a33ce08850c4e18efaabab45ac",
+          "upstream_hash": "95b639a1475d9b7637d41a14c0cab3993b3a2b4be63dbf251ffef840461c51d9d5ecd78ef09c857fe28399155f7a40449e08c7a33ce08850c4e18efaabab45ac",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/7.0.410/dotnet-sdk-7.0.410-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "dotnet-sdk-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "2db6a3b9a532d2f59a2b459e634206913a9585c821f3f578a421e3bae346a92dd9b85b76ebde343ca3057275f7ec4d0bca71cbb7f2badb6dcdb516244e84da46",
+          "upstream_hash": "2db6a3b9a532d2f59a2b459e634206913a9585c821f3f578a421e3bae346a92dd9b85b76ebde343ca3057275f7ec4d0bca71cbb7f2badb6dcdb516244e84da46",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/7.0.410/dotnet-sdk-7.0.410-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-sdk-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "20b8e02979328e4c4a14493f7791ed419aabd0175233db80cd60e2c004b829b3e8301281ea86b27ba818372473accf5a6d553e5354c54917c8e84d25f5855caa",
+          "upstream_hash": "20b8e02979328e4c4a14493f7791ed419aabd0175233db80cd60e2c004b829b3e8301281ea86b27ba818372473accf5a6d553e5354c54917c8e84d25f5855caa",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/7.0.410/dotnet-sdk-7.0.410-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2024-05-14",
+      "feature_band": "7.0.400",
+      "lifecycle": "eol",
+      "line": "7.0",
+      "product": "sdk",
+      "release_date": "2024-05-28",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "7.0",
+          "eol_date": "2024-05-14",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/7.0/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "track": "feature",
+      "track_policy": "1xx-and-latest",
+      "version": "7.0.410"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "dotnet-sdk-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "8ed60441f01a2fe087bc390f5672b36740ba66f542b878a2e85909d17cc55f6cc9ada33ad2644bf7eddd9a6957fafe6cbc17a4cdaa5558ccfd68b48e7ddcc4cf",
+          "upstream_hash": "8ed60441f01a2fe087bc390f5672b36740ba66f542b878a2e85909d17cc55f6cc9ada33ad2644bf7eddd9a6957fafe6cbc17a4cdaa5558ccfd68b48e7ddcc4cf",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/8.0.134/dotnet-sdk-8.0.134-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "dotnet-sdk-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "a2598dbd6b207eaaed8bb1f4a546f3f405285606ba2301c6ee75b9dda08e0789bee51a20a3bb94d87f7a6e191e7e0b4932589df4d6c91709485932a75bf9fa66",
+          "upstream_hash": "a2598dbd6b207eaaed8bb1f4a546f3f405285606ba2301c6ee75b9dda08e0789bee51a20a3bb94d87f7a6e191e7e0b4932589df4d6c91709485932a75bf9fa66",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/8.0.134/dotnet-sdk-8.0.134-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-sdk-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "a7e10581123a8fc79bfa807f20cddec4ab1d190b1f7ee64dc690d0358cd3515d33462e54e109b5b9f55f6fbb75d16a54d01d7d35d25465f97765b86c48d79796",
+          "upstream_hash": "a7e10581123a8fc79bfa807f20cddec4ab1d190b1f7ee64dc690d0358cd3515d33462e54e109b5b9f55f6fbb75d16a54d01d7d35d25465f97765b86c48d79796",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/8.0.134/dotnet-sdk-8.0.134-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2026-11-10",
+      "feature_band": "8.0.100",
+      "lifecycle": "eol",
+      "line": "8.0",
+      "product": "sdk",
+      "release_date": "2026-11-10",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "8.0",
+          "eol_date": "2026-11-10",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/8.0/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "track": "baseline",
+      "track_policy": "1xx-and-latest",
+      "version": "8.0.134"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "dotnet-sdk-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "8b8e4fc8dd59adaa3f8c087c5d40ac2e0cbf5d8c3b88f1910f2032ae5baeda96ba0fd5fa3d17543f21f7dec882aa6cdc38a7d5f48cb4b411077448ac0a5fdc9c",
+          "upstream_hash": "8b8e4fc8dd59adaa3f8c087c5d40ac2e0cbf5d8c3b88f1910f2032ae5baeda96ba0fd5fa3d17543f21f7dec882aa6cdc38a7d5f48cb4b411077448ac0a5fdc9c",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/8.0.428/dotnet-sdk-8.0.428-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "dotnet-sdk-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "bcc10091e404baaec01d538be8bd7125a33a8338594a6a795b1036128ace747a450d3f1482f16210b6a7ee937b911488676109156ec2c905ce31030badb1b0f2",
+          "upstream_hash": "bcc10091e404baaec01d538be8bd7125a33a8338594a6a795b1036128ace747a450d3f1482f16210b6a7ee937b911488676109156ec2c905ce31030badb1b0f2",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/8.0.428/dotnet-sdk-8.0.428-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-sdk-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "33212bb99a2bf003973d41106c7e8fe94208a12958ff601d4a476be379403c85a7dc9183a6ec64dfb44ded7102965be09f35add1758e68e9251bae7891d7b7bf",
+          "upstream_hash": "33212bb99a2bf003973d41106c7e8fe94208a12958ff601d4a476be379403c85a7dc9183a6ec64dfb44ded7102965be09f35add1758e68e9251bae7891d7b7bf",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/8.0.428/dotnet-sdk-8.0.428-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2026-11-10",
+      "feature_band": "8.0.400",
+      "lifecycle": "eol",
+      "line": "8.0",
+      "product": "sdk",
+      "release_date": "2026-11-10",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "8.0",
+          "eol_date": "2026-11-10",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/8.0/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "track": "feature",
+      "track_policy": "1xx-and-latest",
+      "version": "8.0.428"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "dotnet-sdk-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "d90d06d05b6fa9d014f9d845486e30427032c10126485d3981090af005e3d4ac9c8b73465148139e9f7b8b72daf5e42629e2bab023ef6bc110f97ce0e267c451",
+          "upstream_hash": "d90d06d05b6fa9d014f9d845486e30427032c10126485d3981090af005e3d4ac9c8b73465148139e9f7b8b72daf5e42629e2bab023ef6bc110f97ce0e267c451",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/9.0.124/dotnet-sdk-9.0.124-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "dotnet-sdk-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "150c5a70135056a04cc5106a35826b7d58614dadc52082cc303fb52cd4563540c8dbc0ee30fed14688201d8648fec5edfaa09972f540282d54237cfbf8edb879",
+          "upstream_hash": "150c5a70135056a04cc5106a35826b7d58614dadc52082cc303fb52cd4563540c8dbc0ee30fed14688201d8648fec5edfaa09972f540282d54237cfbf8edb879",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/9.0.124/dotnet-sdk-9.0.124-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-sdk-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "7339a44080e3b99afd461f854860bd36c26ccec5559983c38526e47ea4087a2d3b104546c7c0f1915c71ce8abbfb6d91dad1330be2f5427df2de41af2dd78915",
+          "upstream_hash": "7339a44080e3b99afd461f854860bd36c26ccec5559983c38526e47ea4087a2d3b104546c7c0f1915c71ce8abbfb6d91dad1330be2f5427df2de41af2dd78915",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/9.0.124/dotnet-sdk-9.0.124-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2026-11-10",
+      "feature_band": "9.0.100",
+      "lifecycle": "eol",
+      "line": "9.0",
+      "product": "sdk",
+      "release_date": "2026-11-10",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "9.0",
+          "eol_date": "2026-11-10",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/9.0/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "track": "baseline",
+      "track_policy": "1xx-and-latest",
+      "version": "9.0.124"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "dotnet-sdk-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "1195b4751b7112249d174d0b5026ba4ea68c6a1181d7ac0b4611e3ba8ccaf88f5f5e88a8f5f7935b98d940596f8709be12a8864d2816b30a3e4d9c6bae901b59",
+          "upstream_hash": "1195b4751b7112249d174d0b5026ba4ea68c6a1181d7ac0b4611e3ba8ccaf88f5f5e88a8f5f7935b98d940596f8709be12a8864d2816b30a3e4d9c6bae901b59",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/9.0.321/dotnet-sdk-9.0.321-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "dotnet-sdk-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "5b47e5f85c5841d1d189a264e133860d74307f48537232a03ac3bd39d2ba41413a87bf27d7a74579e175d7456932c0841718103d69e1ebcf6539cf463c0f14ef",
+          "upstream_hash": "5b47e5f85c5841d1d189a264e133860d74307f48537232a03ac3bd39d2ba41413a87bf27d7a74579e175d7456932c0841718103d69e1ebcf6539cf463c0f14ef",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/9.0.321/dotnet-sdk-9.0.321-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-sdk-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "612bae8e90be6e69b65b904647b88a28d0d8c4d79ed4b208d9fdfa61ab34be57e6fd018ab46c3897dc08aad203380130e6af3e748f742a09aa11f8f189cab7e8",
+          "upstream_hash": "612bae8e90be6e69b65b904647b88a28d0d8c4d79ed4b208d9fdfa61ab34be57e6fd018ab46c3897dc08aad203380130e6af3e748f742a09aa11f8f189cab7e8",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/9.0.321/dotnet-sdk-9.0.321-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2026-11-10",
+      "feature_band": "9.0.300",
+      "lifecycle": "eol",
+      "line": "9.0",
+      "product": "sdk",
+      "release_date": "2026-11-10",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "9.0",
+          "eol_date": "2026-11-10",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/9.0/releases.json",
+          "support_phase": "eol"
+        }
+      ],
+      "track": "feature",
+      "track_policy": "1xx-and-latest",
+      "version": "9.0.321"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "dotnet-sdk-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "cdedf29fb6b8075e1c631193a969febb3c03d8d3ec0e927519674f68e01c484a38dc9161b71466e23a4251260a7deb03d4fbaff4dbd58eccd55da60e2533bea2",
+          "upstream_hash": "cdedf29fb6b8075e1c631193a969febb3c03d8d3ec0e927519674f68e01c484a38dc9161b71466e23a4251260a7deb03d4fbaff4dbd58eccd55da60e2533bea2",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.115/dotnet-sdk-10.0.115-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "dotnet-sdk-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "3d2fc61a3913e3ba65f1c6188f0a193c58eb219c31fdd19a0d07ab2f4ec663fc3c5338ed3382941bac45f666c6c9b58d9082a7464223244e3ca4b18295d164a0",
+          "upstream_hash": "3d2fc61a3913e3ba65f1c6188f0a193c58eb219c31fdd19a0d07ab2f4ec663fc3c5338ed3382941bac45f666c6c9b58d9082a7464223244e3ca4b18295d164a0",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.115/dotnet-sdk-10.0.115-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-sdk-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "01bf048cf0495a7ce76be07b9623d385c9d9f172237d0267ded25c31f4b19604d74f1d328d0ee5fe6bcfb23cb20c41fb072c9b84fce6582c20edb1e3d93ea012",
+          "upstream_hash": "01bf048cf0495a7ce76be07b9623d385c9d9f172237d0267ded25c31f4b19604d74f1d328d0ee5fe6bcfb23cb20c41fb072c9b84fce6582c20edb1e3d93ea012",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.115/dotnet-sdk-10.0.115-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2028-11-14",
+      "feature_band": "10.0.100",
+      "lifecycle": "active",
+      "line": "10.0",
+      "product": "sdk",
+      "release_date": "2026-11-10",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "10.0",
+          "eol_date": "2028-11-14",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/10.0/releases.json",
+          "support_phase": "active"
+        }
+      ],
+      "track": "baseline",
+      "track_policy": "1xx-and-latest",
+      "version": "10.0.115"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "dotnet-sdk-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "8842c932018ecd242a27128183a89f9729671c07fd3b5a0ea6a1149289abfd110572a5a488ebfa4da6b9b6212ba94dc085ac7c606dd4e7d504b8a4a6c54cf741",
+          "upstream_hash": "8842c932018ecd242a27128183a89f9729671c07fd3b5a0ea6a1149289abfd110572a5a488ebfa4da6b9b6212ba94dc085ac7c606dd4e7d504b8a4a6c54cf741",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.404/dotnet-sdk-10.0.404-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "dotnet-sdk-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "3533a3869da219cac45c567aadac3d8e96cdf1c6a04fe1c1d5fdeefea5d45af8424488f0144730d11b4a751f7ad546fb11e4c2b2725cd8401efee726711f8f11",
+          "upstream_hash": "3533a3869da219cac45c567aadac3d8e96cdf1c6a04fe1c1d5fdeefea5d45af8424488f0144730d11b4a751f7ad546fb11e4c2b2725cd8401efee726711f8f11",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.404/dotnet-sdk-10.0.404-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-sdk-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "577d0eb17fec33d029104c5c63a1ab0accc3e28776274abef2218dbac5af18d2109b5406d26b31d76f5c245215e3ba0926a94c20246c672c41847c9e1eb1dc50",
+          "upstream_hash": "577d0eb17fec33d029104c5c63a1ab0accc3e28776274abef2218dbac5af18d2109b5406d26b31d76f5c245215e3ba0926a94c20246c672c41847c9e1eb1dc50",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.404/dotnet-sdk-10.0.404-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2028-11-14",
+      "feature_band": "10.0.400",
+      "lifecycle": "active",
+      "line": "10.0",
+      "product": "sdk",
+      "release_date": "2026-11-10",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "10.0",
+          "eol_date": "2028-11-14",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/10.0/releases.json",
+          "support_phase": "active"
+        }
+      ],
+      "track": "feature",
+      "track_policy": "1xx-and-latest",
+      "version": "10.0.404"
+    },
+    {
+      "admission": "official-upstream",
+      "artifacts": [
+        {
+          "architecture": "armhf",
+          "name": "dotnet-sdk-linux-arm.tar.gz",
+          "rid": "linux-arm",
+          "sha512": "2830e5cccf152a2b2a726580f1d99799b01ba413798f362eecaea1cd0a10535da6f5a68b3477db8972564e63f7fad350bb940ba345041fd037e9a6e0e0f94351",
+          "upstream_hash": "2830e5cccf152a2b2a726580f1d99799b01ba413798f362eecaea1cd0a10535da6f5a68b3477db8972564e63f7fad350bb940ba345041fd037e9a6e0e0f94351",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/11.0.100/dotnet-sdk-11.0.100-linux-arm.tar.gz"
+        },
+        {
+          "architecture": "arm64",
+          "name": "dotnet-sdk-linux-arm64.tar.gz",
+          "rid": "linux-arm64",
+          "sha512": "cfa248bb1377606e868602fb5b4d66fa16b7546156593937d1982f7f2142e6ded76d71c4a26efdab99f87c46ab40c3c672ab1b57ef7fa25449efe5b140a55af4",
+          "upstream_hash": "cfa248bb1377606e868602fb5b4d66fa16b7546156593937d1982f7f2142e6ded76d71c4a26efdab99f87c46ab40c3c672ab1b57ef7fa25449efe5b140a55af4",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/11.0.100/dotnet-sdk-11.0.100-linux-arm64.tar.gz"
+        },
+        {
+          "architecture": "amd64",
+          "name": "dotnet-sdk-linux-x64.tar.gz",
+          "rid": "linux-x64",
+          "sha512": "1bec9cca2ec689b1e80245b84f2b53c9441d1aa6daccf2ceb27490768bffa95954fa585bd275def31069d874d543d9ba9e6591fe9ade2dbd9f34ec5c0fd0050c",
+          "upstream_hash": "1bec9cca2ec689b1e80245b84f2b53c9441d1aa6daccf2ceb27490768bffa95954fa585bd275def31069d874d543d9ba9e6591fe9ade2dbd9f34ec5c0fd0050c",
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/11.0.100/dotnet-sdk-11.0.100-linux-x64.tar.gz"
+        }
+      ],
+      "compatibility": "unverified",
+      "eol_date": "2028-11-14",
+      "feature_band": "11.0.100",
+      "lifecycle": "active",
+      "line": "11.0",
+      "product": "sdk",
+      "release_date": "2026-11-10",
+      "release_type": "stable",
+      "source_channels": [
+        {
+          "channel": "11.0",
+          "eol_date": "2028-11-14",
+          "metadata_url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/11.0/releases.json",
+          "support_phase": "active"
+        }
+      ],
+      "track": "baseline",
+      "track_policy": "1xx-and-latest",
+      "version": "11.0.100"
+    }
+  ],
+  "schema_version": 5,
+  "selection": "latest runtime per line; SDK 1xx baseline and newest distinct feature band (SDK 1/2: historical single); previews and RCs included",
+  "sources": [
+    {
+      "sha256": "6b90a10154c823b7bbf56ef869cb88f655048d1613cc0fcef8a0cab52cef3008",
+      "url": "https://dotnetcli.blob.core.windows.net/dotnet/release-metadata/releases-index.json"
+    },
+    {
+      "sha256": "cf842e5880c1cbf6ebceb3fd77097857ea61c1c0f2065e40945182819d839291",
+      "url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/11.0/releases.json"
+    },
+    {
+      "sha256": "818c7c0da39f1b36ee66d3fb731a4a440ee4288aefca5481cfa47b4212597a2a",
+      "url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/10.0/releases.json"
+    },
+    {
+      "sha256": "96b1eb8d7f5f293e99449cc0a31830eb129101e0ab366f58d9552a2aad14b8a0",
+      "url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/9.0/releases.json"
+    },
+    {
+      "sha256": "8be25ab6bc0b1877f559f6a83e70ae8518d5396b2120df78a8d396020dbfc8b0",
+      "url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/8.0/releases.json"
+    },
+    {
+      "sha256": "b58d54d72cc5cfa7ddd541d35c8b9eb9aa26af000bd4d23b6534bd839e612dee",
+      "url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/7.0/releases.json"
+    },
+    {
+      "sha256": "ceab9a21254f3f4b35bc8ca40341fafd89a5e93af0087f365051a4160e8741e8",
+      "url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/6.0/releases.json"
+    },
+    {
+      "sha256": "0f09d6418f898996a378b25489751e33851740fe1ca852fbf9deb0b3a91890eb",
+      "url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/5.0/releases.json"
+    },
+    {
+      "sha256": "be17224d1f5a372992ffbb233a50b242291369278666541ff2b7942481dbd5c2",
+      "url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/3.1/releases.json"
+    },
+    {
+      "sha256": "2f4f2c2000b3c14c27fbd55c97b5afc4b648c3becaed67e532bf5265f5d25d04",
+      "url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/3.0/releases.json"
+    },
+    {
+      "sha256": "dd19ddca1e9bb29a0dfef451a5e5290198ac673097418b811704124b25b6007b",
+      "url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/2.1/releases.json"
+    },
+    {
+      "sha256": "38c088add33ee223a3228eb3f4b24fcfd6083d3c5501b12e9f80cec154659f33",
+      "url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/2.2/releases.json"
+    },
+    {
+      "sha256": "2ea2815ff8df5ddbbfdeb851000fd7b097061b011003a76b04db24c63d4e2ea0",
+      "url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/2.0/releases.json"
+    },
+    {
+      "sha256": "6d3babdd3f9c9d918a24b413fc36f9d95e01dddbbd6cccd5899dec44e050c64d",
+      "url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/1.1/releases.json"
+    },
+    {
+      "sha256": "342770fea484d61f7289e35d61fe23faccf364966df842b75201a568cd35564a",
+      "url": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/1.0/releases.json"
+    }
+  ]
+}

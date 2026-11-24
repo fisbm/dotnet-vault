@@ -1,0 +1,512 @@
+{
+  "ubuntu16.04": {
+    "rids": [
+      "ubuntu.16.04-x64"
+    ],
+    "lines": {
+      "runtime": [
+        "1.0",
+        "1.1"
+      ],
+      "sdk": [
+        "1.0",
+        "1.1"
+      ],
+      "aspnetcore-runtime": []
+    },
+    "depends": [
+      "ca-certificates",
+      "libc6",
+      "libgssapi-krb5-2",
+      "libstdc++6",
+      "zlib1g",
+      "libunwind8",
+      "libcurl3",
+      "libuuid1",
+      "libgcc1",
+      "libicu55",
+      "libssl1.0.0",
+      "tzdata"
+    ],
+    "status": "candidate"
+  },
+  "debian9": {
+    "rids": [
+      "debian.9-x64"
+    ],
+    "lines": {
+      "runtime": [
+        "1.1"
+      ],
+      "sdk": [
+        "1.1"
+      ],
+      "aspnetcore-runtime": []
+    },
+    "depends": [
+      "ca-certificates",
+      "libc6",
+      "libgssapi-krb5-2",
+      "libstdc++6",
+      "zlib1g",
+      "libunwind8",
+      "libcurl3",
+      "libuuid1",
+      "libgcc1",
+      "libicu57",
+      "libssl1.0.2",
+      "tzdata"
+    ],
+    "status": "candidate"
+  },
+  "debian10": {
+    "rids": [
+      "linux-x64",
+      "linux-arm64",
+      "linux-arm"
+    ],
+    "lines": {
+      "runtime": [
+        "2.1",
+        "2.2",
+        "3.0",
+        "3.1",
+        "5.0",
+        "6.0"
+      ],
+      "sdk": [
+        "2.1",
+        "2.2",
+        "3.0",
+        "3.1",
+        "5.0",
+        "6.0"
+      ],
+      "aspnetcore-runtime": [
+        "2.1",
+        "2.2",
+        "3.0",
+        "3.1",
+        "5.0",
+        "6.0"
+      ]
+    },
+    "depends": [
+      "ca-certificates",
+      "libc6",
+      "libgssapi-krb5-2",
+      "libstdc++6",
+      "zlib1g",
+      "libunwind8",
+      "libcurl4",
+      "libgcc1",
+      "libicu63",
+      "libssl1.1",
+      "tzdata"
+    ],
+    "status": "candidate"
+  },
+  "ubuntu16.04portable": {
+    "rids": [
+      "linux-x64"
+    ],
+    "lines": {
+      "runtime": [
+        "2.0"
+      ],
+      "sdk": [
+        "2.0"
+      ],
+      "aspnetcore-runtime": []
+    },
+    "depends": [
+      "ca-certificates",
+      "libc6",
+      "libgssapi-krb5-2",
+      "libstdc++6",
+      "zlib1g",
+      "libunwind8",
+      "libcurl3",
+      "libuuid1",
+      "libgcc1",
+      "libicu55",
+      "libssl1.0.0",
+      "tzdata"
+    ],
+    "status": "candidate"
+  },
+  "debian12": {
+    "rids": [
+      "linux-x64",
+      "linux-arm64",
+      "linux-arm"
+    ],
+    "lines": {
+      "runtime": [
+        "6.0",
+        "7.0",
+        "8.0",
+        "9.0"
+      ],
+      "sdk": [
+        "6.0",
+        "7.0",
+        "8.0",
+        "9.0"
+      ],
+      "aspnetcore-runtime": [
+        "6.0",
+        "7.0",
+        "8.0",
+        "9.0"
+      ]
+    },
+    "depends": [
+      "ca-certificates",
+      "libc6",
+      "libgssapi-krb5-2",
+      "libstdc++6",
+      "zlib1g",
+      "libgcc-s1",
+      "libicu72",
+      "libssl3",
+      "tzdata"
+    ],
+    "status": "candidate"
+  },
+  "debian13": {
+    "rids": [
+      "linux-x64",
+      "linux-arm64",
+      "linux-arm"
+    ],
+    "lines": {
+      "sdk": [
+        "8.0",
+        "9.0",
+        "10.0",
+        "11.0"
+      ],
+      "runtime": [
+        "8.0",
+        "9.0",
+        "10.0",
+        "11.0"
+      ],
+      "aspnetcore-runtime": [
+        "8.0",
+        "9.0",
+        "10.0",
+        "11.0"
+      ]
+    },
+    "depends": [
+      "ca-certificates",
+      "libc6",
+      "libgssapi-krb5-2",
+      "libstdc++6",
+      "zlib1g",
+      "libgcc-s1",
+      "tzdata",
+      "libicu76",
+      "libssl3t64"
+    ],
+    "status": "candidate",
+    "excluded_lines_by_rid": {
+      "linux-arm": [
+        "8.0"
+      ]
+    }
+  },
+  "ubuntu24.04": {
+    "rids": [
+      "linux-x64",
+      "linux-arm64",
+      "linux-arm"
+    ],
+    "lines": {
+      "sdk": [
+        "8.0",
+        "9.0",
+        "10.0",
+        "11.0"
+      ],
+      "runtime": [
+        "8.0",
+        "9.0",
+        "10.0",
+        "11.0"
+      ],
+      "aspnetcore-runtime": [
+        "8.0",
+        "9.0",
+        "10.0",
+        "11.0"
+      ]
+    },
+    "depends": [
+      "ca-certificates",
+      "libc6",
+      "libgssapi-krb5-2",
+      "libstdc++6",
+      "zlib1g",
+      "libgcc-s1",
+      "tzdata",
+      "libicu74",
+      "libssl3t64"
+    ],
+    "status": "candidate",
+    "excluded_lines_by_rid": {
+      "linux-arm": [
+        "8.0"
+      ]
+    }
+  },
+  "ubuntu26.04": {
+    "rids": [
+      "linux-x64",
+      "linux-arm64",
+      "linux-arm"
+    ],
+    "lines": {
+      "sdk": [
+        "8.0",
+        "9.0",
+        "10.0",
+        "11.0"
+      ],
+      "runtime": [
+        "8.0",
+        "9.0",
+        "10.0",
+        "11.0"
+      ],
+      "aspnetcore-runtime": [
+        "8.0",
+        "9.0",
+        "10.0",
+        "11.0"
+      ]
+    },
+    "depends": [
+      "ca-certificates",
+      "libc6",
+      "libgssapi-krb5-2",
+      "libstdc++6",
+      "zlib1g",
+      "libgcc-s1",
+      "tzdata",
+      "libicu78",
+      "libssl3t64",
+      "libbrotli1"
+    ],
+    "status": "candidate",
+    "excluded_lines_by_rid": {
+      "linux-arm": [
+        "8.0"
+      ]
+    }
+  },
+  "debian11": {
+    "rids": [
+      "linux-x64"
+    ],
+    "lines": {
+      "sdk": [
+        "3.1",
+        "5.0",
+        "6.0",
+        "7.0",
+        "8.0"
+      ],
+      "runtime": [
+        "3.1",
+        "5.0",
+        "6.0",
+        "7.0",
+        "8.0"
+      ],
+      "aspnetcore-runtime": [
+        "3.1",
+        "5.0",
+        "6.0",
+        "7.0",
+        "8.0"
+      ]
+    },
+    "depends": [
+      "ca-certificates",
+      "libc6",
+      "libgssapi-krb5-2",
+      "libstdc++6",
+      "zlib1g",
+      "libunwind8",
+      "libcurl4",
+      "libgcc-s1",
+      "libicu67",
+      "libssl1.1",
+      "tzdata"
+    ],
+    "status": "candidate",
+    "review": {
+      "date": "2026-11-17",
+      "scope": "amd64 candidate; native workload results required; upstream lifecycle unchanged",
+      "dependency_basis": "Matching distro ICU/OpenSSL package generations; library requirements and historical OS bounds in docs/COMPATIBILITY.md",
+      "source": "https://learn.microsoft.com/en-us/dotnet/core/install/linux-debian"
+    }
+  },
+  "ubuntu18.04": {
+    "rids": [
+      "linux-x64"
+    ],
+    "lines": {
+      "sdk": [
+        "2.1",
+        "2.2",
+        "3.0",
+        "3.1",
+        "5.0",
+        "6.0",
+        "7.0"
+      ],
+      "runtime": [
+        "2.1",
+        "2.2",
+        "3.0",
+        "3.1",
+        "5.0",
+        "6.0",
+        "7.0"
+      ],
+      "aspnetcore-runtime": [
+        "2.1",
+        "2.2",
+        "3.0",
+        "3.1",
+        "5.0",
+        "6.0",
+        "7.0"
+      ]
+    },
+    "depends": [
+      "ca-certificates",
+      "libc6",
+      "libgssapi-krb5-2",
+      "libstdc++6",
+      "zlib1g",
+      "libunwind8",
+      "libcurl4",
+      "libgcc1",
+      "libicu60",
+      "libssl1.1",
+      "tzdata"
+    ],
+    "status": "candidate",
+    "review": {
+      "date": "2026-11-17",
+      "scope": "amd64 candidate; native workload results required; upstream lifecycle unchanged",
+      "dependency_basis": "Matching distro ICU/OpenSSL package generations; library requirements and historical OS bounds in docs/COMPATIBILITY.md",
+      "source": "https://learn.microsoft.com/en-us/dotnet/core/install/linux-ubuntu-install"
+    }
+  },
+  "ubuntu20.04": {
+    "rids": [
+      "linux-x64"
+    ],
+    "lines": {
+      "sdk": [
+        "2.1",
+        "3.1",
+        "5.0",
+        "6.0",
+        "7.0",
+        "8.0"
+      ],
+      "runtime": [
+        "2.1",
+        "3.1",
+        "5.0",
+        "6.0",
+        "7.0",
+        "8.0"
+      ],
+      "aspnetcore-runtime": [
+        "2.1",
+        "3.1",
+        "5.0",
+        "6.0",
+        "7.0",
+        "8.0"
+      ]
+    },
+    "depends": [
+      "ca-certificates",
+      "libc6",
+      "libgssapi-krb5-2",
+      "libstdc++6",
+      "zlib1g",
+      "libunwind8",
+      "libcurl4",
+      "libgcc-s1",
+      "libicu66",
+      "libssl1.1",
+      "tzdata"
+    ],
+    "status": "candidate",
+    "review": {
+      "date": "2026-11-17",
+      "scope": "amd64 candidate; native workload results required; upstream lifecycle unchanged",
+      "dependency_basis": "Matching distro ICU/OpenSSL package generations; library requirements and historical OS bounds in docs/COMPATIBILITY.md",
+      "source": "https://learn.microsoft.com/en-us/dotnet/core/install/linux-ubuntu-install"
+    }
+  },
+  "ubuntu22.04": {
+    "rids": [
+      "linux-x64"
+    ],
+    "lines": {
+      "sdk": [
+        "6.0",
+        "7.0",
+        "8.0",
+        "9.0",
+        "10.0",
+        "11.0"
+      ],
+      "runtime": [
+        "6.0",
+        "7.0",
+        "8.0",
+        "9.0",
+        "10.0",
+        "11.0"
+      ],
+      "aspnetcore-runtime": [
+        "6.0",
+        "7.0",
+        "8.0",
+        "9.0",
+        "10.0",
+        "11.0"
+      ]
+    },
+    "depends": [
+      "ca-certificates",
+      "libc6",
+      "libgssapi-krb5-2",
+      "libstdc++6",
+      "zlib1g",
+      "libgcc-s1",
+      "libicu70",
+      "libssl3",
+      "tzdata"
+    ],
+    "status": "candidate",
+    "review": {
+      "date": "2026-11-17",
+      "scope": "amd64 candidate; native workload results required; upstream lifecycle unchanged",
+      "dependency_basis": "Matching distro ICU/OpenSSL package generations; library requirements and historical OS bounds in docs/COMPATIBILITY.md",
+      "source": "https://learn.microsoft.com/en-us/dotnet/core/install/linux-ubuntu-install"
+    }
+  }
+}
