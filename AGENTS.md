@@ -13,7 +13,7 @@ This project takes responsibility for delivering Microsoft's upstream .NET SDK/r
 - Preserve amd64, ARM64 (`arm64` / `linux-arm64`) and ARM32 hard-float (`armhf` / `linux-arm`) SDK/runtime archives where listed. Keep architecture-specific mirror/build receipts; do not overwrite the initial amd64 receipts. Native compatibility requires separate evidence for each architecture. Do not infer ARM32 time ABI compatibility from amd64 or ARM64 results.
 - User sequencing on **2026-11-24**: run the approved ARM compatibility matrix on temporary AWS infrastructure before the remaining APT publication rehearsal. Preserve architecture-specific test evidence. Record un-emulated armhf userspace on an ARM64 kernel as observed on that kernel. Native ARM32 kernel behavior remains unverified without a matching runner.
 - Microsoft .NET Framework for Windows and Mono are separate compatibility tracks; do not silently add them to the native .NET archive.
-- The source repository is [fisbm/dotnet-vault on GitHub](https://github.com/fisbm/dotnet-vault). The existing CI configuration is `.gitlab-ci.yml`. Use GitLab terminology when referring to that configuration.
+- The source repository is [fisbm/dotnet-vault on GitHub](https://github.com/fisbm/dotnet-vault). CI runs through GitHub Actions using `.github/workflows/ci.yml`.
 
 ## Retention and go-live policy
 
@@ -51,8 +51,8 @@ This project takes responsibility for delivering Microsoft's upstream .NET SDK/r
 - `scripts/smoke-modern.sh`, `scripts/smoke-sdk11.sh`: historical revision-2 checks.
 - `scripts/smoke-shared.sh`, `scripts/smoke-shared-legacy.sh`: current shared-layout application and purge checks in disposable containers.
 - `scripts/smoke-sdk-tracks.sh`: real baseline/feature SDK, template, application, runtime-only and purge checks in disposable targets.
-- `scripts/smoke-component-lifecycle.sh`: split-package RC-to-final APT upgrade fixture in GitLab CI.
-- `scripts/smoke-package-lifecycle.sh`: tiny RC-to-final dpkg upgrade fixtures, also run in GitLab CI.
+- `scripts/smoke-component-lifecycle.sh`: split-package RC-to-final APT upgrade fixture in GitHub Actions.
+- `scripts/smoke-package-lifecycle.sh`: tiny RC-to-final dpkg upgrade fixtures, also run in GitHub Actions.
 - `scripts/smoke-parallel.sh`: Ubuntu 26.04 / upstream .NET 10 native-linkage and parallel-build fixture.
 - `docs/`: recovery, compatibility, signing and validation records.
 - `artifacts/` and `catalog/upstream/`: ignored local binaries, receipts, logs and metadata snapshots. Preserve evidence and keep binaries until the pre-launch replacement/validation conditions above are met; do not commit large binaries or delete the archive as routine cleanup.
@@ -136,6 +136,6 @@ The suite requires `dpkg-deb`, `gpg`, `gpgv`, `apt-get` and `jq` for its integra
 
 For legacy compatibility changes, run the relevant disposable container/VM checks and update `docs/VALIDATION.md` with the exact observed scope. Do not install historical runtimes or OS libraries into the development host for tests. Run focused checks appropriate to documentation-only changes rather than creating tests that merely repeat text.
 
-GitLab CI runs the same suite in the configured Python/Debian container. The normal test pipeline must not mirror gigabytes of artifacts, publish archives or access production signing keys. Validate pipeline changes against the target GitLab runner configuration when available; local container execution is not proof that a hosted pipeline has run.
+GitHub Actions runs the same suite in the configured Python/Debian container. The normal test workflow must not mirror gigabytes of artifacts, publish archives or access production signing keys. Verify runs in the repository's Actions tab when available, and record local container checks separately.
 
 When finishing work, report concrete changes, verification, unresolved archive gaps and any remaining publication requirements. Preserve the distinction between an initial working pipeline and a production service.

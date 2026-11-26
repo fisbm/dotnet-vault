@@ -19,7 +19,7 @@ The build process uses its own Python virtual environment. Private source
 operations require AWS CLI v2 with an authenticated profile. Independent
 builds can fetch directly from Microsoft. [Build instructions](BUILDING.md)
 
-Future GitLab jobs should use a dedicated IAM role with temporary credentials and permissions limited to their work. Source access and official signing are intended for the operator's team. A job that can read `dotnet-vault-signing-private.asc` can sign releases; a publisher additionally needs repository-write permissions. Those roles and CI authentication have not been configured. Bucket policies currently grant no additional access; existing IAM permissions govern authenticated access.
+Future deployment jobs should use a dedicated IAM role with temporary credentials and permissions limited to their work. Source access and official signing are intended for the operator's team. A job that can read `dotnet-vault-signing-private.asc` can sign releases; a publisher additionally needs repository-write permissions. Those roles and CI authentication have not been configured. Bucket policies currently grant no additional access; existing IAM permissions govern authenticated access.
 
 The production private key and revocation certificate are stored at the source bucket root, alongside the public keyring. The private backup is protected by S3 encryption and IAM, without an additional OpenPGP passphrase. Local temporary secret copies were removed after the backup restoration/signature check. [Production key and recovery procedure](PUBLISHING.md#build-signed-suites-with-a-shared-package-pool)
 

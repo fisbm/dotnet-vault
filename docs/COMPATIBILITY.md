@@ -139,7 +139,7 @@ See [VALIDATION.md](VALIDATION.md) for dates, image digests, commands and scope.
 
 When refreshing the catalog, reconcile the exact-version table with selected SDK/runtime versions and SDK `runtime-version` metadata. Review source changes before updating bounds. Record each new test against an exact artifact hash, distro release, architecture, container image digest or VM image, installed dependency versions and command/result log. Record failures with their cause; absence from an upstream support table is not itself a failed compatibility test.
 
-The later OS tables below are pinned to upstream commit `ecab73977111148e1ba2745ba41ca6bfeb565298`, retrieved 2026-11-03. Historical links pin separate snapshots near the corresponding release launch. This retains old recovery leads when mutable upstream pages remove retired distributions. These sources describe .NET upstream, although this project's hosting is GitLab.
+The later OS tables below are pinned to upstream commit `ecab73977111148e1ba2745ba41ca6bfeb565298`, retrieved 2026-11-03. Historical links pin separate snapshots near the corresponding release launch. This retains old recovery leads when mutable upstream pages remove retired distributions.
 
 [os1]: https://github.com/dotnet/core/blob/ecab73977111148e1ba2745ba41ca6bfeb565298/release-notes/1.0/1.0-supported-os.md
 [initial1]: https://github.com/dotnet/core/blob/ecab73977111148e1ba2745ba41ca6bfeb565298/release-notes/1.0/1.0.0.md

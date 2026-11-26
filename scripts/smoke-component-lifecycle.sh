@@ -1,7 +1,7 @@
 #!/bin/sh
 # Tiny synthetic fixture; disposable container only. No real upstream downloads.
 set -eu
-cd "${CI_PROJECT_DIR:-/work}"
+cd "$(dirname "$0")/.."
 python3 - <<'PY'
 import io, tarfile
 from pathlib import Path

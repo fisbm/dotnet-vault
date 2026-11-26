@@ -102,6 +102,8 @@ GPG agent socket. Tests use disposable keys and isolated APT state.
 python3 -m unittest discover -s tests -v
 ```
 
-The existing [GitLab CI job](../.gitlab-ci.yml) uses synthetic fixtures.
+The [GitHub Actions workflow](../.github/workflows/ci.yml) runs the unit suite
+and both synthetic package lifecycle checks on branch and tag pushes and on
+pull requests.
 The [Docker compatibility matrix](COMPATIBILITY-TESTING.md) tests real
 packages on selected OS and architecture combinations separately.

@@ -165,7 +165,7 @@ bytes in each suite and architecture. It also checks that superseded
 hash-addressed indexes remain in S3.
 
 Run one publishing job per repository prefix at a time, including during a
-retry. In GitLab, serialize publishing jobs with the same `resource_group`.
+retry.
 Run from unchanged, reviewed local directories. Set `DOTNET_VAULT_DEB_BUCKET`,
 `DOTNET_VAULT_DISTRIBUTION_ID`, and `AWS_PROFILE` in the operator environment
 or CI secrets. Record the local plan before an authorized upload.

@@ -1,6 +1,6 @@
 # Manual compatibility matrix
 
-The opt-in Docker scaffold tests **built, released-format `.deb` packages** against a grid of OS images. It does not build packages, change admission profiles, publish a repository, or run Docker in the normal GitLab test pipeline. Its Python orchestration uses the standard library and Python 3.12+ in the project venv.
+The opt-in Docker scaffold tests **built, released-format `.deb` packages** against a grid of OS images. It does not build packages, change admission profiles, or publish a repository. The normal GitHub Actions workflow covers the scaffold with mocked unit tests. Its Python orchestration uses the standard library and Python 3.12+ in the project venv.
 
 The default grid in `config/compatibility.json` includes Debian 9, 10, 11, 12 and 13, and Ubuntu 16.04, 18.04, 20.04, 22.04, 24.04 and 26.04 on amd64. Add explicit `arm64` or `armhf` system/package-set pairs for separate architecture evidence. Docker must already support the requested platform; the scaffold does not install emulators or register binfmt handlers. Results record Docker-server architecture and distinguish native execution from emulated/cross-architecture execution. Containers share the server kernel; they do not establish old-kernel compatibility.
 

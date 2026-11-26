@@ -3,7 +3,7 @@
 set -eu
 export DEBIAN_FRONTEND=noninteractive
 apt-get update -qq
-cd "${CI_PROJECT_DIR:-/work}"
+cd "$(dirname "$0")/.."
 python3 - <<'PY'
 import io,tarfile,tempfile
 from pathlib import Path

@@ -12,7 +12,7 @@ lists, keyrings, state and cache. The release sections below record the test
 counts and separate the automated results from workloads on real packages.
 [Test prerequisites](BUILDING.md#test)
 
-## GitLab CI environment
+## Historical GitLab CI environment
 
 The commands in `.gitlab-ci.yml` passed locally in `python:3.12-slim-bookworm`, resolved to image digest `sha256:e697c81897302a4c4333bade000d98038fbb21eb064f8ee1fd42d02ebcd9d337`. All eleven tests ran, including GPG signing and APT tamper rejection, without skips. The YAML also parsed successfully with the available local YAML parser. This validates the job environment locally; no GitLab-hosted pipeline has been run. Log: `artifacts/validation/gitlab-job-local.log`.
 
@@ -179,8 +179,8 @@ The current unit suite covers split ownership/removal, runtime-only dependency c
 ## Manual Docker compatibility scaffold — 2026-11-10
 
 The opt-in runner and independent OS-image preservation workflow are documented in
-[COMPATIBILITY-TESTING.md](COMPATIBILITY-TESTING.md). Normal GitLab tests exercise
-mocked orchestration/integrity checks; they do not download images or invoke Docker.
+[COMPATIBILITY-TESTING.md](COMPATIBILITY-TESTING.md). The standard CI workflow
+tests orchestration and integrity with mocks, without downloading matrix images.
 The example grid contains 11 amd64 OS versions and 23 SDK/track package sets
 (253 planned cells). This is a plan, not a claim that all cells have run or that
 all selected packages are available.
