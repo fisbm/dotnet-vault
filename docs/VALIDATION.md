@@ -1181,3 +1181,30 @@ The rolling website matched the reviewed export over HTTPS. The origin
 listed exactly 155 case pages and 155 logs after versioned deletion of
 2,258 superseded paths. The temporary ARM runner and its supporting
 resources were removed and verified.
+
+## Bash integration revision 2 — 2026-11-26
+
+Builds of `dotnet-integration` revision 2 declare `jq (>= 1.5)` and
+use Bash for layout management. All 85 project tests passed, including
+the signing and isolated APT tests.
+
+Targeted Docker checks used published revision 1 payloads and a local
+revision 2 integration package. On Ubuntu 16.04 amd64, a fresh install
+started SDK 1.0.4 with Bash 4.3 and jq 1.5. On Debian 9 amd64, the
+upgrade from integration revision 1 preserved the ownership journal.
+SDK 1.1.14 started with Bash 4.4 and jq 1.5 after Python was removed.
+Both containers completed package removal and purge without Python.
+
+On Debian 13 amd64, upgrading with .NET SDK 10.0.115 and 10.0.404
+installed preserved the ownership journal. With Python removed, the
+newer SDK restored, built, and ran a console application using Bash 5.2
+and jq 1.7 for package integration. The SDKs and integration package
+purged cleanly.
+
+The public refresh used revision 1 for Bash integration across all 12
+suites. HTTPS verification matched all 22 architecture indexes, both
+keyrings, and all 12 replacement packages. A fresh Debian 13 amd64
+container installed it through signed HTTPS APT with runtime 10.0.15.
+The package declared `jq (>= 1.5)`, used the Bash helper, and purged
+cleanly without Python. Release records are in
+`artifacts/validation/integration-r1-bash-20261126/`.

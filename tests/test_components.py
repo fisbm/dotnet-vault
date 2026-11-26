@@ -13,7 +13,7 @@ from vault.components import build_components
 from vault.packaging import build_integration, build_metapackage
 from vault.repository import build_repository, build_suite_repository, control_fields
 
-HELPER = Path(__file__).resolve().parents[1] / 'vault/data/layout.py'
+HELPER = Path(__file__).resolve().parents[1] / 'vault/data/layout.sh'
 
 
 class ComponentTests(unittest.TestCase):
@@ -74,7 +74,7 @@ class ComponentTests(unittest.TestCase):
         payload = root / 'usr/lib/dotnet/.packages/dotnet-host-10.0'
         self.assertEqual((payload / 'dnx').read_bytes(), b'upstream script')
         for path in (root / 'usr/lib/dotnet/.packages').glob('*/.manifest.json'):
-            subprocess.run(['python3', str(HELPER), '--root', str(root), 'register', path.parent.name], check=True)
+            subprocess.run(['bash', str(HELPER), '--root', str(root), 'register', path.parent.name], check=True)
         self.assertEqual((root / 'usr/bin/dnx').read_text(), '#!/bin/sh\nexec /usr/bin/dotnet dnx "$@"\n')
         self.assertFalse((root / 'usr/lib/dotnet/sdk').exists())
 
@@ -112,16 +112,16 @@ class ComponentTests(unittest.TestCase):
             subprocess.run(['dpkg-deb', '-x', str(deb), str(root)], check=True)
         packages = [p.parent.name for p in (root / 'usr/lib/dotnet/.packages').glob('*/.manifest.json')]
         for name in packages:
-            subprocess.run(['python3', str(HELPER), '--root', str(root), 'register', name], check=True)
+            subprocess.run(['bash', str(HELPER), '--root', str(root), 'register', name], check=True)
         for rel, content in files.items():
             self.assertEqual((root / 'usr/lib/dotnet' / rel).read_bytes(), content)
             self.assertEqual((root / 'usr/lib/dotnet/.packages/dotnet-sdk-2.0' / rel).read_bytes(), content)
-        subprocess.run(['python3', str(HELPER), '--root', str(root), 'unregister', 'dotnet-sdk-2.0'], check=True)
+        subprocess.run(['bash', str(HELPER), '--root', str(root), 'unregister', 'dotnet-sdk-2.0'], check=True)
         for rel, content in files.items():
             self.assertEqual((root / 'usr/lib/dotnet' / rel).read_bytes(), content)
         for name in packages:
             if name != 'dotnet-sdk-2.0':
-                subprocess.run(['python3', str(HELPER), '--root', str(root), 'unregister', name], check=True)
+                subprocess.run(['bash', str(HELPER), '--root', str(root), 'unregister', name], check=True)
         self.assertFalse((root / 'usr/lib/dotnet/store').exists())
 
     def test_runtime_store_is_restricted_to_reviewed_sdk_line(self):
@@ -179,7 +179,7 @@ class ComponentTests(unittest.TestCase):
         for path in (root / 'usr/lib/dotnet/.packages').glob('*/.manifest.json'):
             manifests[path.parent.name] = json.loads(path.read_text())
         for name in sorted(manifests, reverse=True):
-            subprocess.run(['python3', str(HELPER), '--root', str(root), 'register', name], check=True)
+            subprocess.run(['bash', str(HELPER), '--root', str(root), 'register', name], check=True)
         shared = root / 'usr/lib/dotnet'
         self.assertEqual((shared / 'sdk/10.0.403/MSBuild.dll').read_bytes(), b'10.0.403')
         self.assertEqual((shared / 'templates/10.0.14/common.nupkg').read_bytes(), b'10.0.403')
@@ -189,18 +189,18 @@ class ComponentTests(unittest.TestCase):
         self.assertEqual((shared / '.packages/dotnet-sdk-10.0/templates/10.0.14/common.nupkg').read_bytes(), b'10.0.114')
         self.assertEqual((shared / '.packages/dotnet-sdk-10.0-feature/templates/10.0.14/common.nupkg').read_bytes(), b'10.0.403')
         for name in ('dotnet-sdk-10.0-feature', 'dotnet-templates-10.0-feature'):
-            subprocess.run(['python3', str(HELPER), '--root', str(root), 'unregister', name], check=True)
+            subprocess.run(['bash', str(HELPER), '--root', str(root), 'unregister', name], check=True)
             manifests.pop(name)
         self.assertFalse((shared / 'sdk/10.0.403/MSBuild.dll').exists())
         self.assertEqual((shared / 'templates/10.0.14/common.nupkg').read_bytes(), b'10.0.114')
         for name in list(manifests):
             if not name.startswith(('dotnet-host-', 'dotnet-hostfxr-', 'dotnet-runtime-')):
-                subprocess.run(['python3', str(HELPER), '--root', str(root), 'unregister', name], check=True)
+                subprocess.run(['bash', str(HELPER), '--root', str(root), 'unregister', name], check=True)
                 manifests.pop(name)
         self.assertTrue((shared / 'shared/Microsoft.NETCore.App/10.0.14/coreclr').exists())
         self.assertFalse((shared / 'sdk').exists())
         for name in manifests:
-            subprocess.run(['python3', str(HELPER), '--root', str(root), 'unregister', name], check=True)
+            subprocess.run(['bash', str(HELPER), '--root', str(root), 'unregister', name], check=True)
         self.assertFalse((root / 'usr/bin/dotnet').exists())
 
     def test_metadata_and_snapshot_dependency_closure(self):

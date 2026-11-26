@@ -204,8 +204,8 @@ an older signed index. [APT freshness checks](https://manpages.debian.org/trixie
 
 The November 26 revision 1 release is valid through November 25, 2031.
 Start renewal by November 18, 2031 if a release has not already advanced
-the expiry. Use `artifacts/validation/launch-r1-20261126/repo` as
-`--previous` for the next publication.
+the expiry. Use `artifacts/validation/integration-r1-bash-20261126/repo`
+as `--previous` for the next publication.
 
 Use the same reviewed package manifest and authorized signing key with
 `repo-multi`. Verify that the expiry advances and the package inventory is
@@ -220,6 +220,11 @@ packages for the same upstream selection, suites and architectures. The
 preliminary signed release and its immutable objects were retained for
 rollback and clients with cached indexes. Regular publication preserves all
 versions indexed from the revision 1 baseline onward.
+
+The Bash integration refresh replaced the revision 1
+`dotnet-integration` objects across all 12 suites while the repository
+was still used for fresh-image testing. S3 versioning retained the
+previous object versions. The refresh left the .NET payloads intact.
 
 ### Rehearse with a disposable key
 

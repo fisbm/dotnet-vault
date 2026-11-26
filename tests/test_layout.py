@@ -1,14 +1,12 @@
 """Exercise ownership, version arbitration and recovery without host mutations."""
-import importlib.util
 import json
 from pathlib import Path
 import shutil
 import subprocess
-import sys
 import tempfile
 import unittest
 
-HELPER = Path(__file__).resolve().parents[1] / 'vault/data/layout.py'
+HELPER = Path(__file__).resolve().parents[1] / 'vault/data/layout.sh'
 
 
 class LayoutTests(unittest.TestCase):
@@ -36,7 +34,7 @@ class LayoutTests(unittest.TestCase):
         return name
 
     def run_helper(self, action, package=None, success=True):
-        result = subprocess.run([sys.executable, str(HELPER), '--root', str(self.root), action] + ([package] if package else []),
+        result = subprocess.run(['bash', str(HELPER), '--root', str(self.root), action] + ([package] if package else []),
                                 text=True, capture_output=True)
         if success:
             self.assertEqual(result.returncode, 0, result.stderr)

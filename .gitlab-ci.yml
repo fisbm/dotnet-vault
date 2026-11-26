@@ -9,7 +9,7 @@ archive-tools:
     PYTHONDONTWRITEBYTECODE: "1"
   before_script:
     - apt-get update -qq
-    - apt-get install -y --no-install-recommends dpkg apt gnupg gpgv
+    - apt-get install -y --no-install-recommends dpkg apt gnupg gpgv jq
     - python3 -m venv .venv
     - . .venv/bin/activate
   script:

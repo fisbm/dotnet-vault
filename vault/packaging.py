@@ -148,13 +148,13 @@ def build_integration(target_name, target, lines, output, maintainer, revision=I
         root = Path(temporary)
         helper = root / "usr/lib/dotnet-integration/layout"
         helper.parent.mkdir(parents=True)
-        shutil.copyfile(Path(__file__).parent / "data/layout.py", helper)
+        shutil.copyfile(Path(__file__).parent / "data/layout.sh", helper)
         helper.chmod(0o755)
         control = root / "DEBIAN"
         control.mkdir()
         fields = {"Package": "dotnet-integration", "Version": deb_version, "Architecture": "all",
                   "Section": "devel", "Priority": "optional", "Maintainer": field(maintainer),
-                  "Depends": "python3 (>= 3.5), jq", "Conflicts": ", ".join(sorted(conflicts)),
+                  "Depends": "jq (>= 1.5)", "Conflicts": ", ".join(sorted(conflicts)),
                   "X-Dotnet-Vault-Target": target_name, "X-Dotnet-Vault-Status": "candidate",
                   "X-Dotnet-Vault-Layout": "shared-v1",
                   "Description": "Shared installation management for Microsoft upstream .NET packages"}
@@ -163,10 +163,10 @@ def build_integration(target_name, target, lines, output, maintainer, revision=I
         # postrm must remain usable after dpkg has removed the installed helper.
         helper_code = helper.read_text()
         # Clean during removal, before dependencies can be removed. A later purge
-        # with no state must succeed even when Python is no longer installed.
+        # with no state must succeed even when jq is no longer installed.
         (control / "postrm").write_text("#!/bin/sh\nset -eu\ncase \"$1\" in remove|purge|disappear)\n"
-            "if [ -e /var/lib/dotnet-integration/state.json ]; then\npython3 - purge <<'DOTNET_LAYOUT_PY'\n"
-            + helper_code + '\nDOTNET_LAYOUT_PY\nfi\n;; esac\n')
+            "if [ -e /var/lib/dotnet-integration/state.json ]; then\nbash -s -- purge <<'DOTNET_LAYOUT_SH'\n"
+            + helper_code + '\nDOTNET_LAYOUT_SH\nfi\n;; esac\n')
         for name in ("postinst", "postrm"):
             (control / name).chmod(0o755)
         subprocess.run(["dpkg-deb", "--root-owner-group", "-Zgzip", "-z1", "--build", str(root), str(destination)],

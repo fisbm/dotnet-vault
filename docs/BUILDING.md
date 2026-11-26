@@ -22,8 +22,8 @@ python3 -m vault list
 On hosts without `ensurepip`, `python3 -m venv --without-pip .venv` also
 works. Keep the environment out of Git, recreate it when changing Python
 versions and install any build dependencies inside it. The installed
-`dotnet-integration` package uses the target distro's Python 3.5+ and
-`jq` for layout management. It runs outside this build environment.
+`dotnet-integration` package manages the installed layout with Bash and the target distro's
+`jq` (1.5 or later).
 
 ## Fetch and build packages
 
@@ -95,7 +95,7 @@ and links to use your deployment. [Client setup](PUBLISHING.md#configure-a-clien
 ## Test
 
 Run the standard-library test suite from the activated environment. The
-integration tests need `dpkg-deb`, `gpg`, `gpgv`, `apt-get` and a local
+integration tests need `dpkg-deb`, `gpg`, `gpgv`, `apt-get`, `jq` and a local
 GPG agent socket. Tests use disposable keys and isolated APT state.
 
 ```sh

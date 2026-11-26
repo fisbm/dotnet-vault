@@ -154,7 +154,7 @@ def build_components(inputs, target_name, target, output, maintainer, revision=N
                     name = hostpkg
                 elif rel == 'dnx' and row['product'] == 'runtime':
                     # .NET 11 runtime archives also supply this launcher. Keep
-                    # its original bytes; layout.py generates the public entry.
+                    # its original bytes; the layout helper generates the public entry.
                     name = hostpkg
                 elif rel.startswith('host/fxr/'):
                     name = fxrpkg

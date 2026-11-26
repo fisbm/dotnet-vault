@@ -18,5 +18,5 @@ packages = ["vault", "vault.site_assets"]
 "vault.site_assets" = "site"
 
 [tool.setuptools.package-data]
-vault = ["data/*.py", "data/*.json"]
+vault = ["data/*.sh", "data/*.json"]
 "vault.site_assets" = ["homepage.html", "site.css", "site.js", "install.sh", "dependency-handoff.webp", "favicon.ico"]

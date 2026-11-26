@@ -241,7 +241,7 @@ class PackageTests(unittest.TestCase):
         meta = build_metapackage(package, runtime, self.root / 'debs', 'Test <test@example.invalid>')
         integration = build_integration('debian9', self.target, ['1.1','8.0'], self.root / 'debs', 'Test <test@example.invalid>')
         self.assertEqual(subprocess.check_output(['dpkg-deb', '-f', str(integration), 'Depends'],
-                                                 text=True).strip(), 'python3 (>= 3.5), jq')
+                                                 text=True).strip(), 'jq (>= 1.5)')
         gnupg = self.root / 'gnupg'
         gnupg.mkdir(mode=0o700)
         with patch.dict(os.environ, {'GNUPGHOME': str(gnupg)}):

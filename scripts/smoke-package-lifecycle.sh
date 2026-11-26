@@ -3,7 +3,6 @@
 set -eu
 export DEBIAN_FRONTEND=noninteractive
 apt-get update -qq
-apt-get install -y -qq python3 > /tmp/python-install.log 2>&1
 cd "${CI_PROJECT_DIR:-/work}"
 python3 - <<'PY'
 import io,tarfile,tempfile
@@ -44,7 +43,7 @@ dpkg --remove dotnet-runtime-11.0
 # Purge after removal exercises postrm without the payload files.
 dpkg --remove dotnet-integration
 [ ! -e /var/lib/dotnet-integration ]
-# The shell purge path must also work after Python has gone away.
+# The shell purge path must also work after jq has gone away.
 PATH=/nonexistent /bin/sh /var/lib/dpkg/info/dotnet-integration.postrm purge
 dpkg --purge dotnet-runtime-11.0 dotnet-integration
 [ ! -e /var/lib/dotnet-integration ]
