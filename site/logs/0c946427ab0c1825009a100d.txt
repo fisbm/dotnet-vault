@@ -1,0 +1,793 @@
+
+VAULT_STAGE apt start
+Get:1 http://deb.debian.org/debian bookworm InRelease [151 kB]
+Get:2 http://deb.debian.org/debian bookworm-updates InRelease [55.4 kB]
+Get:3 http://deb.debian.org/debian-security bookworm-security InRelease [34.8 kB]
+Get:4 http://deb.debian.org/debian bookworm/main arm64 Packages [8689 kB]
+Get:5 http://deb.debian.org/debian bookworm-updates/main arm64 Packages [6936 B]
+Get:6 http://deb.debian.org/debian-security bookworm-security/main arm64 Packages [380 kB]
+Fetched 9317 kB in 2s (4345 kB/s)
+Reading package lists...
+Get:1 file:/vault-repo debian12 InRelease [2597 B]
+Get:1 file:/vault-repo debian12 InRelease [2597 B]
+Get:2 file:/vault-repo debian12/main arm64 Packages [10.7 kB]
+Reading package lists...
+
+VAULT_STAGE apt pass
+
+VAULT_STAGE install start
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  aspnetcore-runtime-6.0 aspnetcore-targeting-pack-6.0 ca-certificates
+  dotnet-apphost-pack-6.0 dotnet-host-6.0 dotnet-hostfxr-6.0
+  dotnet-integration dotnet-runtime-6.0 dotnet-runtime-deps-6.0 dotnet-sdk-6.0
+  dotnet-sdk-6.0-feature dotnet-targeting-pack-6.0 dotnet-templates-6.0
+  dotnet-templates-6.0-feature jq libexpat1 libgssapi-krb5-2 libicu72 libjq1
+  libk5crypto3 libkeyutils1 libkrb5-3 libkrb5support0 libncursesw6 libnsl2
+  libonig5 libpython3-stdlib libpython3.11-minimal libpython3.11-stdlib
+  libreadline8 libsqlite3-0 libssl3 libtirpc-common libtirpc3 media-types
+  netstandard-targeting-pack-2.1 openssl python3 python3-minimal python3.11
+  python3.11-minimal readline-common
+Suggested packages:
+  krb5-doc krb5-user python3-doc python3-tk python3-venv python3.11-venv
+  python3.11-doc binutils binfmt-support readline-doc
+Recommended packages:
+  krb5-locales libgpm2
+The following NEW packages will be installed:
+  aspnetcore-runtime-6.0 aspnetcore-targeting-pack-6.0 ca-certificates
+  dotnet-apphost-pack-6.0 dotnet-host-6.0 dotnet-hostfxr-6.0
+  dotnet-integration dotnet-runtime-6.0 dotnet-runtime-deps-6.0 dotnet-sdk-6.0
+  dotnet-sdk-6.0-feature dotnet-targeting-pack-6.0 dotnet-templates-6.0
+  dotnet-templates-6.0-feature dotnet6 dotnet6-feature jq libexpat1
+  libgssapi-krb5-2 libicu72 libjq1 libk5crypto3 libkeyutils1 libkrb5-3
+  libkrb5support0 libncursesw6 libnsl2 libonig5 libpython3-stdlib
+  libpython3.11-minimal libpython3.11-stdlib libreadline8 libsqlite3-0 libssl3
+  libtirpc-common libtirpc3 media-types netstandard-targeting-pack-2.1 openssl
+  python3 python3-minimal python3.11 python3.11-minimal readline-common
+0 upgraded, 44 newly installed, 0 to remove and 0 not upgraded.
+Need to get 20.0 MB/357 MB of archives.
+After this operation, 963 MB of additional disk space will be used.
+Get:1 file:/vault-repo debian12/main arm64 dotnet-integration all 1-1+dotnet-vault+debian12 [10.3 kB]
+Get:2 file:/vault-repo debian12/main arm64 dotnet-runtime-deps-6.0 arm64 6.0.36-1+dotnet-vault+debian12 [1738 B]
+Get:3 file:/vault-repo debian12/main arm64 dotnet-host-6.0 arm64 6.0.36-1+dotnet-vault+shared.f050d7077384c5ea87a39258 [65.5 kB]
+Get:4 file:/vault-repo debian12/main arm64 dotnet-hostfxr-6.0 arm64 6.0.36-1+dotnet-vault+shared.9974cd2a082ad428ce5ec1e6 [185 kB]
+Get:5 http://deb.debian.org/debian-security bookworm-security/main arm64 libssl3 arm64 3.0.22-1~deb12u2 [1829 kB]
+Get:6 http://deb.debian.org/debian-security bookworm-security/main arm64 libpython3.11-minimal arm64 3.11.2-6+deb12u9 [814 kB]
+Get:7 http://deb.debian.org/debian-security bookworm-security/main arm64 libexpat1 arm64 2.5.0-1+deb12u5 [91.7 kB]
+Get:8 http://deb.debian.org/debian-security bookworm-security/main arm64 python3.11-minimal arm64 3.11.2-6+deb12u9 [1862 kB]
+Get:9 http://deb.debian.org/debian bookworm/main arm64 python3-minimal arm64 3.11.2-1+b1 [26.3 kB]
+Get:10 http://deb.debian.org/debian bookworm/main arm64 media-types all 10.0.0 [26.1 kB]
+Get:11 http://deb.debian.org/debian bookworm/main arm64 libncursesw6 arm64 6.4-4 [122 kB]
+Get:12 http://deb.debian.org/debian bookworm/main arm64 libkrb5support0 arm64 1.20.1-2+deb12u5 [32.6 kB]
+Get:13 http://deb.debian.org/debian bookworm/main arm64 libk5crypto3 arm64 1.20.1-2+deb12u5 [79.9 kB]
+Get:14 http://deb.debian.org/debian bookworm/main arm64 libkeyutils1 arm64 1.6.3-2 [8844 B]
+Get:15 http://deb.debian.org/debian bookworm/main arm64 libkrb5-3 arm64 1.20.1-2+deb12u5 [316 kB]
+Get:16 http://deb.debian.org/debian bookworm/main arm64 libgssapi-krb5-2 arm64 1.20.1-2+deb12u5 [124 kB]
+Get:17 http://deb.debian.org/debian bookworm/main arm64 libtirpc-common all 1.3.3+ds-1 [14.0 kB]
+Get:18 http://deb.debian.org/debian bookworm/main arm64 libtirpc3 arm64 1.3.3+ds-1 [80.9 kB]
+Get:19 http://deb.debian.org/debian bookworm/main arm64 libnsl2 arm64 1.3.0-2 [36.9 kB]
+Get:20 http://deb.debian.org/debian bookworm/main arm64 readline-common all 8.2-1.3 [69.0 kB]
+Get:21 http://deb.debian.org/debian bookworm/main arm64 libreadline8 arm64 8.2-1.3 [155 kB]
+Get:22 http://deb.debian.org/debian bookworm/main arm64 libsqlite3-0 arm64 3.40.1-2+deb12u2 [786 kB]
+Get:23 http://deb.debian.org/debian-security bookworm-security/main arm64 libpython3.11-stdlib arm64 3.11.2-6+deb12u9 [1750 kB]
+Get:24 http://deb.debian.org/debian-security bookworm-security/main arm64 python3.11 arm64 3.11.2-6+deb12u9 [575 kB]
+Get:25 http://deb.debian.org/debian bookworm/main arm64 libpython3-stdlib arm64 3.11.2-1+b1 [9296 B]
+Get:26 http://deb.debian.org/debian bookworm/main arm64 python3 arm64 3.11.2-1+b1 [26.3 kB]
+Get:27 http://deb.debian.org/debian-security bookworm-security/main arm64 openssl arm64 3.0.22-1~deb12u2 [1410 kB]
+Get:28 http://deb.debian.org/debian-security bookworm-security/main arm64 ca-certificates all 20250419~deb12u2 [161 kB]
+Get:29 http://deb.debian.org/debian bookworm/main arm64 libonig5 arm64 6.9.8-1 [179 kB]
+Get:30 http://deb.debian.org/debian-security bookworm-security/main arm64 libjq1 arm64 1.6-2.1+deb12u3 [122 kB]
+Get:31 http://deb.debian.org/debian-security bookworm-security/main arm64 jq arm64 1.6-2.1+deb12u3 [64.0 kB]
+Get:32 http://deb.debian.org/debian bookworm/main arm64 libicu72 arm64 72.1-3+deb12u1 [9202 kB]
+Get:33 file:/vault-repo debian12/main arm64 dotnet-runtime-6.0 arm64 6.0.36-1+dotnet-vault+shared.4f9c410655fafb22c5bf1b43 [30.8 MB]
+Get:34 file:/vault-repo debian12/main arm64 aspnetcore-runtime-6.0 arm64 6.0.36-1+dotnet-vault+shared.c8f6710bf4a519c4556bf720 [9637 kB]
+Get:35 file:/vault-repo debian12/main arm64 aspnetcore-targeting-pack-6.0 arm64 6.0.36-1+dotnet-vault+shared.1813f846e701e3ca58d67ee1 [2540 kB]
+Get:36 file:/vault-repo debian12/main arm64 dotnet-apphost-pack-6.0 arm64 6.0.36-1+dotnet-vault+shared.46094e84eb3702179c0bd2fb [4878 kB]
+Get:37 file:/vault-repo debian12/main arm64 dotnet-targeting-pack-6.0 arm64 6.0.36-1+dotnet-vault+shared.d001a6bfb14c34352d10d3ec [4337 kB]
+Get:38 file:/vault-repo debian12/main arm64 dotnet-templates-6.0 arm64 6.0.136-1+dotnet-vault+shared.9c5ebc03d1d0abfcb0ae4db8 [6281 kB]
+Get:39 file:/vault-repo debian12/main arm64 netstandard-targeting-pack-2.1 arm64 2.1.0-1+dotnet-vault+shared.3f4512f8822d4aa4b3d77c86 [3039 kB]
+Get:40 file:/vault-repo debian12/main arm64 dotnet-sdk-6.0 arm64 6.0.136-1+dotnet-vault+shared.0597408bb6f6f7e76789f5a9 [128 MB]
+Get:41 file:/vault-repo debian12/main arm64 dotnet-templates-6.0-feature arm64 6.0.428-1+dotnet-vault+shared.75f9d51e71cf1bb96862194a [6342 kB]
+Get:42 file:/vault-repo debian12/main arm64 dotnet-sdk-6.0-feature arm64 6.0.428-1+dotnet-vault+shared.d31f2d30d8e9a31de1f459c7 [140 MB]
+Get:43 file:/vault-repo debian12/main arm64 dotnet6 arm64 6.0.136-1+dotnet-vault+debian12 [826 B]
+Get:44 file:/vault-repo debian12/main arm64 dotnet6-feature arm64 6.0.428-1+dotnet-vault+debian12 [832 B]
+debconf: delaying package configuration, since apt-utils is not installed
+Fetched 20.0 MB in 2s (13.2 MB/s)
+Selecting previously unselected package libssl3:arm64.
+(Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 6090 files and directories currently installed.)
+Preparing to unpack .../libssl3_3.0.22-1~deb12u2_arm64.deb ...
+Unpacking libssl3:arm64 (3.0.22-1~deb12u2) ...
+Selecting previously unselected package libpython3.11-minimal:arm64.
+Preparing to unpack .../libpython3.11-minimal_3.11.2-6+deb12u9_arm64.deb ...
+Unpacking libpython3.11-minimal:arm64 (3.11.2-6+deb12u9) ...
+Selecting previously unselected package libexpat1:arm64.
+Preparing to unpack .../libexpat1_2.5.0-1+deb12u5_arm64.deb ...
+Unpacking libexpat1:arm64 (2.5.0-1+deb12u5) ...
+Selecting previously unselected package python3.11-minimal.
+Preparing to unpack .../python3.11-minimal_3.11.2-6+deb12u9_arm64.deb ...
+Unpacking python3.11-minimal (3.11.2-6+deb12u9) ...
+Setting up libssl3:arm64 (3.0.22-1~deb12u2) ...
+Setting up libpython3.11-minimal:arm64 (3.11.2-6+deb12u9) ...
+Setting up libexpat1:arm64 (2.5.0-1+deb12u5) ...
+Setting up python3.11-minimal (3.11.2-6+deb12u9) ...
+Selecting previously unselected package python3-minimal.
+(Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 6418 files and directories currently installed.)
+Preparing to unpack .../00-python3-minimal_3.11.2-1+b1_arm64.deb ...
+Unpacking python3-minimal (3.11.2-1+b1) ...
+Selecting previously unselected package media-types.
+Preparing to unpack .../01-media-types_10.0.0_all.deb ...
+Unpacking media-types (10.0.0) ...
+Selecting previously unselected package libncursesw6:arm64.
+Preparing to unpack .../02-libncursesw6_6.4-4_arm64.deb ...
+Unpacking libncursesw6:arm64 (6.4-4) ...
+Selecting previously unselected package libkrb5support0:arm64.
+Preparing to unpack .../03-libkrb5support0_1.20.1-2+deb12u5_arm64.deb ...
+Unpacking libkrb5support0:arm64 (1.20.1-2+deb12u5) ...
+Selecting previously unselected package libk5crypto3:arm64.
+Preparing to unpack .../04-libk5crypto3_1.20.1-2+deb12u5_arm64.deb ...
+Unpacking libk5crypto3:arm64 (1.20.1-2+deb12u5) ...
+Selecting previously unselected package libkeyutils1:arm64.
+Preparing to unpack .../05-libkeyutils1_1.6.3-2_arm64.deb ...
+Unpacking libkeyutils1:arm64 (1.6.3-2) ...
+Selecting previously unselected package libkrb5-3:arm64.
+Preparing to unpack .../06-libkrb5-3_1.20.1-2+deb12u5_arm64.deb ...
+Unpacking libkrb5-3:arm64 (1.20.1-2+deb12u5) ...
+Selecting previously unselected package libgssapi-krb5-2:arm64.
+Preparing to unpack .../07-libgssapi-krb5-2_1.20.1-2+deb12u5_arm64.deb ...
+Unpacking libgssapi-krb5-2:arm64 (1.20.1-2+deb12u5) ...
+Selecting previously unselected package libtirpc-common.
+Preparing to unpack .../08-libtirpc-common_1.3.3+ds-1_all.deb ...
+Unpacking libtirpc-common (1.3.3+ds-1) ...
+Selecting previously unselected package libtirpc3:arm64.
+Preparing to unpack .../09-libtirpc3_1.3.3+ds-1_arm64.deb ...
+Unpacking libtirpc3:arm64 (1.3.3+ds-1) ...
+Selecting previously unselected package libnsl2:arm64.
+Preparing to unpack .../10-libnsl2_1.3.0-2_arm64.deb ...
+Unpacking libnsl2:arm64 (1.3.0-2) ...
+Selecting previously unselected package readline-common.
+Preparing to unpack .../11-readline-common_8.2-1.3_all.deb ...
+Unpacking readline-common (8.2-1.3) ...
+Selecting previously unselected package libreadline8:arm64.
+Preparing to unpack .../12-libreadline8_8.2-1.3_arm64.deb ...
+Unpacking libreadline8:arm64 (8.2-1.3) ...
+Selecting previously unselected package libsqlite3-0:arm64.
+Preparing to unpack .../13-libsqlite3-0_3.40.1-2+deb12u2_arm64.deb ...
+Unpacking libsqlite3-0:arm64 (3.40.1-2+deb12u2) ...
+Selecting previously unselected package libpython3.11-stdlib:arm64.
+Preparing to unpack .../14-libpython3.11-stdlib_3.11.2-6+deb12u9_arm64.deb ...
+Unpacking libpython3.11-stdlib:arm64 (3.11.2-6+deb12u9) ...
+Selecting previously unselected package python3.11.
+Preparing to unpack .../15-python3.11_3.11.2-6+deb12u9_arm64.deb ...
+Unpacking python3.11 (3.11.2-6+deb12u9) ...
+Selecting previously unselected package libpython3-stdlib:arm64.
+Preparing to unpack .../16-libpython3-stdlib_3.11.2-1+b1_arm64.deb ...
+Unpacking libpython3-stdlib:arm64 (3.11.2-1+b1) ...
+Setting up python3-minimal (3.11.2-1+b1) ...
+Selecting previously unselected package python3.
+(Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 6926 files and directories currently installed.)
+Preparing to unpack .../00-python3_3.11.2-1+b1_arm64.deb ...
+Unpacking python3 (3.11.2-1+b1) ...
+Selecting previously unselected package openssl.
+Preparing to unpack .../01-openssl_3.0.22-1~deb12u2_arm64.deb ...
+Unpacking openssl (3.0.22-1~deb12u2) ...
+Selecting previously unselected package ca-certificates.
+Preparing to unpack .../02-ca-certificates_20250419~deb12u2_all.deb ...
+Unpacking ca-certificates (20250419~deb12u2) ...
+Selecting previously unselected package libonig5:arm64.
+Preparing to unpack .../03-libonig5_6.9.8-1_arm64.deb ...
+Unpacking libonig5:arm64 (6.9.8-1) ...
+Selecting previously unselected package libjq1:arm64.
+Preparing to unpack .../04-libjq1_1.6-2.1+deb12u3_arm64.deb ...
+Unpacking libjq1:arm64 (1.6-2.1+deb12u3) ...
+Selecting previously unselected package jq.
+Preparing to unpack .../05-jq_1.6-2.1+deb12u3_arm64.deb ...
+Unpacking jq (1.6-2.1+deb12u3) ...
+Selecting previously unselected package dotnet-integration.
+Preparing to unpack .../06-dotnet-integration_1-1+dotnet-vault+debian12_all.deb ...
+Unpacking dotnet-integration (1-1+dotnet-vault+debian12) ...
+Selecting previously unselected package libicu72:arm64.
+Preparing to unpack .../07-libicu72_72.1-3+deb12u1_arm64.deb ...
+Unpacking libicu72:arm64 (72.1-3+deb12u1) ...
+Selecting previously unselected package dotnet-runtime-deps-6.0.
+Preparing to unpack .../08-dotnet-runtime-deps-6.0_6.0.36-1+dotnet-vault+debian12_arm64.deb ...
+Unpacking dotnet-runtime-deps-6.0 (6.0.36-1+dotnet-vault+debian12) ...
+Selecting previously unselected package dotnet-host-6.0.
+Preparing to unpack .../09-dotnet-host-6.0_6.0.36-1+dotnet-vault+shared.f050d7077384c5ea87a39258_arm64.deb ...
+Unpacking dotnet-host-6.0 (6.0.36-1+dotnet-vault+shared.f050d7077384c5ea87a39258) ...
+Selecting previously unselected package dotnet-hostfxr-6.0.
+Preparing to unpack .../10-dotnet-hostfxr-6.0_6.0.36-1+dotnet-vault+shared.9974cd2a082ad428ce5ec1e6_arm64.deb ...
+Unpacking dotnet-hostfxr-6.0 (6.0.36-1+dotnet-vault+shared.9974cd2a082ad428ce5ec1e6) ...
+Selecting previously unselected package dotnet-runtime-6.0.
+Preparing to unpack .../11-dotnet-runtime-6.0_6.0.36-1+dotnet-vault+shared.4f9c410655fafb22c5bf1b43_arm64.deb ...
+Unpacking dotnet-runtime-6.0 (6.0.36-1+dotnet-vault+shared.4f9c410655fafb22c5bf1b43) ...
+Selecting previously unselected package aspnetcore-runtime-6.0.
+Preparing to unpack .../12-aspnetcore-runtime-6.0_6.0.36-1+dotnet-vault+shared.c8f6710bf4a519c4556bf720_arm64.deb ...
+Unpacking aspnetcore-runtime-6.0 (6.0.36-1+dotnet-vault+shared.c8f6710bf4a519c4556bf720) ...
+Selecting previously unselected package aspnetcore-targeting-pack-6.0.
+Preparing to unpack .../13-aspnetcore-targeting-pack-6.0_6.0.36-1+dotnet-vault+shared.1813f846e701e3ca58d67ee1_arm64.deb ...
+Unpacking aspnetcore-targeting-pack-6.0 (6.0.36-1+dotnet-vault+shared.1813f846e701e3ca58d67ee1) ...
+Selecting previously unselected package dotnet-apphost-pack-6.0.
+Preparing to unpack .../14-dotnet-apphost-pack-6.0_6.0.36-1+dotnet-vault+shared.46094e84eb3702179c0bd2fb_arm64.deb ...
+Unpacking dotnet-apphost-pack-6.0 (6.0.36-1+dotnet-vault+shared.46094e84eb3702179c0bd2fb) ...
+Selecting previously unselected package dotnet-targeting-pack-6.0.
+Preparing to unpack .../15-dotnet-targeting-pack-6.0_6.0.36-1+dotnet-vault+shared.d001a6bfb14c34352d10d3ec_arm64.deb ...
+Unpacking dotnet-targeting-pack-6.0 (6.0.36-1+dotnet-vault+shared.d001a6bfb14c34352d10d3ec) ...
+Selecting previously unselected package dotnet-templates-6.0.
+Preparing to unpack .../16-dotnet-templates-6.0_6.0.136-1+dotnet-vault+shared.9c5ebc03d1d0abfcb0ae4db8_arm64.deb ...
+Unpacking dotnet-templates-6.0 (6.0.136-1+dotnet-vault+shared.9c5ebc03d1d0abfcb0ae4db8) ...
+Selecting previously unselected package netstandard-targeting-pack-2.1.
+Preparing to unpack .../17-netstandard-targeting-pack-2.1_2.1.0-1+dotnet-vault+shared.3f4512f8822d4aa4b3d77c86_arm64.deb ...
+Unpacking netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+shared.3f4512f8822d4aa4b3d77c86) ...
+Selecting previously unselected package dotnet-sdk-6.0.
+Preparing to unpack .../18-dotnet-sdk-6.0_6.0.136-1+dotnet-vault+shared.0597408bb6f6f7e76789f5a9_arm64.deb ...
+Unpacking dotnet-sdk-6.0 (6.0.136-1+dotnet-vault+shared.0597408bb6f6f7e76789f5a9) ...
+Selecting previously unselected package dotnet-templates-6.0-feature.
+Preparing to unpack .../19-dotnet-templates-6.0-feature_6.0.428-1+dotnet-vault+shared.75f9d51e71cf1bb96862194a_arm64.deb ...
+Unpacking dotnet-templates-6.0-feature (6.0.428-1+dotnet-vault+shared.75f9d51e71cf1bb96862194a) ...
+Selecting previously unselected package dotnet-sdk-6.0-feature.
+Preparing to unpack .../20-dotnet-sdk-6.0-feature_6.0.428-1+dotnet-vault+shared.d31f2d30d8e9a31de1f459c7_arm64.deb ...
+Unpacking dotnet-sdk-6.0-feature (6.0.428-1+dotnet-vault+shared.d31f2d30d8e9a31de1f459c7) ...
+Selecting previously unselected package dotnet6.
+Preparing to unpack .../21-dotnet6_6.0.136-1+dotnet-vault+debian12_arm64.deb ...
+Unpacking dotnet6 (6.0.136-1+dotnet-vault+debian12) ...
+Selecting previously unselected package dotnet6-feature.
+Preparing to unpack .../22-dotnet6-feature_6.0.428-1+dotnet-vault+debian12_arm64.deb ...
+Unpacking dotnet6-feature (6.0.428-1+dotnet-vault+debian12) ...
+Setting up media-types (10.0.0) ...
+Setting up libkeyutils1:arm64 (1.6.3-2) ...
+Setting up libicu72:arm64 (72.1-3+deb12u1) ...
+Setting up libtirpc-common (1.3.3+ds-1) ...
+Setting up libsqlite3-0:arm64 (3.40.1-2+deb12u2) ...
+Setting up libkrb5support0:arm64 (1.20.1-2+deb12u5) ...
+Setting up libncursesw6:arm64 (6.4-4) ...
+Setting up libk5crypto3:arm64 (1.20.1-2+deb12u5) ...
+Setting up libkrb5-3:arm64 (1.20.1-2+deb12u5) ...
+Setting up openssl (3.0.22-1~deb12u2) ...
+Setting up readline-common (8.2-1.3) ...
+Setting up libonig5:arm64 (6.9.8-1) ...
+Setting up libjq1:arm64 (1.6-2.1+deb12u3) ...
+Setting up libreadline8:arm64 (8.2-1.3) ...
+Setting up ca-certificates (20250419~deb12u2) ...
+Updating certificates in /etc/ssl/certs...
+148 added, 0 removed; done.
+Setting up libgssapi-krb5-2:arm64 (1.20.1-2+deb12u5) ...
+Setting up jq (1.6-2.1+deb12u3) ...
+Setting up libtirpc3:arm64 (1.3.3+ds-1) ...
+Setting up libnsl2:arm64 (1.3.0-2) ...
+Setting up libpython3.11-stdlib:arm64 (3.11.2-6+deb12u9) ...
+Setting up libpython3-stdlib:arm64 (3.11.2-1+b1) ...
+Setting up python3.11 (3.11.2-6+deb12u9) ...
+Setting up python3 (3.11.2-1+b1) ...
+Setting up dotnet-integration (1-1+dotnet-vault+debian12) ...
+Setting up dotnet-apphost-pack-6.0 (6.0.36-1+dotnet-vault+shared.46094e84eb3702179c0bd2fb) ...
+Setting up netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+shared.3f4512f8822d4aa4b3d77c86) ...
+Setting up dotnet-templates-6.0-feature (6.0.428-1+dotnet-vault+shared.75f9d51e71cf1bb96862194a) ...
+Setting up dotnet-targeting-pack-6.0 (6.0.36-1+dotnet-vault+shared.d001a6bfb14c34352d10d3ec) ...
+Setting up dotnet-runtime-deps-6.0 (6.0.36-1+dotnet-vault+debian12) ...
+Setting up aspnetcore-targeting-pack-6.0 (6.0.36-1+dotnet-vault+shared.1813f846e701e3ca58d67ee1) ...
+Setting up dotnet-templates-6.0 (6.0.136-1+dotnet-vault+shared.9c5ebc03d1d0abfcb0ae4db8) ...
+Setting up dotnet-host-6.0 (6.0.36-1+dotnet-vault+shared.f050d7077384c5ea87a39258) ...
+Setting up dotnet-hostfxr-6.0 (6.0.36-1+dotnet-vault+shared.9974cd2a082ad428ce5ec1e6) ...
+Setting up dotnet-runtime-6.0 (6.0.36-1+dotnet-vault+shared.4f9c410655fafb22c5bf1b43) ...
+Setting up aspnetcore-runtime-6.0 (6.0.36-1+dotnet-vault+shared.c8f6710bf4a519c4556bf720) ...
+Setting up dotnet-sdk-6.0-feature (6.0.428-1+dotnet-vault+shared.d31f2d30d8e9a31de1f459c7) ...
+Setting up dotnet6-feature (6.0.428-1+dotnet-vault+debian12) ...
+Setting up dotnet-sdk-6.0 (6.0.136-1+dotnet-vault+shared.0597408bb6f6f7e76789f5a9) ...
+Setting up dotnet6 (6.0.136-1+dotnet-vault+debian12) ...
+Processing triggers for libc-bin (2.36-9+deb12u14) ...
+Processing triggers for ca-certificates (20250419~deb12u2) ...
+Updating certificates in /etc/ssl/certs...
+0 added, 0 removed; done.
+Running hooks in /etc/ca-certificates/update.d...
+done.
+VAULT_ARTIFACT adduser 3.134 all
+VAULT_ARTIFACT apt 2.6.2 arm64
+VAULT_ARTIFACT aspnetcore-runtime-6.0 6.0.36-1+dotnet-vault+shared.c8f6710bf4a519c4556bf720 arm64
+VAULT_ARTIFACT aspnetcore-targeting-pack-6.0 6.0.36-1+dotnet-vault+shared.1813f846e701e3ca58d67ee1 arm64
+VAULT_ARTIFACT base-files 12.4+deb12u15 arm64
+VAULT_ARTIFACT base-passwd 3.6.1 arm64
+VAULT_ARTIFACT bash 5.2.15-2+b13 arm64
+VAULT_ARTIFACT bsdutils 1:2.38.1-5+deb12u3 arm64
+VAULT_ARTIFACT ca-certificates 20250419~deb12u2 all
+VAULT_ARTIFACT coreutils 9.1-1 arm64
+VAULT_ARTIFACT dash 0.5.12-2 arm64
+VAULT_ARTIFACT debconf 1.5.82 all
+VAULT_ARTIFACT debian-archive-keyring 2023.3+deb12u2 all
+VAULT_ARTIFACT debianutils 5.7-0.5~deb12u1 arm64
+VAULT_ARTIFACT diffutils 1:3.8-4 arm64
+VAULT_ARTIFACT dotnet-apphost-pack-6.0 6.0.36-1+dotnet-vault+shared.46094e84eb3702179c0bd2fb arm64
+VAULT_ARTIFACT dotnet-host-6.0 6.0.36-1+dotnet-vault+shared.f050d7077384c5ea87a39258 arm64
+VAULT_ARTIFACT dotnet-hostfxr-6.0 6.0.36-1+dotnet-vault+shared.9974cd2a082ad428ce5ec1e6 arm64
+VAULT_ARTIFACT dotnet-integration 1-1+dotnet-vault+debian12 all
+VAULT_ARTIFACT dotnet-runtime-6.0 6.0.36-1+dotnet-vault+shared.4f9c410655fafb22c5bf1b43 arm64
+VAULT_ARTIFACT dotnet-runtime-deps-6.0 6.0.36-1+dotnet-vault+debian12 arm64
+VAULT_ARTIFACT dotnet-sdk-6.0 6.0.136-1+dotnet-vault+shared.0597408bb6f6f7e76789f5a9 arm64
+VAULT_ARTIFACT dotnet-sdk-6.0-feature 6.0.428-1+dotnet-vault+shared.d31f2d30d8e9a31de1f459c7 arm64
+VAULT_ARTIFACT dotnet-targeting-pack-6.0 6.0.36-1+dotnet-vault+shared.d001a6bfb14c34352d10d3ec arm64
+VAULT_ARTIFACT dotnet-templates-6.0 6.0.136-1+dotnet-vault+shared.9c5ebc03d1d0abfcb0ae4db8 arm64
+VAULT_ARTIFACT dotnet-templates-6.0-feature 6.0.428-1+dotnet-vault+shared.75f9d51e71cf1bb96862194a arm64
+VAULT_ARTIFACT dotnet6 6.0.136-1+dotnet-vault+debian12 arm64
+VAULT_ARTIFACT dotnet6-feature 6.0.428-1+dotnet-vault+debian12 arm64
+VAULT_ARTIFACT dpkg 1.21.23 arm64
+VAULT_ARTIFACT e2fsprogs 1.47.0-2+b2 arm64
+VAULT_ARTIFACT findutils 4.9.0-4 arm64
+VAULT_ARTIFACT gcc-12-base 12.2.0-14+deb12u1 arm64
+VAULT_ARTIFACT gpgv 2.2.40-1.1+deb12u2 arm64
+VAULT_ARTIFACT grep 3.8-5 arm64
+VAULT_ARTIFACT gzip 1.12-1 arm64
+VAULT_ARTIFACT hostname 3.23+nmu1 arm64
+VAULT_ARTIFACT init-system-helpers 1.65.2+deb12u1 all
+VAULT_ARTIFACT jq 1.6-2.1+deb12u3 arm64
+VAULT_ARTIFACT libacl1 2.3.1-3 arm64
+VAULT_ARTIFACT libapt-pkg6.0 2.6.2 arm64
+VAULT_ARTIFACT libattr1 1:2.5.1-4 arm64
+VAULT_ARTIFACT libaudit-common 1:3.0.9-1 all
+VAULT_ARTIFACT libaudit1 1:3.0.9-1 arm64
+VAULT_ARTIFACT libblkid1 2.38.1-5+deb12u3 arm64
+VAULT_ARTIFACT libbz2-1.0 1.0.8-5+b1 arm64
+VAULT_ARTIFACT libc-bin 2.36-9+deb12u14 arm64
+VAULT_ARTIFACT libc6 2.36-9+deb12u14 arm64
+VAULT_ARTIFACT libcap-ng0 0.8.3-1+b3 arm64
+VAULT_ARTIFACT libcap2 1:2.66-4+deb12u3+b1 arm64
+VAULT_ARTIFACT libcom-err2 1.47.0-2+b2 arm64
+VAULT_ARTIFACT libcrypt1 1:4.4.33-2 arm64
+VAULT_ARTIFACT libdb5.3 5.3.28+dfsg2-1 arm64
+VAULT_ARTIFACT libdebconfclient0 0.270 arm64
+VAULT_ARTIFACT libexpat1 2.5.0-1+deb12u5 arm64
+VAULT_ARTIFACT libext2fs2 1.47.0-2+b2 arm64
+VAULT_ARTIFACT libffi8 3.4.4-1 arm64
+VAULT_ARTIFACT libgcc-s1 12.2.0-14+deb12u1 arm64
+VAULT_ARTIFACT libgcrypt20 1.10.1-3+deb12u1 arm64
+VAULT_ARTIFACT libgmp10 2:6.2.1+dfsg1-1.1 arm64
+VAULT_ARTIFACT libgnutls30 3.7.9-2+deb12u7 arm64
+VAULT_ARTIFACT libgpg-error0 1.46-1 arm64
+VAULT_ARTIFACT libgssapi-krb5-2 1.20.1-2+deb12u5 arm64
+VAULT_ARTIFACT libhogweed6 3.8.1-2 arm64
+VAULT_ARTIFACT libicu72 72.1-3+deb12u1 arm64
+VAULT_ARTIFACT libidn2-0 2.3.3-1+b1 arm64
+VAULT_ARTIFACT libjq1 1.6-2.1+deb12u3 arm64
+VAULT_ARTIFACT libk5crypto3 1.20.1-2+deb12u5 arm64
+VAULT_ARTIFACT libkeyutils1 1.6.3-2 arm64
+VAULT_ARTIFACT libkrb5-3 1.20.1-2+deb12u5 arm64
+VAULT_ARTIFACT libkrb5support0 1.20.1-2+deb12u5 arm64
+VAULT_ARTIFACT liblz4-1 1.9.4-1 arm64
+VAULT_ARTIFACT liblzma5 5.4.1-1+deb12u2 arm64
+VAULT_ARTIFACT libmd0 1.0.4-2 arm64
+VAULT_ARTIFACT libmount1 2.38.1-5+deb12u3 arm64
+VAULT_ARTIFACT libncursesw6 6.4-4 arm64
+VAULT_ARTIFACT libnettle8 3.8.1-2 arm64
+VAULT_ARTIFACT libnsl2 1.3.0-2 arm64
+VAULT_ARTIFACT libonig5 6.9.8-1 arm64
+VAULT_ARTIFACT libp11-kit0 0.24.1-2 arm64
+VAULT_ARTIFACT libpam-modules 1.5.2-6+deb12u2 arm64
+VAULT_ARTIFACT libpam-modules-bin 1.5.2-6+deb12u2 arm64
+VAULT_ARTIFACT libpam-runtime 1.5.2-6+deb12u2 all
+VAULT_ARTIFACT libpam0g 1.5.2-6+deb12u2 arm64
+VAULT_ARTIFACT libpcre2-8-0 10.42-1+deb12u2 arm64
+VAULT_ARTIFACT libpython3-stdlib 3.11.2-1+b1 arm64
+VAULT_ARTIFACT libpython3.11-minimal 3.11.2-6+deb12u9 arm64
+VAULT_ARTIFACT libpython3.11-stdlib 3.11.2-6+deb12u9 arm64
+VAULT_ARTIFACT libreadline8 8.2-1.3 arm64
+VAULT_ARTIFACT libseccomp2 2.5.4-1+deb12u1 arm64
+VAULT_ARTIFACT libselinux1 3.4-1+b6 arm64
+VAULT_ARTIFACT libsemanage-common 3.4-1 all
+VAULT_ARTIFACT libsemanage2 3.4-1+b5 arm64
+VAULT_ARTIFACT libsepol2 3.4-2.1 arm64
+VAULT_ARTIFACT libsmartcols1 2.38.1-5+deb12u3 arm64
+VAULT_ARTIFACT libsqlite3-0 3.40.1-2+deb12u2 arm64
+VAULT_ARTIFACT libss2 1.47.0-2+b2 arm64
+VAULT_ARTIFACT libssl3 3.0.22-1~deb12u2 arm64
+VAULT_ARTIFACT libstdc++6 12.2.0-14+deb12u1 arm64
+VAULT_ARTIFACT libsystemd0 252.39-1~deb12u2 arm64
+VAULT_ARTIFACT libtasn1-6 4.19.0-2+deb12u1 arm64
+VAULT_ARTIFACT libtinfo6 6.4-4 arm64
+VAULT_ARTIFACT libtirpc-common 1.3.3+ds-1 all
+VAULT_ARTIFACT libtirpc3 1.3.3+ds-1 arm64
+VAULT_ARTIFACT libudev1 252.39-1~deb12u2 arm64
+VAULT_ARTIFACT libunistring2 1.0-2 arm64
+VAULT_ARTIFACT libuuid1 2.38.1-5+deb12u3 arm64
+VAULT_ARTIFACT libxxhash0 0.8.1-1 arm64
+VAULT_ARTIFACT libzstd1 1.5.4+dfsg2-5 arm64
+VAULT_ARTIFACT login 1:4.13+dfsg1-1+deb12u2 arm64
+VAULT_ARTIFACT logsave 1.47.0-2+b2 arm64
+VAULT_ARTIFACT mawk 1.3.4.20200120-3.1 arm64
+VAULT_ARTIFACT media-types 10.0.0 all
+VAULT_ARTIFACT mount 2.38.1-5+deb12u3 arm64
+VAULT_ARTIFACT ncurses-base 6.4-4 all
+VAULT_ARTIFACT ncurses-bin 6.4-4 arm64
+VAULT_ARTIFACT netstandard-targeting-pack-2.1 2.1.0-1+dotnet-vault+shared.3f4512f8822d4aa4b3d77c86 arm64
+VAULT_ARTIFACT openssl 3.0.22-1~deb12u2 arm64
+VAULT_ARTIFACT passwd 1:4.13+dfsg1-1+deb12u2 arm64
+VAULT_ARTIFACT perl-base 5.36.0-7+deb12u4 arm64
+VAULT_ARTIFACT python3 3.11.2-1+b1 arm64
+VAULT_ARTIFACT python3-minimal 3.11.2-1+b1 arm64
+VAULT_ARTIFACT python3.11 3.11.2-6+deb12u9 arm64
+VAULT_ARTIFACT python3.11-minimal 3.11.2-6+deb12u9 arm64
+VAULT_ARTIFACT readline-common 8.2-1.3 all
+VAULT_ARTIFACT sed 4.9-1+deb12u1 arm64
+VAULT_ARTIFACT sysvinit-utils 3.06-4 arm64
+VAULT_ARTIFACT tar 1.34+dfsg-1.2+deb12u1 arm64
+VAULT_ARTIFACT tzdata 2026f-0+deb12u1 all
+VAULT_ARTIFACT usr-is-merged 37~deb12u1 all
+VAULT_ARTIFACT util-linux 2.38.1-5+deb12u3 arm64
+VAULT_ARTIFACT util-linux-extra 2.38.1-5+deb12u3 arm64
+VAULT_ARTIFACT zlib1g 1:1.2.13.dfsg-1 arm64
+
+VAULT_STAGE install pass
+
+VAULT_STAGE host start
+.NET SDK (reflecting any global.json):
+ Version:   6.0.428
+ Commit:    ef6f5ce48c
+
+Runtime Environment:
+ OS Name:     debian
+ OS Version:  12
+ OS Platform: Linux
+ RID:         debian.12-arm64
+ Base Path:   /usr/lib/dotnet/.packages/dotnet-sdk-6.0-feature/sdk/6.0.428/
+
+global.json file:
+  Not found
+
+Host:
+  Version:      6.0.36
+  Architecture: arm64
+  Commit:       f1dd57165b
+
+.NET SDKs installed:
+  6.0.136 [/usr/lib/dotnet/sdk]
+  6.0.428 [/usr/lib/dotnet/sdk]
+
+.NET runtimes installed:
+  Microsoft.AspNetCore.App 6.0.36 [/usr/lib/dotnet/shared/Microsoft.AspNetCore.App]
+  Microsoft.NETCore.App 6.0.36 [/usr/lib/dotnet/shared/Microsoft.NETCore.App]
+
+Download .NET:
+  https://aka.ms/dotnet-download
+
+Learn about .NET Runtimes and SDKs:
+  https://aka.ms/dotnet/runtimes-sdk-info
+
+VAULT_STAGE host pass
+
+VAULT_STAGE template start
+The template "Console App" was created successfully.
+
+The template "ASP.NET Core Empty" was created successfully.
+
+
+VAULT_STAGE template pass
+
+VAULT_STAGE restore start
+  Determining projects to restore...
+  Restored /application-test/application-test.csproj (in 233 ms).
+  Determining projects to restore...
+  Restored /web-test/web-test.csproj (in 121 ms).
+
+VAULT_STAGE restore pass
+
+VAULT_STAGE build start
+MSBuild version 17.3.4+a400405ba for .NET
+  application-test -> /application-test/bin/Debug/net6.0/application-test.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:04.12
+MSBuild version 17.3.4+a400405ba for .NET
+  web-test -> /web-test/bin/Debug/net6.0/web-test.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:03.24
+
+VAULT_STAGE build pass
+
+VAULT_STAGE run start
+vault-probe-ok
+[40m[1m[33mwarn[39m[22m[49m: Microsoft.AspNetCore.Server.Kestrel[0]
+      Overriding address(es) 'https://localhost:7293, http://localhost:5274'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+[40m[32minfo[39m[22m[49m: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://127.0.0.1:5080
+[40m[32minfo[39m[22m[49m: Microsoft.Hosting.Lifetime[14]
+      Now listening on: https://127.0.0.1:5443
+[40m[32minfo[39m[22m[49m: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+[40m[32minfo[39m[22m[49m: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+[40m[32minfo[39m[22m[49m: Microsoft.Hosting.Lifetime[0]
+      Content root path: /web-test/
+Verified local HTTPS using Tls12
+Verified local HTTPS using Tls13
+vault-http-tls-ok
+[40m[32minfo[39m[22m[49m: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+
+VAULT_STAGE run pass
+
+VAULT_STAGE publish start
+MSBuild version 17.3.4+a400405ba for .NET
+  application-test -> /application-test/bin/Debug/net6.0/application-test.dll
+  application-test -> /published/
+MSBuild version 17.3.4+a400405ba for .NET
+  web-test -> /web-test/bin/Debug/net6.0/web-test.dll
+  web-test -> /published-web/
+
+VAULT_STAGE publish pass
+
+VAULT_STAGE runtime-only start
+dpkg: warning: ignoring request to remove dotnet-common which isn't installed
+dpkg: warning: ignoring request to remove dotnet-host which isn't installed
+(Reading database ... 14566 files and directories currently installed.)
+Removing dotnet6 (6.0.136-1+dotnet-vault+debian12) ...
+Removing dotnet6-feature (6.0.428-1+dotnet-vault+debian12) ...
+Removing dotnet-sdk-6.0 (6.0.136-1+dotnet-vault+shared.0597408bb6f6f7e76789f5a9) ...
+Purging configuration files for dotnet-sdk-6.0 (6.0.136-1+dotnet-vault+shared.0597408bb6f6f7e76789f5a9) ...
+Removing dotnet-sdk-6.0-feature (6.0.428-1+dotnet-vault+shared.d31f2d30d8e9a31de1f459c7) ...
+Purging configuration files for dotnet-sdk-6.0-feature (6.0.428-1+dotnet-vault+shared.d31f2d30d8e9a31de1f459c7) ...
+Removing dotnet-targeting-pack-6.0 (6.0.36-1+dotnet-vault+shared.d001a6bfb14c34352d10d3ec) ...
+Purging configuration files for dotnet-targeting-pack-6.0 (6.0.36-1+dotnet-vault+shared.d001a6bfb14c34352d10d3ec) ...
+Removing dotnet-templates-6.0 (6.0.136-1+dotnet-vault+shared.9c5ebc03d1d0abfcb0ae4db8) ...
+Purging configuration files for dotnet-templates-6.0 (6.0.136-1+dotnet-vault+shared.9c5ebc03d1d0abfcb0ae4db8) ...
+Removing dotnet-templates-6.0-feature (6.0.428-1+dotnet-vault+shared.75f9d51e71cf1bb96862194a) ...
+Purging configuration files for dotnet-templates-6.0-feature (6.0.428-1+dotnet-vault+shared.75f9d51e71cf1bb96862194a) ...
+Removing netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+shared.3f4512f8822d4aa4b3d77c86) ...
+Purging configuration files for netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+shared.3f4512f8822d4aa4b3d77c86) ...
+Removing aspnetcore-targeting-pack-6.0 (6.0.36-1+dotnet-vault+shared.1813f846e701e3ca58d67ee1) ...
+Purging configuration files for aspnetcore-targeting-pack-6.0 (6.0.36-1+dotnet-vault+shared.1813f846e701e3ca58d67ee1) ...
+Removing dotnet-apphost-pack-6.0 (6.0.36-1+dotnet-vault+shared.46094e84eb3702179c0bd2fb) ...
+Purging configuration files for dotnet-apphost-pack-6.0 (6.0.36-1+dotnet-vault+shared.46094e84eb3702179c0bd2fb) ...
+vault-probe-ok
+[40m[32minfo[39m[22m[49m: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://127.0.0.1:5080
+[40m[32minfo[39m[22m[49m: Microsoft.Hosting.Lifetime[14]
+      Now listening on: https://127.0.0.1:5443
+[40m[32minfo[39m[22m[49m: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+[40m[32minfo[39m[22m[49m: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+[40m[32minfo[39m[22m[49m: Microsoft.Hosting.Lifetime[0]
+      Content root path: /application-test/
+[40m[32minfo[39m[22m[49m: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5080/probe - -
+[40m[32minfo[39m[22m[49m: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'HTTP: GET /probe'
+[40m[32minfo[39m[22m[49m: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'HTTP: GET /probe'
+[40m[32minfo[39m[22m[49m: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5080/probe - - - 200 - text/plain;+charset=utf-8 49.4376ms
+[40m[32minfo[39m[22m[49m: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET https://127.0.0.1:5443/probe - -
+[40m[32minfo[39m[22m[49m: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'HTTP: GET /probe'
+[40m[32minfo[39m[22m[49m: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'HTTP: GET /probe'
+[40m[32minfo[39m[22m[49m: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET https://127.0.0.1:5443/probe - - - 200 - text/plain;+charset=utf-8 1.6963ms
+Verified local HTTPS using Tls12
+Verified local HTTPS using Tls13
+vault-http-tls-ok
+[40m[32minfo[39m[22m[49m: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET https://127.0.0.1:5443/probe - -
+[40m[32minfo[39m[22m[49m: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'HTTP: GET /probe'
+[40m[32minfo[39m[22m[49m: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'HTTP: GET /probe'
+[40m[32minfo[39m[22m[49m: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET https://127.0.0.1:5443/probe - - - 200 - text/plain;+charset=utf-8 0.1313ms
+[40m[32minfo[39m[22m[49m: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+
+VAULT_STAGE runtime-only pass
+
+VAULT_STAGE purge start
+(Reading database ... 7831 files and directories currently installed.)
+Removing aspnetcore-runtime-6.0 (6.0.36-1+dotnet-vault+shared.c8f6710bf4a519c4556bf720) ...
+Purging configuration files for aspnetcore-runtime-6.0 (6.0.36-1+dotnet-vault+shared.c8f6710bf4a519c4556bf720) ...
+Removing dotnet-runtime-6.0 (6.0.36-1+dotnet-vault+shared.4f9c410655fafb22c5bf1b43) ...
+Purging configuration files for dotnet-runtime-6.0 (6.0.36-1+dotnet-vault+shared.4f9c410655fafb22c5bf1b43) ...
+Removing dotnet-hostfxr-6.0 (6.0.36-1+dotnet-vault+shared.9974cd2a082ad428ce5ec1e6) ...
+Purging configuration files for dotnet-hostfxr-6.0 (6.0.36-1+dotnet-vault+shared.9974cd2a082ad428ce5ec1e6) ...
+Removing dotnet-host-6.0 (6.0.36-1+dotnet-vault+shared.f050d7077384c5ea87a39258) ...
+Purging configuration files for dotnet-host-6.0 (6.0.36-1+dotnet-vault+shared.f050d7077384c5ea87a39258) ...
+dpkg: warning: while removing dotnet-host-6.0, directory '/usr/lib/dotnet' not empty so not removed
+Removing dotnet-runtime-deps-6.0 (6.0.36-1+dotnet-vault+debian12) ...
+Removing dotnet-integration (1-1+dotnet-vault+debian12) ...
+Purging configuration files for dotnet-integration (1-1+dotnet-vault+debian12) ...
+
+VAULT_STAGE purge pass
+adduser 3.134 all
+apt 2.6.2 arm64
+base-files 12.4+deb12u15 arm64
+base-passwd 3.6.1 arm64
+bash 5.2.15-2+b13 arm64
+bsdutils 1:2.38.1-5+deb12u3 arm64
+ca-certificates 20250419~deb12u2 all
+coreutils 9.1-1 arm64
+dash 0.5.12-2 arm64
+debconf 1.5.82 all
+debian-archive-keyring 2023.3+deb12u2 all
+debianutils 5.7-0.5~deb12u1 arm64
+diffutils 1:3.8-4 arm64
+dpkg 1.21.23 arm64
+e2fsprogs 1.47.0-2+b2 arm64
+findutils 4.9.0-4 arm64
+gcc-12-base 12.2.0-14+deb12u1 arm64
+gpgv 2.2.40-1.1+deb12u2 arm64
+grep 3.8-5 arm64
+gzip 1.12-1 arm64
+hostname 3.23+nmu1 arm64
+init-system-helpers 1.65.2+deb12u1 all
+jq 1.6-2.1+deb12u3 arm64
+libacl1 2.3.1-3 arm64
+libapt-pkg6.0 2.6.2 arm64
+libattr1 1:2.5.1-4 arm64
+libaudit-common 1:3.0.9-1 all
+libaudit1 1:3.0.9-1 arm64
+libblkid1 2.38.1-5+deb12u3 arm64
+libbz2-1.0 1.0.8-5+b1 arm64
+libc-bin 2.36-9+deb12u14 arm64
+libc6 2.36-9+deb12u14 arm64
+libcap-ng0 0.8.3-1+b3 arm64
+libcap2 1:2.66-4+deb12u3+b1 arm64
+libcom-err2 1.47.0-2+b2 arm64
+libcrypt1 1:4.4.33-2 arm64
+libdb5.3 5.3.28+dfsg2-1 arm64
+libdebconfclient0 0.270 arm64
+libexpat1 2.5.0-1+deb12u5 arm64
+libext2fs2 1.47.0-2+b2 arm64
+libffi8 3.4.4-1 arm64
+libgcc-s1 12.2.0-14+deb12u1 arm64
+libgcrypt20 1.10.1-3+deb12u1 arm64
+libgmp10 2:6.2.1+dfsg1-1.1 arm64
+libgnutls30 3.7.9-2+deb12u7 arm64
+libgpg-error0 1.46-1 arm64
+libgssapi-krb5-2 1.20.1-2+deb12u5 arm64
+libhogweed6 3.8.1-2 arm64
+libicu72 72.1-3+deb12u1 arm64
+libidn2-0 2.3.3-1+b1 arm64
+libjq1 1.6-2.1+deb12u3 arm64
+libk5crypto3 1.20.1-2+deb12u5 arm64
+libkeyutils1 1.6.3-2 arm64
+libkrb5-3 1.20.1-2+deb12u5 arm64
+libkrb5support0 1.20.1-2+deb12u5 arm64
+liblz4-1 1.9.4-1 arm64
+liblzma5 5.4.1-1+deb12u2 arm64
+libmd0 1.0.4-2 arm64
+libmount1 2.38.1-5+deb12u3 arm64
+libncursesw6 6.4-4 arm64
+libnettle8 3.8.1-2 arm64
+libnsl2 1.3.0-2 arm64
+libonig5 6.9.8-1 arm64
+libp11-kit0 0.24.1-2 arm64
+libpam-modules 1.5.2-6+deb12u2 arm64
+libpam-modules-bin 1.5.2-6+deb12u2 arm64
+libpam-runtime 1.5.2-6+deb12u2 all
+libpam0g 1.5.2-6+deb12u2 arm64
+libpcre2-8-0 10.42-1+deb12u2 arm64
+libpython3-stdlib 3.11.2-1+b1 arm64
+libpython3.11-minimal 3.11.2-6+deb12u9 arm64
+libpython3.11-stdlib 3.11.2-6+deb12u9 arm64
+libreadline8 8.2-1.3 arm64
+libseccomp2 2.5.4-1+deb12u1 arm64
+libselinux1 3.4-1+b6 arm64
+libsemanage-common 3.4-1 all
+libsemanage2 3.4-1+b5 arm64
+libsepol2 3.4-2.1 arm64
+libsmartcols1 2.38.1-5+deb12u3 arm64
+libsqlite3-0 3.40.1-2+deb12u2 arm64
+libss2 1.47.0-2+b2 arm64
+libssl3 3.0.22-1~deb12u2 arm64
+libstdc++6 12.2.0-14+deb12u1 arm64
+libsystemd0 252.39-1~deb12u2 arm64
+libtasn1-6 4.19.0-2+deb12u1 arm64
+libtinfo6 6.4-4 arm64
+libtirpc-common 1.3.3+ds-1 all
+libtirpc3 1.3.3+ds-1 arm64
+libudev1 252.39-1~deb12u2 arm64
+libunistring2 1.0-2 arm64
+libuuid1 2.38.1-5+deb12u3 arm64
+libxxhash0 0.8.1-1 arm64
+libzstd1 1.5.4+dfsg2-5 arm64
+login 1:4.13+dfsg1-1+deb12u2 arm64
+logsave 1.47.0-2+b2 arm64
+mawk 1.3.4.20200120-3.1 arm64
+media-types 10.0.0 all
+mount 2.38.1-5+deb12u3 arm64
+ncurses-base 6.4-4 all
+ncurses-bin 6.4-4 arm64
+openssl 3.0.22-1~deb12u2 arm64
+passwd 1:4.13+dfsg1-1+deb12u2 arm64
+perl-base 5.36.0-7+deb12u4 arm64
+python3 3.11.2-1+b1 arm64
+python3-minimal 3.11.2-1+b1 arm64
+python3.11 3.11.2-6+deb12u9 arm64
+python3.11-minimal 3.11.2-6+deb12u9 arm64
+readline-common 8.2-1.3 all
+sed 4.9-1+deb12u1 arm64
+sysvinit-utils 3.06-4 arm64
+tar 1.34+dfsg-1.2+deb12u1 arm64
+tzdata 2026f-0+deb12u1 all
+usr-is-merged 37~deb12u1 all
+util-linux 2.38.1-5+deb12u3 arm64
+util-linux-extra 2.38.1-5+deb12u3 arm64
+zlib1g 1:1.2.13.dfsg-1 arm64
+PRETTY_NAME="Debian GNU/Linux 12 (bookworm)"
+NAME="Debian GNU/Linux"
+VERSION_ID="12"
+VERSION="12 (bookworm)"
+VERSION_CODENAME=bookworm
+ID=debian
+HOME_URL="https://www.debian.org/"
+SUPPORT_URL="https://www.debian.org/support"
+BUG_REPORT_URL="https://bugs.debian.org/"
+Linux cfdec4929488 7.0.0-1018-aws #19~24.04.1-Ubuntu SMP PREEMPT Thu Nov 12 17:51:09 UTC 2026 aarch64 GNU/Linux

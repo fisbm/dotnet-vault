@@ -1,0 +1,775 @@
+
+VAULT_STAGE apt start
+Get:1 http://archive.debian.org/debian buster InRelease [122 kB]
+Get:2 http://archive.debian.org/debian-security buster/updates InRelease [34.8 kB]
+Get:3 http://archive.debian.org/debian buster/main armhf Packages [7706 kB]
+Get:4 http://archive.debian.org/debian-security buster/updates/main armhf Packages [602 kB]
+Fetched 8464 kB in 2s (4310 kB/s)
+Reading package lists...
+Get:1 file:/vault-repo debian10 InRelease [2597 B]
+Get:1 file:/vault-repo debian10 InRelease [2597 B]
+Get:2 file:/vault-repo debian10/main armhf Packages [12.7 kB]
+Reading package lists...
+
+VAULT_STAGE apt pass
+
+VAULT_STAGE install start
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  aspnetcore-runtime-5.0 aspnetcore-targeting-pack-5.0 ca-certificates
+  dotnet-apphost-pack-5.0 dotnet-host-5.0 dotnet-hostfxr-5.0
+  dotnet-integration dotnet-runtime-5.0 dotnet-runtime-deps-5.0 dotnet-sdk-5.0
+  dotnet-sdk-5.0-feature dotnet-targeting-pack-5.0 dotnet-templates-5.0
+  dotnet-templates-5.0-feature jq libcurl4 libexpat1 libgssapi-krb5-2 libicu63
+  libjq1 libk5crypto3 libkeyutils1 libkrb5-3 libkrb5support0 libldap-2.4-2
+  libldap-common libmpdec2 libnghttp2-14 libonig5 libpsl5 libpython3-stdlib
+  libpython3.7-minimal libpython3.7-stdlib libreadline7 librtmp1 libsasl2-2
+  libsasl2-modules-db libsqlite3-0 libssh2-1 libssl1.1 libunwind8 mime-support
+  netstandard-targeting-pack-2.1 openssl python3 python3-minimal python3.7
+  python3.7-minimal readline-common
+Suggested packages:
+  krb5-doc krb5-user python3-doc python3-tk python3-venv python3.7-venv
+  python3.7-doc binutils binfmt-support readline-doc
+Recommended packages:
+  krb5-locales publicsuffix libsasl2-modules bzip2 file xz-utils
+The following NEW packages will be installed:
+  aspnetcore-runtime-5.0 aspnetcore-targeting-pack-5.0 ca-certificates
+  dotnet-apphost-pack-5.0 dotnet-host-5.0 dotnet-hostfxr-5.0
+  dotnet-integration dotnet-runtime-5.0 dotnet-runtime-deps-5.0 dotnet-sdk-5.0
+  dotnet-sdk-5.0-feature dotnet-targeting-pack-5.0 dotnet-templates-5.0
+  dotnet-templates-5.0-feature dotnet5 dotnet5-feature jq libcurl4 libexpat1
+  libgssapi-krb5-2 libicu63 libjq1 libk5crypto3 libkeyutils1 libkrb5-3
+  libkrb5support0 libldap-2.4-2 libldap-common libmpdec2 libnghttp2-14
+  libonig5 libpsl5 libpython3-stdlib libpython3.7-minimal libpython3.7-stdlib
+  libreadline7 librtmp1 libsasl2-2 libsasl2-modules-db libsqlite3-0 libssh2-1
+  libssl1.1 libunwind8 mime-support netstandard-targeting-pack-2.1 openssl
+  python3 python3-minimal python3.7 python3.7-minimal readline-common
+0 upgraded, 51 newly installed, 0 to remove and 2 not upgraded.
+Need to get 17.5 MB/307 MB of archives.
+After this operation, 768 MB of additional disk space will be used.
+Get:1 file:/vault-repo debian10/main armhf dotnet-integration all 1-1+dotnet-vault+debian10 [10.3 kB]
+Get:2 file:/vault-repo debian10/main armhf dotnet-runtime-deps-5.0 armhf 5.0.17-1+dotnet-vault+debian10 [1778 B]
+Get:3 file:/vault-repo debian10/main armhf dotnet-host-5.0 armhf 5.0.17-1+dotnet-vault+shared.9cd65caeeb37d485302cf333 [52.5 kB]
+Get:4 http://archive.debian.org/debian-security buster/updates/main armhf libssl1.1 armhf 1.1.1n-0+deb10u6 [1312 kB]
+Get:5 file:/vault-repo debian10/main armhf dotnet-hostfxr-5.0 armhf 5.0.17-1+dotnet-vault+shared.23369fd16c416ed1eb311891 [280 kB]
+Get:6 http://archive.debian.org/debian-security buster/updates/main armhf libpython3.7-minimal armhf 3.7.3-2+deb10u7 [583 kB]
+Get:7 http://archive.debian.org/debian-security buster/updates/main armhf libexpat1 armhf 2.2.6-2+deb10u7 [80.3 kB]
+Get:8 http://archive.debian.org/debian-security buster/updates/main armhf python3.7-minimal armhf 3.7.3-2+deb10u7 [1466 kB]
+Get:9 http://archive.debian.org/debian buster/main armhf python3-minimal armhf 3.7.3-1 [36.6 kB]
+Get:10 http://archive.debian.org/debian buster/main armhf mime-support all 3.62 [37.2 kB]
+Get:11 http://archive.debian.org/debian buster/main armhf libmpdec2 armhf 2.4.2-2 [69.3 kB]
+Get:12 http://archive.debian.org/debian buster/main armhf readline-common all 7.0-5 [70.6 kB]
+Get:13 http://archive.debian.org/debian buster/main armhf libreadline7 armhf 7.0-5 [131 kB]
+Get:14 http://archive.debian.org/debian-security buster/updates/main armhf libsqlite3-0 armhf 3.27.2-3+deb10u2 [561 kB]
+Get:15 http://archive.debian.org/debian-security buster/updates/main armhf libpython3.7-stdlib armhf 3.7.3-2+deb10u7 [1661 kB]
+Get:16 http://archive.debian.org/debian-security buster/updates/main armhf python3.7 armhf 3.7.3-2+deb10u7 [331 kB]
+Get:17 http://archive.debian.org/debian buster/main armhf libpython3-stdlib armhf 3.7.3-1 [20.0 kB]
+Get:18 http://archive.debian.org/debian buster/main armhf python3 armhf 3.7.3-1 [61.5 kB]
+Get:19 http://archive.debian.org/debian buster/main armhf libkeyutils1 armhf 1.6-6 [13.9 kB]
+Get:20 http://archive.debian.org/debian-security buster/updates/main armhf libkrb5support0 armhf 1.17-3+deb10u6 [62.8 kB]
+Get:21 http://archive.debian.org/debian-security buster/updates/main armhf libk5crypto3 armhf 1.17-3+deb10u6 [119 kB]
+Get:22 http://archive.debian.org/debian-security buster/updates/main armhf libkrb5-3 armhf 1.17-3+deb10u6 [324 kB]
+Get:23 http://archive.debian.org/debian-security buster/updates/main armhf libgssapi-krb5-2 armhf 1.17-3+deb10u6 [137 kB]
+Get:24 http://archive.debian.org/debian buster/main armhf libonig5 armhf 6.9.1-1 [153 kB]
+Get:25 http://archive.debian.org/debian buster/main armhf libjq1 armhf 1.5+dfsg-2+b1 [122 kB]
+Get:26 http://archive.debian.org/debian buster/main armhf jq armhf 1.5+dfsg-2+b1 [59.6 kB]
+Get:27 http://archive.debian.org/debian-security buster/updates/main armhf openssl armhf 1.1.1n-0+deb10u6 [829 kB]
+Get:28 http://archive.debian.org/debian buster/main armhf ca-certificates all 20200601~deb10u2 [166 kB]
+Get:29 http://archive.debian.org/debian buster/main armhf libsasl2-modules-db armhf 2.1.27+dfsg-1+deb10u2 [67.4 kB]
+Get:30 http://archive.debian.org/debian buster/main armhf libsasl2-2 armhf 2.1.27+dfsg-1+deb10u2 [98.9 kB]
+Get:31 http://archive.debian.org/debian buster/main armhf libldap-common all 2.4.47+dfsg-3+deb10u7 [90.1 kB]
+Get:32 http://archive.debian.org/debian buster/main armhf libldap-2.4-2 armhf 2.4.47+dfsg-3+deb10u7 [202 kB]
+Get:33 http://archive.debian.org/debian-security buster/updates/main armhf libnghttp2-14 armhf 1.36.0-2+deb10u3 [75.5 kB]
+Get:34 http://archive.debian.org/debian buster/main armhf libpsl5 armhf 0.20.2-2 [52.4 kB]
+Get:35 http://archive.debian.org/debian buster/main armhf librtmp1 armhf 2.4+20151223.gitfa8646d.1-2 [54.9 kB]
+Get:36 http://archive.debian.org/debian-security buster/updates/main armhf libssh2-1 armhf 1.8.0-2.1+deb10u1 [130 kB]
+Get:37 http://archive.debian.org/debian-security buster/updates/main armhf libcurl4 armhf 7.64.0-4+deb10u9 [301 kB]
+Get:38 http://archive.debian.org/debian buster/main armhf libicu63 armhf 63.1-6+deb10u3 [8002 kB]
+Get:39 http://archive.debian.org/debian buster/main armhf libunwind8 armhf 1.2.1-10~deb10u1 [47.4 kB]
+Get:40 file:/vault-repo debian10/main armhf dotnet-runtime-5.0 armhf 5.0.17-1+dotnet-vault+shared.74a76458d93572c4154a2cf3 [61.8 MB]
+Get:41 file:/vault-repo debian10/main armhf aspnetcore-runtime-5.0 armhf 5.0.17-1+dotnet-vault+shared.70c45a00313f4d423abd9bcb [18.0 MB]
+Get:42 file:/vault-repo debian10/main armhf aspnetcore-targeting-pack-5.0 armhf 5.0.0-1+dotnet-vault+shared.33851976cd0d933760310010 [3207 kB]
+Get:43 file:/vault-repo debian10/main armhf dotnet-apphost-pack-5.0 armhf 5.0.17-1+dotnet-vault+shared.4c4f7913b1b50642f2dfc121 [8205 kB]
+Get:44 file:/vault-repo debian10/main armhf dotnet-targeting-pack-5.0 armhf 5.0.0-1+dotnet-vault+shared.b8969e373223168cb820b95e [5224 kB]
+Get:45 file:/vault-repo debian10/main armhf dotnet-templates-5.0 armhf 5.0.104-1+dotnet-vault+shared.6c1dc7a3d419bac82eb12f28 [4309 kB]
+Get:46 file:/vault-repo debian10/main armhf netstandard-targeting-pack-2.1 armhf 2.1.0-1+dotnet-vault+shared.0349e7b654515555be02d348 [3039 kB]
+Get:47 file:/vault-repo debian10/main armhf dotnet-sdk-5.0 armhf 5.0.104-1+dotnet-vault+shared.2eb2fff59a7ef91f93f827e5 [87.5 MB]
+Get:48 file:/vault-repo debian10/main armhf dotnet-templates-5.0-feature armhf 5.0.408-1+dotnet-vault+shared.2dab3e71b8c8d80d02d661a4 [4637 kB]
+Get:49 file:/vault-repo debian10/main armhf dotnet-sdk-5.0-feature armhf 5.0.408-1+dotnet-vault+shared.bdc456638a2ea08892ece907 [93.5 MB]
+Get:50 file:/vault-repo debian10/main armhf dotnet5 armhf 5.0.104-1+dotnet-vault+debian10 [828 B]
+Get:51 file:/vault-repo debian10/main armhf dotnet5-feature armhf 5.0.408-1+dotnet-vault+debian10 [834 B]
+debconf: delaying package configuration, since apt-utils is not installed
+Fetched 17.5 MB in 7s (2565 kB/s)
+Selecting previously unselected package libssl1.1:armhf.
+(Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 6644 files and directories currently installed.)
+Preparing to unpack .../libssl1.1_1.1.1n-0+deb10u6_armhf.deb ...
+Unpacking libssl1.1:armhf (1.1.1n-0+deb10u6) ...
+Selecting previously unselected package libpython3.7-minimal:armhf.
+Preparing to unpack .../libpython3.7-minimal_3.7.3-2+deb10u7_armhf.deb ...
+Unpacking libpython3.7-minimal:armhf (3.7.3-2+deb10u7) ...
+Selecting previously unselected package libexpat1:armhf.
+Preparing to unpack .../libexpat1_2.2.6-2+deb10u7_armhf.deb ...
+Unpacking libexpat1:armhf (2.2.6-2+deb10u7) ...
+Selecting previously unselected package python3.7-minimal.
+Preparing to unpack .../python3.7-minimal_3.7.3-2+deb10u7_armhf.deb ...
+Unpacking python3.7-minimal (3.7.3-2+deb10u7) ...
+Setting up libssl1.1:armhf (1.1.1n-0+deb10u6) ...
+Setting up libpython3.7-minimal:armhf (3.7.3-2+deb10u7) ...
+Setting up libexpat1:armhf (2.2.6-2+deb10u7) ...
+Setting up python3.7-minimal (3.7.3-2+deb10u7) ...
+Selecting previously unselected package python3-minimal.
+(Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 6905 files and directories currently installed.)
+Preparing to unpack .../0-python3-minimal_3.7.3-1_armhf.deb ...
+Unpacking python3-minimal (3.7.3-1) ...
+Selecting previously unselected package mime-support.
+Preparing to unpack .../1-mime-support_3.62_all.deb ...
+Unpacking mime-support (3.62) ...
+Selecting previously unselected package libmpdec2:armhf.
+Preparing to unpack .../2-libmpdec2_2.4.2-2_armhf.deb ...
+Unpacking libmpdec2:armhf (2.4.2-2) ...
+Selecting previously unselected package readline-common.
+Preparing to unpack .../3-readline-common_7.0-5_all.deb ...
+Unpacking readline-common (7.0-5) ...
+Selecting previously unselected package libreadline7:armhf.
+Preparing to unpack .../4-libreadline7_7.0-5_armhf.deb ...
+Unpacking libreadline7:armhf (7.0-5) ...
+Selecting previously unselected package libsqlite3-0:armhf.
+Preparing to unpack .../5-libsqlite3-0_3.27.2-3+deb10u2_armhf.deb ...
+Unpacking libsqlite3-0:armhf (3.27.2-3+deb10u2) ...
+Selecting previously unselected package libpython3.7-stdlib:armhf.
+Preparing to unpack .../6-libpython3.7-stdlib_3.7.3-2+deb10u7_armhf.deb ...
+Unpacking libpython3.7-stdlib:armhf (3.7.3-2+deb10u7) ...
+Selecting previously unselected package python3.7.
+Preparing to unpack .../7-python3.7_3.7.3-2+deb10u7_armhf.deb ...
+Unpacking python3.7 (3.7.3-2+deb10u7) ...
+Selecting previously unselected package libpython3-stdlib:armhf.
+Preparing to unpack .../8-libpython3-stdlib_3.7.3-1_armhf.deb ...
+Unpacking libpython3-stdlib:armhf (3.7.3-1) ...
+Setting up python3-minimal (3.7.3-1) ...
+Selecting previously unselected package python3.
+(Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 7374 files and directories currently installed.)
+Preparing to unpack .../00-python3_3.7.3-1_armhf.deb ...
+Unpacking python3 (3.7.3-1) ...
+Selecting previously unselected package libkeyutils1:armhf.
+Preparing to unpack .../01-libkeyutils1_1.6-6_armhf.deb ...
+Unpacking libkeyutils1:armhf (1.6-6) ...
+Selecting previously unselected package libkrb5support0:armhf.
+Preparing to unpack .../02-libkrb5support0_1.17-3+deb10u6_armhf.deb ...
+Unpacking libkrb5support0:armhf (1.17-3+deb10u6) ...
+Selecting previously unselected package libk5crypto3:armhf.
+Preparing to unpack .../03-libk5crypto3_1.17-3+deb10u6_armhf.deb ...
+Unpacking libk5crypto3:armhf (1.17-3+deb10u6) ...
+Selecting previously unselected package libkrb5-3:armhf.
+Preparing to unpack .../04-libkrb5-3_1.17-3+deb10u6_armhf.deb ...
+Unpacking libkrb5-3:armhf (1.17-3+deb10u6) ...
+Selecting previously unselected package libgssapi-krb5-2:armhf.
+Preparing to unpack .../05-libgssapi-krb5-2_1.17-3+deb10u6_armhf.deb ...
+Unpacking libgssapi-krb5-2:armhf (1.17-3+deb10u6) ...
+Selecting previously unselected package libonig5:armhf.
+Preparing to unpack .../06-libonig5_6.9.1-1_armhf.deb ...
+Unpacking libonig5:armhf (6.9.1-1) ...
+Selecting previously unselected package libjq1:armhf.
+Preparing to unpack .../07-libjq1_1.5+dfsg-2+b1_armhf.deb ...
+Unpacking libjq1:armhf (1.5+dfsg-2+b1) ...
+Selecting previously unselected package jq.
+Preparing to unpack .../08-jq_1.5+dfsg-2+b1_armhf.deb ...
+Unpacking jq (1.5+dfsg-2+b1) ...
+Selecting previously unselected package dotnet-integration.
+Preparing to unpack .../09-dotnet-integration_1-1+dotnet-vault+debian10_all.deb ...
+Unpacking dotnet-integration (1-1+dotnet-vault+debian10) ...
+Selecting previously unselected package openssl.
+Preparing to unpack .../10-openssl_1.1.1n-0+deb10u6_armhf.deb ...
+Unpacking openssl (1.1.1n-0+deb10u6) ...
+Selecting previously unselected package ca-certificates.
+Preparing to unpack .../11-ca-certificates_20200601~deb10u2_all.deb ...
+Unpacking ca-certificates (20200601~deb10u2) ...
+Selecting previously unselected package libsasl2-modules-db:armhf.
+Preparing to unpack .../12-libsasl2-modules-db_2.1.27+dfsg-1+deb10u2_armhf.deb ...
+Unpacking libsasl2-modules-db:armhf (2.1.27+dfsg-1+deb10u2) ...
+Selecting previously unselected package libsasl2-2:armhf.
+Preparing to unpack .../13-libsasl2-2_2.1.27+dfsg-1+deb10u2_armhf.deb ...
+Unpacking libsasl2-2:armhf (2.1.27+dfsg-1+deb10u2) ...
+Selecting previously unselected package libldap-common.
+Preparing to unpack .../14-libldap-common_2.4.47+dfsg-3+deb10u7_all.deb ...
+Unpacking libldap-common (2.4.47+dfsg-3+deb10u7) ...
+Selecting previously unselected package libldap-2.4-2:armhf.
+Preparing to unpack .../15-libldap-2.4-2_2.4.47+dfsg-3+deb10u7_armhf.deb ...
+Unpacking libldap-2.4-2:armhf (2.4.47+dfsg-3+deb10u7) ...
+Selecting previously unselected package libnghttp2-14:armhf.
+Preparing to unpack .../16-libnghttp2-14_1.36.0-2+deb10u3_armhf.deb ...
+Unpacking libnghttp2-14:armhf (1.36.0-2+deb10u3) ...
+Selecting previously unselected package libpsl5:armhf.
+Preparing to unpack .../17-libpsl5_0.20.2-2_armhf.deb ...
+Unpacking libpsl5:armhf (0.20.2-2) ...
+Selecting previously unselected package librtmp1:armhf.
+Preparing to unpack .../18-librtmp1_2.4+20151223.gitfa8646d.1-2_armhf.deb ...
+Unpacking librtmp1:armhf (2.4+20151223.gitfa8646d.1-2) ...
+Selecting previously unselected package libssh2-1:armhf.
+Preparing to unpack .../19-libssh2-1_1.8.0-2.1+deb10u1_armhf.deb ...
+Unpacking libssh2-1:armhf (1.8.0-2.1+deb10u1) ...
+Selecting previously unselected package libcurl4:armhf.
+Preparing to unpack .../20-libcurl4_7.64.0-4+deb10u9_armhf.deb ...
+Unpacking libcurl4:armhf (7.64.0-4+deb10u9) ...
+Selecting previously unselected package libicu63:armhf.
+Preparing to unpack .../21-libicu63_63.1-6+deb10u3_armhf.deb ...
+Unpacking libicu63:armhf (63.1-6+deb10u3) ...
+Selecting previously unselected package libunwind8:armhf.
+Preparing to unpack .../22-libunwind8_1.2.1-10~deb10u1_armhf.deb ...
+Unpacking libunwind8:armhf (1.2.1-10~deb10u1) ...
+Selecting previously unselected package dotnet-runtime-deps-5.0.
+Preparing to unpack .../23-dotnet-runtime-deps-5.0_5.0.17-1+dotnet-vault+debian10_armhf.deb ...
+Unpacking dotnet-runtime-deps-5.0 (5.0.17-1+dotnet-vault+debian10) ...
+Selecting previously unselected package dotnet-host-5.0.
+Preparing to unpack .../24-dotnet-host-5.0_5.0.17-1+dotnet-vault+shared.9cd65caeeb37d485302cf333_armhf.deb ...
+Unpacking dotnet-host-5.0 (5.0.17-1+dotnet-vault+shared.9cd65caeeb37d485302cf333) ...
+Selecting previously unselected package dotnet-hostfxr-5.0.
+Preparing to unpack .../25-dotnet-hostfxr-5.0_5.0.17-1+dotnet-vault+shared.23369fd16c416ed1eb311891_armhf.deb ...
+Unpacking dotnet-hostfxr-5.0 (5.0.17-1+dotnet-vault+shared.23369fd16c416ed1eb311891) ...
+Selecting previously unselected package dotnet-runtime-5.0.
+Preparing to unpack .../26-dotnet-runtime-5.0_5.0.17-1+dotnet-vault+shared.74a76458d93572c4154a2cf3_armhf.deb ...
+Unpacking dotnet-runtime-5.0 (5.0.17-1+dotnet-vault+shared.74a76458d93572c4154a2cf3) ...
+Selecting previously unselected package aspnetcore-runtime-5.0.
+Preparing to unpack .../27-aspnetcore-runtime-5.0_5.0.17-1+dotnet-vault+shared.70c45a00313f4d423abd9bcb_armhf.deb ...
+Unpacking aspnetcore-runtime-5.0 (5.0.17-1+dotnet-vault+shared.70c45a00313f4d423abd9bcb) ...
+Selecting previously unselected package aspnetcore-targeting-pack-5.0.
+Preparing to unpack .../28-aspnetcore-targeting-pack-5.0_5.0.0-1+dotnet-vault+shared.33851976cd0d933760310010_armhf.deb ...
+Unpacking aspnetcore-targeting-pack-5.0 (5.0.0-1+dotnet-vault+shared.33851976cd0d933760310010) ...
+Selecting previously unselected package dotnet-apphost-pack-5.0.
+Preparing to unpack .../29-dotnet-apphost-pack-5.0_5.0.17-1+dotnet-vault+shared.4c4f7913b1b50642f2dfc121_armhf.deb ...
+Unpacking dotnet-apphost-pack-5.0 (5.0.17-1+dotnet-vault+shared.4c4f7913b1b50642f2dfc121) ...
+Selecting previously unselected package dotnet-targeting-pack-5.0.
+Preparing to unpack .../30-dotnet-targeting-pack-5.0_5.0.0-1+dotnet-vault+shared.b8969e373223168cb820b95e_armhf.deb ...
+Unpacking dotnet-targeting-pack-5.0 (5.0.0-1+dotnet-vault+shared.b8969e373223168cb820b95e) ...
+Selecting previously unselected package dotnet-templates-5.0.
+Preparing to unpack .../31-dotnet-templates-5.0_5.0.104-1+dotnet-vault+shared.6c1dc7a3d419bac82eb12f28_armhf.deb ...
+Unpacking dotnet-templates-5.0 (5.0.104-1+dotnet-vault+shared.6c1dc7a3d419bac82eb12f28) ...
+Selecting previously unselected package netstandard-targeting-pack-2.1.
+Preparing to unpack .../32-netstandard-targeting-pack-2.1_2.1.0-1+dotnet-vault+shared.0349e7b654515555be02d348_armhf.deb ...
+Unpacking netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+shared.0349e7b654515555be02d348) ...
+Selecting previously unselected package dotnet-sdk-5.0.
+Preparing to unpack .../33-dotnet-sdk-5.0_5.0.104-1+dotnet-vault+shared.2eb2fff59a7ef91f93f827e5_armhf.deb ...
+Unpacking dotnet-sdk-5.0 (5.0.104-1+dotnet-vault+shared.2eb2fff59a7ef91f93f827e5) ...
+Selecting previously unselected package dotnet-templates-5.0-feature.
+Preparing to unpack .../34-dotnet-templates-5.0-feature_5.0.408-1+dotnet-vault+shared.2dab3e71b8c8d80d02d661a4_armhf.deb ...
+Unpacking dotnet-templates-5.0-feature (5.0.408-1+dotnet-vault+shared.2dab3e71b8c8d80d02d661a4) ...
+Selecting previously unselected package dotnet-sdk-5.0-feature.
+Preparing to unpack .../35-dotnet-sdk-5.0-feature_5.0.408-1+dotnet-vault+shared.bdc456638a2ea08892ece907_armhf.deb ...
+Unpacking dotnet-sdk-5.0-feature (5.0.408-1+dotnet-vault+shared.bdc456638a2ea08892ece907) ...
+Selecting previously unselected package dotnet5.
+Preparing to unpack .../36-dotnet5_5.0.104-1+dotnet-vault+debian10_armhf.deb ...
+Unpacking dotnet5 (5.0.104-1+dotnet-vault+debian10) ...
+Selecting previously unselected package dotnet5-feature.
+Preparing to unpack .../37-dotnet5-feature_5.0.408-1+dotnet-vault+debian10_armhf.deb ...
+Unpacking dotnet5-feature (5.0.408-1+dotnet-vault+debian10) ...
+Setting up libkeyutils1:armhf (1.6-6) ...
+Setting up libpsl5:armhf (0.20.2-2) ...
+Setting up mime-support (3.62) ...
+Setting up libsqlite3-0:armhf (3.27.2-3+deb10u2) ...
+Setting up libnghttp2-14:armhf (1.36.0-2+deb10u3) ...
+Setting up libldap-common (2.4.47+dfsg-3+deb10u7) ...
+Setting up libunwind8:armhf (1.2.1-10~deb10u1) ...
+Setting up libicu63:armhf (63.1-6+deb10u3) ...
+Setting up libkrb5support0:armhf (1.17-3+deb10u6) ...
+Setting up libsasl2-modules-db:armhf (2.1.27+dfsg-1+deb10u2) ...
+Setting up librtmp1:armhf (2.4+20151223.gitfa8646d.1-2) ...
+Setting up libk5crypto3:armhf (1.17-3+deb10u6) ...
+Setting up libsasl2-2:armhf (2.1.27+dfsg-1+deb10u2) ...
+Setting up libssh2-1:armhf (1.8.0-2.1+deb10u1) ...
+Setting up libkrb5-3:armhf (1.17-3+deb10u6) ...
+Setting up libmpdec2:armhf (2.4.2-2) ...
+Setting up openssl (1.1.1n-0+deb10u6) ...
+Setting up readline-common (7.0-5) ...
+Setting up libonig5:armhf (6.9.1-1) ...
+Setting up libreadline7:armhf (7.0-5) ...
+Setting up libpython3.7-stdlib:armhf (3.7.3-2+deb10u7) ...
+Setting up libjq1:armhf (1.5+dfsg-2+b1) ...
+Setting up libldap-2.4-2:armhf (2.4.47+dfsg-3+deb10u7) ...
+Setting up ca-certificates (20200601~deb10u2) ...
+Updating certificates in /etc/ssl/certs...
+137 added, 0 removed; done.
+Setting up libgssapi-krb5-2:armhf (1.17-3+deb10u6) ...
+Setting up jq (1.5+dfsg-2+b1) ...
+Setting up libcurl4:armhf (7.64.0-4+deb10u9) ...
+Setting up libpython3-stdlib:armhf (3.7.3-1) ...
+Setting up python3.7 (3.7.3-2+deb10u7) ...
+Setting up python3 (3.7.3-1) ...
+Setting up dotnet-integration (1-1+dotnet-vault+debian10) ...
+Setting up dotnet-templates-5.0 (5.0.104-1+dotnet-vault+shared.6c1dc7a3d419bac82eb12f28) ...
+Setting up dotnet-runtime-deps-5.0 (5.0.17-1+dotnet-vault+debian10) ...
+Setting up dotnet-templates-5.0-feature (5.0.408-1+dotnet-vault+shared.2dab3e71b8c8d80d02d661a4) ...
+Setting up aspnetcore-targeting-pack-5.0 (5.0.0-1+dotnet-vault+shared.33851976cd0d933760310010) ...
+Setting up netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+shared.0349e7b654515555be02d348) ...
+Setting up dotnet-host-5.0 (5.0.17-1+dotnet-vault+shared.9cd65caeeb37d485302cf333) ...
+Setting up dotnet-apphost-pack-5.0 (5.0.17-1+dotnet-vault+shared.4c4f7913b1b50642f2dfc121) ...
+Setting up dotnet-targeting-pack-5.0 (5.0.0-1+dotnet-vault+shared.b8969e373223168cb820b95e) ...
+Setting up dotnet-hostfxr-5.0 (5.0.17-1+dotnet-vault+shared.23369fd16c416ed1eb311891) ...
+Setting up dotnet-runtime-5.0 (5.0.17-1+dotnet-vault+shared.74a76458d93572c4154a2cf3) ...
+Setting up aspnetcore-runtime-5.0 (5.0.17-1+dotnet-vault+shared.70c45a00313f4d423abd9bcb) ...
+Setting up dotnet-sdk-5.0 (5.0.104-1+dotnet-vault+shared.2eb2fff59a7ef91f93f827e5) ...
+Setting up dotnet5 (5.0.104-1+dotnet-vault+debian10) ...
+Setting up dotnet-sdk-5.0-feature (5.0.408-1+dotnet-vault+shared.bdc456638a2ea08892ece907) ...
+Setting up dotnet5-feature (5.0.408-1+dotnet-vault+debian10) ...
+Processing triggers for libc-bin (2.28-10+deb10u3) ...
+Processing triggers for ca-certificates (20200601~deb10u2) ...
+Updating certificates in /etc/ssl/certs...
+0 added, 0 removed; done.
+Running hooks in /etc/ca-certificates/update.d...
+done.
+VAULT_ARTIFACT adduser 3.118 all
+VAULT_ARTIFACT apt 1.8.2.3 armhf
+VAULT_ARTIFACT aspnetcore-runtime-5.0 5.0.17-1+dotnet-vault+shared.70c45a00313f4d423abd9bcb armhf
+VAULT_ARTIFACT aspnetcore-targeting-pack-5.0 5.0.0-1+dotnet-vault+shared.33851976cd0d933760310010 armhf
+VAULT_ARTIFACT base-files 10.3+deb10u13 armhf
+VAULT_ARTIFACT base-passwd 3.5.46 armhf
+VAULT_ARTIFACT bash 5.0-4 armhf
+VAULT_ARTIFACT bsdutils 1:2.33.1-0.1+deb10u1 armhf
+VAULT_ARTIFACT ca-certificates 20200601~deb10u2 all
+VAULT_ARTIFACT coreutils 8.30-3 armhf
+VAULT_ARTIFACT dash 0.5.10.2-5 armhf
+VAULT_ARTIFACT debconf 1.5.71+deb10u1 all
+VAULT_ARTIFACT debian-archive-keyring 2019.1+deb10u2 all
+VAULT_ARTIFACT debianutils 4.8.6.1 armhf
+VAULT_ARTIFACT diffutils 1:3.7-3 armhf
+VAULT_ARTIFACT dotnet-apphost-pack-5.0 5.0.17-1+dotnet-vault+shared.4c4f7913b1b50642f2dfc121 armhf
+VAULT_ARTIFACT dotnet-host-5.0 5.0.17-1+dotnet-vault+shared.9cd65caeeb37d485302cf333 armhf
+VAULT_ARTIFACT dotnet-hostfxr-5.0 5.0.17-1+dotnet-vault+shared.23369fd16c416ed1eb311891 armhf
+VAULT_ARTIFACT dotnet-integration 1-1+dotnet-vault+debian10 all
+VAULT_ARTIFACT dotnet-runtime-5.0 5.0.17-1+dotnet-vault+shared.74a76458d93572c4154a2cf3 armhf
+VAULT_ARTIFACT dotnet-runtime-deps-5.0 5.0.17-1+dotnet-vault+debian10 armhf
+VAULT_ARTIFACT dotnet-sdk-5.0 5.0.104-1+dotnet-vault+shared.2eb2fff59a7ef91f93f827e5 armhf
+VAULT_ARTIFACT dotnet-sdk-5.0-feature 5.0.408-1+dotnet-vault+shared.bdc456638a2ea08892ece907 armhf
+VAULT_ARTIFACT dotnet-targeting-pack-5.0 5.0.0-1+dotnet-vault+shared.b8969e373223168cb820b95e armhf
+VAULT_ARTIFACT dotnet-templates-5.0 5.0.104-1+dotnet-vault+shared.6c1dc7a3d419bac82eb12f28 armhf
+VAULT_ARTIFACT dotnet-templates-5.0-feature 5.0.408-1+dotnet-vault+shared.2dab3e71b8c8d80d02d661a4 armhf
+VAULT_ARTIFACT dotnet5 5.0.104-1+dotnet-vault+debian10 armhf
+VAULT_ARTIFACT dotnet5-feature 5.0.408-1+dotnet-vault+debian10 armhf
+VAULT_ARTIFACT dpkg 1.19.8 armhf
+VAULT_ARTIFACT e2fsprogs 1.44.5-1+deb10u3 armhf
+VAULT_ARTIFACT fdisk 2.33.1-0.1+deb10u1 armhf
+VAULT_ARTIFACT findutils 4.6.0+git+20190209-2 armhf
+VAULT_ARTIFACT gcc-8-base 8.3.0-6 armhf
+VAULT_ARTIFACT gpgv 2.2.12-1+deb10u2 armhf
+VAULT_ARTIFACT grep 3.3-1 armhf
+VAULT_ARTIFACT gzip 1.9-3+deb10u1 armhf
+VAULT_ARTIFACT hostname 3.21 armhf
+VAULT_ARTIFACT init-system-helpers 1.56+nmu1 all
+VAULT_ARTIFACT iproute2 4.20.0-2+deb10u1 armhf
+VAULT_ARTIFACT iputils-ping 3:20180629-2+deb10u2 armhf
+VAULT_ARTIFACT jq 1.5+dfsg-2+b1 armhf
+VAULT_ARTIFACT libacl1 2.2.53-4 armhf
+VAULT_ARTIFACT libapt-pkg5.0 1.8.2.3 armhf
+VAULT_ARTIFACT libattr1 1:2.4.48-4 armhf
+VAULT_ARTIFACT libaudit-common 1:2.8.4-3 all
+VAULT_ARTIFACT libaudit1 1:2.8.4-3 armhf
+VAULT_ARTIFACT libblkid1 2.33.1-0.1+deb10u1 armhf
+VAULT_ARTIFACT libbz2-1.0 1.0.6-9.2~deb10u2 armhf
+VAULT_ARTIFACT libc-bin 2.28-10+deb10u3 armhf
+VAULT_ARTIFACT libc6 2.28-10+deb10u3 armhf
+VAULT_ARTIFACT libcap-ng0 0.7.9-2 armhf
+VAULT_ARTIFACT libcap2 1:2.25-2 armhf
+VAULT_ARTIFACT libcap2-bin 1:2.25-2 armhf
+VAULT_ARTIFACT libcom-err2 1.44.5-1+deb10u3 armhf
+VAULT_ARTIFACT libcurl4 7.64.0-4+deb10u9 armhf
+VAULT_ARTIFACT libdb5.3 5.3.28+dfsg1-0.5 armhf
+VAULT_ARTIFACT libdebconfclient0 0.249 armhf
+VAULT_ARTIFACT libelf1 0.176-1.1+deb10u1 armhf
+VAULT_ARTIFACT libexpat1 2.2.6-2+deb10u7 armhf
+VAULT_ARTIFACT libext2fs2 1.44.5-1+deb10u3 armhf
+VAULT_ARTIFACT libfdisk1 2.33.1-0.1+deb10u1 armhf
+VAULT_ARTIFACT libffi6 3.2.1-9 armhf
+VAULT_ARTIFACT libgcc1 1:8.3.0-6 armhf
+VAULT_ARTIFACT libgcrypt20 1.8.4-5+deb10u1 armhf
+VAULT_ARTIFACT libgmp10 2:6.1.2+dfsg-4+deb10u1 armhf
+VAULT_ARTIFACT libgnutls30 3.6.7-4+deb10u12 armhf
+VAULT_ARTIFACT libgpg-error0 1.35-1 armhf
+VAULT_ARTIFACT libgssapi-krb5-2 1.17-3+deb10u6 armhf
+VAULT_ARTIFACT libhogweed4 3.4.1-1+deb10u1 armhf
+VAULT_ARTIFACT libicu63 63.1-6+deb10u3 armhf
+VAULT_ARTIFACT libidn2-0 2.0.5-1+deb10u1 armhf
+VAULT_ARTIFACT libjq1 1.5+dfsg-2+b1 armhf
+VAULT_ARTIFACT libk5crypto3 1.17-3+deb10u6 armhf
+VAULT_ARTIFACT libkeyutils1 1.6-6 armhf
+VAULT_ARTIFACT libkrb5-3 1.17-3+deb10u6 armhf
+VAULT_ARTIFACT libkrb5support0 1.17-3+deb10u6 armhf
+VAULT_ARTIFACT libldap-2.4-2 2.4.47+dfsg-3+deb10u7 armhf
+VAULT_ARTIFACT libldap-common 2.4.47+dfsg-3+deb10u7 all
+VAULT_ARTIFACT liblz4-1 1.8.3-1+deb10u1 armhf
+VAULT_ARTIFACT liblzma5 5.2.4-1+deb10u1 armhf
+VAULT_ARTIFACT libmnl0 1.0.4-2 armhf
+VAULT_ARTIFACT libmount1 2.33.1-0.1+deb10u1 armhf
+VAULT_ARTIFACT libmpdec2 2.4.2-2 armhf
+VAULT_ARTIFACT libncursesw6 6.1+20181013-2+deb10u5 armhf
+VAULT_ARTIFACT libnettle6 3.4.1-1+deb10u1 armhf
+VAULT_ARTIFACT libnghttp2-14 1.36.0-2+deb10u3 armhf
+VAULT_ARTIFACT libonig5 6.9.1-1 armhf
+VAULT_ARTIFACT libp11-kit0 0.23.15-2+deb10u1 armhf
+VAULT_ARTIFACT libpam-modules 1.3.1-5 armhf
+VAULT_ARTIFACT libpam-modules-bin 1.3.1-5 armhf
+VAULT_ARTIFACT libpam-runtime 1.3.1-5 all
+VAULT_ARTIFACT libpam0g 1.3.1-5 armhf
+VAULT_ARTIFACT libpcre3 2:8.39-12 armhf
+VAULT_ARTIFACT libpsl5 0.20.2-2 armhf
+VAULT_ARTIFACT libpython3-stdlib 3.7.3-1 armhf
+VAULT_ARTIFACT libpython3.7-minimal 3.7.3-2+deb10u7 armhf
+VAULT_ARTIFACT libpython3.7-stdlib 3.7.3-2+deb10u7 armhf
+VAULT_ARTIFACT libreadline7 7.0-5 armhf
+VAULT_ARTIFACT librtmp1 2.4+20151223.gitfa8646d.1-2 armhf
+VAULT_ARTIFACT libsasl2-2 2.1.27+dfsg-1+deb10u2 armhf
+VAULT_ARTIFACT libsasl2-modules-db 2.1.27+dfsg-1+deb10u2 armhf
+VAULT_ARTIFACT libseccomp2 2.3.3-4 armhf
+VAULT_ARTIFACT libselinux1 2.8-1+b1 armhf
+VAULT_ARTIFACT libsemanage-common 2.8-2 all
+VAULT_ARTIFACT libsemanage1 2.8-2 armhf
+VAULT_ARTIFACT libsepol1 2.8-1 armhf
+VAULT_ARTIFACT libsmartcols1 2.33.1-0.1+deb10u1 armhf
+VAULT_ARTIFACT libsqlite3-0 3.27.2-3+deb10u2 armhf
+VAULT_ARTIFACT libss2 1.44.5-1+deb10u3 armhf
+VAULT_ARTIFACT libssh2-1 1.8.0-2.1+deb10u1 armhf
+VAULT_ARTIFACT libssl1.1 1.1.1n-0+deb10u6 armhf
+VAULT_ARTIFACT libstdc++6 8.3.0-6 armhf
+VAULT_ARTIFACT libsystemd0 241-7~deb10u10 armhf
+VAULT_ARTIFACT libtasn1-6 4.13-3+deb10u1 armhf
+VAULT_ARTIFACT libtinfo6 6.1+20181013-2+deb10u5 armhf
+VAULT_ARTIFACT libudev1 241-7~deb10u10 armhf
+VAULT_ARTIFACT libunistring2 0.9.10-1 armhf
+VAULT_ARTIFACT libunwind8 1.2.1-10~deb10u1 armhf
+VAULT_ARTIFACT libuuid1 2.33.1-0.1+deb10u1 armhf
+VAULT_ARTIFACT libxtables12 1.8.2-4 armhf
+VAULT_ARTIFACT libzstd1 1.3.8+dfsg-3+deb10u2 armhf
+VAULT_ARTIFACT login 1:4.5-1.1 armhf
+VAULT_ARTIFACT mawk 1.3.3-17+b3 armhf
+VAULT_ARTIFACT mime-support 3.62 all
+VAULT_ARTIFACT mount 2.33.1-0.1+deb10u1 armhf
+VAULT_ARTIFACT ncurses-base 6.1+20181013-2+deb10u5 all
+VAULT_ARTIFACT ncurses-bin 6.1+20181013-2+deb10u5 armhf
+VAULT_ARTIFACT netstandard-targeting-pack-2.1 2.1.0-1+dotnet-vault+shared.0349e7b654515555be02d348 armhf
+VAULT_ARTIFACT openssl 1.1.1n-0+deb10u6 armhf
+VAULT_ARTIFACT passwd 1:4.5-1.1 armhf
+VAULT_ARTIFACT perl-base 5.28.1-6+deb10u1 armhf
+VAULT_ARTIFACT python3 3.7.3-1 armhf
+VAULT_ARTIFACT python3-minimal 3.7.3-1 armhf
+VAULT_ARTIFACT python3.7 3.7.3-2+deb10u7 armhf
+VAULT_ARTIFACT python3.7-minimal 3.7.3-2+deb10u7 armhf
+VAULT_ARTIFACT readline-common 7.0-5 all
+VAULT_ARTIFACT sed 4.7-1 armhf
+VAULT_ARTIFACT sysvinit-utils 2.93-8 armhf
+VAULT_ARTIFACT tar 1.30+dfsg-6+deb10u1 armhf
+VAULT_ARTIFACT tzdata 2024a-0+deb10u1 all
+VAULT_ARTIFACT util-linux 2.33.1-0.1+deb10u1 armhf
+VAULT_ARTIFACT zlib1g 1:1.2.11.dfsg-1+deb10u2 armhf
+
+VAULT_STAGE install pass
+
+VAULT_STAGE host start
+.NET SDK (reflecting any global.json):
+ Version:   5.0.408
+ Commit:    da985e2a23
+
+Runtime Environment:
+ OS Name:     debian
+ OS Version:  10
+ OS Platform: Linux
+ RID:         debian.10-arm
+ Base Path:   /usr/lib/dotnet/.packages/dotnet-sdk-5.0-feature/sdk/5.0.408/
+
+Host (useful for support):
+  Version: 5.0.17
+  Commit:  6a98414363
+
+.NET SDKs installed:
+  5.0.104 [/usr/lib/dotnet/sdk]
+  5.0.408 [/usr/lib/dotnet/sdk]
+
+.NET runtimes installed:
+  Microsoft.AspNetCore.App 5.0.4 [/usr/lib/dotnet/shared/Microsoft.AspNetCore.App]
+  Microsoft.AspNetCore.App 5.0.17 [/usr/lib/dotnet/shared/Microsoft.AspNetCore.App]
+  Microsoft.NETCore.App 5.0.4 [/usr/lib/dotnet/shared/Microsoft.NETCore.App]
+  Microsoft.NETCore.App 5.0.17 [/usr/lib/dotnet/shared/Microsoft.NETCore.App]
+
+To install additional .NET runtimes or SDKs:
+  https://aka.ms/dotnet-download
+
+VAULT_STAGE host pass
+
+VAULT_STAGE template start
+Getting ready...
+The template "Console Application" was created successfully.
+
+VAULT_STAGE template pass
+
+VAULT_STAGE restore start
+  Determining projects to restore...
+  Restored /application-test/application-test.csproj (in 115 ms).
+
+VAULT_STAGE restore pass
+
+VAULT_STAGE build start
+Microsoft (R) Build Engine version 16.11.2+f32259642 for .NET
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+  application-test -> /application-test/bin/Debug/net5.0/application-test.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:04.20
+
+VAULT_STAGE build pass
+
+VAULT_STAGE run start
+vault-probe-ok
+
+VAULT_STAGE run pass
+
+VAULT_STAGE publish start
+Microsoft (R) Build Engine version 16.11.2+f32259642 for .NET
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+  application-test -> /application-test/bin/Debug/net5.0/application-test.dll
+  application-test -> /published/
+
+VAULT_STAGE publish pass
+
+VAULT_STAGE runtime-only start
+dpkg: warning: ignoring request to remove dotnet-common which isn't installed
+dpkg: warning: ignoring request to remove dotnet-host which isn't installed
+(Reading database ... 13666 files and directories currently installed.)
+Removing dotnet5 (5.0.104-1+dotnet-vault+debian10) ...
+Removing dotnet5-feature (5.0.408-1+dotnet-vault+debian10) ...
+Removing dotnet-sdk-5.0 (5.0.104-1+dotnet-vault+shared.2eb2fff59a7ef91f93f827e5) ...
+Purging configuration files for dotnet-sdk-5.0 (5.0.104-1+dotnet-vault+shared.2eb2fff59a7ef91f93f827e5) ...
+Removing dotnet-sdk-5.0-feature (5.0.408-1+dotnet-vault+shared.bdc456638a2ea08892ece907) ...
+Purging configuration files for dotnet-sdk-5.0-feature (5.0.408-1+dotnet-vault+shared.bdc456638a2ea08892ece907) ...
+Removing dotnet-targeting-pack-5.0 (5.0.0-1+dotnet-vault+shared.b8969e373223168cb820b95e) ...
+Purging configuration files for dotnet-targeting-pack-5.0 (5.0.0-1+dotnet-vault+shared.b8969e373223168cb820b95e) ...
+Removing dotnet-templates-5.0 (5.0.104-1+dotnet-vault+shared.6c1dc7a3d419bac82eb12f28) ...
+Purging configuration files for dotnet-templates-5.0 (5.0.104-1+dotnet-vault+shared.6c1dc7a3d419bac82eb12f28) ...
+Removing dotnet-templates-5.0-feature (5.0.408-1+dotnet-vault+shared.2dab3e71b8c8d80d02d661a4) ...
+Purging configuration files for dotnet-templates-5.0-feature (5.0.408-1+dotnet-vault+shared.2dab3e71b8c8d80d02d661a4) ...
+Removing netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+shared.0349e7b654515555be02d348) ...
+Purging configuration files for netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+shared.0349e7b654515555be02d348) ...
+Removing aspnetcore-runtime-5.0 (5.0.17-1+dotnet-vault+shared.70c45a00313f4d423abd9bcb) ...
+Purging configuration files for aspnetcore-runtime-5.0 (5.0.17-1+dotnet-vault+shared.70c45a00313f4d423abd9bcb) ...
+Removing aspnetcore-targeting-pack-5.0 (5.0.0-1+dotnet-vault+shared.33851976cd0d933760310010) ...
+Purging configuration files for aspnetcore-targeting-pack-5.0 (5.0.0-1+dotnet-vault+shared.33851976cd0d933760310010) ...
+Removing dotnet-apphost-pack-5.0 (5.0.17-1+dotnet-vault+shared.4c4f7913b1b50642f2dfc121) ...
+Purging configuration files for dotnet-apphost-pack-5.0 (5.0.17-1+dotnet-vault+shared.4c4f7913b1b50642f2dfc121) ...
+vault-probe-ok
+
+VAULT_STAGE runtime-only pass
+
+VAULT_STAGE purge start
+(Reading database ... 8298 files and directories currently installed.)
+Removing dotnet-runtime-5.0 (5.0.17-1+dotnet-vault+shared.74a76458d93572c4154a2cf3) ...
+Purging configuration files for dotnet-runtime-5.0 (5.0.17-1+dotnet-vault+shared.74a76458d93572c4154a2cf3) ...
+Removing dotnet-hostfxr-5.0 (5.0.17-1+dotnet-vault+shared.23369fd16c416ed1eb311891) ...
+Purging configuration files for dotnet-hostfxr-5.0 (5.0.17-1+dotnet-vault+shared.23369fd16c416ed1eb311891) ...
+Removing dotnet-host-5.0 (5.0.17-1+dotnet-vault+shared.9cd65caeeb37d485302cf333) ...
+Purging configuration files for dotnet-host-5.0 (5.0.17-1+dotnet-vault+shared.9cd65caeeb37d485302cf333) ...
+Removing dotnet-runtime-deps-5.0 (5.0.17-1+dotnet-vault+debian10) ...
+Removing dotnet-integration (1-1+dotnet-vault+debian10) ...
+Purging configuration files for dotnet-integration (1-1+dotnet-vault+debian10) ...
+
+VAULT_STAGE purge pass
+adduser 3.118 all
+apt 1.8.2.3 armhf
+base-files 10.3+deb10u13 armhf
+base-passwd 3.5.46 armhf
+bash 5.0-4 armhf
+bsdutils 1:2.33.1-0.1+deb10u1 armhf
+ca-certificates 20200601~deb10u2 all
+coreutils 8.30-3 armhf
+dash 0.5.10.2-5 armhf
+debconf 1.5.71+deb10u1 all
+debian-archive-keyring 2019.1+deb10u2 all
+debianutils 4.8.6.1 armhf
+diffutils 1:3.7-3 armhf
+dpkg 1.19.8 armhf
+e2fsprogs 1.44.5-1+deb10u3 armhf
+fdisk 2.33.1-0.1+deb10u1 armhf
+findutils 4.6.0+git+20190209-2 armhf
+gcc-8-base 8.3.0-6 armhf
+gpgv 2.2.12-1+deb10u2 armhf
+grep 3.3-1 armhf
+gzip 1.9-3+deb10u1 armhf
+hostname 3.21 armhf
+init-system-helpers 1.56+nmu1 all
+iproute2 4.20.0-2+deb10u1 armhf
+iputils-ping 3:20180629-2+deb10u2 armhf
+jq 1.5+dfsg-2+b1 armhf
+libacl1 2.2.53-4 armhf
+libapt-pkg5.0 1.8.2.3 armhf
+libattr1 1:2.4.48-4 armhf
+libaudit-common 1:2.8.4-3 all
+libaudit1 1:2.8.4-3 armhf
+libblkid1 2.33.1-0.1+deb10u1 armhf
+libbz2-1.0 1.0.6-9.2~deb10u2 armhf
+libc-bin 2.28-10+deb10u3 armhf
+libc6 2.28-10+deb10u3 armhf
+libcap-ng0 0.7.9-2 armhf
+libcap2 1:2.25-2 armhf
+libcap2-bin 1:2.25-2 armhf
+libcom-err2 1.44.5-1+deb10u3 armhf
+libcurl4 7.64.0-4+deb10u9 armhf
+libdb5.3 5.3.28+dfsg1-0.5 armhf
+libdebconfclient0 0.249 armhf
+libelf1 0.176-1.1+deb10u1 armhf
+libexpat1 2.2.6-2+deb10u7 armhf
+libext2fs2 1.44.5-1+deb10u3 armhf
+libfdisk1 2.33.1-0.1+deb10u1 armhf
+libffi6 3.2.1-9 armhf
+libgcc1 1:8.3.0-6 armhf
+libgcrypt20 1.8.4-5+deb10u1 armhf
+libgmp10 2:6.1.2+dfsg-4+deb10u1 armhf
+libgnutls30 3.6.7-4+deb10u12 armhf
+libgpg-error0 1.35-1 armhf
+libgssapi-krb5-2 1.17-3+deb10u6 armhf
+libhogweed4 3.4.1-1+deb10u1 armhf
+libicu63 63.1-6+deb10u3 armhf
+libidn2-0 2.0.5-1+deb10u1 armhf
+libjq1 1.5+dfsg-2+b1 armhf
+libk5crypto3 1.17-3+deb10u6 armhf
+libkeyutils1 1.6-6 armhf
+libkrb5-3 1.17-3+deb10u6 armhf
+libkrb5support0 1.17-3+deb10u6 armhf
+libldap-2.4-2 2.4.47+dfsg-3+deb10u7 armhf
+libldap-common 2.4.47+dfsg-3+deb10u7 all
+liblz4-1 1.8.3-1+deb10u1 armhf
+liblzma5 5.2.4-1+deb10u1 armhf
+libmnl0 1.0.4-2 armhf
+libmount1 2.33.1-0.1+deb10u1 armhf
+libmpdec2 2.4.2-2 armhf
+libncursesw6 6.1+20181013-2+deb10u5 armhf
+libnettle6 3.4.1-1+deb10u1 armhf
+libnghttp2-14 1.36.0-2+deb10u3 armhf
+libonig5 6.9.1-1 armhf
+libp11-kit0 0.23.15-2+deb10u1 armhf
+libpam-modules 1.3.1-5 armhf
+libpam-modules-bin 1.3.1-5 armhf
+libpam-runtime 1.3.1-5 all
+libpam0g 1.3.1-5 armhf
+libpcre3 2:8.39-12 armhf
+libpsl5 0.20.2-2 armhf
+libpython3-stdlib 3.7.3-1 armhf
+libpython3.7-minimal 3.7.3-2+deb10u7 armhf
+libpython3.7-stdlib 3.7.3-2+deb10u7 armhf
+libreadline7 7.0-5 armhf
+librtmp1 2.4+20151223.gitfa8646d.1-2 armhf
+libsasl2-2 2.1.27+dfsg-1+deb10u2 armhf
+libsasl2-modules-db 2.1.27+dfsg-1+deb10u2 armhf
+libseccomp2 2.3.3-4 armhf
+libselinux1 2.8-1+b1 armhf
+libsemanage-common 2.8-2 all
+libsemanage1 2.8-2 armhf
+libsepol1 2.8-1 armhf
+libsmartcols1 2.33.1-0.1+deb10u1 armhf
+libsqlite3-0 3.27.2-3+deb10u2 armhf
+libss2 1.44.5-1+deb10u3 armhf
+libssh2-1 1.8.0-2.1+deb10u1 armhf
+libssl1.1 1.1.1n-0+deb10u6 armhf
+libstdc++6 8.3.0-6 armhf
+libsystemd0 241-7~deb10u10 armhf
+libtasn1-6 4.13-3+deb10u1 armhf
+libtinfo6 6.1+20181013-2+deb10u5 armhf
+libudev1 241-7~deb10u10 armhf
+libunistring2 0.9.10-1 armhf
+libunwind8 1.2.1-10~deb10u1 armhf
+libuuid1 2.33.1-0.1+deb10u1 armhf
+libxtables12 1.8.2-4 armhf
+libzstd1 1.3.8+dfsg-3+deb10u2 armhf
+login 1:4.5-1.1 armhf
+mawk 1.3.3-17+b3 armhf
+mime-support 3.62 all
+mount 2.33.1-0.1+deb10u1 armhf
+ncurses-base 6.1+20181013-2+deb10u5 all
+ncurses-bin 6.1+20181013-2+deb10u5 armhf
+openssl 1.1.1n-0+deb10u6 armhf
+passwd 1:4.5-1.1 armhf
+perl-base 5.28.1-6+deb10u1 armhf
+python3 3.7.3-1 armhf
+python3-minimal 3.7.3-1 armhf
+python3.7 3.7.3-2+deb10u7 armhf
+python3.7-minimal 3.7.3-2+deb10u7 armhf
+readline-common 7.0-5 all
+sed 4.7-1 armhf
+sysvinit-utils 2.93-8 armhf
+tar 1.30+dfsg-6+deb10u1 armhf
+tzdata 2024a-0+deb10u1 all
+util-linux 2.33.1-0.1+deb10u1 armhf
+zlib1g 1:1.2.11.dfsg-1+deb10u2 armhf
+PRETTY_NAME="Debian GNU/Linux 10 (buster)"
+NAME="Debian GNU/Linux"
+VERSION_ID="10"
+VERSION="10 (buster)"
+VERSION_CODENAME=buster
+ID=debian
+HOME_URL="https://www.debian.org/"
+SUPPORT_URL="https://www.debian.org/support"
+BUG_REPORT_URL="https://bugs.debian.org/"
+Linux b826d53e8ca5 7.0.0-1018-aws #19~24.04.1-Ubuntu SMP PREEMPT Thu Nov 12 17:51:09 UTC 2026 aarch64 GNU/Linux

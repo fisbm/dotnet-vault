@@ -1,0 +1,926 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Observed Debian and Ubuntu compatibility with reproducible test evidence.">
+  <title>ubuntu18.04-amd64 / ubuntu18.04-amd64-sdk5.0-baseline-r1 · Dotnet Vault</title>
+  <link rel="icon" href="../favicon.ico">
+  <link rel="stylesheet" href="../site.css">
+  <script defer src="../site.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <a href="/">Dotnet Vault</a>
+  <nav aria-label="Main navigation">
+    <a href="../compatibility.html">Compatibility</a>
+  </nav>
+</header>
+<main>
+<p><a href="../compatibility.html">Back to compatibility</a></p>
+<div class="eyebrow">Test evidence</div>
+<h1>ubuntu18.04-amd64</h1>
+<p class="intro">ubuntu18.04-amd64-sdk5.0-baseline-r1</p>
+<span class="badge pass">Pass</span>
+<div class="note">The recorded stages passed for these exact package bytes and this OS image. Legacy compiler checks have a narrower scope than modern console/native-library checks.</div>
+<div class="detail-grid">
+  <section class="panel">
+    <h2>What was tested</h2>
+    <dl>
+      <dt>Scope</dt>
+      <dd>console-native-libraries+signed-apt+r1</dd>
+      <dt>Recorded at</dt>
+      <dd>2026-11-26T10:56:48.844726+00:00</dd>
+      <dt>Execution</dt>
+      <dd>native</dd>
+      <dt>Expected SDK</dt>
+      <dd>5.0.104</dd>
+      <dt>Image ID</dt>
+      <dd>sha256:152dc042452c496007f07ca9127571cb9c29697f42acbfad72324b2bb2e43c98</dd>
+    </dl>
+  </section>
+  <section class="panel">
+    <h2>Stage results</h2>
+    <table>
+      <tbody>
+        <tr><th>apt</th><td><span class="badge pass">Pass</span></td></tr>
+        <tr><th>install</th><td><span class="badge pass">Pass</span></td></tr>
+        <tr><th>host</th><td><span class="badge pass">Pass</span></td></tr>
+        <tr><th>template</th><td><span class="badge pass">Pass</span></td></tr>
+        <tr><th>restore</th><td><span class="badge pass">Pass</span></td></tr>
+        <tr><th>build</th><td><span class="badge pass">Pass</span></td></tr>
+        <tr><th>run</th><td><span class="badge pass">Pass</span></td></tr>
+        <tr><th>publish</th><td><span class="badge pass">Pass</span></td></tr>
+        <tr><th>runtime-only</th><td><span class="badge pass">Pass</span></td></tr>
+        <tr><th>purge</th><td><span class="badge pass">Pass</span></td></tr>
+      </tbody>
+    </table>
+  </section>
+</div>
+<h2>Package evidence</h2>
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr><th>Package</th><th>Version</th><th>SHA-256</th></tr>
+    </thead>
+    <tbody>
+      <tr><th>aspnetcore-runtime-5.0</th><td>5.0.17-1+dotnet-vault+shared.beaf29764c0605f3ea6338d2</td><td><code>4d0fea4fcf927ec1ff29f2cc1c002bb15c4bc06e8c4594f6459a566566cee69d</code></td></tr>
+      <tr><th>aspnetcore-targeting-pack-5.0</th><td>5.0.0-1+dotnet-vault+shared.5f2f0626aba323641796e8a2</td><td><code>e65f7437814f4223fd5a47c3fcac54d215fc87b89fcecc8185878fe76f032f53</code></td></tr>
+      <tr><th>dotnet-apphost-pack-5.0</th><td>5.0.17-1+dotnet-vault+shared.84e5320ad4392e259539d361</td><td><code>44f7915af030997d98b185dd2a2cc8829fde0707fed30fe05f90c4c7ad1822bf</code></td></tr>
+      <tr><th>dotnet-host-5.0</th><td>5.0.17-1+dotnet-vault+shared.b5b86bf6bdfadf787968d7ca</td><td><code>bba9fbba38898cbf5e828944afc7ee841a1bd5a8bcdeab82b122a3303a870601</code></td></tr>
+      <tr><th>dotnet-hostfxr-5.0</th><td>5.0.17-1+dotnet-vault+shared.b5e3334da3844e758c9e6022</td><td><code>0638b30a5200a09ae7a17598f0370a8348fb10450119b19c1918ed3957c43436</code></td></tr>
+      <tr><th>dotnet-integration</th><td>1-1+dotnet-vault+ubuntu18.04</td><td><code>e6c647833d0ae025409de981a94e16283df41778cd251053cf25e1b30c966fef</code></td></tr>
+      <tr><th>dotnet-runtime-5.0</th><td>5.0.17-1+dotnet-vault+shared.fd85d3a055e3f16c5b55c5fe</td><td><code>c69359282a13eb816fef9bffa34478c1b629b2acb11f6ec6fd9e80bccddffb82</code></td></tr>
+      <tr><th>dotnet-runtime-deps-5.0</th><td>5.0.17-1+dotnet-vault+ubuntu18.04</td><td><code>8b8b8e3ed86953d4f6dd4909b6c06b434faf230589b7f32f606706c6c60c01c1</code></td></tr>
+      <tr><th>dotnet-sdk-5.0</th><td>5.0.104-1+dotnet-vault+shared.deb5463fb2db4ea1812ab083</td><td><code>f9bb4f7659cf2d0bfaa6228ae68097551cb19046c61d7deccd00d39867949955</code></td></tr>
+      <tr><th>dotnet-targeting-pack-5.0</th><td>5.0.0-1+dotnet-vault+shared.d7bd2b41ff1d5de0ec8da257</td><td><code>e49e70f8f8ff5f29bc38f009f4192398f014d5bd83f1e48463ab43cb96b3043e</code></td></tr>
+      <tr><th>dotnet-templates-5.0</th><td>5.0.104-1+dotnet-vault+shared.b5e98bd9063d06dcc55c7751</td><td><code>a0028e5de4157f360338cd93e7aae60c8d8fd362f2c5534745a83e4348b4ad60</code></td></tr>
+      <tr><th>dotnet5</th><td>5.0.104-1+dotnet-vault+ubuntu18.04</td><td><code>56b47f3c5b0b539ac0ea1f84a6f096798db97a46da5d61a2a5745e17a5f319dd</code></td></tr>
+      <tr><th>netstandard-targeting-pack-2.1</th><td>2.1.0-1+dotnet-vault+shared.cf64b7c4195dd7b8d78a4ef3</td><td><code>d2e2ebf7cce73d5c3dcb3563738b4cf825b401c7ab4d1567f6b1bc832ceb8f1c</code></td></tr>
+    </tbody>
+  </table>
+</div>
+<h2>Execution log</h2>
+<p><a href="../logs/cf234a8d0c59f35439d92950.txt">Open plain-text log</a> · Local paths and configured private values are redacted.</p>
+<pre>
+VAULT_STAGE apt start
+Get:1 http://security.ubuntu.com/ubuntu bionic-security InRelease [102 kB]
+Get:2 http://archive.ubuntu.com/ubuntu bionic InRelease [242 kB]
+Get:3 http://security.ubuntu.com/ubuntu bionic-security/universe amd64 Packages [1622 kB]
+Get:4 http://archive.ubuntu.com/ubuntu bionic-updates InRelease [102 kB]
+Get:5 http://archive.ubuntu.com/ubuntu bionic-backports InRelease [102 kB]
+Get:6 http://archive.ubuntu.com/ubuntu bionic/main amd64 Packages [1344 kB]
+Get:7 http://archive.ubuntu.com/ubuntu bionic/universe amd64 Packages [11.3 MB]
+Get:8 http://archive.ubuntu.com/ubuntu bionic/restricted amd64 Packages [13.5 kB]
+Get:9 http://archive.ubuntu.com/ubuntu bionic/multiverse amd64 Packages [186 kB]
+Get:10 http://archive.ubuntu.com/ubuntu bionic-updates/restricted amd64 Packages [1697 kB]
+Get:11 http://archive.ubuntu.com/ubuntu bionic-updates/multiverse amd64 Packages [30.5 kB]
+Get:12 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 Packages [3735 kB]
+Get:13 http://archive.ubuntu.com/ubuntu bionic-updates/universe amd64 Packages [2389 kB]
+Get:14 http://archive.ubuntu.com/ubuntu bionic-backports/universe amd64 Packages [20.5 kB]
+Get:15 http://archive.ubuntu.com/ubuntu bionic-backports/main amd64 Packages [63.4 kB]
+Get:16 http://security.ubuntu.com/ubuntu bionic-security/restricted amd64 Packages [1658 kB]
+Get:17 http://security.ubuntu.com/ubuntu bionic-security/main amd64 Packages [3328 kB]
+Get:18 http://security.ubuntu.com/ubuntu bionic-security/multiverse amd64 Packages [23.5 kB]
+Fetched 28.0 MB in 17s (1673 kB/s)
+Reading package lists...
+Get:1 file:/vault-repo ubuntu18.04 InRelease [1440 B]
+Get:1 file:/vault-repo ubuntu18.04 InRelease [1440 B]
+Get:2 file:/vault-repo ubuntu18.04/main amd64 Packages [15.3 kB]
+Reading package lists...
+
+VAULT_STAGE apt pass
+
+VAULT_STAGE install start
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  aspnetcore-runtime-5.0 aspnetcore-targeting-pack-5.0 ca-certificates
+  dotnet-apphost-pack-5.0 dotnet-host-5.0 dotnet-hostfxr-5.0
+  dotnet-integration dotnet-runtime-5.0 dotnet-runtime-deps-5.0 dotnet-sdk-5.0
+  dotnet-targeting-pack-5.0 dotnet-templates-5.0 jq libasn1-8-heimdal libcurl4
+  libexpat1 libgssapi-krb5-2 libgssapi3-heimdal libhcrypto4-heimdal
+  libheimbase1-heimdal libheimntlm0-heimdal libhx509-5-heimdal libicu60 libjq1
+  libk5crypto3 libkeyutils1 libkrb5-26-heimdal libkrb5-3 libkrb5support0
+  libldap-2.4-2 libldap-common libmpdec2 libnghttp2-14 libonig4 libpsl5
+  libpython3-stdlib libpython3.6-minimal libpython3.6-stdlib libreadline7
+  libroken18-heimdal librtmp1 libsasl2-2 libsasl2-modules-db libsqlite3-0
+  libssl1.1 libunwind8 libwind0-heimdal mime-support
+  netstandard-targeting-pack-2.1 openssl python3 python3-minimal python3.6
+  python3.6-minimal readline-common tzdata
+Suggested packages:
+  krb5-doc krb5-user python3-doc python3-tk python3-venv python3.6-venv
+  python3.6-doc binutils binfmt-support readline-doc
+Recommended packages:
+  krb5-locales publicsuffix libsasl2-modules file xz-utils
+The following NEW packages will be installed:
+  aspnetcore-runtime-5.0 aspnetcore-targeting-pack-5.0 ca-certificates
+  dotnet-apphost-pack-5.0 dotnet-host-5.0 dotnet-hostfxr-5.0
+  dotnet-integration dotnet-runtime-5.0 dotnet-runtime-deps-5.0 dotnet-sdk-5.0
+  dotnet-targeting-pack-5.0 dotnet-templates-5.0 dotnet5 jq libasn1-8-heimdal
+  libcurl4 libexpat1 libgssapi-krb5-2 libgssapi3-heimdal libhcrypto4-heimdal
+  libheimbase1-heimdal libheimntlm0-heimdal libhx509-5-heimdal libicu60 libjq1
+  libk5crypto3 libkeyutils1 libkrb5-26-heimdal libkrb5-3 libkrb5support0
+  libldap-2.4-2 libldap-common libmpdec2 libnghttp2-14 libonig4 libpsl5
+  libpython3-stdlib libpython3.6-minimal libpython3.6-stdlib libreadline7
+  libroken18-heimdal librtmp1 libsasl2-2 libsasl2-modules-db libsqlite3-0
+  libssl1.1 libunwind8 libwind0-heimdal mime-support
+  netstandard-targeting-pack-2.1 openssl python3 python3-minimal python3.6
+  python3.6-minimal readline-common tzdata
+0 upgraded, 57 newly installed, 0 to remove and 1 not upgraded.
+Need to get 17.6 MB/217 MB of archives.
+After this operation, 571 MB of additional disk space will be used.
+Get:1 file:/vault-repo ubuntu18.04/main amd64 dotnet-integration all 1-1+dotnet-vault+ubuntu18.04 [10.3 kB]
+Get:2 file:/vault-repo ubuntu18.04/main amd64 dotnet-runtime-deps-5.0 amd64 5.0.17-1+dotnet-vault+ubuntu18.04 [2006 B]
+Get:3 file:/vault-repo ubuntu18.04/main amd64 dotnet-host-5.0 amd64 5.0.17-1+dotnet-vault+shared.b5b86bf6bdfadf787968d7ca [81.1 kB]
+Get:4 file:/vault-repo ubuntu18.04/main amd64 dotnet-hostfxr-5.0 amd64 5.0.17-1+dotnet-vault+shared.b5e3334da3844e758c9e6022 [397 kB]
+Get:5 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libssl1.1 amd64 1.1.1-1ubuntu2.1~18.04.23 [1303 kB]
+Get:6 file:/vault-repo ubuntu18.04/main amd64 dotnet-runtime-5.0 amd64 5.0.17-1+dotnet-vault+shared.fd85d3a055e3f16c5b55c5fe [66.2 MB]
+Get:7 file:/vault-repo ubuntu18.04/main amd64 aspnetcore-runtime-5.0 amd64 5.0.17-1+dotnet-vault+shared.beaf29764c0605f3ea6338d2 [18.0 MB]
+Get:8 file:/vault-repo ubuntu18.04/main amd64 aspnetcore-targeting-pack-5.0 amd64 5.0.0-1+dotnet-vault+shared.5f2f0626aba323641796e8a2 [3207 kB]
+Get:9 file:/vault-repo ubuntu18.04/main amd64 dotnet-apphost-pack-5.0 amd64 5.0.17-1+dotnet-vault+shared.84e5320ad4392e259539d361 [10.6 MB]
+Get:10 file:/vault-repo ubuntu18.04/main amd64 dotnet-targeting-pack-5.0 amd64 5.0.0-1+dotnet-vault+shared.d7bd2b41ff1d5de0ec8da257 [5224 kB]
+Get:11 file:/vault-repo ubuntu18.04/main amd64 dotnet-templates-5.0 amd64 5.0.104-1+dotnet-vault+shared.b5e98bd9063d06dcc55c7751 [4309 kB]
+Get:12 file:/vault-repo ubuntu18.04/main amd64 netstandard-targeting-pack-2.1 amd64 2.1.0-1+dotnet-vault+shared.cf64b7c4195dd7b8d78a4ef3 [3043 kB]
+Get:13 file:/vault-repo ubuntu18.04/main amd64 dotnet-sdk-5.0 amd64 5.0.104-1+dotnet-vault+shared.deb5463fb2db4ea1812ab083 [88.0 MB]
+Get:14 file:/vault-repo ubuntu18.04/main amd64 dotnet5 amd64 5.0.104-1+dotnet-vault+ubuntu18.04 [826 B]
+Get:15 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libpython3.6-minimal amd64 3.6.9-1~18.04ubuntu1.12 [533 kB]
+Get:16 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libexpat1 amd64 2.2.5-3ubuntu0.9 [82.8 kB]
+Get:17 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 python3.6-minimal amd64 3.6.9-1~18.04ubuntu1.12 [1609 kB]
+Get:18 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 python3-minimal amd64 3.6.7-1~18.04 [23.7 kB]
+Get:19 http://archive.ubuntu.com/ubuntu bionic/main amd64 mime-support all 3.60ubuntu1 [30.1 kB]
+Get:20 http://archive.ubuntu.com/ubuntu bionic/main amd64 libmpdec2 amd64 2.4.2-1ubuntu1 [84.1 kB]
+Get:21 http://archive.ubuntu.com/ubuntu bionic/main amd64 readline-common all 7.0-3 [52.9 kB]
+Get:22 http://archive.ubuntu.com/ubuntu bionic/main amd64 libreadline7 amd64 7.0-3 [124 kB]
+Get:23 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libsqlite3-0 amd64 3.22.0-1ubuntu0.7 [499 kB]
+Get:24 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libpython3.6-stdlib amd64 3.6.9-1~18.04ubuntu1.12 [1713 kB]
+Get:25 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 python3.6 amd64 3.6.9-1~18.04ubuntu1.12 [203 kB]
+Get:26 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libpython3-stdlib amd64 3.6.7-1~18.04 [7240 B]
+Get:27 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 python3 amd64 3.6.7-1~18.04 [47.2 kB]
+Get:28 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 openssl amd64 1.1.1-1ubuntu2.1~18.04.23 [614 kB]
+Get:29 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 ca-certificates all 20230311ubuntu0.18.04.1 [151 kB]
+Get:30 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libicu60 amd64 60.2-3ubuntu3.2 [8050 kB]
+Get:31 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 tzdata all 2023c-0ubuntu0.18.04 [186 kB]
+Get:32 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libkrb5support0 amd64 1.16-2ubuntu0.4 [30.9 kB]
+Get:33 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libk5crypto3 amd64 1.16-2ubuntu0.4 [85.3 kB]
+Get:34 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libkeyutils1 amd64 1.5.9-9.2ubuntu2.1 [8764 B]
+Get:35 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libkrb5-3 amd64 1.16-2ubuntu0.4 [278 kB]
+Get:36 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libgssapi-krb5-2 amd64 1.16-2ubuntu0.4 [122 kB]
+Get:37 http://archive.ubuntu.com/ubuntu bionic/main amd64 libpsl5 amd64 0.19.1-5build1 [41.8 kB]
+Get:38 http://archive.ubuntu.com/ubuntu bionic/universe amd64 libonig4 amd64 6.7.0-1 [119 kB]
+Get:39 http://archive.ubuntu.com/ubuntu bionic/universe amd64 libjq1 amd64 1.5+dfsg-2 [111 kB]
+Get:40 http://archive.ubuntu.com/ubuntu bionic/universe amd64 jq amd64 1.5+dfsg-2 [45.6 kB]
+Get:41 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libroken18-heimdal amd64 7.5.0+dfsg-1ubuntu0.4 [42.3 kB]
+Get:42 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libasn1-8-heimdal amd64 7.5.0+dfsg-1ubuntu0.4 [175 kB]
+Get:43 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libheimbase1-heimdal amd64 7.5.0+dfsg-1ubuntu0.4 [30.3 kB]
+Get:44 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libhcrypto4-heimdal amd64 7.5.0+dfsg-1ubuntu0.4 [85.9 kB]
+Get:45 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libwind0-heimdal amd64 7.5.0+dfsg-1ubuntu0.4 [48.0 kB]
+Get:46 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libhx509-5-heimdal amd64 7.5.0+dfsg-1ubuntu0.4 [107 kB]
+Get:47 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libkrb5-26-heimdal amd64 7.5.0+dfsg-1ubuntu0.4 [207 kB]
+Get:48 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libheimntlm0-heimdal amd64 7.5.0+dfsg-1ubuntu0.4 [14.8 kB]
+Get:49 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libgssapi3-heimdal amd64 7.5.0+dfsg-1ubuntu0.4 [96.7 kB]
+Get:50 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libsasl2-modules-db amd64 2.1.27~101-g0780600+dfsg-3ubuntu2.4 [15.0 kB]
+Get:51 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libsasl2-2 amd64 2.1.27~101-g0780600+dfsg-3ubuntu2.4 [49.2 kB]
+Get:52 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libldap-common all 2.4.45+dfsg-1ubuntu1.11 [15.8 kB]
+Get:53 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libldap-2.4-2 amd64 2.4.45+dfsg-1ubuntu1.11 [154 kB]
+Get:54 http://archive.ubuntu.com/ubuntu bionic/main amd64 libnghttp2-14 amd64 1.30.0-1ubuntu1 [77.8 kB]
+Get:55 http://archive.ubuntu.com/ubuntu bionic/main amd64 librtmp1 amd64 2.4+20151223.gitfa8646d.1-1 [54.2 kB]
+Get:56 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libcurl4 amd64 7.58.0-2ubuntu3.24 [221 kB]
+Get:57 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libunwind8 amd64 1.2.1-8ubuntu0.1 [47.5 kB]
+debconf: delaying package configuration, since apt-utils is not installed
+Fetched 17.6 MB in 7s (2410 kB/s)
+Selecting previously unselected package libssl1.1:amd64.
+(Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 4050 files and directories currently installed.)
+Preparing to unpack .../libssl1.1_1.1.1-1ubuntu2.1~18.04.23_amd64.deb ...
+Unpacking libssl1.1:amd64 (1.1.1-1ubuntu2.1~18.04.23) ...
+Selecting previously unselected package libpython3.6-minimal:amd64.
+Preparing to unpack .../libpython3.6-minimal_3.6.9-1~18.04ubuntu1.12_amd64.deb ...
+Unpacking libpython3.6-minimal:amd64 (3.6.9-1~18.04ubuntu1.12) ...
+Selecting previously unselected package libexpat1:amd64.
+Preparing to unpack .../libexpat1_2.2.5-3ubuntu0.9_amd64.deb ...
+Unpacking libexpat1:amd64 (2.2.5-3ubuntu0.9) ...
+Selecting previously unselected package python3.6-minimal.
+Preparing to unpack .../python3.6-minimal_3.6.9-1~18.04ubuntu1.12_amd64.deb ...
+Unpacking python3.6-minimal (3.6.9-1~18.04ubuntu1.12) ...
+Setting up libssl1.1:amd64 (1.1.1-1ubuntu2.1~18.04.23) ...
+Setting up libpython3.6-minimal:amd64 (3.6.9-1~18.04ubuntu1.12) ...
+Setting up libexpat1:amd64 (2.2.5-3ubuntu0.9) ...
+Setting up python3.6-minimal (3.6.9-1~18.04ubuntu1.12) ...
+Selecting previously unselected package python3-minimal.
+(Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 4307 files and directories currently installed.)
+Preparing to unpack .../0-python3-minimal_3.6.7-1~18.04_amd64.deb ...
+Unpacking python3-minimal (3.6.7-1~18.04) ...
+Selecting previously unselected package mime-support.
+Preparing to unpack .../1-mime-support_3.60ubuntu1_all.deb ...
+Unpacking mime-support (3.60ubuntu1) ...
+Selecting previously unselected package libmpdec2:amd64.
+Preparing to unpack .../2-libmpdec2_2.4.2-1ubuntu1_amd64.deb ...
+Unpacking libmpdec2:amd64 (2.4.2-1ubuntu1) ...
+Selecting previously unselected package readline-common.
+Preparing to unpack .../3-readline-common_7.0-3_all.deb ...
+Unpacking readline-common (7.0-3) ...
+Selecting previously unselected package libreadline7:amd64.
+Preparing to unpack .../4-libreadline7_7.0-3_amd64.deb ...
+Unpacking libreadline7:amd64 (7.0-3) ...
+Selecting previously unselected package libsqlite3-0:amd64.
+Preparing to unpack .../5-libsqlite3-0_3.22.0-1ubuntu0.7_amd64.deb ...
+Unpacking libsqlite3-0:amd64 (3.22.0-1ubuntu0.7) ...
+Selecting previously unselected package libpython3.6-stdlib:amd64.
+Preparing to unpack .../6-libpython3.6-stdlib_3.6.9-1~18.04ubuntu1.12_amd64.deb ...
+Unpacking libpython3.6-stdlib:amd64 (3.6.9-1~18.04ubuntu1.12) ...
+Selecting previously unselected package python3.6.
+Preparing to unpack .../7-python3.6_3.6.9-1~18.04ubuntu1.12_amd64.deb ...
+Unpacking python3.6 (3.6.9-1~18.04ubuntu1.12) ...
+Selecting previously unselected package libpython3-stdlib:amd64.
+Preparing to unpack .../8-libpython3-stdlib_3.6.7-1~18.04_amd64.deb ...
+Unpacking libpython3-stdlib:amd64 (3.6.7-1~18.04) ...
+Setting up python3-minimal (3.6.7-1~18.04) ...
+Selecting previously unselected package python3.
+(Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 4765 files and directories currently installed.)
+Preparing to unpack .../00-python3_3.6.7-1~18.04_amd64.deb ...
+Unpacking python3 (3.6.7-1~18.04) ...
+Selecting previously unselected package openssl.
+Preparing to unpack .../01-openssl_1.1.1-1ubuntu2.1~18.04.23_amd64.deb ...
+Unpacking openssl (1.1.1-1ubuntu2.1~18.04.23) ...
+Selecting previously unselected package ca-certificates.
+Preparing to unpack .../02-ca-certificates_20230311ubuntu0.18.04.1_all.deb ...
+Unpacking ca-certificates (20230311ubuntu0.18.04.1) ...
+Selecting previously unselected package libicu60:amd64.
+Preparing to unpack .../03-libicu60_60.2-3ubuntu3.2_amd64.deb ...
+Unpacking libicu60:amd64 (60.2-3ubuntu3.2) ...
+Selecting previously unselected package tzdata.
+Preparing to unpack .../04-tzdata_2023c-0ubuntu0.18.04_all.deb ...
+Unpacking tzdata (2023c-0ubuntu0.18.04) ...
+Selecting previously unselected package libkrb5support0:amd64.
+Preparing to unpack .../05-libkrb5support0_1.16-2ubuntu0.4_amd64.deb ...
+Unpacking libkrb5support0:amd64 (1.16-2ubuntu0.4) ...
+Selecting previously unselected package libk5crypto3:amd64.
+Preparing to unpack .../06-libk5crypto3_1.16-2ubuntu0.4_amd64.deb ...
+Unpacking libk5crypto3:amd64 (1.16-2ubuntu0.4) ...
+Selecting previously unselected package libkeyutils1:amd64.
+Preparing to unpack .../07-libkeyutils1_1.5.9-9.2ubuntu2.1_amd64.deb ...
+Unpacking libkeyutils1:amd64 (1.5.9-9.2ubuntu2.1) ...
+Selecting previously unselected package libkrb5-3:amd64.
+Preparing to unpack .../08-libkrb5-3_1.16-2ubuntu0.4_amd64.deb ...
+Unpacking libkrb5-3:amd64 (1.16-2ubuntu0.4) ...
+Selecting previously unselected package libgssapi-krb5-2:amd64.
+Preparing to unpack .../09-libgssapi-krb5-2_1.16-2ubuntu0.4_amd64.deb ...
+Unpacking libgssapi-krb5-2:amd64 (1.16-2ubuntu0.4) ...
+Selecting previously unselected package libpsl5:amd64.
+Preparing to unpack .../10-libpsl5_0.19.1-5build1_amd64.deb ...
+Unpacking libpsl5:amd64 (0.19.1-5build1) ...
+Selecting previously unselected package libonig4:amd64.
+Preparing to unpack .../11-libonig4_6.7.0-1_amd64.deb ...
+Unpacking libonig4:amd64 (6.7.0-1) ...
+Selecting previously unselected package libjq1:amd64.
+Preparing to unpack .../12-libjq1_1.5+dfsg-2_amd64.deb ...
+Unpacking libjq1:amd64 (1.5+dfsg-2) ...
+Selecting previously unselected package jq.
+Preparing to unpack .../13-jq_1.5+dfsg-2_amd64.deb ...
+Unpacking jq (1.5+dfsg-2) ...
+Selecting previously unselected package dotnet-integration.
+Preparing to unpack .../14-dotnet-integration_1-1+dotnet-vault+ubuntu18.04_all.deb ...
+Unpacking dotnet-integration (1-1+dotnet-vault+ubuntu18.04) ...
+Selecting previously unselected package libroken18-heimdal:amd64.
+Preparing to unpack .../15-libroken18-heimdal_7.5.0+dfsg-1ubuntu0.4_amd64.deb ...
+Unpacking libroken18-heimdal:amd64 (7.5.0+dfsg-1ubuntu0.4) ...
+Selecting previously unselected package libasn1-8-heimdal:amd64.
+Preparing to unpack .../16-libasn1-8-heimdal_7.5.0+dfsg-1ubuntu0.4_amd64.deb ...
+Unpacking libasn1-8-heimdal:amd64 (7.5.0+dfsg-1ubuntu0.4) ...
+Selecting previously unselected package libheimbase1-heimdal:amd64.
+Preparing to unpack .../17-libheimbase1-heimdal_7.5.0+dfsg-1ubuntu0.4_amd64.deb ...
+Unpacking libheimbase1-heimdal:amd64 (7.5.0+dfsg-1ubuntu0.4) ...
+Selecting previously unselected package libhcrypto4-heimdal:amd64.
+Preparing to unpack .../18-libhcrypto4-heimdal_7.5.0+dfsg-1ubuntu0.4_amd64.deb ...
+Unpacking libhcrypto4-heimdal:amd64 (7.5.0+dfsg-1ubuntu0.4) ...
+Selecting previously unselected package libwind0-heimdal:amd64.
+Preparing to unpack .../19-libwind0-heimdal_7.5.0+dfsg-1ubuntu0.4_amd64.deb ...
+Unpacking libwind0-heimdal:amd64 (7.5.0+dfsg-1ubuntu0.4) ...
+Selecting previously unselected package libhx509-5-heimdal:amd64.
+Preparing to unpack .../20-libhx509-5-heimdal_7.5.0+dfsg-1ubuntu0.4_amd64.deb ...
+Unpacking libhx509-5-heimdal:amd64 (7.5.0+dfsg-1ubuntu0.4) ...
+Selecting previously unselected package libkrb5-26-heimdal:amd64.
+Preparing to unpack .../21-libkrb5-26-heimdal_7.5.0+dfsg-1ubuntu0.4_amd64.deb ...
+Unpacking libkrb5-26-heimdal:amd64 (7.5.0+dfsg-1ubuntu0.4) ...
+Selecting previously unselected package libheimntlm0-heimdal:amd64.
+Preparing to unpack .../22-libheimntlm0-heimdal_7.5.0+dfsg-1ubuntu0.4_amd64.deb ...
+Unpacking libheimntlm0-heimdal:amd64 (7.5.0+dfsg-1ubuntu0.4) ...
+Selecting previously unselected package libgssapi3-heimdal:amd64.
+Preparing to unpack .../23-libgssapi3-heimdal_7.5.0+dfsg-1ubuntu0.4_amd64.deb ...
+Unpacking libgssapi3-heimdal:amd64 (7.5.0+dfsg-1ubuntu0.4) ...
+Selecting previously unselected package libsasl2-modules-db:amd64.
+Preparing to unpack .../24-libsasl2-modules-db_2.1.27~101-g0780600+dfsg-3ubuntu2.4_amd64.deb ...
+Unpacking libsasl2-modules-db:amd64 (2.1.27~101-g0780600+dfsg-3ubuntu2.4) ...
+Selecting previously unselected package libsasl2-2:amd64.
+Preparing to unpack .../25-libsasl2-2_2.1.27~101-g0780600+dfsg-3ubuntu2.4_amd64.deb ...
+Unpacking libsasl2-2:amd64 (2.1.27~101-g0780600+dfsg-3ubuntu2.4) ...
+Selecting previously unselected package libldap-common.
+Preparing to unpack .../26-libldap-common_2.4.45+dfsg-1ubuntu1.11_all.deb ...
+Unpacking libldap-common (2.4.45+dfsg-1ubuntu1.11) ...
+Selecting previously unselected package libldap-2.4-2:amd64.
+Preparing to unpack .../27-libldap-2.4-2_2.4.45+dfsg-1ubuntu1.11_amd64.deb ...
+Unpacking libldap-2.4-2:amd64 (2.4.45+dfsg-1ubuntu1.11) ...
+Selecting previously unselected package libnghttp2-14:amd64.
+Preparing to unpack .../28-libnghttp2-14_1.30.0-1ubuntu1_amd64.deb ...
+Unpacking libnghttp2-14:amd64 (1.30.0-1ubuntu1) ...
+Selecting previously unselected package librtmp1:amd64.
+Preparing to unpack .../29-librtmp1_2.4+20151223.gitfa8646d.1-1_amd64.deb ...
+Unpacking librtmp1:amd64 (2.4+20151223.gitfa8646d.1-1) ...
+Selecting previously unselected package libcurl4:amd64.
+Preparing to unpack .../30-libcurl4_7.58.0-2ubuntu3.24_amd64.deb ...
+Unpacking libcurl4:amd64 (7.58.0-2ubuntu3.24) ...
+Selecting previously unselected package libunwind8:amd64.
+Preparing to unpack .../31-libunwind8_1.2.1-8ubuntu0.1_amd64.deb ...
+Unpacking libunwind8:amd64 (1.2.1-8ubuntu0.1) ...
+Selecting previously unselected package dotnet-runtime-deps-5.0.
+Preparing to unpack .../32-dotnet-runtime-deps-5.0_5.0.17-1+dotnet-vault+ubuntu18.04_amd64.deb ...
+Unpacking dotnet-runtime-deps-5.0 (5.0.17-1+dotnet-vault+ubuntu18.04) ...
+Selecting previously unselected package dotnet-host-5.0.
+Preparing to unpack .../33-dotnet-host-5.0_5.0.17-1+dotnet-vault+shared.b5b86bf6bdfadf787968d7ca_amd64.deb ...
+Unpacking dotnet-host-5.0 (5.0.17-1+dotnet-vault+shared.b5b86bf6bdfadf787968d7ca) ...
+Selecting previously unselected package dotnet-hostfxr-5.0.
+Preparing to unpack .../34-dotnet-hostfxr-5.0_5.0.17-1+dotnet-vault+shared.b5e3334da3844e758c9e6022_amd64.deb ...
+Unpacking dotnet-hostfxr-5.0 (5.0.17-1+dotnet-vault+shared.b5e3334da3844e758c9e6022) ...
+Selecting previously unselected package dotnet-runtime-5.0.
+Preparing to unpack .../35-dotnet-runtime-5.0_5.0.17-1+dotnet-vault+shared.fd85d3a055e3f16c5b55c5fe_amd64.deb ...
+Unpacking dotnet-runtime-5.0 (5.0.17-1+dotnet-vault+shared.fd85d3a055e3f16c5b55c5fe) ...
+Selecting previously unselected package aspnetcore-runtime-5.0.
+Preparing to unpack .../36-aspnetcore-runtime-5.0_5.0.17-1+dotnet-vault+shared.beaf29764c0605f3ea6338d2_amd64.deb ...
+Unpacking aspnetcore-runtime-5.0 (5.0.17-1+dotnet-vault+shared.beaf29764c0605f3ea6338d2) ...
+Selecting previously unselected package aspnetcore-targeting-pack-5.0.
+Preparing to unpack .../37-aspnetcore-targeting-pack-5.0_5.0.0-1+dotnet-vault+shared.5f2f0626aba323641796e8a2_amd64.deb ...
+Unpacking aspnetcore-targeting-pack-5.0 (5.0.0-1+dotnet-vault+shared.5f2f0626aba323641796e8a2) ...
+Selecting previously unselected package dotnet-apphost-pack-5.0.
+Preparing to unpack .../38-dotnet-apphost-pack-5.0_5.0.17-1+dotnet-vault+shared.84e5320ad4392e259539d361_amd64.deb ...
+Unpacking dotnet-apphost-pack-5.0 (5.0.17-1+dotnet-vault+shared.84e5320ad4392e259539d361) ...
+Selecting previously unselected package dotnet-targeting-pack-5.0.
+Preparing to unpack .../39-dotnet-targeting-pack-5.0_5.0.0-1+dotnet-vault+shared.d7bd2b41ff1d5de0ec8da257_amd64.deb ...
+Unpacking dotnet-targeting-pack-5.0 (5.0.0-1+dotnet-vault+shared.d7bd2b41ff1d5de0ec8da257) ...
+Selecting previously unselected package dotnet-templates-5.0.
+Preparing to unpack .../40-dotnet-templates-5.0_5.0.104-1+dotnet-vault+shared.b5e98bd9063d06dcc55c7751_amd64.deb ...
+Unpacking dotnet-templates-5.0 (5.0.104-1+dotnet-vault+shared.b5e98bd9063d06dcc55c7751) ...
+Selecting previously unselected package netstandard-targeting-pack-2.1.
+Preparing to unpack .../41-netstandard-targeting-pack-2.1_2.1.0-1+dotnet-vault+shared.cf64b7c4195dd7b8d78a4ef3_amd64.deb ...
+Unpacking netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+shared.cf64b7c4195dd7b8d78a4ef3) ...
+Selecting previously unselected package dotnet-sdk-5.0.
+Preparing to unpack .../42-dotnet-sdk-5.0_5.0.104-1+dotnet-vault+shared.deb5463fb2db4ea1812ab083_amd64.deb ...
+Unpacking dotnet-sdk-5.0 (5.0.104-1+dotnet-vault+shared.deb5463fb2db4ea1812ab083) ...
+Selecting previously unselected package dotnet5.
+Preparing to unpack .../43-dotnet5_5.0.104-1+dotnet-vault+ubuntu18.04_amd64.deb ...
+Unpacking dotnet5 (5.0.104-1+dotnet-vault+ubuntu18.04) ...
+Setting up readline-common (7.0-3) ...
+Setting up libicu60:amd64 (60.2-3ubuntu3.2) ...
+Setting up libnghttp2-14:amd64 (1.30.0-1ubuntu1) ...
+Setting up mime-support (3.60ubuntu1) ...
+Setting up libldap-common (2.4.45+dfsg-1ubuntu1.11) ...
+Setting up libreadline7:amd64 (7.0-3) ...
+Setting up libpsl5:amd64 (0.19.1-5build1) ...
+Setting up tzdata (2023c-0ubuntu0.18.04) ...
+
+Current default time zone: &#x27;Etc/UTC&#x27;
+Local time is now:      Thu Nov 26 10:57:27 UTC 2026.
+Universal Time is now:  Thu Nov 26 10:57:27 UTC 2026.
+Run &#x27;dpkg-reconfigure tzdata&#x27; if you wish to change it.
+
+Setting up libonig4:amd64 (6.7.0-1) ...
+Setting up libsasl2-modules-db:amd64 (2.1.27~101-g0780600+dfsg-3ubuntu2.4) ...
+Setting up libsasl2-2:amd64 (2.1.27~101-g0780600+dfsg-3ubuntu2.4) ...
+Setting up libroken18-heimdal:amd64 (7.5.0+dfsg-1ubuntu0.4) ...
+Setting up librtmp1:amd64 (2.4+20151223.gitfa8646d.1-1) ...
+Setting up libkrb5support0:amd64 (1.16-2ubuntu0.4) ...
+Setting up libjq1:amd64 (1.5+dfsg-2) ...
+Setting up libunwind8:amd64 (1.2.1-8ubuntu0.1) ...
+Setting up libheimbase1-heimdal:amd64 (7.5.0+dfsg-1ubuntu0.4) ...
+Setting up openssl (1.1.1-1ubuntu2.1~18.04.23) ...
+Setting up libsqlite3-0:amd64 (3.22.0-1ubuntu0.7) ...
+Setting up libkeyutils1:amd64 (1.5.9-9.2ubuntu2.1) ...
+Setting up ca-certificates (20230311ubuntu0.18.04.1) ...
+Updating certificates in /etc/ssl/certs...
+137 added, 0 removed; done.
+Setting up libmpdec2:amd64 (2.4.2-1ubuntu1) ...
+Setting up libpython3.6-stdlib:amd64 (3.6.9-1~18.04ubuntu1.12) ...
+Setting up libk5crypto3:amd64 (1.16-2ubuntu0.4) ...
+Setting up jq (1.5+dfsg-2) ...
+Setting up python3.6 (3.6.9-1~18.04ubuntu1.12) ...
+Setting up libwind0-heimdal:amd64 (7.5.0+dfsg-1ubuntu0.4) ...
+Setting up libasn1-8-heimdal:amd64 (7.5.0+dfsg-1ubuntu0.4) ...
+Setting up libhcrypto4-heimdal:amd64 (7.5.0+dfsg-1ubuntu0.4) ...
+Setting up libhx509-5-heimdal:amd64 (7.5.0+dfsg-1ubuntu0.4) ...
+Setting up libkrb5-3:amd64 (1.16-2ubuntu0.4) ...
+Setting up libkrb5-26-heimdal:amd64 (7.5.0+dfsg-1ubuntu0.4) ...
+Setting up libheimntlm0-heimdal:amd64 (7.5.0+dfsg-1ubuntu0.4) ...
+Setting up libpython3-stdlib:amd64 (3.6.7-1~18.04) ...
+Setting up python3 (3.6.7-1~18.04) ...
+Setting up libgssapi-krb5-2:amd64 (1.16-2ubuntu0.4) ...
+Setting up libgssapi3-heimdal:amd64 (7.5.0+dfsg-1ubuntu0.4) ...
+Setting up dotnet-integration (1-1+dotnet-vault+ubuntu18.04) ...
+Setting up dotnet-apphost-pack-5.0 (5.0.17-1+dotnet-vault+shared.84e5320ad4392e259539d361) ...
+Setting up dotnet-templates-5.0 (5.0.104-1+dotnet-vault+shared.b5e98bd9063d06dcc55c7751) ...
+Setting up netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+shared.cf64b7c4195dd7b8d78a4ef3) ...
+Setting up libldap-2.4-2:amd64 (2.4.45+dfsg-1ubuntu1.11) ...
+Setting up dotnet-targeting-pack-5.0 (5.0.0-1+dotnet-vault+shared.d7bd2b41ff1d5de0ec8da257) ...
+Setting up aspnetcore-targeting-pack-5.0 (5.0.0-1+dotnet-vault+shared.5f2f0626aba323641796e8a2) ...
+Setting up libcurl4:amd64 (7.58.0-2ubuntu3.24) ...
+Setting up dotnet-runtime-deps-5.0 (5.0.17-1+dotnet-vault+ubuntu18.04) ...
+Setting up dotnet-host-5.0 (5.0.17-1+dotnet-vault+shared.b5b86bf6bdfadf787968d7ca) ...
+Setting up dotnet-hostfxr-5.0 (5.0.17-1+dotnet-vault+shared.b5e3334da3844e758c9e6022) ...
+Setting up dotnet-runtime-5.0 (5.0.17-1+dotnet-vault+shared.fd85d3a055e3f16c5b55c5fe) ...
+Setting up aspnetcore-runtime-5.0 (5.0.17-1+dotnet-vault+shared.beaf29764c0605f3ea6338d2) ...
+Setting up dotnet-sdk-5.0 (5.0.104-1+dotnet-vault+shared.deb5463fb2db4ea1812ab083) ...
+Setting up dotnet5 (5.0.104-1+dotnet-vault+ubuntu18.04) ...
+Processing triggers for libc-bin (2.27-3ubuntu1.6) ...
+Processing triggers for ca-certificates (20230311ubuntu0.18.04.1) ...
+Updating certificates in /etc/ssl/certs...
+0 added, 0 removed; done.
+Running hooks in /etc/ca-certificates/update.d...
+done.
+VAULT_ARTIFACT adduser 3.116ubuntu1 all
+VAULT_ARTIFACT apt 1.6.17 amd64
+VAULT_ARTIFACT aspnetcore-runtime-5.0 5.0.17-1+dotnet-vault+shared.beaf29764c0605f3ea6338d2 amd64
+VAULT_ARTIFACT aspnetcore-targeting-pack-5.0 5.0.0-1+dotnet-vault+shared.5f2f0626aba323641796e8a2 amd64
+VAULT_ARTIFACT base-files 10.1ubuntu2.11 amd64
+VAULT_ARTIFACT base-passwd 3.5.44 amd64
+VAULT_ARTIFACT bash 4.4.18-2ubuntu1.3 amd64
+VAULT_ARTIFACT bsdutils 1:2.31.1-0.4ubuntu3.7 amd64
+VAULT_ARTIFACT bzip2 1.0.6-8.1ubuntu0.2 amd64
+VAULT_ARTIFACT ca-certificates 20230311ubuntu0.18.04.1 all
+VAULT_ARTIFACT coreutils 8.28-1ubuntu1 amd64
+VAULT_ARTIFACT dash 0.5.8-2.10 amd64
+VAULT_ARTIFACT debconf 1.5.66ubuntu1 all
+VAULT_ARTIFACT debianutils 4.8.4 amd64
+VAULT_ARTIFACT diffutils 1:3.6-1 amd64
+VAULT_ARTIFACT dotnet-apphost-pack-5.0 5.0.17-1+dotnet-vault+shared.84e5320ad4392e259539d361 amd64
+VAULT_ARTIFACT dotnet-host-5.0 5.0.17-1+dotnet-vault+shared.b5b86bf6bdfadf787968d7ca amd64
+VAULT_ARTIFACT dotnet-hostfxr-5.0 5.0.17-1+dotnet-vault+shared.b5e3334da3844e758c9e6022 amd64
+VAULT_ARTIFACT dotnet-integration 1-1+dotnet-vault+ubuntu18.04 all
+VAULT_ARTIFACT dotnet-runtime-5.0 5.0.17-1+dotnet-vault+shared.fd85d3a055e3f16c5b55c5fe amd64
+VAULT_ARTIFACT dotnet-runtime-deps-5.0 5.0.17-1+dotnet-vault+ubuntu18.04 amd64
+VAULT_ARTIFACT dotnet-sdk-5.0 5.0.104-1+dotnet-vault+shared.deb5463fb2db4ea1812ab083 amd64
+VAULT_ARTIFACT dotnet-targeting-pack-5.0 5.0.0-1+dotnet-vault+shared.d7bd2b41ff1d5de0ec8da257 amd64
+VAULT_ARTIFACT dotnet-templates-5.0 5.0.104-1+dotnet-vault+shared.b5e98bd9063d06dcc55c7751 amd64
+VAULT_ARTIFACT dotnet5 5.0.104-1+dotnet-vault+ubuntu18.04 amd64
+VAULT_ARTIFACT dpkg 1.19.0.5ubuntu2.4 amd64
+VAULT_ARTIFACT e2fsprogs 1.44.1-1ubuntu1.4 amd64
+VAULT_ARTIFACT fdisk 2.31.1-0.4ubuntu3.7 amd64
+VAULT_ARTIFACT findutils 4.6.0+git+20170828-2 amd64
+VAULT_ARTIFACT gcc-8-base 8.4.0-1ubuntu1~18.04 amd64
+VAULT_ARTIFACT gpgv 2.2.4-1ubuntu1.6 amd64
+VAULT_ARTIFACT grep 3.1-2build1 amd64
+VAULT_ARTIFACT gzip 1.6-5ubuntu1.2 amd64
+VAULT_ARTIFACT hostname 3.20 amd64
+VAULT_ARTIFACT init-system-helpers 1.51 all
+VAULT_ARTIFACT jq 1.5+dfsg-2 amd64
+VAULT_ARTIFACT libacl1 2.2.52-3build1 amd64
+VAULT_ARTIFACT libapt-pkg5.0 1.6.17 amd64
+VAULT_ARTIFACT libasn1-8-heimdal 7.5.0+dfsg-1ubuntu0.4 amd64
+VAULT_ARTIFACT libattr1 1:2.4.47-2build1 amd64
+VAULT_ARTIFACT libaudit-common 1:2.8.2-1ubuntu1.1 all
+VAULT_ARTIFACT libaudit1 1:2.8.2-1ubuntu1.1 amd64
+VAULT_ARTIFACT libblkid1 2.31.1-0.4ubuntu3.7 amd64
+VAULT_ARTIFACT libbz2-1.0 1.0.6-8.1ubuntu0.2 amd64
+VAULT_ARTIFACT libc-bin 2.27-3ubuntu1.6 amd64
+VAULT_ARTIFACT libc6 2.27-3ubuntu1.6 amd64
+VAULT_ARTIFACT libcap-ng0 0.7.7-3.1 amd64
+VAULT_ARTIFACT libcom-err2 1.44.1-1ubuntu1.4 amd64
+VAULT_ARTIFACT libcurl4 7.58.0-2ubuntu3.24 amd64
+VAULT_ARTIFACT libdb5.3 5.3.28-13.1ubuntu1.1 amd64
+VAULT_ARTIFACT libdebconfclient0 0.213ubuntu1 amd64
+VAULT_ARTIFACT libexpat1 2.2.5-3ubuntu0.9 amd64
+VAULT_ARTIFACT libext2fs2 1.44.1-1ubuntu1.4 amd64
+VAULT_ARTIFACT libfdisk1 2.31.1-0.4ubuntu3.7 amd64
+VAULT_ARTIFACT libffi6 3.2.1-8 amd64
+VAULT_ARTIFACT libgcc1 1:8.4.0-1ubuntu1~18.04 amd64
+VAULT_ARTIFACT libgcrypt20 1.8.1-4ubuntu1.3 amd64
+VAULT_ARTIFACT libgmp10 2:6.1.2+dfsg-2ubuntu0.1 amd64
+VAULT_ARTIFACT libgnutls30 3.5.18-1ubuntu1.6 amd64
+VAULT_ARTIFACT libgpg-error0 1.27-6 amd64
+VAULT_ARTIFACT libgssapi-krb5-2 1.16-2ubuntu0.4 amd64
+VAULT_ARTIFACT libgssapi3-heimdal 7.5.0+dfsg-1ubuntu0.4 amd64
+VAULT_ARTIFACT libhcrypto4-heimdal 7.5.0+dfsg-1ubuntu0.4 amd64
+VAULT_ARTIFACT libheimbase1-heimdal 7.5.0+dfsg-1ubuntu0.4 amd64
+VAULT_ARTIFACT libheimntlm0-heimdal 7.5.0+dfsg-1ubuntu0.4 amd64
+VAULT_ARTIFACT libhogweed4 3.4.1-0ubuntu0.18.04.1 amd64
+VAULT_ARTIFACT libhx509-5-heimdal 7.5.0+dfsg-1ubuntu0.4 amd64
+VAULT_ARTIFACT libicu60 60.2-3ubuntu3.2 amd64
+VAULT_ARTIFACT libidn2-0 2.0.4-1.1ubuntu0.2 amd64
+VAULT_ARTIFACT libjq1 1.5+dfsg-2 amd64
+VAULT_ARTIFACT libk5crypto3 1.16-2ubuntu0.4 amd64
+VAULT_ARTIFACT libkeyutils1 1.5.9-9.2ubuntu2.1 amd64
+VAULT_ARTIFACT libkrb5-26-heimdal 7.5.0+dfsg-1ubuntu0.4 amd64
+VAULT_ARTIFACT libkrb5-3 1.16-2ubuntu0.4 amd64
+VAULT_ARTIFACT libkrb5support0 1.16-2ubuntu0.4 amd64
+VAULT_ARTIFACT libldap-2.4-2 2.4.45+dfsg-1ubuntu1.11 amd64
+VAULT_ARTIFACT libldap-common 2.4.45+dfsg-1ubuntu1.11 all
+VAULT_ARTIFACT liblz4-1 0.0~r131-2ubuntu3.1 amd64
+VAULT_ARTIFACT liblzma5 5.2.2-1.3ubuntu0.1 amd64
+VAULT_ARTIFACT libmount1 2.31.1-0.4ubuntu3.7 amd64
+VAULT_ARTIFACT libmpdec2 2.4.2-1ubuntu1 amd64
+VAULT_ARTIFACT libncurses5 6.1-1ubuntu1.18.04.1 amd64
+VAULT_ARTIFACT libncursesw5 6.1-1ubuntu1.18.04.1 amd64
+VAULT_ARTIFACT libnettle6 3.4.1-0ubuntu0.18.04.1 amd64
+VAULT_ARTIFACT libnghttp2-14 1.30.0-1ubuntu1 amd64
+VAULT_ARTIFACT libonig4 6.7.0-1 amd64
+VAULT_ARTIFACT libp11-kit0 0.23.9-2ubuntu0.1 amd64
+VAULT_ARTIFACT libpam-modules 1.1.8-3.6ubuntu2.18.04.6 amd64
+VAULT_ARTIFACT libpam-modules-bin 1.1.8-3.6ubuntu2.18.04.6 amd64
+VAULT_ARTIFACT libpam-runtime 1.1.8-3.6ubuntu2.18.04.6 all
+VAULT_ARTIFACT libpam0g 1.1.8-3.6ubuntu2.18.04.6 amd64
+VAULT_ARTIFACT libpcre3 2:8.39-9ubuntu0.1 amd64
+VAULT_ARTIFACT libprocps6 2:3.3.12-3ubuntu1.2 amd64
+VAULT_ARTIFACT libpsl5 0.19.1-5build1 amd64
+VAULT_ARTIFACT libpython3-stdlib 3.6.7-1~18.04 amd64
+VAULT_ARTIFACT libpython3.6-minimal 3.6.9-1~18.04ubuntu1.12 amd64
+VAULT_ARTIFACT libpython3.6-stdlib 3.6.9-1~18.04ubuntu1.12 amd64
+VAULT_ARTIFACT libreadline7 7.0-3 amd64
+VAULT_ARTIFACT libroken18-heimdal 7.5.0+dfsg-1ubuntu0.4 amd64
+VAULT_ARTIFACT librtmp1 2.4+20151223.gitfa8646d.1-1 amd64
+VAULT_ARTIFACT libsasl2-2 2.1.27~101-g0780600+dfsg-3ubuntu2.4 amd64
+VAULT_ARTIFACT libsasl2-modules-db 2.1.27~101-g0780600+dfsg-3ubuntu2.4 amd64
+VAULT_ARTIFACT libseccomp2 2.5.1-1ubuntu1~18.04.2 amd64
+VAULT_ARTIFACT libselinux1 2.7-2build2 amd64
+VAULT_ARTIFACT libsemanage-common 2.7-2build2 all
+VAULT_ARTIFACT libsemanage1 2.7-2build2 amd64
+VAULT_ARTIFACT libsepol1 2.7-1ubuntu0.1 amd64
+VAULT_ARTIFACT libsmartcols1 2.31.1-0.4ubuntu3.7 amd64
+VAULT_ARTIFACT libsqlite3-0 3.22.0-1ubuntu0.7 amd64
+VAULT_ARTIFACT libss2 1.44.1-1ubuntu1.4 amd64
+VAULT_ARTIFACT libssl1.1 1.1.1-1ubuntu2.1~18.04.23 amd64
+VAULT_ARTIFACT libstdc++6 8.4.0-1ubuntu1~18.04 amd64
+VAULT_ARTIFACT libsystemd0 237-3ubuntu10.57 amd64
+VAULT_ARTIFACT libtasn1-6 4.13-2 amd64
+VAULT_ARTIFACT libtinfo5 6.1-1ubuntu1.18.04.1 amd64
+VAULT_ARTIFACT libudev1 237-3ubuntu10.57 amd64
+VAULT_ARTIFACT libunistring2 0.9.9-0ubuntu2 amd64
+VAULT_ARTIFACT libunwind8 1.2.1-8ubuntu0.1 amd64
+VAULT_ARTIFACT libuuid1 2.31.1-0.4ubuntu3.7 amd64
+VAULT_ARTIFACT libwind0-heimdal 7.5.0+dfsg-1ubuntu0.4 amd64
+VAULT_ARTIFACT libzstd1 1.3.3+dfsg-2ubuntu1.2 amd64
+VAULT_ARTIFACT login 1:4.5-1ubuntu2.5 amd64
+VAULT_ARTIFACT lsb-base 9.20170808ubuntu1 all
+VAULT_ARTIFACT mawk 1.3.3-17ubuntu3 amd64
+VAULT_ARTIFACT mime-support 3.60ubuntu1 all
+VAULT_ARTIFACT mount 2.31.1-0.4ubuntu3.7 amd64
+VAULT_ARTIFACT ncurses-base 6.1-1ubuntu1.18.04.1 all
+VAULT_ARTIFACT ncurses-bin 6.1-1ubuntu1.18.04.1 amd64
+VAULT_ARTIFACT netstandard-targeting-pack-2.1 2.1.0-1+dotnet-vault+shared.cf64b7c4195dd7b8d78a4ef3 amd64
+VAULT_ARTIFACT openssl 1.1.1-1ubuntu2.1~18.04.23 amd64
+VAULT_ARTIFACT passwd 1:4.5-1ubuntu2.5 amd64
+VAULT_ARTIFACT perl-base 5.26.1-6ubuntu0.7 amd64
+VAULT_ARTIFACT procps 2:3.3.12-3ubuntu1.2 amd64
+VAULT_ARTIFACT python3 3.6.7-1~18.04 amd64
+VAULT_ARTIFACT python3-minimal 3.6.7-1~18.04 amd64
+VAULT_ARTIFACT python3.6 3.6.9-1~18.04ubuntu1.12 amd64
+VAULT_ARTIFACT python3.6-minimal 3.6.9-1~18.04ubuntu1.12 amd64
+VAULT_ARTIFACT readline-common 7.0-3 all
+VAULT_ARTIFACT sed 4.4-2 amd64
+VAULT_ARTIFACT sensible-utils 0.0.12 all
+VAULT_ARTIFACT sysvinit-utils 2.88dsf-59.10ubuntu1 amd64
+VAULT_ARTIFACT tar 1.29b-2ubuntu0.4 amd64
+VAULT_ARTIFACT tzdata 2023c-0ubuntu0.18.04 all
+VAULT_ARTIFACT ubuntu-keyring 2018.09.18.1~18.04.2 all
+VAULT_ARTIFACT util-linux 2.31.1-0.4ubuntu3.7 amd64
+VAULT_ARTIFACT zlib1g 1:1.2.11.dfsg-0ubuntu2.2 amd64
+
+VAULT_STAGE install pass
+
+VAULT_STAGE host start
+.NET SDK (reflecting any global.json):
+ Version:   5.0.104
+ Commit:    ca6b6acadb
+
+Runtime Environment:
+ OS Name:     ubuntu
+ OS Version:  18.04
+ OS Platform: Linux
+ RID:         ubuntu.18.04-x64
+ Base Path:   /usr/lib/dotnet/.packages/dotnet-sdk-5.0/sdk/5.0.104/
+
+Host (useful for support):
+  Version: 5.0.17
+  Commit:  6a98414363
+
+.NET SDKs installed:
+  5.0.104 [/usr/lib/dotnet/sdk]
+
+.NET runtimes installed:
+  Microsoft.AspNetCore.App 5.0.4 [/usr/lib/dotnet/shared/Microsoft.AspNetCore.App]
+  Microsoft.AspNetCore.App 5.0.17 [/usr/lib/dotnet/shared/Microsoft.AspNetCore.App]
+  Microsoft.NETCore.App 5.0.4 [/usr/lib/dotnet/shared/Microsoft.NETCore.App]
+  Microsoft.NETCore.App 5.0.17 [/usr/lib/dotnet/shared/Microsoft.NETCore.App]
+
+To install additional .NET runtimes or SDKs:
+  https://aka.ms/dotnet-download
+
+VAULT_STAGE host pass
+
+VAULT_STAGE template start
+Getting ready...
+The template &quot;Console Application&quot; was created successfully.
+
+VAULT_STAGE template pass
+
+VAULT_STAGE restore start
+  Determining projects to restore...
+  Restored /application-test/application-test.csproj (in 58 ms).
+
+VAULT_STAGE restore pass
+
+VAULT_STAGE build start
+Microsoft (R) Build Engine version 16.8.3+39993bd9d for .NET
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+  application-test -&gt; /application-test/bin/Debug/net5.0/application-test.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.39
+
+VAULT_STAGE build pass
+
+VAULT_STAGE run start
+vault-probe-ok
+
+VAULT_STAGE run pass
+
+VAULT_STAGE publish start
+Microsoft (R) Build Engine version 16.8.3+39993bd9d for .NET
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+  application-test -&gt; /application-test/bin/Debug/net5.0/application-test.dll
+  application-test -&gt; /published/
+
+VAULT_STAGE publish pass
+
+VAULT_STAGE runtime-only start
+dpkg: warning: ignoring request to remove dotnet-common which isn&#x27;t installed
+dpkg: warning: ignoring request to remove dotnet-host which isn&#x27;t installed
+(Reading database ... 10749 files and directories currently installed.)
+Removing dotnet5 (5.0.104-1+dotnet-vault+ubuntu18.04) ...
+Removing dotnet-sdk-5.0 (5.0.104-1+dotnet-vault+shared.deb5463fb2db4ea1812ab083) ...
+Purging configuration files for dotnet-sdk-5.0 (5.0.104-1+dotnet-vault+shared.deb5463fb2db4ea1812ab083) ...
+Removing dotnet-targeting-pack-5.0 (5.0.0-1+dotnet-vault+shared.d7bd2b41ff1d5de0ec8da257) ...
+Purging configuration files for dotnet-targeting-pack-5.0 (5.0.0-1+dotnet-vault+shared.d7bd2b41ff1d5de0ec8da257) ...
+Removing dotnet-templates-5.0 (5.0.104-1+dotnet-vault+shared.b5e98bd9063d06dcc55c7751) ...
+Purging configuration files for dotnet-templates-5.0 (5.0.104-1+dotnet-vault+shared.b5e98bd9063d06dcc55c7751) ...
+Removing netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+shared.cf64b7c4195dd7b8d78a4ef3) ...
+Purging configuration files for netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+shared.cf64b7c4195dd7b8d78a4ef3) ...
+Removing aspnetcore-runtime-5.0 (5.0.17-1+dotnet-vault+shared.beaf29764c0605f3ea6338d2) ...
+Purging configuration files for aspnetcore-runtime-5.0 (5.0.17-1+dotnet-vault+shared.beaf29764c0605f3ea6338d2) ...
+Removing aspnetcore-targeting-pack-5.0 (5.0.0-1+dotnet-vault+shared.5f2f0626aba323641796e8a2) ...
+Purging configuration files for aspnetcore-targeting-pack-5.0 (5.0.0-1+dotnet-vault+shared.5f2f0626aba323641796e8a2) ...
+Removing dotnet-apphost-pack-5.0 (5.0.17-1+dotnet-vault+shared.84e5320ad4392e259539d361) ...
+Purging configuration files for dotnet-apphost-pack-5.0 (5.0.17-1+dotnet-vault+shared.84e5320ad4392e259539d361) ...
+vault-probe-ok
+
+VAULT_STAGE runtime-only pass
+
+VAULT_STAGE purge start
+(Reading database ... 7626 files and directories currently installed.)
+Removing dotnet-runtime-5.0 (5.0.17-1+dotnet-vault+shared.fd85d3a055e3f16c5b55c5fe) ...
+Purging configuration files for dotnet-runtime-5.0 (5.0.17-1+dotnet-vault+shared.fd85d3a055e3f16c5b55c5fe) ...
+Removing dotnet-hostfxr-5.0 (5.0.17-1+dotnet-vault+shared.b5e3334da3844e758c9e6022) ...
+Purging configuration files for dotnet-hostfxr-5.0 (5.0.17-1+dotnet-vault+shared.b5e3334da3844e758c9e6022) ...
+Removing dotnet-host-5.0 (5.0.17-1+dotnet-vault+shared.b5b86bf6bdfadf787968d7ca) ...
+Purging configuration files for dotnet-host-5.0 (5.0.17-1+dotnet-vault+shared.b5b86bf6bdfadf787968d7ca) ...
+Removing dotnet-runtime-deps-5.0 (5.0.17-1+dotnet-vault+ubuntu18.04) ...
+Removing dotnet-integration (1-1+dotnet-vault+ubuntu18.04) ...
+Purging configuration files for dotnet-integration (1-1+dotnet-vault+ubuntu18.04) ...
+
+VAULT_STAGE purge pass
+adduser 3.116ubuntu1 all
+apt 1.6.17 amd64
+base-files 10.1ubuntu2.11 amd64
+base-passwd 3.5.44 amd64
+bash 4.4.18-2ubuntu1.3 amd64
+bsdutils 1:2.31.1-0.4ubuntu3.7 amd64
+bzip2 1.0.6-8.1ubuntu0.2 amd64
+ca-certificates 20230311ubuntu0.18.04.1 all
+coreutils 8.28-1ubuntu1 amd64
+dash 0.5.8-2.10 amd64
+debconf 1.5.66ubuntu1 all
+debianutils 4.8.4 amd64
+diffutils 1:3.6-1 amd64
+dpkg 1.19.0.5ubuntu2.4 amd64
+e2fsprogs 1.44.1-1ubuntu1.4 amd64
+fdisk 2.31.1-0.4ubuntu3.7 amd64
+findutils 4.6.0+git+20170828-2 amd64
+gcc-8-base 8.4.0-1ubuntu1~18.04 amd64
+gpgv 2.2.4-1ubuntu1.6 amd64
+grep 3.1-2build1 amd64
+gzip 1.6-5ubuntu1.2 amd64
+hostname 3.20 amd64
+init-system-helpers 1.51 all
+jq 1.5+dfsg-2 amd64
+libacl1 2.2.52-3build1 amd64
+libapt-pkg5.0 1.6.17 amd64
+libasn1-8-heimdal 7.5.0+dfsg-1ubuntu0.4 amd64
+libattr1 1:2.4.47-2build1 amd64
+libaudit-common 1:2.8.2-1ubuntu1.1 all
+libaudit1 1:2.8.2-1ubuntu1.1 amd64
+libblkid1 2.31.1-0.4ubuntu3.7 amd64
+libbz2-1.0 1.0.6-8.1ubuntu0.2 amd64
+libc-bin 2.27-3ubuntu1.6 amd64
+libc6 2.27-3ubuntu1.6 amd64
+libcap-ng0 0.7.7-3.1 amd64
+libcom-err2 1.44.1-1ubuntu1.4 amd64
+libcurl4 7.58.0-2ubuntu3.24 amd64
+libdb5.3 5.3.28-13.1ubuntu1.1 amd64
+libdebconfclient0 0.213ubuntu1 amd64
+libexpat1 2.2.5-3ubuntu0.9 amd64
+libext2fs2 1.44.1-1ubuntu1.4 amd64
+libfdisk1 2.31.1-0.4ubuntu3.7 amd64
+libffi6 3.2.1-8 amd64
+libgcc1 1:8.4.0-1ubuntu1~18.04 amd64
+libgcrypt20 1.8.1-4ubuntu1.3 amd64
+libgmp10 2:6.1.2+dfsg-2ubuntu0.1 amd64
+libgnutls30 3.5.18-1ubuntu1.6 amd64
+libgpg-error0 1.27-6 amd64
+libgssapi-krb5-2 1.16-2ubuntu0.4 amd64
+libgssapi3-heimdal 7.5.0+dfsg-1ubuntu0.4 amd64
+libhcrypto4-heimdal 7.5.0+dfsg-1ubuntu0.4 amd64
+libheimbase1-heimdal 7.5.0+dfsg-1ubuntu0.4 amd64
+libheimntlm0-heimdal 7.5.0+dfsg-1ubuntu0.4 amd64
+libhogweed4 3.4.1-0ubuntu0.18.04.1 amd64
+libhx509-5-heimdal 7.5.0+dfsg-1ubuntu0.4 amd64
+libicu60 60.2-3ubuntu3.2 amd64
+libidn2-0 2.0.4-1.1ubuntu0.2 amd64
+libjq1 1.5+dfsg-2 amd64
+libk5crypto3 1.16-2ubuntu0.4 amd64
+libkeyutils1 1.5.9-9.2ubuntu2.1 amd64
+libkrb5-26-heimdal 7.5.0+dfsg-1ubuntu0.4 amd64
+libkrb5-3 1.16-2ubuntu0.4 amd64
+libkrb5support0 1.16-2ubuntu0.4 amd64
+libldap-2.4-2 2.4.45+dfsg-1ubuntu1.11 amd64
+libldap-common 2.4.45+dfsg-1ubuntu1.11 all
+liblz4-1 0.0~r131-2ubuntu3.1 amd64
+liblzma5 5.2.2-1.3ubuntu0.1 amd64
+libmount1 2.31.1-0.4ubuntu3.7 amd64
+libmpdec2 2.4.2-1ubuntu1 amd64
+libncurses5 6.1-1ubuntu1.18.04.1 amd64
+libncursesw5 6.1-1ubuntu1.18.04.1 amd64
+libnettle6 3.4.1-0ubuntu0.18.04.1 amd64
+libnghttp2-14 1.30.0-1ubuntu1 amd64
+libonig4 6.7.0-1 amd64
+libp11-kit0 0.23.9-2ubuntu0.1 amd64
+libpam-modules 1.1.8-3.6ubuntu2.18.04.6 amd64
+libpam-modules-bin 1.1.8-3.6ubuntu2.18.04.6 amd64
+libpam-runtime 1.1.8-3.6ubuntu2.18.04.6 all
+libpam0g 1.1.8-3.6ubuntu2.18.04.6 amd64
+libpcre3 2:8.39-9ubuntu0.1 amd64
+libprocps6 2:3.3.12-3ubuntu1.2 amd64
+libpsl5 0.19.1-5build1 amd64
+libpython3-stdlib 3.6.7-1~18.04 amd64
+libpython3.6-minimal 3.6.9-1~18.04ubuntu1.12 amd64
+libpython3.6-stdlib 3.6.9-1~18.04ubuntu1.12 amd64
+libreadline7 7.0-3 amd64
+libroken18-heimdal 7.5.0+dfsg-1ubuntu0.4 amd64
+librtmp1 2.4+20151223.gitfa8646d.1-1 amd64
+libsasl2-2 2.1.27~101-g0780600+dfsg-3ubuntu2.4 amd64
+libsasl2-modules-db 2.1.27~101-g0780600+dfsg-3ubuntu2.4 amd64
+libseccomp2 2.5.1-1ubuntu1~18.04.2 amd64
+libselinux1 2.7-2build2 amd64
+libsemanage-common 2.7-2build2 all
+libsemanage1 2.7-2build2 amd64
+libsepol1 2.7-1ubuntu0.1 amd64
+libsmartcols1 2.31.1-0.4ubuntu3.7 amd64
+libsqlite3-0 3.22.0-1ubuntu0.7 amd64
+libss2 1.44.1-1ubuntu1.4 amd64
+libssl1.1 1.1.1-1ubuntu2.1~18.04.23 amd64
+libstdc++6 8.4.0-1ubuntu1~18.04 amd64
+libsystemd0 237-3ubuntu10.57 amd64
+libtasn1-6 4.13-2 amd64
+libtinfo5 6.1-1ubuntu1.18.04.1 amd64
+libudev1 237-3ubuntu10.57 amd64
+libunistring2 0.9.9-0ubuntu2 amd64
+libunwind8 1.2.1-8ubuntu0.1 amd64
+libuuid1 2.31.1-0.4ubuntu3.7 amd64
+libwind0-heimdal 7.5.0+dfsg-1ubuntu0.4 amd64
+libzstd1 1.3.3+dfsg-2ubuntu1.2 amd64
+login 1:4.5-1ubuntu2.5 amd64
+lsb-base 9.20170808ubuntu1 all
+mawk 1.3.3-17ubuntu3 amd64
+mime-support 3.60ubuntu1 all
+mount 2.31.1-0.4ubuntu3.7 amd64
+ncurses-base 6.1-1ubuntu1.18.04.1 all
+ncurses-bin 6.1-1ubuntu1.18.04.1 amd64
+openssl 1.1.1-1ubuntu2.1~18.04.23 amd64
+passwd 1:4.5-1ubuntu2.5 amd64
+perl-base 5.26.1-6ubuntu0.7 amd64
+procps 2:3.3.12-3ubuntu1.2 amd64
+python3 3.6.7-1~18.04 amd64
+python3-minimal 3.6.7-1~18.04 amd64
+python3.6 3.6.9-1~18.04ubuntu1.12 amd64
+python3.6-minimal 3.6.9-1~18.04ubuntu1.12 amd64
+readline-common 7.0-3 all
+sed 4.4-2 amd64
+sensible-utils 0.0.12 all
+sysvinit-utils 2.88dsf-59.10ubuntu1 amd64
+tar 1.29b-2ubuntu0.4 amd64
+tzdata 2023c-0ubuntu0.18.04 all
+ubuntu-keyring 2018.09.18.1~18.04.2 all
+util-linux 2.31.1-0.4ubuntu3.7 amd64
+zlib1g 1:1.2.11.dfsg-0ubuntu2.2 amd64
+NAME=&quot;Ubuntu&quot;
+VERSION=&quot;18.04.6 LTS (Bionic Beaver)&quot;
+ID=ubuntu
+ID_LIKE=debian
+PRETTY_NAME=&quot;Ubuntu 18.04.6 LTS&quot;
+VERSION_ID=&quot;18.04&quot;
+HOME_URL=&quot;https://www.ubuntu.com/&quot;
+SUPPORT_URL=&quot;https://help.ubuntu.com/&quot;
+BUG_REPORT_URL=&quot;https://bugs.launchpad.net/ubuntu/&quot;
+PRIVACY_POLICY_URL=&quot;https://www.ubuntu.com/legal/terms-and-policies/privacy-policy&quot;
+VERSION_CODENAME=bionic
+UBUNTU_CODENAME=bionic
+Linux adcf1a61dec7 7.0.0-44-generic #44-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov  6 02:38:04 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+</pre>
+</main>
+<footer>Observed test evidence, not a general support guarantee. Packages preserve upstream lifecycle status.</footer>
+</body>
+</html>

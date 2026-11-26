@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Upstream .NET SDKs and runtimes packaged for Debian and Ubuntu.">
+  <title>Home · Dotnet Vault</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="site.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <a href="/" aria-current="page">Dotnet Vault</a>
+  <nav aria-label="Main navigation">
+    <a href="compatibility.html">Compatibility</a>
+  </nav>
+</header>
+<main>
+<div class="home">
+  <section class="welcome" aria-labelledby="welcome-title">
+    <h1 id="welcome-title">Upstream .NET for Debian and Ubuntu</h1>
+    <p class="intro">Install SDKs and runtimes from official upstream .NET tarballs with APT, from current releases to the older toolchains your projects still need.</p>
+    <div class="welcome-actions">
+      <a class="setup-link" href="/#apt-setup">Set up APT</a>
+      <a href="compatibility.html">View the compatibility matrix</a>
+      <a href="https://github.com/fisbm/dotnet-vault">View source on GitHub</a>
+    </div>
+  </section>
+
+  <section class="why-vault home-section" aria-labelledby="why-title">
+    <h2 id="why-title">Why we built the Vault</h2>
+    <p>It started with an intermittent crash. Parallel builds and tests on Ubuntu sometimes aborted with a fatal CoreCLR error. The same workload worked with Microsoft’s binaries, which bundled their own copy of <code>libunwind</code>. Microsoft directed users to Ubuntu for a fix to Canonical’s .NET packages. Those packages linked against Ubuntu’s system <code>libunwind</code>, pushing the investigation one layer down to the library. The libunwind project had merged a fix, but getting it into the affected Ubuntu packages was a separate job. <a href="https://github.com/dotnet/runtime/issues/130577">Read .NET runtime issue #130577</a> and the <a href="https://github.com/libunwind/libunwind/pull/993">upstream libunwind fix</a>.</p>
+    <figure class="issue-comic">
+      <img src="dependency-handoff.webp" width="1754" height="897" alt="Microsoft points to Canonical and says, ‘That’s Canonical’s problem.’ Canonical points to libunwind and says, ‘That’s libunwind’s problem.’ A confused, bearded libunwind shrugs and asks, ‘Who is .NET, and why should I care?’" loading="lazy">
+      <figcaption>A satirical take on how responsibility moved between projects.</figcaption>
+    </figure>
+    <p class="production-question"><strong>What if a runtime regression like this hits production?</strong> A broken build delays a release. A runtime process that aborts under load can take a service down while you’re still figuring out which dependency changed. If the fix is already in the upstream binaries, you want a way to deploy or roll back through the same package manager you use every day.</p>
+    <p>For you, .NET is the toolchain your builds and services depend on. For Canonical, it’s one package family among thousands. For libunwind, .NET is one downstream consumer, and shipping a patched Ubuntu package is outside its remit.</p>
+    <p>Microsoft closed the ticket and told Ubuntu to fix it. By the time the Vault launched, nearly five months after the first report, developers using the affected Ubuntu packages were still waiting for a fix. Microsoft and Canonical dropped the ball and left their users to work around a crash that could kill a build halfway through.</p>
+    <p>Microsoft has a direct stake in keeping its tarballs working. Developers use them for manual installs, and Microsoft uses them to build its <a href="https://github.com/dotnet/dotnet-docker/blob/main/src/sdk/10.0/noble/amd64/Dockerfile">official container images</a>. For Ubuntu, <a href="https://learn.microsoft.com/en-us/dotnet/core/install/linux-ubuntu-decision">Microsoft leaves APT delivery to Canonical</a>. That puts the binary you get, and when you get a fix, at the mercy of the distro’s build choices and release schedule.</p>
+    <p>Now imagine you inherit a .NET 5 application on an industrial controller running an old Ubuntu release. You need to fix one bug, but first you have to find an SDK that can build the app and a runtime that works on the controller. Microsoft ended support for .NET 5 in 2022, and the Ubuntu release may be past its own support window. Vendors can point to their end-of-life policies. You still have to keep the machine running, and porting the app or upgrading the controller’s OS could turn one bug fix into a much bigger job. If only the factory floor followed the <a href="https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core">support calendar</a>.</p>
+    <p>Dotnet Vault packages Microsoft’s upstream SDK and runtime binaries for APT, preserving native components shipped in the tarballs. Debian and Ubuntu supply the remaining system libraries. The <a href="compatibility.html">compatibility matrix</a> shows what we tested on each distro release, with a log behind every recorded result.</p>
+  </section>
+
+  <section id="apt-setup" class="home-section" aria-labelledby="apt-title">
+    <h2 id="apt-title">Set up the Vault in APT</h2>
+    <p>All listed suites publish an <code>amd64</code> index. Suites marked with an asterisk also publish <code>arm64</code> and <code>armhf</code> indexes.</p>
+    <ul>
+      <li><strong>Debian</strong> <code>debian9</code>, <code>debian10</code>*, <code>debian11</code>, <code>debian12</code>*, <code>debian13</code>*</li>
+      <li><strong>Ubuntu</strong> <code>ubuntu16.04</code>, <code>ubuntu18.04</code>, <code>ubuntu20.04</code>, <code>ubuntu22.04</code>, <code>ubuntu24.04</code>*, <code>ubuntu26.04</code>*</li>
+      <li><strong>Ubuntu 16.04 portable profile</strong> <code>ubuntu16.04portable</code> for .NET Core 2.0 on <code>amd64</code></li>
+    </ul>
+    <p>Package availability varies by suite and architecture. See the <a href="compatibility.html">compatibility matrix</a> for tested combinations.</p>
+
+    <div id="apt-terms">
+      <p><a href="#disclaimer-title">Read the terms and disclaimers</a> before setting up the Vault.</p>
+      <label>
+        <input type="checkbox" id="apt-terms-accepted" aria-controls="apt-instructions" autocomplete="off" disabled>
+        I fully agree with the terms and disclaimers laid out at the bottom of this page
+      </label>
+      <noscript><p>Enable JavaScript to accept the terms and show the setup instructions.</p></noscript>
+    </div>
+
+    <div class="setup-options" id="apt-instructions" hidden>
+      <div class="setup-tabs" role="tablist" aria-label="APT configuration" hidden>
+        <button type="button" role="tab" id="tab-sources" aria-controls="setup-sources">Modern</button>
+        <button type="button" role="tab" id="tab-list" aria-controls="setup-list">Legacy</button>
+        <button type="button" role="tab" id="tab-script" aria-controls="setup-script">install.sh</button>
+      </div>
+
+      <section class="setup-panel" id="setup-sources" aria-labelledby="sources-title">
+        <h3 id="sources-title">Use a deb822 source and an armored key</h3>
+        <p>This example uses <strong>Debian 13 on amd64</strong>. Replace <code>debian13</code> with your distro’s Vault suite and <code>amd64</code> with your architecture.</p>
+        <p>If <code>jq</code> is missing, install it from your distro’s APT sources before adding the Vault source.</p>
+        <pre><code>sudo apt-get update
+sudo apt-get install --no-install-recommends jq</code></pre>
+        <p>For APT 1.4 or newer, download the <a href="/dotnet-vault-archive-keyring.asc">ASCII-armored public key</a> and inspect its primary fingerprint.</p>
+        <pre><code>curl -fL -o dotnet-vault-archive-keyring.asc \
+  https://dotnet-vault.fis.bm/dotnet-vault-archive-keyring.asc
+(
+  set -e
+  key_home=$(mktemp -d)
+  trap 'rm -rf -- "$key_home"' EXIT
+  gpg --no-options --batch --homedir "$key_home" --import dotnet-vault-archive-keyring.asc
+  gpg --no-options --batch --homedir "$key_home" --fingerprint
+)</code></pre>
+        <p>Check that there is one primary key, <strong>Dotnet Vault &lt;dotnet-vault@fis.bm&gt;</strong>, with fingerprint <code>BC6B 9EC6 E41B 46D8 E399 9E7B E555 3670 2A95 23FC</code>. If it matches, install it.</p>
+        <pre><code>sudo install -D -m 0644 dotnet-vault-archive-keyring.asc \
+  /etc/apt/keyrings/dotnet-vault-archive-keyring.asc</code></pre>
+        <p>Save this as <code>/etc/apt/sources.list.d/dotnet-vault.sources</code>.</p>
+        <pre><code>Types: deb
+URIs: https://dotnet-vault.fis.bm/apt
+Suites: debian13
+Components: main
+Architectures: amd64
+Signed-By: /etc/apt/keyrings/dotnet-vault-archive-keyring.asc</code></pre>
+        <p>Run <code>sudo apt-get update</code> to fetch and verify the signed indexes.</p>
+      </section>
+
+      <section class="setup-panel" id="setup-list" aria-labelledby="list-title">
+        <h3 id="list-title">Use a one-line source and a binary key</h3>
+        <p>This example uses <strong>Debian 13 on amd64</strong>. Replace <code>debian13</code> with your distro’s Vault suite and <code>amd64</code> with your architecture.</p>
+        <p>If <code>jq</code> is missing, install it from your distro’s APT sources before adding the Vault source.</p>
+        <pre><code>sudo apt-get update
+sudo apt-get install --no-install-recommends jq</code></pre>
+        <p>For older APT clients with <code>signed-by</code> support, download the <a href="/dotnet-vault-archive-keyring.gpg">binary public key</a> and inspect its primary fingerprint.</p>
+        <pre><code>curl -fL -o dotnet-vault-archive-keyring.gpg \
+  https://dotnet-vault.fis.bm/dotnet-vault-archive-keyring.gpg
+(
+  set -e
+  key_home=$(mktemp -d)
+  trap 'rm -rf -- "$key_home"' EXIT
+  gpg --no-options --batch --homedir "$key_home" --import dotnet-vault-archive-keyring.gpg
+  gpg --no-options --batch --homedir "$key_home" --fingerprint
+)</code></pre>
+        <p>Check that there is one primary key, <strong>Dotnet Vault &lt;dotnet-vault@fis.bm&gt;</strong>, with fingerprint <code>BC6B 9EC6 E41B 46D8 E399 9E7B E555 3670 2A95 23FC</code>. If it matches, install it.</p>
+        <pre><code>sudo install -D -m 0644 dotnet-vault-archive-keyring.gpg \
+  /etc/apt/keyrings/dotnet-vault-archive-keyring.gpg</code></pre>
+        <p>Save this as a single line in <code>/etc/apt/sources.list.d/dotnet-vault.list</code>.</p>
+        <pre><code>deb [arch=amd64 signed-by=/etc/apt/keyrings/dotnet-vault-archive-keyring.gpg] https://dotnet-vault.fis.bm/apt debian13 main</code></pre>
+        <p>Run <code>sudo apt-get update</code>. Older clients may need <code>apt-transport-https</code> and current CA certificates from their own distro.</p>
+      </section>
+
+      <section class="setup-panel" id="setup-script" aria-labelledby="script-title">
+        <h3 id="script-title">Set up the signed source with a script</h3>
+        <p>Download <a href="install.sh" download>install.sh</a> in your browser or with <code>curl</code>.</p>
+        <pre><code>curl -fL -o install.sh https://dotnet-vault.fis.bm/install.sh</code></pre>
+        <p>Run the script to detect your Debian or Ubuntu suite and architecture, choose a source format for your APT version, and verify the signing key and repository before adding the source.</p>
+        <pre><code>sudo sh ./install.sh</code></pre>
+        <p>If prerequisites are missing, the script uses your configured APT sources to install them and any required dependencies.</p>
+        <ul>
+          <li><code>curl</code> to download the Vault key.</li>
+          <li><code>gpg</code> to check its fingerprint, or <code>gnupg</code> on older distros that provide the command through that package.</li>
+          <li>The distro’s <code>jq</code> package, including any libraries it requires.</li>
+          <li><code>ca-certificates</code> if the system CA bundle is missing.</li>
+          <li><code>apt-transport-https</code> if APT is older than 1.5 and lacks HTTPS support.</li>
+        </ul>
+        <p>Use <code>--format modern</code> or <code>--format legacy</code> to choose the source format, and <code>--suite</code> to specify a suite yourself. You can use either flag on its own.</p>
+        <pre><code>sudo sh ./install.sh --format legacy --suite debian13</code></pre>
+        <p>For .NET Core 2.0 on Ubuntu 16.04 amd64, select the portable profile with <code>--suite ubuntu16.04portable</code>.</p>
+        <p>By default the script also prefers Vault .NET packages over Debian and Ubuntu builds. The Vault priority of 1001 permits downgrades. Pass <code>--no-deprioritize</code> to skip writing these preferences. See <a href="#apt-priority">Deprioritize distro .NET packages</a> for the rules.</p>
+        <p>To remove the Vault from APT, run the command below. It removes the Vault source and its preference file. Installed SDKs and runtimes stay in place.</p>
+        <pre><code>sudo sh ./install.sh --remove</code></pre>
+
+        <section class="setup-derivatives" aria-labelledby="derivatives-title">
+          <h4 id="derivatives-title">Ubuntu and Debian derivatives</h4>
+          <p>Vault packages may work on derivatives that ship compatible system libraries. We haven’t tested the derivatives below. Check which Ubuntu or Debian release your distribution is based on, then pass the matching Vault suite to the installer you downloaded above.</p>
+          <p><strong>Pop!_OS 26.04 LTS</strong> uses Ubuntu 26.04 as its base. <a href="https://system76.com/download-pop/">System76 release notes</a></p>
+          <pre><code>sudo sh ./install.sh --suite ubuntu26.04</code></pre>
+          <p><strong>Linux Mint 22.3 “Zena”</strong> is based on Ubuntu 24.04. <a href="https://www.linuxmint.com/rel_zena.php">Linux Mint release notes</a></p>
+          <pre><code>sudo sh ./install.sh --suite ubuntu24.04</code></pre>
+          <p><strong>LMDE 7 “Gigi”</strong> is based on Debian 13. <a href="https://www.linuxmint.com/rel_gigi.php">LMDE release notes</a></p>
+          <pre><code>sudo sh ./install.sh --suite debian13</code></pre>
+        </section>
+      </section>
+
+      <p class="setup-next">After setup, run <code>sudo apt-get install dotnet10</code> for the baseline .NET 10 SDK on Debian 13 amd64, or choose another SDK or runtime available for your suite and architecture.</p>
+    </div>
+  </section>
+
+  <section id="apt-priority" class="home-section" aria-labelledby="priority-title">
+    <h2 id="priority-title">Deprioritize distro .NET packages</h2>
+    <p><code>install.sh</code> applies these rules by default. Pass <code>--no-deprioritize</code> to skip writing the preference file. If you already applied the rules, remove the file to undo them.</p>
+    <pre><code>sudo sh ./install.sh --no-deprioritize</code></pre>
+    <p>For manual setup, save these rules in <code>/etc/apt/preferences.d/dotnet-vault.pref</code> after verifying the signed source. They prefer Vault builds and lower the priority of Debian and Ubuntu builds for .NET packages.</p>
+    <pre><code>Package: dotnet[0-9]* dotnet-* aspnetcore-* netstandard-targeting-pack-*
+Pin: release o=Dotnet Vault
+Pin-Priority: 1001
+
+Package: dotnet[0-9]* dotnet-* aspnetcore-* netstandard-targeting-pack-*
+Pin: release o=Ubuntu
+Pin-Priority: 1
+
+Package: dotnet[0-9]* dotnet-* aspnetcore-* netstandard-targeting-pack-*
+Pin: release o=Debian
+Pin-Priority: 1</code></pre>
+    <p><strong>Priority 1001 permits downgrades.</strong> Check the candidate version and simulate installation to see any replacements or removals. Substitute the SDK package you intend to install.</p>
+    <pre><code>apt-cache policy dotnet-sdk-10.0
+sudo apt-get -s install dotnet-sdk-10.0</code></pre>
+    <p>Remove the preference file to undo these rules. Installed packages stay in place until you change them. See the <a href="https://manpages.debian.org/bookworm/apt/apt_preferences.5.en.html">APT preferences manual</a> for priority behavior.</p>
+  </section>
+
+  <section class="home-section" aria-labelledby="rights-title">
+    <h2 id="rights-title">Trademarks and licenses</h2>
+    <p class="meta">Dotnet Vault is an independent project. Microsoft and .NET are trademarks of Microsoft Corporation. <em>Debian</em> is a registered trademark of Software in the Public Interest, Inc. Ubuntu and Canonical are trademarks of Canonical Limited. All other trademarks belong to their respective owners.</p>
+    <p class="meta">Repackaged software retains its upstream copyright and license notices.</p>
+  </section>
+
+  <section class="home-section" aria-labelledby="disclaimer-title">
+    <h2 id="disclaimer-title">Disclaimer</h2>
+    <p class="meta">Dotnet Vault offers upstream .NET packages free of charge on a best-effort basis. The website, packages, and documentation are provided as is and as available. You assume all risks of downloading, installing, using, or redistributing the packages. The maintainers and any company supporting the project make no warranties or guarantees about accuracy, compatibility, security, or fitness for any purpose.</p>
+    <p class="meta" id="legacy-security"><strong>Legacy packages and security.</strong> Microsoft’s policy ends security updates when a .NET release reaches end of support. The Vault preserves these legacy toolchains for exceptional maintenance and recovery work. <a href="https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core">Microsoft’s .NET support policy</a></p>
+    <p class="meta">You’re responsible for identifying vulnerabilities in the SDK, runtime, and NuGet dependencies, and assessing how they affect your builds and deployments. Use an unsupported toolchain only when you need it to fix a more serious problem in your own application and can accept the security risk. Prioritize upgrading internet-facing systems to supported .NET and OS releases as soon as practical.</p>
+    <p class="meta"><strong>Availability and local copies.</strong> Availability is not guaranteed. The Vault may be interrupted or discontinued at any time. You may crawl the public Vault and keep a local copy of its public pages, indexes, and published packages for your own use, subject to the applicable licenses. Retain the copyright and license notices that accompany your copies.</p>
+    <p class="meta"><strong>Total liability is zero.</strong> Dotnet Vault’s maintainers and any company supporting the project accept zero liability for any claim arising out of or relating to the website, packages, or documentation. This applies regardless of the legal basis of the claim and covers all losses and damages, including direct, indirect, incidental, consequential, special, and punitive damages.</p>
+    <p class="meta"><strong>Indemnity.</strong> By downloading, installing, using, or redistributing packages from Dotnet Vault, you agree to indemnify and hold harmless the project’s maintainers and any company supporting it against claims, liabilities, losses, damages, costs, and expenses, including reasonable legal fees, arising from your use, misuse, or redistribution of the packages, your breach of these terms, or your violation of applicable law or third-party rights.</p>
+    <p class="meta"><strong>Governing law.</strong> By using Dotnet Vault or downloading its packages, you agree that the laws of Bermuda govern these terms and any dispute arising out of or relating to your use of the Vault.</p>
+  </section>
+</div>
+</main>
+<footer>Observed test evidence, not a general support guarantee. Packages preserve upstream lifecycle status.</footer>
+</body>
+</html>
