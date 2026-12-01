@@ -133,6 +133,11 @@ See the [launch audit](VALIDATION.md#launch-inventory-audit-2026-11-25) and
    suites over HTTPS before updating the homepage with the live setup instructions
    and suite list.
 
+The release inventory must cover every passing combination in the qualification
+matrix. Test the final package bytes through signed APT indexes and confirm that
+the public indexes contain the exact qualified versions before closing the release.
+Update the compatibility results with the evidence from the signed release packages.
+
 ## Open post-release issue — Ubuntu interim releases
 
 Test Vault packages from the `ubuntu24.04` suite on Ubuntu 24.10, 25.04,
@@ -204,9 +209,9 @@ expires. Renewing metadata with the existing key requires no client
 configuration changes. Longer validity also extends the time APT can accept
 an older signed index. [APT freshness checks](https://manpages.debian.org/trixie/apt/apt.conf.5.en.html#Check-Valid-Until)
 
-The November 26 revision 1 release is valid through November 25, 2031.
-Start renewal by November 18, 2031 if a release has not already advanced
-the expiry. Use `artifacts/validation/integration-r1-bash-20261126/repo`
+The complete December 1 revision 1 release is valid through November 30,
+2031. Start renewal by November 23, 2031 if a release has not already
+advanced the expiry. Use `artifacts/validation/complete-r1-20261201/repo`
 as `--previous` for the next publication.
 
 Use the same reviewed package manifest and authorized signing key with
@@ -227,6 +232,14 @@ The Bash integration refresh replaced the revision 1
 `dotnet-integration` objects across all 12 suites while the repository
 was still used for fresh-image testing. S3 versioning retained the
 previous object versions. The refresh left the .NET payloads intact.
+
+On December 1 the complete revision 1 release added all 279 passing SDK
+combinations missing from the standard suites. Ubuntu 16.04 amd64 gained
+.NET Core 2.0 in the standard suite alongside the existing optional portable
+suite. The published inventory covers all 429 passing matrix cells across
+34 architecture indexes. The signed pool contains 1,337 files, including all
+581 previously published files at the same paths and hashes.
+[Release validation](VALIDATION.md#complete-revision-1-apt-release--2026-12-01)
 
 ### Rehearse with a disposable key
 

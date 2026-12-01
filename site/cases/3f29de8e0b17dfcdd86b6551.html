@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Observed Debian and Ubuntu compatibility with reproducible test evidence.">
-  <title>debian10-amd64 / debian10-sdk8.0-r1-feature · Dotnet Vault</title>
+  <title>debian10-amd64 / debian10-amd64-sdk8.0-feature-r1 · Dotnet Vault</title>
   <link rel="icon" href="../favicon.ico">
   <link rel="stylesheet" href="../site.css">
   <script defer src="../site.js"></script>
@@ -20,7 +20,7 @@
 <p><a href="../compatibility.html">Back to compatibility</a></p>
 <div class="eyebrow">Test evidence</div>
 <h1>debian10-amd64</h1>
-<p class="intro">debian10-sdk8.0-r1-feature</p>
+<p class="intro">debian10-amd64-sdk8.0-feature-r1</p>
 <span class="badge pass">Pass</span>
 <div class="note">The recorded stages passed for these exact package bytes and this OS image. Legacy compiler checks have a narrower scope than modern console/native-library checks.</div>
 <div class="detail-grid">
@@ -28,9 +28,9 @@
     <h2>What was tested</h2>
     <dl>
       <dt>Scope</dt>
-      <dd>console-native-libraries+aspnet-http-tls12-tls13</dd>
+      <dd>console-native-libraries+aspnet-http-tls12-tls13+signed-apt+r1-bash-integration</dd>
       <dt>Recorded at</dt>
-      <dd>2026-12-01T08:28:15.080669+00:00</dd>
+      <dd>2026-12-01T11:37:05.599992+00:00</dd>
       <dt>Execution</dt>
       <dd>native</dd>
       <dt>Expected SDK</dt>
@@ -64,20 +64,22 @@
       <tr><th>Package</th><th>Version</th><th>SHA-256</th></tr>
     </thead>
     <tbody>
-      <tr><th>aspnetcore-runtime-8.0</th><td>8.0.34-1+dotnet-vault+debian10</td><td><code>86579bf386ff353be896904934978695796ee0e74c7538c58867703d120fef73</code></td></tr>
-      <tr><th>aspnetcore-targeting-pack-8.0</th><td>8.0.34-1+dotnet-vault+debian10</td><td><code>f43678d0906e2b1b4ebc1cb909b9e467bafd962270ef9e365e49809f8a4a4c7f</code></td></tr>
-      <tr><th>dotnet-apphost-pack-8.0</th><td>8.0.34-1+dotnet-vault+debian10</td><td><code>8d8fc77577d94ef1e7f3d6479debf7cd9318477f16583d5972135dd9914faab4</code></td></tr>
-      <tr><th>dotnet-host-8.0</th><td>8.0.34-1+dotnet-vault+debian10</td><td><code>489071c6812ce6862c5c90a5b7a4fd965d36929e1e4f851e4b288df10aa2d786</code></td></tr>
-      <tr><th>dotnet-hostfxr-8.0</th><td>8.0.34-1+dotnet-vault+debian10</td><td><code>e6ccfc897d3ebe7b0b20fcb9de0632df527c062e08caa097d0ae9e5cc4cdae86</code></td></tr>
-      <tr><th>dotnet-integration</th><td>1-1+dotnet-vault+debian10</td><td><code>b47343c897f9d5b5a2e6b33d73469dda62ac6658077f31c6d6ddde4f232f5b8e</code></td></tr>
-      <tr><th>dotnet-runtime-8.0</th><td>8.0.34-1+dotnet-vault+debian10</td><td><code>136b3c5c52c1b4efe9056965f94c3435c5d007227b2945a3e784807570ac85d9</code></td></tr>
-      <tr><th>dotnet-runtime-deps-8.0</th><td>8.0.34-1+dotnet-vault+debian10</td><td><code>15e158b73a2e2159ce7c7447e84602b3ef6f50f28f4868455f8687d9f073c656</code></td></tr>
-      <tr><th>dotnet-sdk-8.0-feature</th><td>8.0.428-1+dotnet-vault+debian10</td><td><code>7f4485143ee841be699ce3df776e4c5aa1416564cbda2a89a3c7bf9bfef006c8</code></td></tr>
-      <tr><th>dotnet-sdk-8.0</th><td>8.0.134-1+dotnet-vault+debian10</td><td><code>59d7fdb6b0c449c10c5893902ec30b3924656e2708c29a3881b7bbff7d882a2e</code></td></tr>
-      <tr><th>dotnet-targeting-pack-8.0</th><td>8.0.34-1+dotnet-vault+debian10</td><td><code>e449e439cff0e01039d3f8be1b6156cc4b7b556542aeec289070e0cfc9cfcb46</code></td></tr>
-      <tr><th>dotnet-templates-8.0-feature</th><td>8.0.428-1+dotnet-vault+debian10</td><td><code>c82f03d57e2868078d6f6f3fd0e547601a8606d7ad664f9550f52969c721de55</code></td></tr>
-      <tr><th>dotnet-templates-8.0</th><td>8.0.134-1+dotnet-vault+debian10</td><td><code>d3a7af44022bbfc50c700220cdb0c15d223109a71e5e968bbf8b509e81e5d10c</code></td></tr>
-      <tr><th>netstandard-targeting-pack-2.1</th><td>2.1.0-1+dotnet-vault+debian10</td><td><code>6d43c84197b0c3812acfbb5bec9d50367b1fc9abb417804b3fe54053b7c5ff3b</code></td></tr>
+      <tr><th>aspnetcore-runtime-8.0</th><td>8.0.34-1+dotnet-vault+shared.4b0166170f47fdb3bd9ad2a7</td><td><code>f97530d5431c2863144452a5254fe315a7a3e8624b4c27346b4865557269b5bf</code></td></tr>
+      <tr><th>aspnetcore-targeting-pack-8.0</th><td>8.0.34-1+dotnet-vault+shared.a185b02427838d93a7859241</td><td><code>bfe0c82d1a30f6d25ddfb9c38a1aa1b2fea3a7ffa9ea7b49c4bf01bc63bf2c46</code></td></tr>
+      <tr><th>dotnet-apphost-pack-8.0</th><td>8.0.34-1+dotnet-vault+shared.3b1d02b2a6fac902ab33012c</td><td><code>bfcd6efc5ba491697969e092e7d0de266d16c9c26a449ffa53d2ef9dfaf2d17e</code></td></tr>
+      <tr><th>dotnet-host-8.0</th><td>8.0.34-1+dotnet-vault+shared.aec5a61b72cee642cebfeaee</td><td><code>0e934d5b202905f7a9b6de8e6c94cca46f4c79206a5bb4396756c24975d98c95</code></td></tr>
+      <tr><th>dotnet-hostfxr-8.0</th><td>8.0.34-1+dotnet-vault+shared.628d5d8fd34809c4729f5615</td><td><code>3ffafac7132eec09e59a17b4ee5a982c1bfc7c3cee89ed499f80ce24e71dd8d6</code></td></tr>
+      <tr><th>dotnet-integration</th><td>1-1+dotnet-vault+debian10</td><td><code>7c1da4f5ace5d0abc0c8e68483ce8ae4798bb22b609718279a141d63239db863</code></td></tr>
+      <tr><th>dotnet-runtime-8.0</th><td>8.0.34-1+dotnet-vault+shared.1225f6cb267ac62cf6a13075</td><td><code>dabc585a1aa46eed5b14717df0519cce92806c48de5d7007fc774bc53d9a90fb</code></td></tr>
+      <tr><th>dotnet-runtime-deps-8.0</th><td>8.0.34-1+dotnet-vault+debian10</td><td><code>75a44cb2082ecdc834958e66ac6dd006bfa6ae9f0d43ec9cd589b7f9a7656f32</code></td></tr>
+      <tr><th>dotnet-sdk-8.0</th><td>8.0.134-1+dotnet-vault+shared.af6cb081660e73c91303405d</td><td><code>2a7bedc0ef99fb564f2349b90255f140976ad12f59b125b5665d778cbb1e8958</code></td></tr>
+      <tr><th>dotnet-sdk-8.0-feature</th><td>8.0.428-1+dotnet-vault+shared.bc564afd24e17b38e2f20556</td><td><code>c3c907438b8b355f378033f62ce615913249b8a2468f4173fcbff889a60605f8</code></td></tr>
+      <tr><th>dotnet-targeting-pack-8.0</th><td>8.0.34-1+dotnet-vault+shared.34ce4cd7d37612501664a27d</td><td><code>bc365eb30a99df5614602bdbea841782e7f41dededf87948b2c2590fe9625112</code></td></tr>
+      <tr><th>dotnet-templates-8.0</th><td>8.0.134-1+dotnet-vault+shared.87b26053dfb21bf27e888c9d</td><td><code>b050ee9f3ce0edf171d0fa3674ae412abbd6f6458f08e18f978bb12b7cbd15bf</code></td></tr>
+      <tr><th>dotnet-templates-8.0-feature</th><td>8.0.428-1+dotnet-vault+shared.52502a9c658c0d46cdbe9574</td><td><code>6b1a86787a600f9858e8cbd49831671cf2f59dc55dca847ad5d5618d84f6ee44</code></td></tr>
+      <tr><th>dotnet8</th><td>8.0.134-1+dotnet-vault+debian10</td><td><code>2e2a07dc30d26b74e06df309715d145cbbe4ed947b9b4cd0f3e6da97cfb54f9e</code></td></tr>
+      <tr><th>dotnet8-feature</th><td>8.0.428-1+dotnet-vault+debian10</td><td><code>8a2b6ac8e455023e273565c520241ceb98d7c689f204a35e257af8c11f8231ad</code></td></tr>
+      <tr><th>netstandard-targeting-pack-2.1</th><td>2.1.0-1+dotnet-vault+shared.1402b6bb03556ca9a901b2ff</td><td><code>aef115d308ab0bfe9036904c5dc6a059c3c26da57db46775e97664f51c7d31e8</code></td></tr>
     </tbody>
   </table>
 </div>
@@ -89,7 +91,11 @@ Get:1 http://archive.debian.org/debian buster InRelease [122 kB]
 Get:2 http://archive.debian.org/debian-security buster/updates InRelease [34.8 kB]
 Get:3 http://archive.debian.org/debian buster/main amd64 Packages [7909 kB]
 Get:4 http://archive.debian.org/debian-security buster/updates/main amd64 Packages [610 kB]
-Fetched 8676 kB in 1s (5853 kB/s)
+Fetched 8676 kB in 2s (5209 kB/s)
+Reading package lists...
+Get:1 file:/vault-repo debian10 InRelease [1437 B]
+Get:1 file:/vault-repo debian10 InRelease [1437 B]
+Get:2 file:/vault-repo debian10/main amd64 Packages [24.6 kB]
 Reading package lists...
 
 VAULT_STAGE apt pass
@@ -99,15 +105,6 @@ Reading package lists...
 Building dependency tree...
 Reading state information...
 The following additional packages will be installed:
-  ca-certificates jq libcurl4 libgssapi-krb5-2 libicu63 libjq1 libk5crypto3
-  libkeyutils1 libkrb5-3 libkrb5support0 libldap-2.4-2 libldap-common
-  libnghttp2-14 libonig5 libpsl5 librtmp1 libsasl2-2 libsasl2-modules-db
-  libssh2-1 libssl1.1 libunwind8 openssl
-Suggested packages:
-  krb5-doc krb5-user
-Recommended packages:
-  krb5-locales publicsuffix libsasl2-modules
-The following NEW packages will be installed:
   aspnetcore-runtime-8.0 aspnetcore-targeting-pack-8.0 ca-certificates
   dotnet-apphost-pack-8.0 dotnet-host-8.0 dotnet-hostfxr-8.0
   dotnet-integration dotnet-runtime-8.0 dotnet-runtime-deps-8.0 dotnet-sdk-8.0
@@ -117,13 +114,27 @@ The following NEW packages will be installed:
   libldap-common libnghttp2-14 libonig5 libpsl5 librtmp1 libsasl2-2
   libsasl2-modules-db libssh2-1 libssl1.1 libunwind8
   netstandard-targeting-pack-2.1 openssl
-0 upgraded, 36 newly installed, 0 to remove and 2 not upgraded.
+Suggested packages:
+  krb5-doc krb5-user
+Recommended packages:
+  krb5-locales publicsuffix libsasl2-modules
+The following NEW packages will be installed:
+  aspnetcore-runtime-8.0 aspnetcore-targeting-pack-8.0 ca-certificates
+  dotnet-apphost-pack-8.0 dotnet-host-8.0 dotnet-hostfxr-8.0
+  dotnet-integration dotnet-runtime-8.0 dotnet-runtime-deps-8.0 dotnet-sdk-8.0
+  dotnet-sdk-8.0-feature dotnet-targeting-pack-8.0 dotnet-templates-8.0
+  dotnet-templates-8.0-feature dotnet8 dotnet8-feature jq libcurl4
+  libgssapi-krb5-2 libicu63 libjq1 libk5crypto3 libkeyutils1 libkrb5-3
+  libkrb5support0 libldap-2.4-2 libldap-common libnghttp2-14 libonig5 libpsl5
+  librtmp1 libsasl2-2 libsasl2-modules-db libssh2-1 libssl1.1 libunwind8
+  netstandard-targeting-pack-2.1 openssl
+0 upgraded, 38 newly installed, 0 to remove and 2 not upgraded.
 Need to get 13.2 MB/420 MB of archives.
 After this operation, 1034 MB of additional disk space will be used.
-Get:1 /packages/dotnet-integration_1-1+dotnet-vault+debian10_all.deb dotnet-integration all 1-1+dotnet-vault+debian10 [12.9 kB]
-Get:2 /packages/dotnet-runtime-deps-8.0_8.0.34-1+dotnet-vault+debian10_amd64.deb dotnet-runtime-deps-8.0 amd64 8.0.34-1+dotnet-vault+debian10 [1842 B]
-Get:3 /packages/dotnet-host-8.0_8.0.34-1+dotnet-vault+debian10_amd64.deb dotnet-host-8.0 amd64 8.0.34-1+dotnet-vault+debian10 [70.9 kB]
-Get:4 /packages/dotnet-hostfxr-8.0_8.0.34-1+dotnet-vault+debian10_amd64.deb dotnet-hostfxr-8.0 amd64 8.0.34-1+dotnet-vault+debian10 [181 kB]
+Get:1 file:/vault-repo debian10/main amd64 dotnet-integration all 1-1+dotnet-vault+debian10 [12.9 kB]
+Get:2 file:/vault-repo debian10/main amd64 dotnet-runtime-deps-8.0 amd64 8.0.34-1+dotnet-vault+debian10 [1842 B]
+Get:3 file:/vault-repo debian10/main amd64 dotnet-host-8.0 amd64 8.0.34-1+dotnet-vault+shared.aec5a61b72cee642cebfeaee [70.6 kB]
+Get:4 file:/vault-repo debian10/main amd64 dotnet-hostfxr-8.0 amd64 8.0.34-1+dotnet-vault+shared.628d5d8fd34809c4729f5615 [181 kB]
 Get:5 http://archive.debian.org/debian-security buster/updates/main amd64 libssl1.1 amd64 1.1.1n-0+deb10u6 [1552 kB]
 Get:6 http://archive.debian.org/debian buster/main amd64 libkeyutils1 amd64 1.6-6 [15.0 kB]
 Get:7 http://archive.debian.org/debian-security buster/updates/main amd64 libkrb5support0 amd64 1.17-3+deb10u6 [66.1 kB]
@@ -144,20 +155,22 @@ Get:21 http://archive.debian.org/debian buster/main amd64 libpsl5 amd64 0.20.2-2
 Get:22 http://archive.debian.org/debian buster/main amd64 librtmp1 amd64 2.4+20151223.gitfa8646d.1-2 [60.5 kB]
 Get:23 http://archive.debian.org/debian-security buster/updates/main amd64 libssh2-1 amd64 1.8.0-2.1+deb10u1 [141 kB]
 Get:24 http://archive.debian.org/debian-security buster/updates/main amd64 libcurl4 amd64 7.64.0-4+deb10u9 [336 kB]
-Get:25 http://archive.debian.org/debian buster/main amd64 libicu63 amd64 63.1-6+deb10u3 [8293 kB]
-Get:26 http://archive.debian.org/debian buster/main amd64 libunwind8 amd64 1.2.1-10~deb10u1 [51.1 kB]
-Get:27 /packages/dotnet-runtime-8.0_8.0.34-1+dotnet-vault+debian10_amd64.deb dotnet-runtime-8.0 amd64 8.0.34-1+dotnet-vault+debian10 [33.5 MB]
-Get:28 /packages/aspnetcore-runtime-8.0_8.0.34-1+dotnet-vault+debian10_amd64.deb aspnetcore-runtime-8.0 amd64 8.0.34-1+dotnet-vault+debian10 [11.6 MB]
-Get:29 /packages/aspnetcore-targeting-pack-8.0_8.0.34-1+dotnet-vault+debian10_amd64.deb aspnetcore-targeting-pack-8.0 amd64 8.0.34-1+dotnet-vault+debian10 [4636 kB]
-Get:30 /packages/dotnet-apphost-pack-8.0_8.0.34-1+dotnet-vault+debian10_amd64.deb dotnet-apphost-pack-8.0 amd64 8.0.34-1+dotnet-vault+debian10 [5411 kB]
-Get:31 /packages/dotnet-targeting-pack-8.0_8.0.34-1+dotnet-vault+debian10_amd64.deb dotnet-targeting-pack-8.0 amd64 8.0.34-1+dotnet-vault+debian10 [7725 kB]
-Get:32 /packages/dotnet-templates-8.0_8.0.134-1+dotnet-vault+debian10_amd64.deb dotnet-templates-8.0 amd64 8.0.134-1+dotnet-vault+debian10 [5765 kB]
-Get:33 /packages/netstandard-targeting-pack-2.1_2.1.0-1+dotnet-vault+debian10_amd64.deb netstandard-targeting-pack-2.1 amd64 2.1.0-1+dotnet-vault+debian10 [3045 kB]
-Get:34 /packages/dotnet-sdk-8.0_8.0.134-1+dotnet-vault+debian10_amd64.deb dotnet-sdk-8.0 amd64 8.0.134-1+dotnet-vault+debian10 [163 MB]
-Get:35 /packages/dotnet-templates-8.0-feature_8.0.428-1+dotnet-vault+debian10_amd64.deb dotnet-templates-8.0-feature amd64 8.0.428-1+dotnet-vault+debian10 [5761 kB]
-Get:36 /packages/dotnet-sdk-8.0-feature_8.0.428-1+dotnet-vault+debian10_amd64.deb dotnet-sdk-8.0-feature amd64 8.0.428-1+dotnet-vault+debian10 [167 MB]
+Get:25 file:/vault-repo debian10/main amd64 dotnet-runtime-8.0 amd64 8.0.34-1+dotnet-vault+shared.1225f6cb267ac62cf6a13075 [33.5 MB]
+Get:26 http://archive.debian.org/debian buster/main amd64 libicu63 amd64 63.1-6+deb10u3 [8293 kB]
+Get:27 file:/vault-repo debian10/main amd64 aspnetcore-runtime-8.0 amd64 8.0.34-1+dotnet-vault+shared.4b0166170f47fdb3bd9ad2a7 [11.6 MB]
+Get:28 file:/vault-repo debian10/main amd64 aspnetcore-targeting-pack-8.0 amd64 8.0.34-1+dotnet-vault+shared.a185b02427838d93a7859241 [4634 kB]
+Get:29 file:/vault-repo debian10/main amd64 dotnet-apphost-pack-8.0 amd64 8.0.34-1+dotnet-vault+shared.3b1d02b2a6fac902ab33012c [5410 kB]
+Get:30 file:/vault-repo debian10/main amd64 dotnet-targeting-pack-8.0 amd64 8.0.34-1+dotnet-vault+shared.34ce4cd7d37612501664a27d [7720 kB]
+Get:31 file:/vault-repo debian10/main amd64 dotnet-templates-8.0 amd64 8.0.134-1+dotnet-vault+shared.87b26053dfb21bf27e888c9d [5764 kB]
+Get:32 file:/vault-repo debian10/main amd64 netstandard-targeting-pack-2.1 amd64 2.1.0-1+dotnet-vault+shared.1402b6bb03556ca9a901b2ff [3039 kB]
+Get:33 http://archive.debian.org/debian buster/main amd64 libunwind8 amd64 1.2.1-10~deb10u1 [51.1 kB]
+Get:34 file:/vault-repo debian10/main amd64 dotnet-sdk-8.0 amd64 8.0.134-1+dotnet-vault+shared.af6cb081660e73c91303405d [163 MB]
+Get:35 file:/vault-repo debian10/main amd64 dotnet-templates-8.0-feature amd64 8.0.428-1+dotnet-vault+shared.52502a9c658c0d46cdbe9574 [5761 kB]
+Get:36 file:/vault-repo debian10/main amd64 dotnet-sdk-8.0-feature amd64 8.0.428-1+dotnet-vault+shared.bc564afd24e17b38e2f20556 [167 MB]
+Get:37 file:/vault-repo debian10/main amd64 dotnet8 amd64 8.0.134-1+dotnet-vault+debian10 [828 B]
+Get:38 file:/vault-repo debian10/main amd64 dotnet8-feature amd64 8.0.428-1+dotnet-vault+debian10 [834 B]
 debconf: delaying package configuration, since apt-utils is not installed
-Fetched 13.2 MB in 5s (2750 kB/s)
+Fetched 13.2 MB in 4s (3011 kB/s)
 Selecting previously unselected package libssl1.1:amd64.
 (Reading database ... 
 (Reading database ... 5%
@@ -253,41 +266,47 @@ Selecting previously unselected package dotnet-runtime-deps-8.0.
 Preparing to unpack .../23-dotnet-runtime-deps-8.0_8.0.34-1+dotnet-vault+debian10_amd64.deb ...
 Unpacking dotnet-runtime-deps-8.0 (8.0.34-1+dotnet-vault+debian10) ...
 Selecting previously unselected package dotnet-host-8.0.
-Preparing to unpack .../24-dotnet-host-8.0_8.0.34-1+dotnet-vault+debian10_amd64.deb ...
-Unpacking dotnet-host-8.0 (8.0.34-1+dotnet-vault+debian10) ...
+Preparing to unpack .../24-dotnet-host-8.0_8.0.34-1+dotnet-vault+shared.aec5a61b72cee642cebfeaee_amd64.deb ...
+Unpacking dotnet-host-8.0 (8.0.34-1+dotnet-vault+shared.aec5a61b72cee642cebfeaee) ...
 Selecting previously unselected package dotnet-hostfxr-8.0.
-Preparing to unpack .../25-dotnet-hostfxr-8.0_8.0.34-1+dotnet-vault+debian10_amd64.deb ...
-Unpacking dotnet-hostfxr-8.0 (8.0.34-1+dotnet-vault+debian10) ...
+Preparing to unpack .../25-dotnet-hostfxr-8.0_8.0.34-1+dotnet-vault+shared.628d5d8fd34809c4729f5615_amd64.deb ...
+Unpacking dotnet-hostfxr-8.0 (8.0.34-1+dotnet-vault+shared.628d5d8fd34809c4729f5615) ...
 Selecting previously unselected package dotnet-runtime-8.0.
-Preparing to unpack .../26-dotnet-runtime-8.0_8.0.34-1+dotnet-vault+debian10_amd64.deb ...
-Unpacking dotnet-runtime-8.0 (8.0.34-1+dotnet-vault+debian10) ...
+Preparing to unpack .../26-dotnet-runtime-8.0_8.0.34-1+dotnet-vault+shared.1225f6cb267ac62cf6a13075_amd64.deb ...
+Unpacking dotnet-runtime-8.0 (8.0.34-1+dotnet-vault+shared.1225f6cb267ac62cf6a13075) ...
 Selecting previously unselected package aspnetcore-runtime-8.0.
-Preparing to unpack .../27-aspnetcore-runtime-8.0_8.0.34-1+dotnet-vault+debian10_amd64.deb ...
-Unpacking aspnetcore-runtime-8.0 (8.0.34-1+dotnet-vault+debian10) ...
+Preparing to unpack .../27-aspnetcore-runtime-8.0_8.0.34-1+dotnet-vault+shared.4b0166170f47fdb3bd9ad2a7_amd64.deb ...
+Unpacking aspnetcore-runtime-8.0 (8.0.34-1+dotnet-vault+shared.4b0166170f47fdb3bd9ad2a7) ...
 Selecting previously unselected package aspnetcore-targeting-pack-8.0.
-Preparing to unpack .../28-aspnetcore-targeting-pack-8.0_8.0.34-1+dotnet-vault+debian10_amd64.deb ...
-Unpacking aspnetcore-targeting-pack-8.0 (8.0.34-1+dotnet-vault+debian10) ...
+Preparing to unpack .../28-aspnetcore-targeting-pack-8.0_8.0.34-1+dotnet-vault+shared.a185b02427838d93a7859241_amd64.deb ...
+Unpacking aspnetcore-targeting-pack-8.0 (8.0.34-1+dotnet-vault+shared.a185b02427838d93a7859241) ...
 Selecting previously unselected package dotnet-apphost-pack-8.0.
-Preparing to unpack .../29-dotnet-apphost-pack-8.0_8.0.34-1+dotnet-vault+debian10_amd64.deb ...
-Unpacking dotnet-apphost-pack-8.0 (8.0.34-1+dotnet-vault+debian10) ...
+Preparing to unpack .../29-dotnet-apphost-pack-8.0_8.0.34-1+dotnet-vault+shared.3b1d02b2a6fac902ab33012c_amd64.deb ...
+Unpacking dotnet-apphost-pack-8.0 (8.0.34-1+dotnet-vault+shared.3b1d02b2a6fac902ab33012c) ...
 Selecting previously unselected package dotnet-targeting-pack-8.0.
-Preparing to unpack .../30-dotnet-targeting-pack-8.0_8.0.34-1+dotnet-vault+debian10_amd64.deb ...
-Unpacking dotnet-targeting-pack-8.0 (8.0.34-1+dotnet-vault+debian10) ...
+Preparing to unpack .../30-dotnet-targeting-pack-8.0_8.0.34-1+dotnet-vault+shared.34ce4cd7d37612501664a27d_amd64.deb ...
+Unpacking dotnet-targeting-pack-8.0 (8.0.34-1+dotnet-vault+shared.34ce4cd7d37612501664a27d) ...
 Selecting previously unselected package dotnet-templates-8.0.
-Preparing to unpack .../31-dotnet-templates-8.0_8.0.134-1+dotnet-vault+debian10_amd64.deb ...
-Unpacking dotnet-templates-8.0 (8.0.134-1+dotnet-vault+debian10) ...
+Preparing to unpack .../31-dotnet-templates-8.0_8.0.134-1+dotnet-vault+shared.87b26053dfb21bf27e888c9d_amd64.deb ...
+Unpacking dotnet-templates-8.0 (8.0.134-1+dotnet-vault+shared.87b26053dfb21bf27e888c9d) ...
 Selecting previously unselected package netstandard-targeting-pack-2.1.
-Preparing to unpack .../32-netstandard-targeting-pack-2.1_2.1.0-1+dotnet-vault+debian10_amd64.deb ...
-Unpacking netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+debian10) ...
+Preparing to unpack .../32-netstandard-targeting-pack-2.1_2.1.0-1+dotnet-vault+shared.1402b6bb03556ca9a901b2ff_amd64.deb ...
+Unpacking netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+shared.1402b6bb03556ca9a901b2ff) ...
 Selecting previously unselected package dotnet-sdk-8.0.
-Preparing to unpack .../33-dotnet-sdk-8.0_8.0.134-1+dotnet-vault+debian10_amd64.deb ...
-Unpacking dotnet-sdk-8.0 (8.0.134-1+dotnet-vault+debian10) ...
+Preparing to unpack .../33-dotnet-sdk-8.0_8.0.134-1+dotnet-vault+shared.af6cb081660e73c91303405d_amd64.deb ...
+Unpacking dotnet-sdk-8.0 (8.0.134-1+dotnet-vault+shared.af6cb081660e73c91303405d) ...
 Selecting previously unselected package dotnet-templates-8.0-feature.
-Preparing to unpack .../34-dotnet-templates-8.0-feature_8.0.428-1+dotnet-vault+debian10_amd64.deb ...
-Unpacking dotnet-templates-8.0-feature (8.0.428-1+dotnet-vault+debian10) ...
+Preparing to unpack .../34-dotnet-templates-8.0-feature_8.0.428-1+dotnet-vault+shared.52502a9c658c0d46cdbe9574_amd64.deb ...
+Unpacking dotnet-templates-8.0-feature (8.0.428-1+dotnet-vault+shared.52502a9c658c0d46cdbe9574) ...
 Selecting previously unselected package dotnet-sdk-8.0-feature.
-Preparing to unpack .../35-dotnet-sdk-8.0-feature_8.0.428-1+dotnet-vault+debian10_amd64.deb ...
-Unpacking dotnet-sdk-8.0-feature (8.0.428-1+dotnet-vault+debian10) ...
+Preparing to unpack .../35-dotnet-sdk-8.0-feature_8.0.428-1+dotnet-vault+shared.bc564afd24e17b38e2f20556_amd64.deb ...
+Unpacking dotnet-sdk-8.0-feature (8.0.428-1+dotnet-vault+shared.bc564afd24e17b38e2f20556) ...
+Selecting previously unselected package dotnet8.
+Preparing to unpack .../36-dotnet8_8.0.134-1+dotnet-vault+debian10_amd64.deb ...
+Unpacking dotnet8 (8.0.134-1+dotnet-vault+debian10) ...
+Selecting previously unselected package dotnet8-feature.
+Preparing to unpack .../37-dotnet8-feature_8.0.428-1+dotnet-vault+debian10_amd64.deb ...
+Unpacking dotnet8-feature (8.0.428-1+dotnet-vault+debian10) ...
 Setting up libkeyutils1:amd64 (1.6-6) ...
 Setting up libpsl5:amd64 (0.20.2-2) ...
 Setting up libssl1.1:amd64 (1.1.1n-0+deb10u6) ...
@@ -313,25 +332,157 @@ Setting up libgssapi-krb5-2:amd64 (1.17-3+deb10u6) ...
 Setting up jq (1.5+dfsg-2+b1) ...
 Setting up libcurl4:amd64 (7.64.0-4+deb10u9) ...
 Setting up dotnet-integration (1-1+dotnet-vault+debian10) ...
-Setting up dotnet-targeting-pack-8.0 (8.0.34-1+dotnet-vault+debian10) ...
-Setting up dotnet-templates-8.0-feature (8.0.428-1+dotnet-vault+debian10) ...
-Setting up netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+debian10) ...
-Setting up aspnetcore-targeting-pack-8.0 (8.0.34-1+dotnet-vault+debian10) ...
-Setting up dotnet-templates-8.0 (8.0.134-1+dotnet-vault+debian10) ...
-Setting up dotnet-apphost-pack-8.0 (8.0.34-1+dotnet-vault+debian10) ...
+Setting up dotnet-targeting-pack-8.0 (8.0.34-1+dotnet-vault+shared.34ce4cd7d37612501664a27d) ...
+Setting up dotnet-templates-8.0-feature (8.0.428-1+dotnet-vault+shared.52502a9c658c0d46cdbe9574) ...
+Setting up netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+shared.1402b6bb03556ca9a901b2ff) ...
+Setting up aspnetcore-targeting-pack-8.0 (8.0.34-1+dotnet-vault+shared.a185b02427838d93a7859241) ...
+Setting up dotnet-templates-8.0 (8.0.134-1+dotnet-vault+shared.87b26053dfb21bf27e888c9d) ...
+Setting up dotnet-apphost-pack-8.0 (8.0.34-1+dotnet-vault+shared.3b1d02b2a6fac902ab33012c) ...
 Setting up dotnet-runtime-deps-8.0 (8.0.34-1+dotnet-vault+debian10) ...
-Setting up dotnet-host-8.0 (8.0.34-1+dotnet-vault+debian10) ...
-Setting up dotnet-hostfxr-8.0 (8.0.34-1+dotnet-vault+debian10) ...
-Setting up dotnet-runtime-8.0 (8.0.34-1+dotnet-vault+debian10) ...
-Setting up aspnetcore-runtime-8.0 (8.0.34-1+dotnet-vault+debian10) ...
-Setting up dotnet-sdk-8.0 (8.0.134-1+dotnet-vault+debian10) ...
-Setting up dotnet-sdk-8.0-feature (8.0.428-1+dotnet-vault+debian10) ...
+Setting up dotnet-host-8.0 (8.0.34-1+dotnet-vault+shared.aec5a61b72cee642cebfeaee) ...
+Setting up dotnet-hostfxr-8.0 (8.0.34-1+dotnet-vault+shared.628d5d8fd34809c4729f5615) ...
+Setting up dotnet-runtime-8.0 (8.0.34-1+dotnet-vault+shared.1225f6cb267ac62cf6a13075) ...
+Setting up aspnetcore-runtime-8.0 (8.0.34-1+dotnet-vault+shared.4b0166170f47fdb3bd9ad2a7) ...
+Setting up dotnet-sdk-8.0 (8.0.134-1+dotnet-vault+shared.af6cb081660e73c91303405d) ...
+Setting up dotnet-sdk-8.0-feature (8.0.428-1+dotnet-vault+shared.bc564afd24e17b38e2f20556) ...
+Setting up dotnet8 (8.0.134-1+dotnet-vault+debian10) ...
+Setting up dotnet8-feature (8.0.428-1+dotnet-vault+debian10) ...
 Processing triggers for libc-bin (2.28-10+deb10u3) ...
 Processing triggers for ca-certificates (20200601~deb10u2) ...
 Updating certificates in /etc/ssl/certs...
 0 added, 0 removed; done.
 Running hooks in /etc/ca-certificates/update.d...
 done.
+VAULT_ARTIFACT adduser 3.118 all
+VAULT_ARTIFACT apt 1.8.2.3 amd64
+VAULT_ARTIFACT aspnetcore-runtime-8.0 8.0.34-1+dotnet-vault+shared.4b0166170f47fdb3bd9ad2a7 amd64
+VAULT_ARTIFACT aspnetcore-targeting-pack-8.0 8.0.34-1+dotnet-vault+shared.a185b02427838d93a7859241 amd64
+VAULT_ARTIFACT base-files 10.3+deb10u13 amd64
+VAULT_ARTIFACT base-passwd 3.5.46 amd64
+VAULT_ARTIFACT bash 5.0-4 amd64
+VAULT_ARTIFACT bsdutils 1:2.33.1-0.1+deb10u1 amd64
+VAULT_ARTIFACT ca-certificates 20200601~deb10u2 all
+VAULT_ARTIFACT coreutils 8.30-3 amd64
+VAULT_ARTIFACT dash 0.5.10.2-5 amd64
+VAULT_ARTIFACT debconf 1.5.71+deb10u1 all
+VAULT_ARTIFACT debian-archive-keyring 2019.1+deb10u2 all
+VAULT_ARTIFACT debianutils 4.8.6.1 amd64
+VAULT_ARTIFACT diffutils 1:3.7-3 amd64
+VAULT_ARTIFACT dotnet-apphost-pack-8.0 8.0.34-1+dotnet-vault+shared.3b1d02b2a6fac902ab33012c amd64
+VAULT_ARTIFACT dotnet-host-8.0 8.0.34-1+dotnet-vault+shared.aec5a61b72cee642cebfeaee amd64
+VAULT_ARTIFACT dotnet-hostfxr-8.0 8.0.34-1+dotnet-vault+shared.628d5d8fd34809c4729f5615 amd64
+VAULT_ARTIFACT dotnet-integration 1-1+dotnet-vault+debian10 all
+VAULT_ARTIFACT dotnet-runtime-8.0 8.0.34-1+dotnet-vault+shared.1225f6cb267ac62cf6a13075 amd64
+VAULT_ARTIFACT dotnet-runtime-deps-8.0 8.0.34-1+dotnet-vault+debian10 amd64
+VAULT_ARTIFACT dotnet-sdk-8.0 8.0.134-1+dotnet-vault+shared.af6cb081660e73c91303405d amd64
+VAULT_ARTIFACT dotnet-sdk-8.0-feature 8.0.428-1+dotnet-vault+shared.bc564afd24e17b38e2f20556 amd64
+VAULT_ARTIFACT dotnet-targeting-pack-8.0 8.0.34-1+dotnet-vault+shared.34ce4cd7d37612501664a27d amd64
+VAULT_ARTIFACT dotnet-templates-8.0 8.0.134-1+dotnet-vault+shared.87b26053dfb21bf27e888c9d amd64
+VAULT_ARTIFACT dotnet-templates-8.0-feature 8.0.428-1+dotnet-vault+shared.52502a9c658c0d46cdbe9574 amd64
+VAULT_ARTIFACT dotnet8 8.0.134-1+dotnet-vault+debian10 amd64
+VAULT_ARTIFACT dotnet8-feature 8.0.428-1+dotnet-vault+debian10 amd64
+VAULT_ARTIFACT dpkg 1.19.8 amd64
+VAULT_ARTIFACT e2fsprogs 1.44.5-1+deb10u3 amd64
+VAULT_ARTIFACT fdisk 2.33.1-0.1+deb10u1 amd64
+VAULT_ARTIFACT findutils 4.6.0+git+20190209-2 amd64
+VAULT_ARTIFACT gcc-8-base 8.3.0-6 amd64
+VAULT_ARTIFACT gpgv 2.2.12-1+deb10u2 amd64
+VAULT_ARTIFACT grep 3.3-1 amd64
+VAULT_ARTIFACT gzip 1.9-3+deb10u1 amd64
+VAULT_ARTIFACT hostname 3.21 amd64
+VAULT_ARTIFACT init-system-helpers 1.56+nmu1 all
+VAULT_ARTIFACT iproute2 4.20.0-2+deb10u1 amd64
+VAULT_ARTIFACT iputils-ping 3:20180629-2+deb10u2 amd64
+VAULT_ARTIFACT jq 1.5+dfsg-2+b1 amd64
+VAULT_ARTIFACT libacl1 2.2.53-4 amd64
+VAULT_ARTIFACT libapt-pkg5.0 1.8.2.3 amd64
+VAULT_ARTIFACT libattr1 1:2.4.48-4 amd64
+VAULT_ARTIFACT libaudit-common 1:2.8.4-3 all
+VAULT_ARTIFACT libaudit1 1:2.8.4-3 amd64
+VAULT_ARTIFACT libblkid1 2.33.1-0.1+deb10u1 amd64
+VAULT_ARTIFACT libbz2-1.0 1.0.6-9.2~deb10u2 amd64
+VAULT_ARTIFACT libc-bin 2.28-10+deb10u3 amd64
+VAULT_ARTIFACT libc6 2.28-10+deb10u3 amd64
+VAULT_ARTIFACT libcap-ng0 0.7.9-2 amd64
+VAULT_ARTIFACT libcap2 1:2.25-2 amd64
+VAULT_ARTIFACT libcap2-bin 1:2.25-2 amd64
+VAULT_ARTIFACT libcom-err2 1.44.5-1+deb10u3 amd64
+VAULT_ARTIFACT libcurl4 7.64.0-4+deb10u9 amd64
+VAULT_ARTIFACT libdb5.3 5.3.28+dfsg1-0.5 amd64
+VAULT_ARTIFACT libdebconfclient0 0.249 amd64
+VAULT_ARTIFACT libelf1 0.176-1.1+deb10u1 amd64
+VAULT_ARTIFACT libext2fs2 1.44.5-1+deb10u3 amd64
+VAULT_ARTIFACT libfdisk1 2.33.1-0.1+deb10u1 amd64
+VAULT_ARTIFACT libffi6 3.2.1-9 amd64
+VAULT_ARTIFACT libgcc1 1:8.3.0-6 amd64
+VAULT_ARTIFACT libgcrypt20 1.8.4-5+deb10u1 amd64
+VAULT_ARTIFACT libgmp10 2:6.1.2+dfsg-4+deb10u1 amd64
+VAULT_ARTIFACT libgnutls30 3.6.7-4+deb10u12 amd64
+VAULT_ARTIFACT libgpg-error0 1.35-1 amd64
+VAULT_ARTIFACT libgssapi-krb5-2 1.17-3+deb10u6 amd64
+VAULT_ARTIFACT libhogweed4 3.4.1-1+deb10u1 amd64
+VAULT_ARTIFACT libicu63 63.1-6+deb10u3 amd64
+VAULT_ARTIFACT libidn2-0 2.0.5-1+deb10u1 amd64
+VAULT_ARTIFACT libjq1 1.5+dfsg-2+b1 amd64
+VAULT_ARTIFACT libk5crypto3 1.17-3+deb10u6 amd64
+VAULT_ARTIFACT libkeyutils1 1.6-6 amd64
+VAULT_ARTIFACT libkrb5-3 1.17-3+deb10u6 amd64
+VAULT_ARTIFACT libkrb5support0 1.17-3+deb10u6 amd64
+VAULT_ARTIFACT libldap-2.4-2 2.4.47+dfsg-3+deb10u7 amd64
+VAULT_ARTIFACT libldap-common 2.4.47+dfsg-3+deb10u7 all
+VAULT_ARTIFACT liblz4-1 1.8.3-1+deb10u1 amd64
+VAULT_ARTIFACT liblzma5 5.2.4-1+deb10u1 amd64
+VAULT_ARTIFACT libmnl0 1.0.4-2 amd64
+VAULT_ARTIFACT libmount1 2.33.1-0.1+deb10u1 amd64
+VAULT_ARTIFACT libncursesw6 6.1+20181013-2+deb10u5 amd64
+VAULT_ARTIFACT libnettle6 3.4.1-1+deb10u1 amd64
+VAULT_ARTIFACT libnghttp2-14 1.36.0-2+deb10u3 amd64
+VAULT_ARTIFACT libonig5 6.9.1-1 amd64
+VAULT_ARTIFACT libp11-kit0 0.23.15-2+deb10u1 amd64
+VAULT_ARTIFACT libpam-modules 1.3.1-5 amd64
+VAULT_ARTIFACT libpam-modules-bin 1.3.1-5 amd64
+VAULT_ARTIFACT libpam-runtime 1.3.1-5 all
+VAULT_ARTIFACT libpam0g 1.3.1-5 amd64
+VAULT_ARTIFACT libpcre3 2:8.39-12 amd64
+VAULT_ARTIFACT libpsl5 0.20.2-2 amd64
+VAULT_ARTIFACT librtmp1 2.4+20151223.gitfa8646d.1-2 amd64
+VAULT_ARTIFACT libsasl2-2 2.1.27+dfsg-1+deb10u2 amd64
+VAULT_ARTIFACT libsasl2-modules-db 2.1.27+dfsg-1+deb10u2 amd64
+VAULT_ARTIFACT libseccomp2 2.3.3-4 amd64
+VAULT_ARTIFACT libselinux1 2.8-1+b1 amd64
+VAULT_ARTIFACT libsemanage-common 2.8-2 all
+VAULT_ARTIFACT libsemanage1 2.8-2 amd64
+VAULT_ARTIFACT libsepol1 2.8-1 amd64
+VAULT_ARTIFACT libsmartcols1 2.33.1-0.1+deb10u1 amd64
+VAULT_ARTIFACT libss2 1.44.5-1+deb10u3 amd64
+VAULT_ARTIFACT libssh2-1 1.8.0-2.1+deb10u1 amd64
+VAULT_ARTIFACT libssl1.1 1.1.1n-0+deb10u6 amd64
+VAULT_ARTIFACT libstdc++6 8.3.0-6 amd64
+VAULT_ARTIFACT libsystemd0 241-7~deb10u10 amd64
+VAULT_ARTIFACT libtasn1-6 4.13-3+deb10u1 amd64
+VAULT_ARTIFACT libtinfo6 6.1+20181013-2+deb10u5 amd64
+VAULT_ARTIFACT libudev1 241-7~deb10u10 amd64
+VAULT_ARTIFACT libunistring2 0.9.10-1 amd64
+VAULT_ARTIFACT libunwind8 1.2.1-10~deb10u1 amd64
+VAULT_ARTIFACT libuuid1 2.33.1-0.1+deb10u1 amd64
+VAULT_ARTIFACT libxtables12 1.8.2-4 amd64
+VAULT_ARTIFACT libzstd1 1.3.8+dfsg-3+deb10u2 amd64
+VAULT_ARTIFACT login 1:4.5-1.1 amd64
+VAULT_ARTIFACT mawk 1.3.3-17+b3 amd64
+VAULT_ARTIFACT mount 2.33.1-0.1+deb10u1 amd64
+VAULT_ARTIFACT ncurses-base 6.1+20181013-2+deb10u5 all
+VAULT_ARTIFACT ncurses-bin 6.1+20181013-2+deb10u5 amd64
+VAULT_ARTIFACT netstandard-targeting-pack-2.1 2.1.0-1+dotnet-vault+shared.1402b6bb03556ca9a901b2ff amd64
+VAULT_ARTIFACT openssl 1.1.1n-0+deb10u6 amd64
+VAULT_ARTIFACT passwd 1:4.5-1.1 amd64
+VAULT_ARTIFACT perl-base 5.28.1-6+deb10u1 amd64
+VAULT_ARTIFACT sed 4.7-1 amd64
+VAULT_ARTIFACT sysvinit-utils 2.93-8 amd64
+VAULT_ARTIFACT tar 1.30+dfsg-6+deb10u1 amd64
+VAULT_ARTIFACT tzdata 2024a-0+deb10u1 all
+VAULT_ARTIFACT util-linux 2.33.1-0.1+deb10u1 amd64
+VAULT_ARTIFACT zlib1g 1:1.2.11.dfsg-1+deb10u2 amd64
+VAULT_BASH_LAYOUT bd3e291ebdb3f773a303a82a7e481f5f925771a2f251f382df0552bffeda4e84
 
 VAULT_STAGE install pass
 
@@ -393,9 +544,9 @@ VAULT_STAGE template pass
 
 VAULT_STAGE restore start
   Determining projects to restore...
-  Restored /application-test/application-test.csproj (in 131 ms).
+  Restored /application-test/application-test.csproj (in 276 ms).
   Determining projects to restore...
-  Restored /web-test/web-test.csproj (in 116 ms).
+  Restored /web-test/web-test.csproj (in 113 ms).
 
 VAULT_STAGE restore pass
 
@@ -406,21 +557,21 @@ Build succeeded.
     0 Warning(s)
     0 Error(s)
 
-Time Elapsed 00:00:03.92
+Time Elapsed 00:00:06.04
   web-test -&gt; /web-test/bin/Debug/net8.0/web-test.dll
 
 Build succeeded.
     0 Warning(s)
     0 Error(s)
 
-Time Elapsed 00:00:02.65
+Time Elapsed 00:00:02.52
 
 VAULT_STAGE build pass
 
 VAULT_STAGE run start
 vault-probe-ok
 warn: Microsoft.AspNetCore.Server.Kestrel[0]
-      Overriding address(es) &#x27;http://localhost:5119&#x27;. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+      Overriding address(es) &#x27;http://localhost:5222&#x27;. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
 info: Microsoft.Hosting.Lifetime[14]
       Now listening on: http://127.0.0.1:5080
 info: Microsoft.Hosting.Lifetime[14]
@@ -451,22 +602,24 @@ VAULT_STAGE runtime-only start
 dpkg: warning: ignoring request to remove dotnet-common which isn&#x27;t installed
 dpkg: warning: ignoring request to remove dotnet-host which isn&#x27;t installed
 (Reading database ... 17074 files and directories currently installed.)
-Removing dotnet-sdk-8.0 (8.0.134-1+dotnet-vault+debian10) ...
-Purging configuration files for dotnet-sdk-8.0 (8.0.134-1+dotnet-vault+debian10) ...
-Removing dotnet-sdk-8.0-feature (8.0.428-1+dotnet-vault+debian10) ...
-Purging configuration files for dotnet-sdk-8.0-feature (8.0.428-1+dotnet-vault+debian10) ...
-Removing dotnet-targeting-pack-8.0 (8.0.34-1+dotnet-vault+debian10) ...
-Purging configuration files for dotnet-targeting-pack-8.0 (8.0.34-1+dotnet-vault+debian10) ...
-Removing dotnet-templates-8.0 (8.0.134-1+dotnet-vault+debian10) ...
-Purging configuration files for dotnet-templates-8.0 (8.0.134-1+dotnet-vault+debian10) ...
-Removing dotnet-templates-8.0-feature (8.0.428-1+dotnet-vault+debian10) ...
-Purging configuration files for dotnet-templates-8.0-feature (8.0.428-1+dotnet-vault+debian10) ...
-Removing netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+debian10) ...
-Purging configuration files for netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+debian10) ...
-Removing aspnetcore-targeting-pack-8.0 (8.0.34-1+dotnet-vault+debian10) ...
-Purging configuration files for aspnetcore-targeting-pack-8.0 (8.0.34-1+dotnet-vault+debian10) ...
-Removing dotnet-apphost-pack-8.0 (8.0.34-1+dotnet-vault+debian10) ...
-Purging configuration files for dotnet-apphost-pack-8.0 (8.0.34-1+dotnet-vault+debian10) ...
+Removing dotnet8 (8.0.134-1+dotnet-vault+debian10) ...
+Removing dotnet8-feature (8.0.428-1+dotnet-vault+debian10) ...
+Removing dotnet-sdk-8.0 (8.0.134-1+dotnet-vault+shared.af6cb081660e73c91303405d) ...
+Purging configuration files for dotnet-sdk-8.0 (8.0.134-1+dotnet-vault+shared.af6cb081660e73c91303405d) ...
+Removing dotnet-sdk-8.0-feature (8.0.428-1+dotnet-vault+shared.bc564afd24e17b38e2f20556) ...
+Purging configuration files for dotnet-sdk-8.0-feature (8.0.428-1+dotnet-vault+shared.bc564afd24e17b38e2f20556) ...
+Removing dotnet-targeting-pack-8.0 (8.0.34-1+dotnet-vault+shared.34ce4cd7d37612501664a27d) ...
+Purging configuration files for dotnet-targeting-pack-8.0 (8.0.34-1+dotnet-vault+shared.34ce4cd7d37612501664a27d) ...
+Removing dotnet-templates-8.0 (8.0.134-1+dotnet-vault+shared.87b26053dfb21bf27e888c9d) ...
+Purging configuration files for dotnet-templates-8.0 (8.0.134-1+dotnet-vault+shared.87b26053dfb21bf27e888c9d) ...
+Removing dotnet-templates-8.0-feature (8.0.428-1+dotnet-vault+shared.52502a9c658c0d46cdbe9574) ...
+Purging configuration files for dotnet-templates-8.0-feature (8.0.428-1+dotnet-vault+shared.52502a9c658c0d46cdbe9574) ...
+Removing netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+shared.1402b6bb03556ca9a901b2ff) ...
+Purging configuration files for netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+shared.1402b6bb03556ca9a901b2ff) ...
+Removing aspnetcore-targeting-pack-8.0 (8.0.34-1+dotnet-vault+shared.a185b02427838d93a7859241) ...
+Purging configuration files for aspnetcore-targeting-pack-8.0 (8.0.34-1+dotnet-vault+shared.a185b02427838d93a7859241) ...
+Removing dotnet-apphost-pack-8.0 (8.0.34-1+dotnet-vault+shared.3b1d02b2a6fac902ab33012c) ...
+Purging configuration files for dotnet-apphost-pack-8.0 (8.0.34-1+dotnet-vault+shared.3b1d02b2a6fac902ab33012c) ...
 vault-probe-ok
 info: Microsoft.Hosting.Lifetime[14]
       Now listening on: http://127.0.0.1:5080
@@ -485,7 +638,7 @@ info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
 info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
       Executed endpoint &#x27;HTTP: GET /probe&#x27;
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:5080/probe - 200 - text/plain;+charset=utf-8 58.9679ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:5080/probe - 200 - text/plain;+charset=utf-8 57.4464ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
       Request starting HTTP/1.1 GET https://127.0.0.1:5443/probe - - -
 info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
@@ -493,7 +646,7 @@ info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
 info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
       Executed endpoint &#x27;HTTP: GET /probe&#x27;
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET https://127.0.0.1:5443/probe - 200 - text/plain;+charset=utf-8 2.0594ms
+      Request finished HTTP/1.1 GET https://127.0.0.1:5443/probe - 200 - text/plain;+charset=utf-8 1.7294ms
 Verified local HTTPS using Tls12
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
       Request starting HTTP/1.1 GET https://127.0.0.1:5443/probe - - -
@@ -502,7 +655,7 @@ info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
 info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
       Executed endpoint &#x27;HTTP: GET /probe&#x27;
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET https://127.0.0.1:5443/probe - 200 - text/plain;+charset=utf-8 0.2512ms
+      Request finished HTTP/1.1 GET https://127.0.0.1:5443/probe - 200 - text/plain;+charset=utf-8 0.1831ms
 Verified local HTTPS using Tls13
 vault-http-tls-ok
 info: Microsoft.Hosting.Lifetime[0]
@@ -512,14 +665,14 @@ VAULT_STAGE runtime-only pass
 
 VAULT_STAGE purge start
 (Reading database ... 7514 files and directories currently installed.)
-Removing aspnetcore-runtime-8.0 (8.0.34-1+dotnet-vault+debian10) ...
-Purging configuration files for aspnetcore-runtime-8.0 (8.0.34-1+dotnet-vault+debian10) ...
-Removing dotnet-runtime-8.0 (8.0.34-1+dotnet-vault+debian10) ...
-Purging configuration files for dotnet-runtime-8.0 (8.0.34-1+dotnet-vault+debian10) ...
-Removing dotnet-hostfxr-8.0 (8.0.34-1+dotnet-vault+debian10) ...
-Purging configuration files for dotnet-hostfxr-8.0 (8.0.34-1+dotnet-vault+debian10) ...
-Removing dotnet-host-8.0 (8.0.34-1+dotnet-vault+debian10) ...
-Purging configuration files for dotnet-host-8.0 (8.0.34-1+dotnet-vault+debian10) ...
+Removing aspnetcore-runtime-8.0 (8.0.34-1+dotnet-vault+shared.4b0166170f47fdb3bd9ad2a7) ...
+Purging configuration files for aspnetcore-runtime-8.0 (8.0.34-1+dotnet-vault+shared.4b0166170f47fdb3bd9ad2a7) ...
+Removing dotnet-runtime-8.0 (8.0.34-1+dotnet-vault+shared.1225f6cb267ac62cf6a13075) ...
+Purging configuration files for dotnet-runtime-8.0 (8.0.34-1+dotnet-vault+shared.1225f6cb267ac62cf6a13075) ...
+Removing dotnet-hostfxr-8.0 (8.0.34-1+dotnet-vault+shared.628d5d8fd34809c4729f5615) ...
+Purging configuration files for dotnet-hostfxr-8.0 (8.0.34-1+dotnet-vault+shared.628d5d8fd34809c4729f5615) ...
+Removing dotnet-host-8.0 (8.0.34-1+dotnet-vault+shared.aec5a61b72cee642cebfeaee) ...
+Purging configuration files for dotnet-host-8.0 (8.0.34-1+dotnet-vault+shared.aec5a61b72cee642cebfeaee) ...
 dpkg: warning: while removing dotnet-host-8.0, directory &#x27;/usr/lib/dotnet&#x27; not empty so not removed
 Removing dotnet-runtime-deps-8.0 (8.0.34-1+dotnet-vault+debian10) ...
 Removing dotnet-integration (1-1+dotnet-vault+debian10) ...
@@ -648,7 +801,7 @@ ID=debian
 HOME_URL=&quot;https://www.debian.org/&quot;
 SUPPORT_URL=&quot;https://www.debian.org/support&quot;
 BUG_REPORT_URL=&quot;https://bugs.debian.org/&quot;
-Linux ed51c20eaa14 7.0.0-44-generic #44-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov  6 02:38:04 UTC 2026 x86_64 GNU/Linux
+Linux 21cd26c87f8e 7.0.0-44-generic #44-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov  6 02:38:04 UTC 2026 x86_64 GNU/Linux
 </pre>
 </main>
 <footer>Observed test evidence, not a general support guarantee. Packages preserve upstream lifecycle status.</footer>

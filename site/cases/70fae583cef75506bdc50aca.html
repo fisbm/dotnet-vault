@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Observed Debian and Ubuntu compatibility with reproducible test evidence.">
-  <title>ubuntu20.04-amd64 / ubuntu20.04-sdk7.0-r1-baseline · Dotnet Vault</title>
+  <title>ubuntu20.04-amd64 / ubuntu20.04-amd64-sdk7.0-baseline-r1 · Dotnet Vault</title>
   <link rel="icon" href="../favicon.ico">
   <link rel="stylesheet" href="../site.css">
   <script defer src="../site.js"></script>
@@ -20,7 +20,7 @@
 <p><a href="../compatibility.html">Back to compatibility</a></p>
 <div class="eyebrow">Test evidence</div>
 <h1>ubuntu20.04-amd64</h1>
-<p class="intro">ubuntu20.04-sdk7.0-r1-baseline</p>
+<p class="intro">ubuntu20.04-amd64-sdk7.0-baseline-r1</p>
 <span class="badge pass">Pass</span>
 <div class="note">The recorded stages passed for these exact package bytes and this OS image. Legacy compiler checks have a narrower scope than modern console/native-library checks.</div>
 <div class="detail-grid">
@@ -28,9 +28,9 @@
     <h2>What was tested</h2>
     <dl>
       <dt>Scope</dt>
-      <dd>console-native-libraries+aspnet-http-tls12-tls13</dd>
+      <dd>console-native-libraries+aspnet-http-tls12-tls13+signed-apt+r1-bash-integration</dd>
       <dt>Recorded at</dt>
-      <dd>2026-12-01T08:54:20.762805+00:00</dd>
+      <dd>2026-12-01T12:10:39.969520+00:00</dd>
       <dt>Execution</dt>
       <dd>native</dd>
       <dt>Expected SDK</dt>
@@ -64,18 +64,19 @@
       <tr><th>Package</th><th>Version</th><th>SHA-256</th></tr>
     </thead>
     <tbody>
-      <tr><th>aspnetcore-runtime-7.0</th><td>7.0.20-1+dotnet-vault+ubuntu20.04</td><td><code>2c561a5f0a7813e3d45e8c9447fc587aac5726ce4fb08086f4e6767adc6ce4fe</code></td></tr>
-      <tr><th>aspnetcore-targeting-pack-7.0</th><td>7.0.20-1+dotnet-vault+ubuntu20.04</td><td><code>9eebfbb7f679a468fc267a0ed4f06e0ee548deff252d5905d5b26ee238a9992c</code></td></tr>
-      <tr><th>dotnet-apphost-pack-7.0</th><td>7.0.20-1+dotnet-vault+ubuntu20.04</td><td><code>1e55a70c3707153743e6fce15b0f38e2eb78b341e0e512bb67b2b233b59a31e8</code></td></tr>
-      <tr><th>dotnet-host-7.0</th><td>7.0.20-1+dotnet-vault+ubuntu20.04</td><td><code>04e1c259336a994560126bf593a28ebbe902638a850d16f1a4e11d2f1a7881fe</code></td></tr>
-      <tr><th>dotnet-hostfxr-7.0</th><td>7.0.20-1+dotnet-vault+ubuntu20.04</td><td><code>264238ed7d8fb1ace42f828a7d7d73d3c0ddbb37869c68123a6f8cc9a3abb58e</code></td></tr>
-      <tr><th>dotnet-integration</th><td>1-1+dotnet-vault+ubuntu20.04</td><td><code>925545a0cdec15b465b2dda7617812a87c25cfa0ff5020b74d4cf5f1dd564cc5</code></td></tr>
-      <tr><th>dotnet-runtime-7.0</th><td>7.0.20-1+dotnet-vault+ubuntu20.04</td><td><code>a6cf3b90da6fb6e906cd486cff81de44fff9a8639a93487be9d9494f2aeb1bad</code></td></tr>
-      <tr><th>dotnet-runtime-deps-7.0</th><td>7.0.20-1+dotnet-vault+ubuntu20.04</td><td><code>ed9886abbd9f8cbef76afe4c9489e7d93ed73813eb29cf5b97cf710bd31b6eef</code></td></tr>
-      <tr><th>dotnet-sdk-7.0</th><td>7.0.120-1+dotnet-vault+ubuntu20.04</td><td><code>fc29c778e40346473f7a6b57db778455c5ad7f17ac690078cd68a22164717bce</code></td></tr>
-      <tr><th>dotnet-targeting-pack-7.0</th><td>7.0.20-1+dotnet-vault+ubuntu20.04</td><td><code>85b4a6e27e11206ef4c9539fd5a339c0146b2005f1ebb908e4a305e8f8d5f7e5</code></td></tr>
-      <tr><th>dotnet-templates-7.0</th><td>7.0.120-1+dotnet-vault+ubuntu20.04</td><td><code>324dfce509d5847f0982bdbf42ab6abc4050d99e25710699f13c26a80d1f86a9</code></td></tr>
-      <tr><th>netstandard-targeting-pack-2.1</th><td>2.1.0-1+dotnet-vault+ubuntu20.04</td><td><code>b21eded08774108779a86bb42ca44d1e5bd80033c85f3f0ab92b29e90a648c5b</code></td></tr>
+      <tr><th>aspnetcore-runtime-7.0</th><td>7.0.20-1+dotnet-vault+shared.22c24a4f1cea79744524d670</td><td><code>bcd39a0ba8cbed5adf3b34c4b824e75cb785d307f0a40e99d84337337494b997</code></td></tr>
+      <tr><th>aspnetcore-targeting-pack-7.0</th><td>7.0.20-1+dotnet-vault+shared.73fec1ba9186c1792c35db88</td><td><code>344463db7c71c43996b984f3d8723f6323589a4a769b6a3b7830b124221a1b33</code></td></tr>
+      <tr><th>dotnet-apphost-pack-7.0</th><td>7.0.20-1+dotnet-vault+shared.0f2e64047aa0d50d1a8614af</td><td><code>77e85a8a706ec0c02e15d846781d52db2807c507a35bf1505d1c02ff5b69edf6</code></td></tr>
+      <tr><th>dotnet-host-7.0</th><td>7.0.20-1+dotnet-vault+shared.d1d129bf6a49c6052a2db697</td><td><code>7d44d97119a102d8f7c4eca4d933f1c1f18ffc4615a68417250dd665fd21e46b</code></td></tr>
+      <tr><th>dotnet-hostfxr-7.0</th><td>7.0.20-1+dotnet-vault+shared.3929ea70ee3580ab5e1e8792</td><td><code>b28339766dd2761b7357e63635529bdcfa099d859274a9ac780fb56a01f92280</code></td></tr>
+      <tr><th>dotnet-integration</th><td>1-1+dotnet-vault+ubuntu20.04</td><td><code>bab458e6f871d2ee91ad41482c1dc56a41ecf52e58e83bb607162bc805896e24</code></td></tr>
+      <tr><th>dotnet-runtime-7.0</th><td>7.0.20-1+dotnet-vault+shared.20fdb146e3e8f5b1353892bb</td><td><code>dd33450041e17a757cf78573cc13c6b927e76ee547fdc4a06a91387a040e8c09</code></td></tr>
+      <tr><th>dotnet-runtime-deps-7.0</th><td>7.0.20-1+dotnet-vault+ubuntu20.04</td><td><code>260a18d9965196b348c8506ead494c47bfc4a93e569636cddc50f3eabf7cf46a</code></td></tr>
+      <tr><th>dotnet-sdk-7.0</th><td>7.0.120-1+dotnet-vault+shared.f9c9c1add4ac07db91c53407</td><td><code>d5ed5d2910bad6a1b238a0e5aa4fec3d39fcdfb35cb533d21709a8a973850da8</code></td></tr>
+      <tr><th>dotnet-targeting-pack-7.0</th><td>7.0.20-1+dotnet-vault+shared.afa504426d1090f393018f18</td><td><code>f17c9da58ce5f6e688e0b70ae7b72fae1337994cc10c0df3ed06cac0c4432755</code></td></tr>
+      <tr><th>dotnet-templates-7.0</th><td>7.0.120-1+dotnet-vault+shared.5efd9061353d8ef05c950a1e</td><td><code>65cfb95de54f6d6f932c1f4a44443e6b085bfd303bea5f9cb97318edf86da15a</code></td></tr>
+      <tr><th>dotnet7</th><td>7.0.120-1+dotnet-vault+ubuntu20.04</td><td><code>01f02e0139be5ce71b53fe23d7c4ce5ba836eb591e8e68db11c08471eb679a80</code></td></tr>
+      <tr><th>netstandard-targeting-pack-2.1</th><td>2.1.0-1+dotnet-vault+shared.18e35fc3550077fc98d7d0b1</td><td><code>89511d6ce682af151c6082b3c61e3916b08bfac1b2f2c1eae55a18366101ce74</code></td></tr>
     </tbody>
   </table>
 </div>
@@ -83,25 +84,29 @@
 <p><a href="../logs/70fae583cef75506bdc50aca.txt">Open plain-text log</a> · Local paths and configured private values are redacted.</p>
 <pre>
 VAULT_STAGE apt start
-Get:1 http://security.ubuntu.com/ubuntu focal-security InRelease [128 kB]
-Get:2 http://security.ubuntu.com/ubuntu focal-security/multiverse amd64 Packages [32.5 kB]
-Get:3 http://security.ubuntu.com/ubuntu focal-security/main amd64 Packages [4368 kB]
-Get:4 http://security.ubuntu.com/ubuntu focal-security/restricted amd64 Packages [4710 kB]
-Get:5 http://security.ubuntu.com/ubuntu focal-security/universe amd64 Packages [1300 kB]
-Get:6 http://archive.ubuntu.com/ubuntu focal InRelease [265 kB]
-Get:7 http://archive.ubuntu.com/ubuntu focal-updates InRelease [128 kB]
-Get:8 http://archive.ubuntu.com/ubuntu focal-backports InRelease [128 kB]
-Get:9 http://archive.ubuntu.com/ubuntu focal/multiverse amd64 Packages [177 kB]
-Get:10 http://archive.ubuntu.com/ubuntu focal/main amd64 Packages [1275 kB]
-Get:11 http://archive.ubuntu.com/ubuntu focal/universe amd64 Packages [11.3 MB]
-Get:12 http://archive.ubuntu.com/ubuntu focal/restricted amd64 Packages [33.4 kB]
-Get:13 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 Packages [4850 kB]
-Get:14 http://archive.ubuntu.com/ubuntu focal-updates/restricted amd64 Packages [4904 kB]
-Get:15 http://archive.ubuntu.com/ubuntu focal-updates/universe amd64 Packages [1588 kB]
-Get:16 http://archive.ubuntu.com/ubuntu focal-updates/multiverse amd64 Packages [36.2 kB]
-Get:17 http://archive.ubuntu.com/ubuntu focal-backports/universe amd64 Packages [28.4 kB]
-Get:18 http://archive.ubuntu.com/ubuntu focal-backports/main amd64 Packages [54.7 kB]
-Fetched 35.3 MB in 45s (791 kB/s)
+Get:1 http://archive.ubuntu.com/ubuntu focal InRelease [265 kB]
+Get:2 http://archive.ubuntu.com/ubuntu focal-updates InRelease [128 kB]
+Get:3 http://archive.ubuntu.com/ubuntu focal-backports InRelease [128 kB]
+Get:4 http://security.ubuntu.com/ubuntu focal-security InRelease [128 kB]
+Get:5 http://archive.ubuntu.com/ubuntu focal/main amd64 Packages [1275 kB]
+Get:6 http://archive.ubuntu.com/ubuntu focal/restricted amd64 Packages [33.4 kB]
+Get:7 http://archive.ubuntu.com/ubuntu focal/multiverse amd64 Packages [177 kB]
+Get:8 http://archive.ubuntu.com/ubuntu focal/universe amd64 Packages [11.3 MB]
+Get:9 http://archive.ubuntu.com/ubuntu focal-updates/restricted amd64 Packages [4904 kB]
+Get:10 http://archive.ubuntu.com/ubuntu focal-updates/universe amd64 Packages [1588 kB]
+Get:11 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 Packages [4850 kB]
+Get:12 http://archive.ubuntu.com/ubuntu focal-updates/multiverse amd64 Packages [36.2 kB]
+Get:13 http://archive.ubuntu.com/ubuntu focal-backports/universe amd64 Packages [28.4 kB]
+Get:14 http://archive.ubuntu.com/ubuntu focal-backports/main amd64 Packages [54.7 kB]
+Get:15 http://security.ubuntu.com/ubuntu focal-security/main amd64 Packages [4368 kB]
+Get:16 http://security.ubuntu.com/ubuntu focal-security/multiverse amd64 Packages [32.5 kB]
+Get:17 http://security.ubuntu.com/ubuntu focal-security/universe amd64 Packages [1300 kB]
+Get:18 http://security.ubuntu.com/ubuntu focal-security/restricted amd64 Packages [4710 kB]
+Fetched 35.3 MB in 20s (1754 kB/s)
+Reading package lists...
+Get:1 file:/vault-repo ubuntu20.04 InRelease [1440 B]
+Get:1 file:/vault-repo ubuntu20.04 InRelease [1440 B]
+Get:2 file:/vault-repo ubuntu20.04/main amd64 Packages [24.6 kB]
 Reading package lists...
 
 VAULT_STAGE apt pass
@@ -111,18 +116,6 @@ Reading package lists...
 Building dependency tree...
 Reading state information...
 The following additional packages will be installed:
-  ca-certificates jq libasn1-8-heimdal libbrotli1 libcurl4 libgssapi-krb5-2
-  libgssapi3-heimdal libhcrypto4-heimdal libheimbase1-heimdal
-  libheimntlm0-heimdal libhx509-5-heimdal libicu66 libjq1 libk5crypto3
-  libkeyutils1 libkrb5-26-heimdal libkrb5-3 libkrb5support0 libldap-2.4-2
-  libldap-common libnghttp2-14 libonig5 libpsl5 libroken18-heimdal librtmp1
-  libsasl2-2 libsasl2-modules-db libsqlite3-0 libssh-4 libssl1.1 libunwind8
-  libwind0-heimdal openssl tzdata
-Suggested packages:
-  krb5-doc krb5-user
-Recommended packages:
-  krb5-locales publicsuffix libsasl2-modules
-The following NEW packages will be installed:
   aspnetcore-runtime-7.0 aspnetcore-targeting-pack-7.0 ca-certificates
   dotnet-apphost-pack-7.0 dotnet-host-7.0 dotnet-hostfxr-7.0
   dotnet-integration dotnet-runtime-7.0 dotnet-runtime-deps-7.0 dotnet-sdk-7.0
@@ -134,57 +127,74 @@ The following NEW packages will be installed:
   libroken18-heimdal librtmp1 libsasl2-2 libsasl2-modules-db libsqlite3-0
   libssh-4 libssl1.1 libunwind8 libwind0-heimdal
   netstandard-targeting-pack-2.1 openssl tzdata
-0 upgraded, 46 newly installed, 0 to remove and 5 not upgraded.
+Suggested packages:
+  krb5-doc krb5-user
+Recommended packages:
+  krb5-locales publicsuffix libsasl2-modules
+The following NEW packages will be installed:
+  aspnetcore-runtime-7.0 aspnetcore-targeting-pack-7.0 ca-certificates
+  dotnet-apphost-pack-7.0 dotnet-host-7.0 dotnet-hostfxr-7.0
+  dotnet-integration dotnet-runtime-7.0 dotnet-runtime-deps-7.0 dotnet-sdk-7.0
+  dotnet-targeting-pack-7.0 dotnet-templates-7.0 dotnet7 jq libasn1-8-heimdal
+  libbrotli1 libcurl4 libgssapi-krb5-2 libgssapi3-heimdal libhcrypto4-heimdal
+  libheimbase1-heimdal libheimntlm0-heimdal libhx509-5-heimdal libicu66 libjq1
+  libk5crypto3 libkeyutils1 libkrb5-26-heimdal libkrb5-3 libkrb5support0
+  libldap-2.4-2 libldap-common libnghttp2-14 libonig5 libpsl5
+  libroken18-heimdal librtmp1 libsasl2-2 libsasl2-modules-db libsqlite3-0
+  libssh-4 libssl1.1 libunwind8 libwind0-heimdal
+  netstandard-targeting-pack-2.1 openssl tzdata
+0 upgraded, 47 newly installed, 0 to remove and 5 not upgraded.
 Need to get 14.3 MB/229 MB of archives.
 After this operation, 590 MB of additional disk space will be used.
-Get:1 /packages/dotnet-integration_1-1+dotnet-vault+ubuntu20.04_all.deb dotnet-integration all 1-1+dotnet-vault+ubuntu20.04 [12.9 kB]
-Get:2 /packages/dotnet-runtime-deps-7.0_7.0.20-1+dotnet-vault+ubuntu20.04_amd64.deb dotnet-runtime-deps-7.0 amd64 7.0.20-1+dotnet-vault+ubuntu20.04 [2056 B]
-Get:3 /packages/dotnet-host-7.0_7.0.20-1+dotnet-vault+ubuntu20.04_amd64.deb dotnet-host-7.0 amd64 7.0.20-1+dotnet-vault+ubuntu20.04 [102 kB]
-Get:4 /packages/dotnet-hostfxr-7.0_7.0.20-1+dotnet-vault+ubuntu20.04_amd64.deb dotnet-hostfxr-7.0 amd64 7.0.20-1+dotnet-vault+ubuntu20.04 [231 kB]
-Get:5 /packages/dotnet-runtime-7.0_7.0.20-1+dotnet-vault+ubuntu20.04_amd64.deb dotnet-runtime-7.0 amd64 7.0.20-1+dotnet-vault+ubuntu20.04 [33.7 MB]
-Get:6 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libssl1.1 amd64 1.1.1f-1ubuntu2.24 [1323 kB]
-Get:7 /packages/aspnetcore-runtime-7.0_7.0.20-1+dotnet-vault+ubuntu20.04_amd64.deb aspnetcore-runtime-7.0 amd64 7.0.20-1+dotnet-vault+ubuntu20.04 [10.5 MB]
-Get:8 /packages/aspnetcore-targeting-pack-7.0_7.0.20-1+dotnet-vault+ubuntu20.04_amd64.deb aspnetcore-targeting-pack-7.0 amd64 7.0.20-1+dotnet-vault+ubuntu20.04 [3846 kB]
-Get:9 /packages/dotnet-apphost-pack-7.0_7.0.20-1+dotnet-vault+ubuntu20.04_amd64.deb dotnet-apphost-pack-7.0 amd64 7.0.20-1+dotnet-vault+ubuntu20.04 [5477 kB]
-Get:10 /packages/dotnet-targeting-pack-7.0_7.0.20-1+dotnet-vault+ubuntu20.04_amd64.deb dotnet-targeting-pack-7.0 amd64 7.0.20-1+dotnet-vault+ubuntu20.04 [6613 kB]
-Get:11 /packages/dotnet-templates-7.0_7.0.120-1+dotnet-vault+ubuntu20.04_amd64.deb dotnet-templates-7.0 amd64 7.0.120-1+dotnet-vault+ubuntu20.04 [6566 kB]
-Get:12 /packages/netstandard-targeting-pack-2.1_2.1.0-1+dotnet-vault+ubuntu20.04_amd64.deb netstandard-targeting-pack-2.1 amd64 2.1.0-1+dotnet-vault+ubuntu20.04 [3043 kB]
+Get:1 file:/vault-repo ubuntu20.04/main amd64 dotnet-integration all 1-1+dotnet-vault+ubuntu20.04 [12.9 kB]
+Get:2 file:/vault-repo ubuntu20.04/main amd64 dotnet-runtime-deps-7.0 amd64 7.0.20-1+dotnet-vault+ubuntu20.04 [2000 B]
+Get:3 file:/vault-repo ubuntu20.04/main amd64 dotnet-host-7.0 amd64 7.0.20-1+dotnet-vault+shared.d1d129bf6a49c6052a2db697 [101 kB]
+Get:4 file:/vault-repo ubuntu20.04/main amd64 dotnet-hostfxr-7.0 amd64 7.0.20-1+dotnet-vault+shared.3929ea70ee3580ab5e1e8792 [231 kB]
+Get:5 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libssl1.1 amd64 1.1.1f-1ubuntu2.24 [1323 kB]
+Get:6 file:/vault-repo ubuntu20.04/main amd64 dotnet-runtime-7.0 amd64 7.0.20-1+dotnet-vault+shared.20fdb146e3e8f5b1353892bb [33.7 MB]
+Get:7 file:/vault-repo ubuntu20.04/main amd64 aspnetcore-runtime-7.0 amd64 7.0.20-1+dotnet-vault+shared.22c24a4f1cea79744524d670 [10.5 MB]
+Get:8 file:/vault-repo ubuntu20.04/main amd64 aspnetcore-targeting-pack-7.0 amd64 7.0.20-1+dotnet-vault+shared.73fec1ba9186c1792c35db88 [3844 kB]
+Get:9 file:/vault-repo ubuntu20.04/main amd64 dotnet-apphost-pack-7.0 amd64 7.0.20-1+dotnet-vault+shared.0f2e64047aa0d50d1a8614af [5477 kB]
+Get:10 file:/vault-repo ubuntu20.04/main amd64 dotnet-targeting-pack-7.0 amd64 7.0.20-1+dotnet-vault+shared.afa504426d1090f393018f18 [6610 kB]
+Get:11 file:/vault-repo ubuntu20.04/main amd64 dotnet-templates-7.0 amd64 7.0.120-1+dotnet-vault+shared.5efd9061353d8ef05c950a1e [6565 kB]
+Get:12 file:/vault-repo ubuntu20.04/main amd64 netstandard-targeting-pack-2.1 amd64 2.1.0-1+dotnet-vault+shared.18e35fc3550077fc98d7d0b1 [3045 kB]
 Get:13 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 openssl amd64 1.1.1f-1ubuntu2.24 [621 kB]
 Get:14 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 ca-certificates all 20240203~20.04.1 [159 kB]
 Get:15 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 tzdata all 2025b-0ubuntu0.20.04.1 [300 kB]
 Get:16 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libicu66 amd64 66.1-2ubuntu2.1 [8515 kB]
-Get:17 /packages/dotnet-sdk-7.0_7.0.120-1+dotnet-vault+ubuntu20.04_amd64.deb dotnet-sdk-7.0 amd64 7.0.120-1+dotnet-vault+ubuntu20.04 [145 MB]
-Get:18 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libsqlite3-0 amd64 3.31.1-4ubuntu0.7 [549 kB]
-Get:19 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libkrb5support0 amd64 1.17-6ubuntu4.11 [31.5 kB]
-Get:20 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libk5crypto3 amd64 1.17-6ubuntu4.11 [80.3 kB]
-Get:21 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libkeyutils1 amd64 1.6-6ubuntu1.1 [10.3 kB]
-Get:22 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libkrb5-3 amd64 1.17-6ubuntu4.11 [330 kB]
-Get:23 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libgssapi-krb5-2 amd64 1.17-6ubuntu4.11 [121 kB]
-Get:24 http://archive.ubuntu.com/ubuntu focal/main amd64 libpsl5 amd64 0.21.0-1ubuntu1 [51.5 kB]
-Get:25 http://archive.ubuntu.com/ubuntu focal/universe amd64 libonig5 amd64 6.9.4-1 [142 kB]
-Get:26 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libjq1 amd64 1.6-1ubuntu0.20.04.1 [121 kB]
-Get:27 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 jq amd64 1.6-1ubuntu0.20.04.1 [50.2 kB]
-Get:28 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libbrotli1 amd64 1.0.7-6ubuntu0.1 [267 kB]
-Get:29 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libroken18-heimdal amd64 7.7.0+dfsg-1ubuntu1.4 [42.5 kB]
-Get:30 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libasn1-8-heimdal amd64 7.7.0+dfsg-1ubuntu1.4 [181 kB]
-Get:31 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libheimbase1-heimdal amd64 7.7.0+dfsg-1ubuntu1.4 [30.4 kB]
-Get:32 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libhcrypto4-heimdal amd64 7.7.0+dfsg-1ubuntu1.4 [88.1 kB]
-Get:33 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libwind0-heimdal amd64 7.7.0+dfsg-1ubuntu1.4 [47.7 kB]
-Get:34 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libhx509-5-heimdal amd64 7.7.0+dfsg-1ubuntu1.4 [107 kB]
-Get:35 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libkrb5-26-heimdal amd64 7.7.0+dfsg-1ubuntu1.4 [207 kB]
-Get:36 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libheimntlm0-heimdal amd64 7.7.0+dfsg-1ubuntu1.4 [15.1 kB]
-Get:37 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libgssapi3-heimdal amd64 7.7.0+dfsg-1ubuntu1.4 [96.5 kB]
-Get:38 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libsasl2-modules-db amd64 2.1.27+dfsg-2ubuntu0.1 [14.7 kB]
-Get:39 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libsasl2-2 amd64 2.1.27+dfsg-2ubuntu0.1 [49.3 kB]
-Get:40 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libldap-common all 2.4.49+dfsg-2ubuntu1.10 [16.5 kB]
-Get:41 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libldap-2.4-2 amd64 2.4.49+dfsg-2ubuntu1.10 [155 kB]
-Get:42 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libnghttp2-14 amd64 1.40.0-1ubuntu0.3 [79.9 kB]
-Get:43 http://archive.ubuntu.com/ubuntu focal/main amd64 librtmp1 amd64 2.4+20151223.gitfa8646d.1-2build1 [54.9 kB]
-Get:44 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libssh-4 amd64 0.9.3-2ubuntu2.5 [171 kB]
-Get:45 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libcurl4 amd64 7.68.0-1ubuntu2.25 [235 kB]
-Get:46 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libunwind8 amd64 1.2.1-9ubuntu0.1 [47.7 kB]
+Get:17 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libsqlite3-0 amd64 3.31.1-4ubuntu0.7 [549 kB]
+Get:18 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libkrb5support0 amd64 1.17-6ubuntu4.11 [31.5 kB]
+Get:19 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libk5crypto3 amd64 1.17-6ubuntu4.11 [80.3 kB]
+Get:20 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libkeyutils1 amd64 1.6-6ubuntu1.1 [10.3 kB]
+Get:21 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libkrb5-3 amd64 1.17-6ubuntu4.11 [330 kB]
+Get:22 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libgssapi-krb5-2 amd64 1.17-6ubuntu4.11 [121 kB]
+Get:23 http://archive.ubuntu.com/ubuntu focal/main amd64 libpsl5 amd64 0.21.0-1ubuntu1 [51.5 kB]
+Get:24 http://archive.ubuntu.com/ubuntu focal/universe amd64 libonig5 amd64 6.9.4-1 [142 kB]
+Get:25 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libjq1 amd64 1.6-1ubuntu0.20.04.1 [121 kB]
+Get:26 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 jq amd64 1.6-1ubuntu0.20.04.1 [50.2 kB]
+Get:27 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libbrotli1 amd64 1.0.7-6ubuntu0.1 [267 kB]
+Get:28 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libroken18-heimdal amd64 7.7.0+dfsg-1ubuntu1.4 [42.5 kB]
+Get:29 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libasn1-8-heimdal amd64 7.7.0+dfsg-1ubuntu1.4 [181 kB]
+Get:30 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libheimbase1-heimdal amd64 7.7.0+dfsg-1ubuntu1.4 [30.4 kB]
+Get:31 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libhcrypto4-heimdal amd64 7.7.0+dfsg-1ubuntu1.4 [88.1 kB]
+Get:32 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libwind0-heimdal amd64 7.7.0+dfsg-1ubuntu1.4 [47.7 kB]
+Get:33 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libhx509-5-heimdal amd64 7.7.0+dfsg-1ubuntu1.4 [107 kB]
+Get:34 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libkrb5-26-heimdal amd64 7.7.0+dfsg-1ubuntu1.4 [207 kB]
+Get:35 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libheimntlm0-heimdal amd64 7.7.0+dfsg-1ubuntu1.4 [15.1 kB]
+Get:36 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libgssapi3-heimdal amd64 7.7.0+dfsg-1ubuntu1.4 [96.5 kB]
+Get:37 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libsasl2-modules-db amd64 2.1.27+dfsg-2ubuntu0.1 [14.7 kB]
+Get:38 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libsasl2-2 amd64 2.1.27+dfsg-2ubuntu0.1 [49.3 kB]
+Get:39 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libldap-common all 2.4.49+dfsg-2ubuntu1.10 [16.5 kB]
+Get:40 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libldap-2.4-2 amd64 2.4.49+dfsg-2ubuntu1.10 [155 kB]
+Get:41 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libnghttp2-14 amd64 1.40.0-1ubuntu0.3 [79.9 kB]
+Get:42 http://archive.ubuntu.com/ubuntu focal/main amd64 librtmp1 amd64 2.4+20151223.gitfa8646d.1-2build1 [54.9 kB]
+Get:43 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libssh-4 amd64 0.9.3-2ubuntu2.5 [171 kB]
+Get:44 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libcurl4 amd64 7.68.0-1ubuntu2.25 [235 kB]
+Get:45 http://archive.ubuntu.com/ubuntu focal-updates/main amd64 libunwind8 amd64 1.2.1-9ubuntu0.1 [47.7 kB]
+Get:46 file:/vault-repo ubuntu20.04/main amd64 dotnet-sdk-7.0 amd64 7.0.120-1+dotnet-vault+shared.f9c9c1add4ac07db91c53407 [145 MB]
+Get:47 file:/vault-repo ubuntu20.04/main amd64 dotnet7 amd64 7.0.120-1+dotnet-vault+ubuntu20.04 [828 B]
 debconf: delaying package configuration, since apt-utils is not installed
-Fetched 14.3 MB in 2s (7254 kB/s)
+Fetched 14.3 MB in 1s (15.5 MB/s)
 Selecting previously unselected package libssl1.1:amd64.
 (Reading database ... 
 (Reading database ... 5%
@@ -316,35 +326,38 @@ Selecting previously unselected package dotnet-runtime-deps-7.0.
 Preparing to unpack .../35-dotnet-runtime-deps-7.0_7.0.20-1+dotnet-vault+ubuntu20.04_amd64.deb ...
 Unpacking dotnet-runtime-deps-7.0 (7.0.20-1+dotnet-vault+ubuntu20.04) ...
 Selecting previously unselected package dotnet-host-7.0.
-Preparing to unpack .../36-dotnet-host-7.0_7.0.20-1+dotnet-vault+ubuntu20.04_amd64.deb ...
-Unpacking dotnet-host-7.0 (7.0.20-1+dotnet-vault+ubuntu20.04) ...
+Preparing to unpack .../36-dotnet-host-7.0_7.0.20-1+dotnet-vault+shared.d1d129bf6a49c6052a2db697_amd64.deb ...
+Unpacking dotnet-host-7.0 (7.0.20-1+dotnet-vault+shared.d1d129bf6a49c6052a2db697) ...
 Selecting previously unselected package dotnet-hostfxr-7.0.
-Preparing to unpack .../37-dotnet-hostfxr-7.0_7.0.20-1+dotnet-vault+ubuntu20.04_amd64.deb ...
-Unpacking dotnet-hostfxr-7.0 (7.0.20-1+dotnet-vault+ubuntu20.04) ...
+Preparing to unpack .../37-dotnet-hostfxr-7.0_7.0.20-1+dotnet-vault+shared.3929ea70ee3580ab5e1e8792_amd64.deb ...
+Unpacking dotnet-hostfxr-7.0 (7.0.20-1+dotnet-vault+shared.3929ea70ee3580ab5e1e8792) ...
 Selecting previously unselected package dotnet-runtime-7.0.
-Preparing to unpack .../38-dotnet-runtime-7.0_7.0.20-1+dotnet-vault+ubuntu20.04_amd64.deb ...
-Unpacking dotnet-runtime-7.0 (7.0.20-1+dotnet-vault+ubuntu20.04) ...
+Preparing to unpack .../38-dotnet-runtime-7.0_7.0.20-1+dotnet-vault+shared.20fdb146e3e8f5b1353892bb_amd64.deb ...
+Unpacking dotnet-runtime-7.0 (7.0.20-1+dotnet-vault+shared.20fdb146e3e8f5b1353892bb) ...
 Selecting previously unselected package aspnetcore-runtime-7.0.
-Preparing to unpack .../39-aspnetcore-runtime-7.0_7.0.20-1+dotnet-vault+ubuntu20.04_amd64.deb ...
-Unpacking aspnetcore-runtime-7.0 (7.0.20-1+dotnet-vault+ubuntu20.04) ...
+Preparing to unpack .../39-aspnetcore-runtime-7.0_7.0.20-1+dotnet-vault+shared.22c24a4f1cea79744524d670_amd64.deb ...
+Unpacking aspnetcore-runtime-7.0 (7.0.20-1+dotnet-vault+shared.22c24a4f1cea79744524d670) ...
 Selecting previously unselected package aspnetcore-targeting-pack-7.0.
-Preparing to unpack .../40-aspnetcore-targeting-pack-7.0_7.0.20-1+dotnet-vault+ubuntu20.04_amd64.deb ...
-Unpacking aspnetcore-targeting-pack-7.0 (7.0.20-1+dotnet-vault+ubuntu20.04) ...
+Preparing to unpack .../40-aspnetcore-targeting-pack-7.0_7.0.20-1+dotnet-vault+shared.73fec1ba9186c1792c35db88_amd64.deb ...
+Unpacking aspnetcore-targeting-pack-7.0 (7.0.20-1+dotnet-vault+shared.73fec1ba9186c1792c35db88) ...
 Selecting previously unselected package dotnet-apphost-pack-7.0.
-Preparing to unpack .../41-dotnet-apphost-pack-7.0_7.0.20-1+dotnet-vault+ubuntu20.04_amd64.deb ...
-Unpacking dotnet-apphost-pack-7.0 (7.0.20-1+dotnet-vault+ubuntu20.04) ...
+Preparing to unpack .../41-dotnet-apphost-pack-7.0_7.0.20-1+dotnet-vault+shared.0f2e64047aa0d50d1a8614af_amd64.deb ...
+Unpacking dotnet-apphost-pack-7.0 (7.0.20-1+dotnet-vault+shared.0f2e64047aa0d50d1a8614af) ...
 Selecting previously unselected package dotnet-targeting-pack-7.0.
-Preparing to unpack .../42-dotnet-targeting-pack-7.0_7.0.20-1+dotnet-vault+ubuntu20.04_amd64.deb ...
-Unpacking dotnet-targeting-pack-7.0 (7.0.20-1+dotnet-vault+ubuntu20.04) ...
+Preparing to unpack .../42-dotnet-targeting-pack-7.0_7.0.20-1+dotnet-vault+shared.afa504426d1090f393018f18_amd64.deb ...
+Unpacking dotnet-targeting-pack-7.0 (7.0.20-1+dotnet-vault+shared.afa504426d1090f393018f18) ...
 Selecting previously unselected package dotnet-templates-7.0.
-Preparing to unpack .../43-dotnet-templates-7.0_7.0.120-1+dotnet-vault+ubuntu20.04_amd64.deb ...
-Unpacking dotnet-templates-7.0 (7.0.120-1+dotnet-vault+ubuntu20.04) ...
+Preparing to unpack .../43-dotnet-templates-7.0_7.0.120-1+dotnet-vault+shared.5efd9061353d8ef05c950a1e_amd64.deb ...
+Unpacking dotnet-templates-7.0 (7.0.120-1+dotnet-vault+shared.5efd9061353d8ef05c950a1e) ...
 Selecting previously unselected package netstandard-targeting-pack-2.1.
-Preparing to unpack .../44-netstandard-targeting-pack-2.1_2.1.0-1+dotnet-vault+ubuntu20.04_amd64.deb ...
-Unpacking netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+ubuntu20.04) ...
+Preparing to unpack .../44-netstandard-targeting-pack-2.1_2.1.0-1+dotnet-vault+shared.18e35fc3550077fc98d7d0b1_amd64.deb ...
+Unpacking netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+shared.18e35fc3550077fc98d7d0b1) ...
 Selecting previously unselected package dotnet-sdk-7.0.
-Preparing to unpack .../45-dotnet-sdk-7.0_7.0.120-1+dotnet-vault+ubuntu20.04_amd64.deb ...
-Unpacking dotnet-sdk-7.0 (7.0.120-1+dotnet-vault+ubuntu20.04) ...
+Preparing to unpack .../45-dotnet-sdk-7.0_7.0.120-1+dotnet-vault+shared.f9c9c1add4ac07db91c53407_amd64.deb ...
+Unpacking dotnet-sdk-7.0 (7.0.120-1+dotnet-vault+shared.f9c9c1add4ac07db91c53407) ...
+Selecting previously unselected package dotnet7.
+Preparing to unpack .../46-dotnet7_7.0.120-1+dotnet-vault+ubuntu20.04_amd64.deb ...
+Unpacking dotnet7 (7.0.120-1+dotnet-vault+ubuntu20.04) ...
 Setting up libkeyutils1:amd64 (1.6-6ubuntu1.1) ...
 Setting up libpsl5:amd64 (0.21.0-1ubuntu1) ...
 Setting up libssl1.1:amd64 (1.1.1f-1ubuntu2.24) ...
@@ -358,8 +371,8 @@ Setting up libsasl2-modules-db:amd64 (2.1.27+dfsg-2ubuntu0.1) ...
 Setting up tzdata (2025b-0ubuntu0.20.04.1) ...
 
 Current default time zone: &#x27;Etc/UTC&#x27;
-Local time is now:      Tue Dec  1 08:55:25 UTC 2026.
-Universal Time is now:  Tue Dec  1 08:55:25 UTC 2026.
+Local time is now:      Tue Dec  1 12:11:15 UTC 2026.
+Universal Time is now:  Tue Dec  1 12:11:15 UTC 2026.
 Run &#x27;dpkg-reconfigure tzdata&#x27; if you wish to change it.
 
 Setting up librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2build1) ...
@@ -382,29 +395,170 @@ Setting up libgssapi-krb5-2:amd64 (1.17-6ubuntu4.11) ...
 Setting up libssh-4:amd64 (0.9.3-2ubuntu2.5) ...
 Setting up jq (1.6-1ubuntu0.20.04.1) ...
 Setting up dotnet-integration (1-1+dotnet-vault+ubuntu20.04) ...
-Setting up netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+ubuntu20.04) ...
-Setting up aspnetcore-targeting-pack-7.0 (7.0.20-1+dotnet-vault+ubuntu20.04) ...
+Setting up netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+shared.18e35fc3550077fc98d7d0b1) ...
+Setting up aspnetcore-targeting-pack-7.0 (7.0.20-1+dotnet-vault+shared.73fec1ba9186c1792c35db88) ...
 Setting up libhx509-5-heimdal:amd64 (7.7.0+dfsg-1ubuntu1.4) ...
-Setting up dotnet-templates-7.0 (7.0.120-1+dotnet-vault+ubuntu20.04) ...
-Setting up dotnet-targeting-pack-7.0 (7.0.20-1+dotnet-vault+ubuntu20.04) ...
-Setting up dotnet-apphost-pack-7.0 (7.0.20-1+dotnet-vault+ubuntu20.04) ...
+Setting up dotnet-templates-7.0 (7.0.120-1+dotnet-vault+shared.5efd9061353d8ef05c950a1e) ...
+Setting up dotnet-targeting-pack-7.0 (7.0.20-1+dotnet-vault+shared.afa504426d1090f393018f18) ...
+Setting up dotnet-apphost-pack-7.0 (7.0.20-1+dotnet-vault+shared.0f2e64047aa0d50d1a8614af) ...
 Setting up libkrb5-26-heimdal:amd64 (7.7.0+dfsg-1ubuntu1.4) ...
 Setting up libheimntlm0-heimdal:amd64 (7.7.0+dfsg-1ubuntu1.4) ...
 Setting up libgssapi3-heimdal:amd64 (7.7.0+dfsg-1ubuntu1.4) ...
 Setting up libldap-2.4-2:amd64 (2.4.49+dfsg-2ubuntu1.10) ...
 Setting up libcurl4:amd64 (7.68.0-1ubuntu2.25) ...
 Setting up dotnet-runtime-deps-7.0 (7.0.20-1+dotnet-vault+ubuntu20.04) ...
-Setting up dotnet-host-7.0 (7.0.20-1+dotnet-vault+ubuntu20.04) ...
-Setting up dotnet-hostfxr-7.0 (7.0.20-1+dotnet-vault+ubuntu20.04) ...
-Setting up dotnet-runtime-7.0 (7.0.20-1+dotnet-vault+ubuntu20.04) ...
-Setting up aspnetcore-runtime-7.0 (7.0.20-1+dotnet-vault+ubuntu20.04) ...
-Setting up dotnet-sdk-7.0 (7.0.120-1+dotnet-vault+ubuntu20.04) ...
+Setting up dotnet-host-7.0 (7.0.20-1+dotnet-vault+shared.d1d129bf6a49c6052a2db697) ...
+Setting up dotnet-hostfxr-7.0 (7.0.20-1+dotnet-vault+shared.3929ea70ee3580ab5e1e8792) ...
+Setting up dotnet-runtime-7.0 (7.0.20-1+dotnet-vault+shared.20fdb146e3e8f5b1353892bb) ...
+Setting up aspnetcore-runtime-7.0 (7.0.20-1+dotnet-vault+shared.22c24a4f1cea79744524d670) ...
+Setting up dotnet-sdk-7.0 (7.0.120-1+dotnet-vault+shared.f9c9c1add4ac07db91c53407) ...
+Setting up dotnet7 (7.0.120-1+dotnet-vault+ubuntu20.04) ...
 Processing triggers for libc-bin (2.31-0ubuntu9.17) ...
 Processing triggers for ca-certificates (20240203~20.04.1) ...
 Updating certificates in /etc/ssl/certs...
 0 added, 0 removed; done.
 Running hooks in /etc/ca-certificates/update.d...
 done.
+VAULT_ARTIFACT adduser 3.118ubuntu2 all
+VAULT_ARTIFACT apt 2.0.10 amd64
+VAULT_ARTIFACT aspnetcore-runtime-7.0 7.0.20-1+dotnet-vault+shared.22c24a4f1cea79744524d670 amd64
+VAULT_ARTIFACT aspnetcore-targeting-pack-7.0 7.0.20-1+dotnet-vault+shared.73fec1ba9186c1792c35db88 amd64
+VAULT_ARTIFACT base-files 11ubuntu5.8 amd64
+VAULT_ARTIFACT base-passwd 3.5.47 amd64
+VAULT_ARTIFACT bash 5.0-6ubuntu1.2 amd64
+VAULT_ARTIFACT bsdutils 1:2.34-0.1ubuntu9.6 amd64
+VAULT_ARTIFACT bzip2 1.0.8-2 amd64
+VAULT_ARTIFACT ca-certificates 20240203~20.04.1 all
+VAULT_ARTIFACT coreutils 8.30-3ubuntu2 amd64
+VAULT_ARTIFACT dash 0.5.10.2-6 amd64
+VAULT_ARTIFACT debconf 1.5.73 all
+VAULT_ARTIFACT debianutils 4.9.1 amd64
+VAULT_ARTIFACT diffutils 1:3.7-3 amd64
+VAULT_ARTIFACT dotnet-apphost-pack-7.0 7.0.20-1+dotnet-vault+shared.0f2e64047aa0d50d1a8614af amd64
+VAULT_ARTIFACT dotnet-host-7.0 7.0.20-1+dotnet-vault+shared.d1d129bf6a49c6052a2db697 amd64
+VAULT_ARTIFACT dotnet-hostfxr-7.0 7.0.20-1+dotnet-vault+shared.3929ea70ee3580ab5e1e8792 amd64
+VAULT_ARTIFACT dotnet-integration 1-1+dotnet-vault+ubuntu20.04 all
+VAULT_ARTIFACT dotnet-runtime-7.0 7.0.20-1+dotnet-vault+shared.20fdb146e3e8f5b1353892bb amd64
+VAULT_ARTIFACT dotnet-runtime-deps-7.0 7.0.20-1+dotnet-vault+ubuntu20.04 amd64
+VAULT_ARTIFACT dotnet-sdk-7.0 7.0.120-1+dotnet-vault+shared.f9c9c1add4ac07db91c53407 amd64
+VAULT_ARTIFACT dotnet-targeting-pack-7.0 7.0.20-1+dotnet-vault+shared.afa504426d1090f393018f18 amd64
+VAULT_ARTIFACT dotnet-templates-7.0 7.0.120-1+dotnet-vault+shared.5efd9061353d8ef05c950a1e amd64
+VAULT_ARTIFACT dotnet7 7.0.120-1+dotnet-vault+ubuntu20.04 amd64
+VAULT_ARTIFACT dpkg 1.19.7ubuntu3.2 amd64
+VAULT_ARTIFACT e2fsprogs 1.45.5-2ubuntu1.2 amd64
+VAULT_ARTIFACT fdisk 2.34-0.1ubuntu9.6 amd64
+VAULT_ARTIFACT findutils 4.7.0-1ubuntu1 amd64
+VAULT_ARTIFACT gcc-10-base 10.5.0-1ubuntu1~20.04 amd64
+VAULT_ARTIFACT gpgv 2.2.19-3ubuntu2.4 amd64
+VAULT_ARTIFACT grep 3.4-1 amd64
+VAULT_ARTIFACT gzip 1.10-0ubuntu4.1 amd64
+VAULT_ARTIFACT hostname 3.23 amd64
+VAULT_ARTIFACT init-system-helpers 1.57 all
+VAULT_ARTIFACT jq 1.6-1ubuntu0.20.04.1 amd64
+VAULT_ARTIFACT libacl1 2.2.53-6 amd64
+VAULT_ARTIFACT libapt-pkg6.0 2.0.10 amd64
+VAULT_ARTIFACT libasn1-8-heimdal 7.7.0+dfsg-1ubuntu1.4 amd64
+VAULT_ARTIFACT libattr1 1:2.4.48-5 amd64
+VAULT_ARTIFACT libaudit-common 1:2.8.5-2ubuntu6 all
+VAULT_ARTIFACT libaudit1 1:2.8.5-2ubuntu6 amd64
+VAULT_ARTIFACT libblkid1 2.34-0.1ubuntu9.6 amd64
+VAULT_ARTIFACT libbrotli1 1.0.7-6ubuntu0.1 amd64
+VAULT_ARTIFACT libbz2-1.0 1.0.8-2 amd64
+VAULT_ARTIFACT libc-bin 2.31-0ubuntu9.17 amd64
+VAULT_ARTIFACT libc6 2.31-0ubuntu9.17 amd64
+VAULT_ARTIFACT libcap-ng0 0.7.9-2.1build1 amd64
+VAULT_ARTIFACT libcom-err2 1.45.5-2ubuntu1.2 amd64
+VAULT_ARTIFACT libcrypt1 1:4.4.10-10ubuntu4 amd64
+VAULT_ARTIFACT libcurl4 7.68.0-1ubuntu2.25 amd64
+VAULT_ARTIFACT libdb5.3 5.3.28+dfsg1-0.6ubuntu2 amd64
+VAULT_ARTIFACT libdebconfclient0 0.251ubuntu1 amd64
+VAULT_ARTIFACT libext2fs2 1.45.5-2ubuntu1.2 amd64
+VAULT_ARTIFACT libfdisk1 2.34-0.1ubuntu9.6 amd64
+VAULT_ARTIFACT libffi7 3.3-4 amd64
+VAULT_ARTIFACT libgcc-s1 10.5.0-1ubuntu1~20.04 amd64
+VAULT_ARTIFACT libgcrypt20 1.8.5-5ubuntu1.1 amd64
+VAULT_ARTIFACT libgmp10 2:6.2.0+dfsg-4ubuntu0.1 amd64
+VAULT_ARTIFACT libgnutls30 3.6.13-2ubuntu1.12 amd64
+VAULT_ARTIFACT libgpg-error0 1.37-1 amd64
+VAULT_ARTIFACT libgssapi-krb5-2 1.17-6ubuntu4.11 amd64
+VAULT_ARTIFACT libgssapi3-heimdal 7.7.0+dfsg-1ubuntu1.4 amd64
+VAULT_ARTIFACT libhcrypto4-heimdal 7.7.0+dfsg-1ubuntu1.4 amd64
+VAULT_ARTIFACT libheimbase1-heimdal 7.7.0+dfsg-1ubuntu1.4 amd64
+VAULT_ARTIFACT libheimntlm0-heimdal 7.7.0+dfsg-1ubuntu1.4 amd64
+VAULT_ARTIFACT libhogweed5 3.5.1+really3.5.1-2ubuntu0.2 amd64
+VAULT_ARTIFACT libhx509-5-heimdal 7.7.0+dfsg-1ubuntu1.4 amd64
+VAULT_ARTIFACT libicu66 66.1-2ubuntu2.1 amd64
+VAULT_ARTIFACT libidn2-0 2.2.0-2 amd64
+VAULT_ARTIFACT libjq1 1.6-1ubuntu0.20.04.1 amd64
+VAULT_ARTIFACT libk5crypto3 1.17-6ubuntu4.11 amd64
+VAULT_ARTIFACT libkeyutils1 1.6-6ubuntu1.1 amd64
+VAULT_ARTIFACT libkrb5-26-heimdal 7.7.0+dfsg-1ubuntu1.4 amd64
+VAULT_ARTIFACT libkrb5-3 1.17-6ubuntu4.11 amd64
+VAULT_ARTIFACT libkrb5support0 1.17-6ubuntu4.11 amd64
+VAULT_ARTIFACT libldap-2.4-2 2.4.49+dfsg-2ubuntu1.10 amd64
+VAULT_ARTIFACT libldap-common 2.4.49+dfsg-2ubuntu1.10 all
+VAULT_ARTIFACT liblz4-1 1.9.2-2ubuntu0.20.04.1 amd64
+VAULT_ARTIFACT liblzma5 5.2.4-1ubuntu1.1 amd64
+VAULT_ARTIFACT libmount1 2.34-0.1ubuntu9.6 amd64
+VAULT_ARTIFACT libncurses6 6.2-0ubuntu2.1 amd64
+VAULT_ARTIFACT libncursesw6 6.2-0ubuntu2.1 amd64
+VAULT_ARTIFACT libnettle7 3.5.1+really3.5.1-2ubuntu0.2 amd64
+VAULT_ARTIFACT libnghttp2-14 1.40.0-1ubuntu0.3 amd64
+VAULT_ARTIFACT libonig5 6.9.4-1 amd64
+VAULT_ARTIFACT libp11-kit0 0.23.20-1ubuntu0.1 amd64
+VAULT_ARTIFACT libpam-modules 1.3.1-5ubuntu4.7 amd64
+VAULT_ARTIFACT libpam-modules-bin 1.3.1-5ubuntu4.7 amd64
+VAULT_ARTIFACT libpam-runtime 1.3.1-5ubuntu4.7 all
+VAULT_ARTIFACT libpam0g 1.3.1-5ubuntu4.7 amd64
+VAULT_ARTIFACT libpcre2-8-0 10.34-7ubuntu0.1 amd64
+VAULT_ARTIFACT libpcre3 2:8.39-12ubuntu0.1 amd64
+VAULT_ARTIFACT libprocps8 2:3.3.16-1ubuntu2.4 amd64
+VAULT_ARTIFACT libpsl5 0.21.0-1ubuntu1 amd64
+VAULT_ARTIFACT libroken18-heimdal 7.7.0+dfsg-1ubuntu1.4 amd64
+VAULT_ARTIFACT librtmp1 2.4+20151223.gitfa8646d.1-2build1 amd64
+VAULT_ARTIFACT libsasl2-2 2.1.27+dfsg-2ubuntu0.1 amd64
+VAULT_ARTIFACT libsasl2-modules-db 2.1.27+dfsg-2ubuntu0.1 amd64
+VAULT_ARTIFACT libseccomp2 2.5.1-1ubuntu1~20.04.2 amd64
+VAULT_ARTIFACT libselinux1 3.0-1build2 amd64
+VAULT_ARTIFACT libsemanage-common 3.0-1build2 all
+VAULT_ARTIFACT libsemanage1 3.0-1build2 amd64
+VAULT_ARTIFACT libsepol1 3.0-1ubuntu0.1 amd64
+VAULT_ARTIFACT libsmartcols1 2.34-0.1ubuntu9.6 amd64
+VAULT_ARTIFACT libsqlite3-0 3.31.1-4ubuntu0.7 amd64
+VAULT_ARTIFACT libss2 1.45.5-2ubuntu1.2 amd64
+VAULT_ARTIFACT libssh-4 0.9.3-2ubuntu2.5 amd64
+VAULT_ARTIFACT libssl1.1 1.1.1f-1ubuntu2.24 amd64
+VAULT_ARTIFACT libstdc++6 10.5.0-1ubuntu1~20.04 amd64
+VAULT_ARTIFACT libsystemd0 245.4-4ubuntu3.24 amd64
+VAULT_ARTIFACT libtasn1-6 4.16.0-2ubuntu0.1 amd64
+VAULT_ARTIFACT libtinfo6 6.2-0ubuntu2.1 amd64
+VAULT_ARTIFACT libudev1 245.4-4ubuntu3.24 amd64
+VAULT_ARTIFACT libunistring2 0.9.10-2 amd64
+VAULT_ARTIFACT libunwind8 1.2.1-9ubuntu0.1 amd64
+VAULT_ARTIFACT libuuid1 2.34-0.1ubuntu9.6 amd64
+VAULT_ARTIFACT libwind0-heimdal 7.7.0+dfsg-1ubuntu1.4 amd64
+VAULT_ARTIFACT libzstd1 1.4.4+dfsg-3ubuntu0.1 amd64
+VAULT_ARTIFACT login 1:4.8.1-1ubuntu5.20.04.5 amd64
+VAULT_ARTIFACT logsave 1.45.5-2ubuntu1.2 amd64
+VAULT_ARTIFACT lsb-base 11.1.0ubuntu2 all
+VAULT_ARTIFACT mawk 1.3.4.20200120-2 amd64
+VAULT_ARTIFACT mount 2.34-0.1ubuntu9.6 amd64
+VAULT_ARTIFACT ncurses-base 6.2-0ubuntu2.1 all
+VAULT_ARTIFACT ncurses-bin 6.2-0ubuntu2.1 amd64
+VAULT_ARTIFACT netstandard-targeting-pack-2.1 2.1.0-1+dotnet-vault+shared.18e35fc3550077fc98d7d0b1 amd64
+VAULT_ARTIFACT openssl 1.1.1f-1ubuntu2.24 amd64
+VAULT_ARTIFACT passwd 1:4.8.1-1ubuntu5.20.04.5 amd64
+VAULT_ARTIFACT perl-base 5.30.0-9ubuntu0.5 amd64
+VAULT_ARTIFACT procps 2:3.3.16-1ubuntu2.4 amd64
+VAULT_ARTIFACT sed 4.7-1 amd64
+VAULT_ARTIFACT sensible-utils 0.0.12+nmu1 all
+VAULT_ARTIFACT sysvinit-utils 2.96-2.1ubuntu1 amd64
+VAULT_ARTIFACT tar 1.30+dfsg-7ubuntu0.20.04.4 amd64
+VAULT_ARTIFACT tzdata 2025b-0ubuntu0.20.04.1 all
+VAULT_ARTIFACT ubuntu-keyring 2020.02.11.4 all
+VAULT_ARTIFACT util-linux 2.34-0.1ubuntu9.6 amd64
+VAULT_ARTIFACT zlib1g 1:1.2.11.dfsg-2ubuntu1.5 amd64
+VAULT_BASH_LAYOUT bd3e291ebdb3f773a303a82a7e481f5f925771a2f251f382df0552bffeda4e84
 
 VAULT_STAGE install pass
 
@@ -459,9 +613,9 @@ VAULT_STAGE template pass
 
 VAULT_STAGE restore start
   Determining projects to restore...
-  Restored /application-test/application-test.csproj (in 90 ms).
+  Restored /application-test/application-test.csproj (in 105 ms).
   Determining projects to restore...
-  Restored /web-test/web-test.csproj (in 91 ms).
+  Restored /web-test/web-test.csproj (in 121 ms).
 
 VAULT_STAGE restore pass
 
@@ -473,7 +627,7 @@ Build succeeded.
     0 Warning(s)
     0 Error(s)
 
-Time Elapsed 00:00:02.47
+Time Elapsed 00:00:02.65
 MSBuild version 17.4.8+6918b863a for .NET
   web-test -&gt; /web-test/bin/Debug/net7.0/web-test.dll
 
@@ -488,7 +642,7 @@ VAULT_STAGE build pass
 VAULT_STAGE run start
 vault-probe-ok
 warn: Microsoft.AspNetCore.Server.Kestrel[0]
-      Overriding address(es) &#x27;http://localhost:5191&#x27;. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+      Overriding address(es) &#x27;http://localhost:5000&#x27;. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
 info: Microsoft.Hosting.Lifetime[14]
       Now listening on: http://127.0.0.1:5080
 info: Microsoft.Hosting.Lifetime[14]
@@ -521,18 +675,19 @@ VAULT_STAGE runtime-only start
 dpkg: warning: ignoring request to remove dotnet-common which isn&#x27;t installed
 dpkg: warning: ignoring request to remove dotnet-host which isn&#x27;t installed
 (Reading database ... 10941 files and directories currently installed.)
-Removing dotnet-sdk-7.0 (7.0.120-1+dotnet-vault+ubuntu20.04) ...
-Purging configuration files for dotnet-sdk-7.0 (7.0.120-1+dotnet-vault+ubuntu20.04) ...
-Removing dotnet-targeting-pack-7.0 (7.0.20-1+dotnet-vault+ubuntu20.04) ...
-Purging configuration files for dotnet-targeting-pack-7.0 (7.0.20-1+dotnet-vault+ubuntu20.04) ...
-Removing dotnet-templates-7.0 (7.0.120-1+dotnet-vault+ubuntu20.04) ...
-Purging configuration files for dotnet-templates-7.0 (7.0.120-1+dotnet-vault+ubuntu20.04) ...
-Removing netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+ubuntu20.04) ...
-Purging configuration files for netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+ubuntu20.04) ...
-Removing aspnetcore-targeting-pack-7.0 (7.0.20-1+dotnet-vault+ubuntu20.04) ...
-Purging configuration files for aspnetcore-targeting-pack-7.0 (7.0.20-1+dotnet-vault+ubuntu20.04) ...
-Removing dotnet-apphost-pack-7.0 (7.0.20-1+dotnet-vault+ubuntu20.04) ...
-Purging configuration files for dotnet-apphost-pack-7.0 (7.0.20-1+dotnet-vault+ubuntu20.04) ...
+Removing dotnet7 (7.0.120-1+dotnet-vault+ubuntu20.04) ...
+Removing dotnet-sdk-7.0 (7.0.120-1+dotnet-vault+shared.f9c9c1add4ac07db91c53407) ...
+Purging configuration files for dotnet-sdk-7.0 (7.0.120-1+dotnet-vault+shared.f9c9c1add4ac07db91c53407) ...
+Removing dotnet-targeting-pack-7.0 (7.0.20-1+dotnet-vault+shared.afa504426d1090f393018f18) ...
+Purging configuration files for dotnet-targeting-pack-7.0 (7.0.20-1+dotnet-vault+shared.afa504426d1090f393018f18) ...
+Removing dotnet-templates-7.0 (7.0.120-1+dotnet-vault+shared.5efd9061353d8ef05c950a1e) ...
+Purging configuration files for dotnet-templates-7.0 (7.0.120-1+dotnet-vault+shared.5efd9061353d8ef05c950a1e) ...
+Removing netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+shared.18e35fc3550077fc98d7d0b1) ...
+Purging configuration files for netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+shared.18e35fc3550077fc98d7d0b1) ...
+Removing aspnetcore-targeting-pack-7.0 (7.0.20-1+dotnet-vault+shared.73fec1ba9186c1792c35db88) ...
+Purging configuration files for aspnetcore-targeting-pack-7.0 (7.0.20-1+dotnet-vault+shared.73fec1ba9186c1792c35db88) ...
+Removing dotnet-apphost-pack-7.0 (7.0.20-1+dotnet-vault+shared.0f2e64047aa0d50d1a8614af) ...
+Purging configuration files for dotnet-apphost-pack-7.0 (7.0.20-1+dotnet-vault+shared.0f2e64047aa0d50d1a8614af) ...
 vault-probe-ok
 info: Microsoft.Hosting.Lifetime[14]
       Now listening on: http://127.0.0.1:5080
@@ -551,7 +706,7 @@ info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
 info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
       Executed endpoint &#x27;HTTP: GET /probe&#x27;
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:5080/probe - - - 200 - text/plain;+charset=utf-8 44.9943ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:5080/probe - - - 200 - text/plain;+charset=utf-8 46.9042ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
       Request starting HTTP/1.1 GET https://127.0.0.1:5443/probe - -
 info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
@@ -559,7 +714,7 @@ info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
 info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
       Executed endpoint &#x27;HTTP: GET /probe&#x27;
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET https://127.0.0.1:5443/probe - - - 200 - text/plain;+charset=utf-8 2.1846ms
+      Request finished HTTP/1.1 GET https://127.0.0.1:5443/probe - - - 200 - text/plain;+charset=utf-8 2.3243ms
 Verified local HTTPS using Tls12
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
       Request starting HTTP/1.1 GET https://127.0.0.1:5443/probe - -
@@ -568,7 +723,7 @@ info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
 info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
       Executed endpoint &#x27;HTTP: GET /probe&#x27;
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET https://127.0.0.1:5443/probe - - - 200 - text/plain;+charset=utf-8 0.1662ms
+      Request finished HTTP/1.1 GET https://127.0.0.1:5443/probe - - - 200 - text/plain;+charset=utf-8 0.1818ms
 Verified local HTTPS using Tls13
 vault-http-tls-ok
 info: Microsoft.Hosting.Lifetime[0]
@@ -578,14 +733,14 @@ VAULT_STAGE runtime-only pass
 
 VAULT_STAGE purge start
 (Reading database ... 6968 files and directories currently installed.)
-Removing aspnetcore-runtime-7.0 (7.0.20-1+dotnet-vault+ubuntu20.04) ...
-Purging configuration files for aspnetcore-runtime-7.0 (7.0.20-1+dotnet-vault+ubuntu20.04) ...
-Removing dotnet-runtime-7.0 (7.0.20-1+dotnet-vault+ubuntu20.04) ...
-Purging configuration files for dotnet-runtime-7.0 (7.0.20-1+dotnet-vault+ubuntu20.04) ...
-Removing dotnet-hostfxr-7.0 (7.0.20-1+dotnet-vault+ubuntu20.04) ...
-Purging configuration files for dotnet-hostfxr-7.0 (7.0.20-1+dotnet-vault+ubuntu20.04) ...
-Removing dotnet-host-7.0 (7.0.20-1+dotnet-vault+ubuntu20.04) ...
-Purging configuration files for dotnet-host-7.0 (7.0.20-1+dotnet-vault+ubuntu20.04) ...
+Removing aspnetcore-runtime-7.0 (7.0.20-1+dotnet-vault+shared.22c24a4f1cea79744524d670) ...
+Purging configuration files for aspnetcore-runtime-7.0 (7.0.20-1+dotnet-vault+shared.22c24a4f1cea79744524d670) ...
+Removing dotnet-runtime-7.0 (7.0.20-1+dotnet-vault+shared.20fdb146e3e8f5b1353892bb) ...
+Purging configuration files for dotnet-runtime-7.0 (7.0.20-1+dotnet-vault+shared.20fdb146e3e8f5b1353892bb) ...
+Removing dotnet-hostfxr-7.0 (7.0.20-1+dotnet-vault+shared.3929ea70ee3580ab5e1e8792) ...
+Purging configuration files for dotnet-hostfxr-7.0 (7.0.20-1+dotnet-vault+shared.3929ea70ee3580ab5e1e8792) ...
+Removing dotnet-host-7.0 (7.0.20-1+dotnet-vault+shared.d1d129bf6a49c6052a2db697) ...
+Purging configuration files for dotnet-host-7.0 (7.0.20-1+dotnet-vault+shared.d1d129bf6a49c6052a2db697) ...
 dpkg: warning: while removing dotnet-host-7.0, directory &#x27;/usr/lib/dotnet&#x27; not empty so not removed
 Removing dotnet-runtime-deps-7.0 (7.0.20-1+dotnet-vault+ubuntu20.04) ...
 Removing dotnet-integration (1-1+dotnet-vault+ubuntu20.04) ...
@@ -730,7 +885,7 @@ BUG_REPORT_URL=&quot;https://bugs.launchpad.net/ubuntu/&quot;
 PRIVACY_POLICY_URL=&quot;https://www.ubuntu.com/legal/terms-and-policies/privacy-policy&quot;
 VERSION_CODENAME=focal
 UBUNTU_CODENAME=focal
-Linux 425348aaf1a8 7.0.0-44-generic #44-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov  6 02:38:04 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+Linux 2cb8afa516cc 7.0.0-44-generic #44-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov  6 02:38:04 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
 </pre>
 </main>
 <footer>Observed test evidence, not a general support guarantee. Packages preserve upstream lifecycle status.</footer>

@@ -1303,3 +1303,39 @@ The revision 1 export replaced the rolling website evidence. HTTPS
 verification matched all 1,256 published files to the export, including the
 matrix page, results JSON, 627 case pages, and 627 logs. The temporary ARM
 runner and its dedicated AWS resources were removed and verified.
+
+## Complete revision 1 APT release — 2026-12-01
+
+The full inventory includes every passing matrix combination in its matching
+suite. The 279 additions comprise 79 amd64, 109 ARM64, and 91 armhf combinations.
+The Ubuntu 16.04 .NET Core 2.0 entry was previously available through
+`ubuntu16.04portable` and is now also available in `ubuntu16.04`.
+
+The release was validated by installing its exact shared-pool packages
+through signed APT indexes in the frozen Debian and Ubuntu containers.
+
+| Architecture | Passing matrix cells | Other signed APT checks |
+| --- | ---: | ---: |
+| amd64 | 163 | 1 (Ubuntu 16.04 portable suite) |
+| ARM64 | 145 | 0 |
+| armhf | 121 | 0 |
+| Total | 429 | 1 |
+
+Eight Ubuntu 26.04 ARM64 runs encountered distro mirror connection failures.
+They passed through Ubuntu's signed regional mirror with the same Vault
+package bytes. ARM64 ran natively. The armhf tests ran un-emulated armhf
+userspace on an ARM64 kernel. All 87 unit and integration tests passed.
+
+The production signature covers the same package hashes and architecture
+indexes tested in staging. All 1,337 pool files had successful signed APT
+install evidence, including the 581 files retained from the earlier
+inventory. HTTPS verification matched 242 index and signature files.
+The run plans, raw logs, inventory audits, and publication receipts are under
+`artifacts/validation/complete-r1-20261201/`. The temporary runner and its
+dedicated AWS resources were removed and verified.
+
+Isolated clients read all 34 production indexes over HTTPS and matched them
+to the tested inventory. The live homepage and compatibility export matched
+the reviewed files. Each of the 429 passes links to its signed APT test, and
+the 198 failed combinations retain their qualification logs at the existing
+case and log URLs.

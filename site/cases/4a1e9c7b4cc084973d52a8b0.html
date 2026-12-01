@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Observed Debian and Ubuntu compatibility with reproducible test evidence.">
-  <title>ubuntu18.04-amd64 / ubuntu18.04-sdk6.0-r1-baseline · Dotnet Vault</title>
+  <title>ubuntu18.04-amd64 / ubuntu18.04-amd64-sdk6.0-baseline-r1 · Dotnet Vault</title>
   <link rel="icon" href="../favicon.ico">
   <link rel="stylesheet" href="../site.css">
   <script defer src="../site.js"></script>
@@ -20,7 +20,7 @@
 <p><a href="../compatibility.html">Back to compatibility</a></p>
 <div class="eyebrow">Test evidence</div>
 <h1>ubuntu18.04-amd64</h1>
-<p class="intro">ubuntu18.04-sdk6.0-r1-baseline</p>
+<p class="intro">ubuntu18.04-amd64-sdk6.0-baseline-r1</p>
 <span class="badge pass">Pass</span>
 <div class="note">The recorded stages passed for these exact package bytes and this OS image. Legacy compiler checks have a narrower scope than modern console/native-library checks.</div>
 <div class="detail-grid">
@@ -28,9 +28,9 @@
     <h2>What was tested</h2>
     <dl>
       <dt>Scope</dt>
-      <dd>console-native-libraries+aspnet-http-tls12-tls13</dd>
+      <dd>console-native-libraries+aspnet-http-tls12-tls13+signed-apt+r1-bash-integration</dd>
       <dt>Recorded at</dt>
-      <dd>2026-12-01T08:49:26.414598+00:00</dd>
+      <dd>2026-12-01T12:05:41.865836+00:00</dd>
       <dt>Execution</dt>
       <dd>native</dd>
       <dt>Expected SDK</dt>
@@ -64,18 +64,19 @@
       <tr><th>Package</th><th>Version</th><th>SHA-256</th></tr>
     </thead>
     <tbody>
-      <tr><th>aspnetcore-runtime-6.0</th><td>6.0.36-1+dotnet-vault+ubuntu18.04</td><td><code>f79ae600d3fb0087036b7138758e9dcbd836dcdf638c5009ba272b6eb87bdc78</code></td></tr>
-      <tr><th>aspnetcore-targeting-pack-6.0</th><td>6.0.36-1+dotnet-vault+ubuntu18.04</td><td><code>5c8ba0f72ffe90ff3843d351a1e37aa7fa1b925392d4175203783daf200c4bba</code></td></tr>
-      <tr><th>dotnet-apphost-pack-6.0</th><td>6.0.36-1+dotnet-vault+ubuntu18.04</td><td><code>85436edf5476778a1bcd3b2265264f781f42c2e7197779c13ac2b71e7296981e</code></td></tr>
-      <tr><th>dotnet-host-6.0</th><td>6.0.36-1+dotnet-vault+ubuntu18.04</td><td><code>8b4ed1c4ed8da13db21511fa0af2c7c999b5e47a0c11ee1d17c4b6ab282b3f48</code></td></tr>
-      <tr><th>dotnet-hostfxr-6.0</th><td>6.0.36-1+dotnet-vault+ubuntu18.04</td><td><code>846d4d44ad35ac4a2c3a39a7627705df278a8b6eca14c75373a4736f3cff4243</code></td></tr>
-      <tr><th>dotnet-integration</th><td>1-1+dotnet-vault+ubuntu18.04</td><td><code>cbc52573825d26e9f7ac6e3babe956c63b4ea512f9a8bef58ddc25f640ecdbe6</code></td></tr>
-      <tr><th>dotnet-runtime-6.0</th><td>6.0.36-1+dotnet-vault+ubuntu18.04</td><td><code>cd7daf29d270ec884b1144e8cb58fdb21b17ec84e33ac33f14086f45ffbee265</code></td></tr>
-      <tr><th>dotnet-runtime-deps-6.0</th><td>6.0.36-1+dotnet-vault+ubuntu18.04</td><td><code>ce691c3ec38c2810080851bff335bf1f1c773d7d0064c224f09d771af1b01314</code></td></tr>
-      <tr><th>dotnet-sdk-6.0</th><td>6.0.136-1+dotnet-vault+ubuntu18.04</td><td><code>9680d9b963f71dadea8ee7024df30427958b75c50e2c6125273470ce9b3af446</code></td></tr>
-      <tr><th>dotnet-targeting-pack-6.0</th><td>6.0.36-1+dotnet-vault+ubuntu18.04</td><td><code>6952bbe39d22eb87f26d1f06b722eaf62d742461cc7379f3f90a802d268640a9</code></td></tr>
-      <tr><th>dotnet-templates-6.0</th><td>6.0.136-1+dotnet-vault+ubuntu18.04</td><td><code>487d893432def841a576f45da37c8f6a164adc18469a96786a7aa27ee351d9e9</code></td></tr>
-      <tr><th>netstandard-targeting-pack-2.1</th><td>2.1.0-1+dotnet-vault+ubuntu18.04</td><td><code>b9a90f02e9618970063562d3761585f92ec4afcb409c7ca5a7620deba7368a88</code></td></tr>
+      <tr><th>aspnetcore-runtime-6.0</th><td>6.0.36-1+dotnet-vault+shared.89d0055a5ba2cc69854cded9</td><td><code>213b2451b70a2864813f90e3c97f128bbebae62da394d4e5036191f9c9d6e267</code></td></tr>
+      <tr><th>aspnetcore-targeting-pack-6.0</th><td>6.0.36-1+dotnet-vault+shared.4b5fc0b48912d17f9351fe2d</td><td><code>18c4238181c2ed04cb6f223c364a42ac066d80fe2d918d1a1034f8dfa386206c</code></td></tr>
+      <tr><th>dotnet-apphost-pack-6.0</th><td>6.0.36-1+dotnet-vault+shared.163ba992cf0263d30e387338</td><td><code>5623b3cced1a8ce31c12bbdb865c55afd97a19a6994eee5b12e90a22bdf629ad</code></td></tr>
+      <tr><th>dotnet-host-6.0</th><td>6.0.36-1+dotnet-vault+shared.f1d388549223bbe1026e74be</td><td><code>7c29e58d63f159581dfa0fe0c80ebeb20238d2a8cf59ae37ca6f281323bca819</code></td></tr>
+      <tr><th>dotnet-hostfxr-6.0</th><td>6.0.36-1+dotnet-vault+shared.6d00e0cc3fcfe6b14d2db5e0</td><td><code>fcc35090167f2c87ae4e620dbefa57d97998fe76395f8afc00f3a70766fd9c50</code></td></tr>
+      <tr><th>dotnet-integration</th><td>1-1+dotnet-vault+ubuntu18.04</td><td><code>119c872f741ab73e27a840f290d9281c86108aed17aa829ad6e370d625e8887e</code></td></tr>
+      <tr><th>dotnet-runtime-6.0</th><td>6.0.36-1+dotnet-vault+shared.d92aa0342a575fd24dbd88c0</td><td><code>f545cf384c011c642de7490c2d3c07d7841f0bea5e47ffafd060d1811bb7ed28</code></td></tr>
+      <tr><th>dotnet-runtime-deps-6.0</th><td>6.0.36-1+dotnet-vault+ubuntu18.04</td><td><code>174e4fbec49442c89cdd036386993bb49063e473aca2252793b2a4090dc22355</code></td></tr>
+      <tr><th>dotnet-sdk-6.0</th><td>6.0.136-1+dotnet-vault+shared.0c34bef5133e31e88d98c502</td><td><code>2ddef8c2738ac482ee69bf1f67cfa3a970379b268cc56f44dc77e6a793183487</code></td></tr>
+      <tr><th>dotnet-targeting-pack-6.0</th><td>6.0.36-1+dotnet-vault+shared.75b0416989d5ba73b511b950</td><td><code>e6c6c00b4818f846ef03874203020f213f99f215ba0d7b6a8bf37026c7203aaf</code></td></tr>
+      <tr><th>dotnet-templates-6.0</th><td>6.0.136-1+dotnet-vault+shared.d7db5b74b64978dcd0116580</td><td><code>80fdc9e832aff14b4ebde39733940ad11e1b824bb897cb5a398759f5d25ae283</code></td></tr>
+      <tr><th>dotnet6</th><td>6.0.136-1+dotnet-vault+ubuntu18.04</td><td><code>9c202a675daab29e5ee42865ff9bc643d75099f57addf414b31681267f730c80</code></td></tr>
+      <tr><th>netstandard-targeting-pack-2.1</th><td>2.1.0-1+dotnet-vault+shared.cf64b7c4195dd7b8d78a4ef3</td><td><code>d2e2ebf7cce73d5c3dcb3563738b4cf825b401c7ab4d1567f6b1bc832ceb8f1c</code></td></tr>
     </tbody>
   </table>
 </div>
@@ -86,22 +87,26 @@ VAULT_STAGE apt start
 Get:1 http://archive.ubuntu.com/ubuntu bionic InRelease [242 kB]
 Get:2 http://security.ubuntu.com/ubuntu bionic-security InRelease [102 kB]
 Get:3 http://archive.ubuntu.com/ubuntu bionic-updates InRelease [102 kB]
-Get:4 http://archive.ubuntu.com/ubuntu bionic-backports InRelease [102 kB]
-Get:5 http://archive.ubuntu.com/ubuntu bionic/universe amd64 Packages [11.3 MB]
-Get:6 http://archive.ubuntu.com/ubuntu bionic/main amd64 Packages [1344 kB]
-Get:7 http://archive.ubuntu.com/ubuntu bionic/multiverse amd64 Packages [186 kB]
-Get:8 http://archive.ubuntu.com/ubuntu bionic/restricted amd64 Packages [13.5 kB]
-Get:9 http://archive.ubuntu.com/ubuntu bionic-updates/restricted amd64 Packages [1697 kB]
-Get:10 http://archive.ubuntu.com/ubuntu bionic-updates/universe amd64 Packages [2389 kB]
-Get:11 http://security.ubuntu.com/ubuntu bionic-security/main amd64 Packages [3328 kB]
-Get:12 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 Packages [3735 kB]
-Get:13 http://archive.ubuntu.com/ubuntu bionic-updates/multiverse amd64 Packages [30.5 kB]
-Get:14 http://archive.ubuntu.com/ubuntu bionic-backports/main amd64 Packages [63.4 kB]
-Get:15 http://archive.ubuntu.com/ubuntu bionic-backports/universe amd64 Packages [20.5 kB]
-Get:16 http://security.ubuntu.com/ubuntu bionic-security/universe amd64 Packages [1622 kB]
-Get:17 http://security.ubuntu.com/ubuntu bionic-security/restricted amd64 Packages [1658 kB]
-Get:18 http://security.ubuntu.com/ubuntu bionic-security/multiverse amd64 Packages [23.5 kB]
-Fetched 28.0 MB in 3s (11.0 MB/s)
+Get:4 http://security.ubuntu.com/ubuntu bionic-security/restricted amd64 Packages [1658 kB]
+Get:5 http://archive.ubuntu.com/ubuntu bionic-backports InRelease [102 kB]
+Get:6 http://archive.ubuntu.com/ubuntu bionic/restricted amd64 Packages [13.5 kB]
+Get:7 http://archive.ubuntu.com/ubuntu bionic/universe amd64 Packages [11.3 MB]
+Get:8 http://security.ubuntu.com/ubuntu bionic-security/main amd64 Packages [3328 kB]
+Get:9 http://security.ubuntu.com/ubuntu bionic-security/multiverse amd64 Packages [23.5 kB]
+Get:10 http://security.ubuntu.com/ubuntu bionic-security/universe amd64 Packages [1622 kB]
+Get:11 http://archive.ubuntu.com/ubuntu bionic/multiverse amd64 Packages [186 kB]
+Get:12 http://archive.ubuntu.com/ubuntu bionic/main amd64 Packages [1344 kB]
+Get:13 http://archive.ubuntu.com/ubuntu bionic-updates/universe amd64 Packages [2389 kB]
+Get:14 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 Packages [3735 kB]
+Get:15 http://archive.ubuntu.com/ubuntu bionic-updates/restricted amd64 Packages [1697 kB]
+Get:16 http://archive.ubuntu.com/ubuntu bionic-updates/multiverse amd64 Packages [30.5 kB]
+Get:17 http://archive.ubuntu.com/ubuntu bionic-backports/main amd64 Packages [63.4 kB]
+Get:18 http://archive.ubuntu.com/ubuntu bionic-backports/universe amd64 Packages [20.5 kB]
+Fetched 28.0 MB in 1min 16s (370 kB/s)
+Reading package lists...
+Get:1 file:/vault-repo ubuntu18.04 InRelease [1440 B]
+Get:1 file:/vault-repo ubuntu18.04 InRelease [1440 B]
+Get:2 file:/vault-repo ubuntu18.04/main amd64 Packages [25.9 kB]
 Reading package lists...
 
 VAULT_STAGE apt pass
@@ -111,18 +116,6 @@ Reading package lists...
 Building dependency tree...
 Reading state information...
 The following additional packages will be installed:
-  ca-certificates jq libasn1-8-heimdal libcurl4 libgssapi-krb5-2
-  libgssapi3-heimdal libhcrypto4-heimdal libheimbase1-heimdal
-  libheimntlm0-heimdal libhx509-5-heimdal libicu60 libjq1 libk5crypto3
-  libkeyutils1 libkrb5-26-heimdal libkrb5-3 libkrb5support0 libldap-2.4-2
-  libldap-common libnghttp2-14 libonig4 libpsl5 libroken18-heimdal librtmp1
-  libsasl2-2 libsasl2-modules-db libsqlite3-0 libssl1.1 libunwind8
-  libwind0-heimdal openssl tzdata
-Suggested packages:
-  krb5-doc krb5-user
-Recommended packages:
-  krb5-locales publicsuffix libsasl2-modules
-The following NEW packages will be installed:
   aspnetcore-runtime-6.0 aspnetcore-targeting-pack-6.0 ca-certificates
   dotnet-apphost-pack-6.0 dotnet-host-6.0 dotnet-hostfxr-6.0
   dotnet-integration dotnet-runtime-6.0 dotnet-runtime-deps-6.0 dotnet-sdk-6.0
@@ -133,55 +126,72 @@ The following NEW packages will be installed:
   libldap-common libnghttp2-14 libonig4 libpsl5 libroken18-heimdal librtmp1
   libsasl2-2 libsasl2-modules-db libsqlite3-0 libssl1.1 libunwind8
   libwind0-heimdal netstandard-targeting-pack-2.1 openssl tzdata
-0 upgraded, 44 newly installed, 0 to remove and 1 not upgraded.
+Suggested packages:
+  krb5-doc krb5-user
+Recommended packages:
+  krb5-locales publicsuffix libsasl2-modules
+The following NEW packages will be installed:
+  aspnetcore-runtime-6.0 aspnetcore-targeting-pack-6.0 ca-certificates
+  dotnet-apphost-pack-6.0 dotnet-host-6.0 dotnet-hostfxr-6.0
+  dotnet-integration dotnet-runtime-6.0 dotnet-runtime-deps-6.0 dotnet-sdk-6.0
+  dotnet-targeting-pack-6.0 dotnet-templates-6.0 dotnet6 jq libasn1-8-heimdal
+  libcurl4 libgssapi-krb5-2 libgssapi3-heimdal libhcrypto4-heimdal
+  libheimbase1-heimdal libheimntlm0-heimdal libhx509-5-heimdal libicu60 libjq1
+  libk5crypto3 libkeyutils1 libkrb5-26-heimdal libkrb5-3 libkrb5support0
+  libldap-2.4-2 libldap-common libnghttp2-14 libonig4 libpsl5
+  libroken18-heimdal librtmp1 libsasl2-2 libsasl2-modules-db libsqlite3-0
+  libssl1.1 libunwind8 libwind0-heimdal netstandard-targeting-pack-2.1 openssl
+  tzdata
+0 upgraded, 45 newly installed, 0 to remove and 1 not upgraded.
 Need to get 13.1 MB/208 MB of archives.
 After this operation, 541 MB of additional disk space will be used.
-Get:1 /packages/dotnet-integration_1-1+dotnet-vault+ubuntu18.04_all.deb dotnet-integration all 1-1+dotnet-vault+ubuntu18.04 [12.9 kB]
-Get:2 /packages/dotnet-runtime-deps-6.0_6.0.36-1+dotnet-vault+ubuntu18.04_amd64.deb dotnet-runtime-deps-6.0 amd64 6.0.36-1+dotnet-vault+ubuntu18.04 [2048 B]
-Get:3 /packages/dotnet-host-6.0_6.0.36-1+dotnet-vault+ubuntu18.04_amd64.deb dotnet-host-6.0 amd64 6.0.36-1+dotnet-vault+ubuntu18.04 [92.0 kB]
-Get:4 /packages/dotnet-hostfxr-6.0_6.0.36-1+dotnet-vault+ubuntu18.04_amd64.deb dotnet-hostfxr-6.0 amd64 6.0.36-1+dotnet-vault+ubuntu18.04 [226 kB]
+Get:1 file:/vault-repo ubuntu18.04/main amd64 dotnet-integration all 1-1+dotnet-vault+ubuntu18.04 [12.9 kB]
+Get:2 file:/vault-repo ubuntu18.04/main amd64 dotnet-runtime-deps-6.0 amd64 6.0.36-1+dotnet-vault+ubuntu18.04 [2004 B]
+Get:3 file:/vault-repo ubuntu18.04/main amd64 dotnet-host-6.0 amd64 6.0.36-1+dotnet-vault+shared.f1d388549223bbe1026e74be [91.5 kB]
+Get:4 file:/vault-repo ubuntu18.04/main amd64 dotnet-hostfxr-6.0 amd64 6.0.36-1+dotnet-vault+shared.6d00e0cc3fcfe6b14d2db5e0 [225 kB]
 Get:5 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libssl1.1 amd64 1.1.1-1ubuntu2.1~18.04.23 [1303 kB]
-Get:6 /packages/dotnet-runtime-6.0_6.0.36-1+dotnet-vault+ubuntu18.04_amd64.deb dotnet-runtime-6.0 amd64 6.0.36-1+dotnet-vault+ubuntu18.04 [32.8 MB]
-Get:7 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 openssl amd64 1.1.1-1ubuntu2.1~18.04.23 [614 kB]
-Get:8 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 ca-certificates all 20230311ubuntu0.18.04.1 [151 kB]
-Get:9 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libicu60 amd64 60.2-3ubuntu3.2 [8050 kB]
-Get:10 /packages/aspnetcore-runtime-6.0_6.0.36-1+dotnet-vault+ubuntu18.04_amd64.deb aspnetcore-runtime-6.0 amd64 6.0.36-1+dotnet-vault+ubuntu18.04 [9872 kB]
-Get:11 /packages/aspnetcore-targeting-pack-6.0_6.0.36-1+dotnet-vault+ubuntu18.04_amd64.deb aspnetcore-targeting-pack-6.0 amd64 6.0.36-1+dotnet-vault+ubuntu18.04 [2541 kB]
-Get:12 /packages/dotnet-apphost-pack-6.0_6.0.36-1+dotnet-vault+ubuntu18.04_amd64.deb dotnet-apphost-pack-6.0 amd64 6.0.36-1+dotnet-vault+ubuntu18.04 [5434 kB]
-Get:13 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libsqlite3-0 amd64 3.22.0-1ubuntu0.7 [499 kB]
-Get:14 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 tzdata all 2023c-0ubuntu0.18.04 [186 kB]
-Get:15 /packages/dotnet-targeting-pack-6.0_6.0.36-1+dotnet-vault+ubuntu18.04_amd64.deb dotnet-targeting-pack-6.0 amd64 6.0.36-1+dotnet-vault+ubuntu18.04 [4341 kB]
-Get:16 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libkrb5support0 amd64 1.16-2ubuntu0.4 [30.9 kB]
-Get:17 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libk5crypto3 amd64 1.16-2ubuntu0.4 [85.3 kB]
-Get:18 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libkeyutils1 amd64 1.5.9-9.2ubuntu2.1 [8764 B]
-Get:19 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libkrb5-3 amd64 1.16-2ubuntu0.4 [278 kB]
-Get:20 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libgssapi-krb5-2 amd64 1.16-2ubuntu0.4 [122 kB]
-Get:21 http://archive.ubuntu.com/ubuntu bionic/main amd64 libpsl5 amd64 0.19.1-5build1 [41.8 kB]
-Get:22 http://archive.ubuntu.com/ubuntu bionic/universe amd64 libonig4 amd64 6.7.0-1 [119 kB]
-Get:23 http://archive.ubuntu.com/ubuntu bionic/universe amd64 libjq1 amd64 1.5+dfsg-2 [111 kB]
-Get:24 http://archive.ubuntu.com/ubuntu bionic/universe amd64 jq amd64 1.5+dfsg-2 [45.6 kB]
-Get:25 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libroken18-heimdal amd64 7.5.0+dfsg-1ubuntu0.4 [42.3 kB]
-Get:26 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libasn1-8-heimdal amd64 7.5.0+dfsg-1ubuntu0.4 [175 kB]
-Get:27 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libheimbase1-heimdal amd64 7.5.0+dfsg-1ubuntu0.4 [30.3 kB]
-Get:28 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libhcrypto4-heimdal amd64 7.5.0+dfsg-1ubuntu0.4 [85.9 kB]
-Get:29 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libwind0-heimdal amd64 7.5.0+dfsg-1ubuntu0.4 [48.0 kB]
-Get:30 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libhx509-5-heimdal amd64 7.5.0+dfsg-1ubuntu0.4 [107 kB]
-Get:31 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libkrb5-26-heimdal amd64 7.5.0+dfsg-1ubuntu0.4 [207 kB]
-Get:32 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libheimntlm0-heimdal amd64 7.5.0+dfsg-1ubuntu0.4 [14.8 kB]
-Get:33 /packages/dotnet-templates-6.0_6.0.136-1+dotnet-vault+ubuntu18.04_amd64.deb dotnet-templates-6.0 amd64 6.0.136-1+dotnet-vault+ubuntu18.04 [6282 kB]
-Get:34 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libgssapi3-heimdal amd64 7.5.0+dfsg-1ubuntu0.4 [96.7 kB]
-Get:35 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libsasl2-modules-db amd64 2.1.27~101-g0780600+dfsg-3ubuntu2.4 [15.0 kB]
-Get:36 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libsasl2-2 amd64 2.1.27~101-g0780600+dfsg-3ubuntu2.4 [49.2 kB]
-Get:37 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libldap-common all 2.4.45+dfsg-1ubuntu1.11 [15.8 kB]
-Get:38 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libldap-2.4-2 amd64 2.4.45+dfsg-1ubuntu1.11 [154 kB]
-Get:39 http://archive.ubuntu.com/ubuntu bionic/main amd64 libnghttp2-14 amd64 1.30.0-1ubuntu1 [77.8 kB]
-Get:40 http://archive.ubuntu.com/ubuntu bionic/main amd64 librtmp1 amd64 2.4+20151223.gitfa8646d.1-1 [54.2 kB]
-Get:41 /packages/netstandard-targeting-pack-2.1_2.1.0-1+dotnet-vault+ubuntu18.04_amd64.deb netstandard-targeting-pack-2.1 amd64 2.1.0-1+dotnet-vault+ubuntu18.04 [3040 kB]
+Get:6 file:/vault-repo ubuntu18.04/main amd64 dotnet-runtime-6.0 amd64 6.0.36-1+dotnet-vault+shared.d92aa0342a575fd24dbd88c0 [32.8 MB]
+Get:7 file:/vault-repo ubuntu18.04/main amd64 aspnetcore-runtime-6.0 amd64 6.0.36-1+dotnet-vault+shared.89d0055a5ba2cc69854cded9 [9869 kB]
+Get:8 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 openssl amd64 1.1.1-1ubuntu2.1~18.04.23 [614 kB]
+Get:9 file:/vault-repo ubuntu18.04/main amd64 aspnetcore-targeting-pack-6.0 amd64 6.0.36-1+dotnet-vault+shared.4b5fc0b48912d17f9351fe2d [2540 kB]
+Get:10 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 ca-certificates all 20230311ubuntu0.18.04.1 [151 kB]
+Get:11 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libicu60 amd64 60.2-3ubuntu3.2 [8050 kB]
+Get:12 file:/vault-repo ubuntu18.04/main amd64 dotnet-apphost-pack-6.0 amd64 6.0.36-1+dotnet-vault+shared.163ba992cf0263d30e387338 [5433 kB]
+Get:13 file:/vault-repo ubuntu18.04/main amd64 dotnet-targeting-pack-6.0 amd64 6.0.36-1+dotnet-vault+shared.75b0416989d5ba73b511b950 [4337 kB]
+Get:14 file:/vault-repo ubuntu18.04/main amd64 dotnet-templates-6.0 amd64 6.0.136-1+dotnet-vault+shared.d7db5b74b64978dcd0116580 [6281 kB]
+Get:15 file:/vault-repo ubuntu18.04/main amd64 netstandard-targeting-pack-2.1 amd64 2.1.0-1+dotnet-vault+shared.cf64b7c4195dd7b8d78a4ef3 [3043 kB]
+Get:16 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libsqlite3-0 amd64 3.22.0-1ubuntu0.7 [499 kB]
+Get:17 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 tzdata all 2023c-0ubuntu0.18.04 [186 kB]
+Get:18 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libkrb5support0 amd64 1.16-2ubuntu0.4 [30.9 kB]
+Get:19 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libk5crypto3 amd64 1.16-2ubuntu0.4 [85.3 kB]
+Get:20 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libkeyutils1 amd64 1.5.9-9.2ubuntu2.1 [8764 B]
+Get:21 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libkrb5-3 amd64 1.16-2ubuntu0.4 [278 kB]
+Get:22 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libgssapi-krb5-2 amd64 1.16-2ubuntu0.4 [122 kB]
+Get:23 http://archive.ubuntu.com/ubuntu bionic/main amd64 libpsl5 amd64 0.19.1-5build1 [41.8 kB]
+Get:24 http://archive.ubuntu.com/ubuntu bionic/universe amd64 libonig4 amd64 6.7.0-1 [119 kB]
+Get:25 http://archive.ubuntu.com/ubuntu bionic/universe amd64 libjq1 amd64 1.5+dfsg-2 [111 kB]
+Get:26 http://archive.ubuntu.com/ubuntu bionic/universe amd64 jq amd64 1.5+dfsg-2 [45.6 kB]
+Get:27 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libroken18-heimdal amd64 7.5.0+dfsg-1ubuntu0.4 [42.3 kB]
+Get:28 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libasn1-8-heimdal amd64 7.5.0+dfsg-1ubuntu0.4 [175 kB]
+Get:29 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libheimbase1-heimdal amd64 7.5.0+dfsg-1ubuntu0.4 [30.3 kB]
+Get:30 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libhcrypto4-heimdal amd64 7.5.0+dfsg-1ubuntu0.4 [85.9 kB]
+Get:31 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libwind0-heimdal amd64 7.5.0+dfsg-1ubuntu0.4 [48.0 kB]
+Get:32 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libhx509-5-heimdal amd64 7.5.0+dfsg-1ubuntu0.4 [107 kB]
+Get:33 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libkrb5-26-heimdal amd64 7.5.0+dfsg-1ubuntu0.4 [207 kB]
+Get:34 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libheimntlm0-heimdal amd64 7.5.0+dfsg-1ubuntu0.4 [14.8 kB]
+Get:35 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libgssapi3-heimdal amd64 7.5.0+dfsg-1ubuntu0.4 [96.7 kB]
+Get:36 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libsasl2-modules-db amd64 2.1.27~101-g0780600+dfsg-3ubuntu2.4 [15.0 kB]
+Get:37 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libsasl2-2 amd64 2.1.27~101-g0780600+dfsg-3ubuntu2.4 [49.2 kB]
+Get:38 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libldap-common all 2.4.45+dfsg-1ubuntu1.11 [15.8 kB]
+Get:39 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libldap-2.4-2 amd64 2.4.45+dfsg-1ubuntu1.11 [154 kB]
+Get:40 http://archive.ubuntu.com/ubuntu bionic/main amd64 libnghttp2-14 amd64 1.30.0-1ubuntu1 [77.8 kB]
+Get:41 http://archive.ubuntu.com/ubuntu bionic/main amd64 librtmp1 amd64 2.4+20151223.gitfa8646d.1-1 [54.2 kB]
 Get:42 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libcurl4 amd64 7.58.0-2ubuntu3.24 [221 kB]
 Get:43 http://archive.ubuntu.com/ubuntu bionic-updates/main amd64 libunwind8 amd64 1.2.1-8ubuntu0.1 [47.5 kB]
-Get:44 /packages/dotnet-sdk-6.0_6.0.136-1+dotnet-vault+ubuntu18.04_amd64.deb dotnet-sdk-6.0 amd64 6.0.136-1+dotnet-vault+ubuntu18.04 [130 MB]
+Get:44 file:/vault-repo ubuntu18.04/main amd64 dotnet-sdk-6.0 amd64 6.0.136-1+dotnet-vault+shared.0c34bef5133e31e88d98c502 [130 MB]
+Get:45 file:/vault-repo ubuntu18.04/main amd64 dotnet6 amd64 6.0.136-1+dotnet-vault+ubuntu18.04 [826 B]
 debconf: delaying package configuration, since apt-utils is not installed
-Fetched 13.1 MB in 2s (6072 kB/s)
+Fetched 13.1 MB in 1s (9363 kB/s)
 Selecting previously unselected package libssl1.1:amd64.
 (Reading database ... 
 (Reading database ... 5%
@@ -307,35 +317,38 @@ Selecting previously unselected package dotnet-runtime-deps-6.0.
 Preparing to unpack .../33-dotnet-runtime-deps-6.0_6.0.36-1+dotnet-vault+ubuntu18.04_amd64.deb ...
 Unpacking dotnet-runtime-deps-6.0 (6.0.36-1+dotnet-vault+ubuntu18.04) ...
 Selecting previously unselected package dotnet-host-6.0.
-Preparing to unpack .../34-dotnet-host-6.0_6.0.36-1+dotnet-vault+ubuntu18.04_amd64.deb ...
-Unpacking dotnet-host-6.0 (6.0.36-1+dotnet-vault+ubuntu18.04) ...
+Preparing to unpack .../34-dotnet-host-6.0_6.0.36-1+dotnet-vault+shared.f1d388549223bbe1026e74be_amd64.deb ...
+Unpacking dotnet-host-6.0 (6.0.36-1+dotnet-vault+shared.f1d388549223bbe1026e74be) ...
 Selecting previously unselected package dotnet-hostfxr-6.0.
-Preparing to unpack .../35-dotnet-hostfxr-6.0_6.0.36-1+dotnet-vault+ubuntu18.04_amd64.deb ...
-Unpacking dotnet-hostfxr-6.0 (6.0.36-1+dotnet-vault+ubuntu18.04) ...
+Preparing to unpack .../35-dotnet-hostfxr-6.0_6.0.36-1+dotnet-vault+shared.6d00e0cc3fcfe6b14d2db5e0_amd64.deb ...
+Unpacking dotnet-hostfxr-6.0 (6.0.36-1+dotnet-vault+shared.6d00e0cc3fcfe6b14d2db5e0) ...
 Selecting previously unselected package dotnet-runtime-6.0.
-Preparing to unpack .../36-dotnet-runtime-6.0_6.0.36-1+dotnet-vault+ubuntu18.04_amd64.deb ...
-Unpacking dotnet-runtime-6.0 (6.0.36-1+dotnet-vault+ubuntu18.04) ...
+Preparing to unpack .../36-dotnet-runtime-6.0_6.0.36-1+dotnet-vault+shared.d92aa0342a575fd24dbd88c0_amd64.deb ...
+Unpacking dotnet-runtime-6.0 (6.0.36-1+dotnet-vault+shared.d92aa0342a575fd24dbd88c0) ...
 Selecting previously unselected package aspnetcore-runtime-6.0.
-Preparing to unpack .../37-aspnetcore-runtime-6.0_6.0.36-1+dotnet-vault+ubuntu18.04_amd64.deb ...
-Unpacking aspnetcore-runtime-6.0 (6.0.36-1+dotnet-vault+ubuntu18.04) ...
+Preparing to unpack .../37-aspnetcore-runtime-6.0_6.0.36-1+dotnet-vault+shared.89d0055a5ba2cc69854cded9_amd64.deb ...
+Unpacking aspnetcore-runtime-6.0 (6.0.36-1+dotnet-vault+shared.89d0055a5ba2cc69854cded9) ...
 Selecting previously unselected package aspnetcore-targeting-pack-6.0.
-Preparing to unpack .../38-aspnetcore-targeting-pack-6.0_6.0.36-1+dotnet-vault+ubuntu18.04_amd64.deb ...
-Unpacking aspnetcore-targeting-pack-6.0 (6.0.36-1+dotnet-vault+ubuntu18.04) ...
+Preparing to unpack .../38-aspnetcore-targeting-pack-6.0_6.0.36-1+dotnet-vault+shared.4b5fc0b48912d17f9351fe2d_amd64.deb ...
+Unpacking aspnetcore-targeting-pack-6.0 (6.0.36-1+dotnet-vault+shared.4b5fc0b48912d17f9351fe2d) ...
 Selecting previously unselected package dotnet-apphost-pack-6.0.
-Preparing to unpack .../39-dotnet-apphost-pack-6.0_6.0.36-1+dotnet-vault+ubuntu18.04_amd64.deb ...
-Unpacking dotnet-apphost-pack-6.0 (6.0.36-1+dotnet-vault+ubuntu18.04) ...
+Preparing to unpack .../39-dotnet-apphost-pack-6.0_6.0.36-1+dotnet-vault+shared.163ba992cf0263d30e387338_amd64.deb ...
+Unpacking dotnet-apphost-pack-6.0 (6.0.36-1+dotnet-vault+shared.163ba992cf0263d30e387338) ...
 Selecting previously unselected package dotnet-targeting-pack-6.0.
-Preparing to unpack .../40-dotnet-targeting-pack-6.0_6.0.36-1+dotnet-vault+ubuntu18.04_amd64.deb ...
-Unpacking dotnet-targeting-pack-6.0 (6.0.36-1+dotnet-vault+ubuntu18.04) ...
+Preparing to unpack .../40-dotnet-targeting-pack-6.0_6.0.36-1+dotnet-vault+shared.75b0416989d5ba73b511b950_amd64.deb ...
+Unpacking dotnet-targeting-pack-6.0 (6.0.36-1+dotnet-vault+shared.75b0416989d5ba73b511b950) ...
 Selecting previously unselected package dotnet-templates-6.0.
-Preparing to unpack .../41-dotnet-templates-6.0_6.0.136-1+dotnet-vault+ubuntu18.04_amd64.deb ...
-Unpacking dotnet-templates-6.0 (6.0.136-1+dotnet-vault+ubuntu18.04) ...
+Preparing to unpack .../41-dotnet-templates-6.0_6.0.136-1+dotnet-vault+shared.d7db5b74b64978dcd0116580_amd64.deb ...
+Unpacking dotnet-templates-6.0 (6.0.136-1+dotnet-vault+shared.d7db5b74b64978dcd0116580) ...
 Selecting previously unselected package netstandard-targeting-pack-2.1.
-Preparing to unpack .../42-netstandard-targeting-pack-2.1_2.1.0-1+dotnet-vault+ubuntu18.04_amd64.deb ...
-Unpacking netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+ubuntu18.04) ...
+Preparing to unpack .../42-netstandard-targeting-pack-2.1_2.1.0-1+dotnet-vault+shared.cf64b7c4195dd7b8d78a4ef3_amd64.deb ...
+Unpacking netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+shared.cf64b7c4195dd7b8d78a4ef3) ...
 Selecting previously unselected package dotnet-sdk-6.0.
-Preparing to unpack .../43-dotnet-sdk-6.0_6.0.136-1+dotnet-vault+ubuntu18.04_amd64.deb ...
-Unpacking dotnet-sdk-6.0 (6.0.136-1+dotnet-vault+ubuntu18.04) ...
+Preparing to unpack .../43-dotnet-sdk-6.0_6.0.136-1+dotnet-vault+shared.0c34bef5133e31e88d98c502_amd64.deb ...
+Unpacking dotnet-sdk-6.0 (6.0.136-1+dotnet-vault+shared.0c34bef5133e31e88d98c502) ...
+Selecting previously unselected package dotnet6.
+Preparing to unpack .../44-dotnet6_6.0.136-1+dotnet-vault+ubuntu18.04_amd64.deb ...
+Unpacking dotnet6 (6.0.136-1+dotnet-vault+ubuntu18.04) ...
 Setting up libicu60:amd64 (60.2-3ubuntu3.2) ...
 Setting up libnghttp2-14:amd64 (1.30.0-1ubuntu1) ...
 Setting up libldap-common (2.4.45+dfsg-1ubuntu1.11) ...
@@ -343,8 +356,8 @@ Setting up libpsl5:amd64 (0.19.1-5build1) ...
 Setting up tzdata (2023c-0ubuntu0.18.04) ...
 
 Current default time zone: &#x27;Etc/UTC&#x27;
-Local time is now:      Tue Dec  1 08:49:48 UTC 2026.
-Universal Time is now:  Tue Dec  1 08:49:48 UTC 2026.
+Local time is now:      Tue Dec  1 12:07:14 UTC 2026.
+Universal Time is now:  Tue Dec  1 12:07:14 UTC 2026.
 Run &#x27;dpkg-reconfigure tzdata&#x27; if you wish to change it.
 
 Setting up libonig4:amd64 (6.7.0-1) ...
@@ -373,27 +386,163 @@ Setting up libkrb5-3:amd64 (1.16-2ubuntu0.4) ...
 Setting up libkrb5-26-heimdal:amd64 (7.5.0+dfsg-1ubuntu0.4) ...
 Setting up libheimntlm0-heimdal:amd64 (7.5.0+dfsg-1ubuntu0.4) ...
 Setting up dotnet-integration (1-1+dotnet-vault+ubuntu18.04) ...
-Setting up dotnet-apphost-pack-6.0 (6.0.36-1+dotnet-vault+ubuntu18.04) ...
-Setting up dotnet-templates-6.0 (6.0.136-1+dotnet-vault+ubuntu18.04) ...
-Setting up dotnet-targeting-pack-6.0 (6.0.36-1+dotnet-vault+ubuntu18.04) ...
-Setting up netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+ubuntu18.04) ...
-Setting up aspnetcore-targeting-pack-6.0 (6.0.36-1+dotnet-vault+ubuntu18.04) ...
+Setting up dotnet-apphost-pack-6.0 (6.0.36-1+dotnet-vault+shared.163ba992cf0263d30e387338) ...
+Setting up dotnet-templates-6.0 (6.0.136-1+dotnet-vault+shared.d7db5b74b64978dcd0116580) ...
+Setting up dotnet-targeting-pack-6.0 (6.0.36-1+dotnet-vault+shared.75b0416989d5ba73b511b950) ...
+Setting up netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+shared.cf64b7c4195dd7b8d78a4ef3) ...
+Setting up aspnetcore-targeting-pack-6.0 (6.0.36-1+dotnet-vault+shared.4b5fc0b48912d17f9351fe2d) ...
 Setting up libgssapi-krb5-2:amd64 (1.16-2ubuntu0.4) ...
 Setting up libgssapi3-heimdal:amd64 (7.5.0+dfsg-1ubuntu0.4) ...
 Setting up libldap-2.4-2:amd64 (2.4.45+dfsg-1ubuntu1.11) ...
 Setting up libcurl4:amd64 (7.58.0-2ubuntu3.24) ...
 Setting up dotnet-runtime-deps-6.0 (6.0.36-1+dotnet-vault+ubuntu18.04) ...
-Setting up dotnet-host-6.0 (6.0.36-1+dotnet-vault+ubuntu18.04) ...
-Setting up dotnet-hostfxr-6.0 (6.0.36-1+dotnet-vault+ubuntu18.04) ...
-Setting up dotnet-runtime-6.0 (6.0.36-1+dotnet-vault+ubuntu18.04) ...
-Setting up aspnetcore-runtime-6.0 (6.0.36-1+dotnet-vault+ubuntu18.04) ...
-Setting up dotnet-sdk-6.0 (6.0.136-1+dotnet-vault+ubuntu18.04) ...
+Setting up dotnet-host-6.0 (6.0.36-1+dotnet-vault+shared.f1d388549223bbe1026e74be) ...
+Setting up dotnet-hostfxr-6.0 (6.0.36-1+dotnet-vault+shared.6d00e0cc3fcfe6b14d2db5e0) ...
+Setting up dotnet-runtime-6.0 (6.0.36-1+dotnet-vault+shared.d92aa0342a575fd24dbd88c0) ...
+Setting up aspnetcore-runtime-6.0 (6.0.36-1+dotnet-vault+shared.89d0055a5ba2cc69854cded9) ...
+Setting up dotnet-sdk-6.0 (6.0.136-1+dotnet-vault+shared.0c34bef5133e31e88d98c502) ...
+Setting up dotnet6 (6.0.136-1+dotnet-vault+ubuntu18.04) ...
 Processing triggers for libc-bin (2.27-3ubuntu1.6) ...
 Processing triggers for ca-certificates (20230311ubuntu0.18.04.1) ...
 Updating certificates in /etc/ssl/certs...
 0 added, 0 removed; done.
 Running hooks in /etc/ca-certificates/update.d...
 done.
+VAULT_ARTIFACT adduser 3.116ubuntu1 all
+VAULT_ARTIFACT apt 1.6.17 amd64
+VAULT_ARTIFACT aspnetcore-runtime-6.0 6.0.36-1+dotnet-vault+shared.89d0055a5ba2cc69854cded9 amd64
+VAULT_ARTIFACT aspnetcore-targeting-pack-6.0 6.0.36-1+dotnet-vault+shared.4b5fc0b48912d17f9351fe2d amd64
+VAULT_ARTIFACT base-files 10.1ubuntu2.11 amd64
+VAULT_ARTIFACT base-passwd 3.5.44 amd64
+VAULT_ARTIFACT bash 4.4.18-2ubuntu1.3 amd64
+VAULT_ARTIFACT bsdutils 1:2.31.1-0.4ubuntu3.7 amd64
+VAULT_ARTIFACT bzip2 1.0.6-8.1ubuntu0.2 amd64
+VAULT_ARTIFACT ca-certificates 20230311ubuntu0.18.04.1 all
+VAULT_ARTIFACT coreutils 8.28-1ubuntu1 amd64
+VAULT_ARTIFACT dash 0.5.8-2.10 amd64
+VAULT_ARTIFACT debconf 1.5.66ubuntu1 all
+VAULT_ARTIFACT debianutils 4.8.4 amd64
+VAULT_ARTIFACT diffutils 1:3.6-1 amd64
+VAULT_ARTIFACT dotnet-apphost-pack-6.0 6.0.36-1+dotnet-vault+shared.163ba992cf0263d30e387338 amd64
+VAULT_ARTIFACT dotnet-host-6.0 6.0.36-1+dotnet-vault+shared.f1d388549223bbe1026e74be amd64
+VAULT_ARTIFACT dotnet-hostfxr-6.0 6.0.36-1+dotnet-vault+shared.6d00e0cc3fcfe6b14d2db5e0 amd64
+VAULT_ARTIFACT dotnet-integration 1-1+dotnet-vault+ubuntu18.04 all
+VAULT_ARTIFACT dotnet-runtime-6.0 6.0.36-1+dotnet-vault+shared.d92aa0342a575fd24dbd88c0 amd64
+VAULT_ARTIFACT dotnet-runtime-deps-6.0 6.0.36-1+dotnet-vault+ubuntu18.04 amd64
+VAULT_ARTIFACT dotnet-sdk-6.0 6.0.136-1+dotnet-vault+shared.0c34bef5133e31e88d98c502 amd64
+VAULT_ARTIFACT dotnet-targeting-pack-6.0 6.0.36-1+dotnet-vault+shared.75b0416989d5ba73b511b950 amd64
+VAULT_ARTIFACT dotnet-templates-6.0 6.0.136-1+dotnet-vault+shared.d7db5b74b64978dcd0116580 amd64
+VAULT_ARTIFACT dotnet6 6.0.136-1+dotnet-vault+ubuntu18.04 amd64
+VAULT_ARTIFACT dpkg 1.19.0.5ubuntu2.4 amd64
+VAULT_ARTIFACT e2fsprogs 1.44.1-1ubuntu1.4 amd64
+VAULT_ARTIFACT fdisk 2.31.1-0.4ubuntu3.7 amd64
+VAULT_ARTIFACT findutils 4.6.0+git+20170828-2 amd64
+VAULT_ARTIFACT gcc-8-base 8.4.0-1ubuntu1~18.04 amd64
+VAULT_ARTIFACT gpgv 2.2.4-1ubuntu1.6 amd64
+VAULT_ARTIFACT grep 3.1-2build1 amd64
+VAULT_ARTIFACT gzip 1.6-5ubuntu1.2 amd64
+VAULT_ARTIFACT hostname 3.20 amd64
+VAULT_ARTIFACT init-system-helpers 1.51 all
+VAULT_ARTIFACT jq 1.5+dfsg-2 amd64
+VAULT_ARTIFACT libacl1 2.2.52-3build1 amd64
+VAULT_ARTIFACT libapt-pkg5.0 1.6.17 amd64
+VAULT_ARTIFACT libasn1-8-heimdal 7.5.0+dfsg-1ubuntu0.4 amd64
+VAULT_ARTIFACT libattr1 1:2.4.47-2build1 amd64
+VAULT_ARTIFACT libaudit-common 1:2.8.2-1ubuntu1.1 all
+VAULT_ARTIFACT libaudit1 1:2.8.2-1ubuntu1.1 amd64
+VAULT_ARTIFACT libblkid1 2.31.1-0.4ubuntu3.7 amd64
+VAULT_ARTIFACT libbz2-1.0 1.0.6-8.1ubuntu0.2 amd64
+VAULT_ARTIFACT libc-bin 2.27-3ubuntu1.6 amd64
+VAULT_ARTIFACT libc6 2.27-3ubuntu1.6 amd64
+VAULT_ARTIFACT libcap-ng0 0.7.7-3.1 amd64
+VAULT_ARTIFACT libcom-err2 1.44.1-1ubuntu1.4 amd64
+VAULT_ARTIFACT libcurl4 7.58.0-2ubuntu3.24 amd64
+VAULT_ARTIFACT libdb5.3 5.3.28-13.1ubuntu1.1 amd64
+VAULT_ARTIFACT libdebconfclient0 0.213ubuntu1 amd64
+VAULT_ARTIFACT libext2fs2 1.44.1-1ubuntu1.4 amd64
+VAULT_ARTIFACT libfdisk1 2.31.1-0.4ubuntu3.7 amd64
+VAULT_ARTIFACT libffi6 3.2.1-8 amd64
+VAULT_ARTIFACT libgcc1 1:8.4.0-1ubuntu1~18.04 amd64
+VAULT_ARTIFACT libgcrypt20 1.8.1-4ubuntu1.3 amd64
+VAULT_ARTIFACT libgmp10 2:6.1.2+dfsg-2ubuntu0.1 amd64
+VAULT_ARTIFACT libgnutls30 3.5.18-1ubuntu1.6 amd64
+VAULT_ARTIFACT libgpg-error0 1.27-6 amd64
+VAULT_ARTIFACT libgssapi-krb5-2 1.16-2ubuntu0.4 amd64
+VAULT_ARTIFACT libgssapi3-heimdal 7.5.0+dfsg-1ubuntu0.4 amd64
+VAULT_ARTIFACT libhcrypto4-heimdal 7.5.0+dfsg-1ubuntu0.4 amd64
+VAULT_ARTIFACT libheimbase1-heimdal 7.5.0+dfsg-1ubuntu0.4 amd64
+VAULT_ARTIFACT libheimntlm0-heimdal 7.5.0+dfsg-1ubuntu0.4 amd64
+VAULT_ARTIFACT libhogweed4 3.4.1-0ubuntu0.18.04.1 amd64
+VAULT_ARTIFACT libhx509-5-heimdal 7.5.0+dfsg-1ubuntu0.4 amd64
+VAULT_ARTIFACT libicu60 60.2-3ubuntu3.2 amd64
+VAULT_ARTIFACT libidn2-0 2.0.4-1.1ubuntu0.2 amd64
+VAULT_ARTIFACT libjq1 1.5+dfsg-2 amd64
+VAULT_ARTIFACT libk5crypto3 1.16-2ubuntu0.4 amd64
+VAULT_ARTIFACT libkeyutils1 1.5.9-9.2ubuntu2.1 amd64
+VAULT_ARTIFACT libkrb5-26-heimdal 7.5.0+dfsg-1ubuntu0.4 amd64
+VAULT_ARTIFACT libkrb5-3 1.16-2ubuntu0.4 amd64
+VAULT_ARTIFACT libkrb5support0 1.16-2ubuntu0.4 amd64
+VAULT_ARTIFACT libldap-2.4-2 2.4.45+dfsg-1ubuntu1.11 amd64
+VAULT_ARTIFACT libldap-common 2.4.45+dfsg-1ubuntu1.11 all
+VAULT_ARTIFACT liblz4-1 0.0~r131-2ubuntu3.1 amd64
+VAULT_ARTIFACT liblzma5 5.2.2-1.3ubuntu0.1 amd64
+VAULT_ARTIFACT libmount1 2.31.1-0.4ubuntu3.7 amd64
+VAULT_ARTIFACT libncurses5 6.1-1ubuntu1.18.04.1 amd64
+VAULT_ARTIFACT libncursesw5 6.1-1ubuntu1.18.04.1 amd64
+VAULT_ARTIFACT libnettle6 3.4.1-0ubuntu0.18.04.1 amd64
+VAULT_ARTIFACT libnghttp2-14 1.30.0-1ubuntu1 amd64
+VAULT_ARTIFACT libonig4 6.7.0-1 amd64
+VAULT_ARTIFACT libp11-kit0 0.23.9-2ubuntu0.1 amd64
+VAULT_ARTIFACT libpam-modules 1.1.8-3.6ubuntu2.18.04.6 amd64
+VAULT_ARTIFACT libpam-modules-bin 1.1.8-3.6ubuntu2.18.04.6 amd64
+VAULT_ARTIFACT libpam-runtime 1.1.8-3.6ubuntu2.18.04.6 all
+VAULT_ARTIFACT libpam0g 1.1.8-3.6ubuntu2.18.04.6 amd64
+VAULT_ARTIFACT libpcre3 2:8.39-9ubuntu0.1 amd64
+VAULT_ARTIFACT libprocps6 2:3.3.12-3ubuntu1.2 amd64
+VAULT_ARTIFACT libpsl5 0.19.1-5build1 amd64
+VAULT_ARTIFACT libroken18-heimdal 7.5.0+dfsg-1ubuntu0.4 amd64
+VAULT_ARTIFACT librtmp1 2.4+20151223.gitfa8646d.1-1 amd64
+VAULT_ARTIFACT libsasl2-2 2.1.27~101-g0780600+dfsg-3ubuntu2.4 amd64
+VAULT_ARTIFACT libsasl2-modules-db 2.1.27~101-g0780600+dfsg-3ubuntu2.4 amd64
+VAULT_ARTIFACT libseccomp2 2.5.1-1ubuntu1~18.04.2 amd64
+VAULT_ARTIFACT libselinux1 2.7-2build2 amd64
+VAULT_ARTIFACT libsemanage-common 2.7-2build2 all
+VAULT_ARTIFACT libsemanage1 2.7-2build2 amd64
+VAULT_ARTIFACT libsepol1 2.7-1ubuntu0.1 amd64
+VAULT_ARTIFACT libsmartcols1 2.31.1-0.4ubuntu3.7 amd64
+VAULT_ARTIFACT libsqlite3-0 3.22.0-1ubuntu0.7 amd64
+VAULT_ARTIFACT libss2 1.44.1-1ubuntu1.4 amd64
+VAULT_ARTIFACT libssl1.1 1.1.1-1ubuntu2.1~18.04.23 amd64
+VAULT_ARTIFACT libstdc++6 8.4.0-1ubuntu1~18.04 amd64
+VAULT_ARTIFACT libsystemd0 237-3ubuntu10.57 amd64
+VAULT_ARTIFACT libtasn1-6 4.13-2 amd64
+VAULT_ARTIFACT libtinfo5 6.1-1ubuntu1.18.04.1 amd64
+VAULT_ARTIFACT libudev1 237-3ubuntu10.57 amd64
+VAULT_ARTIFACT libunistring2 0.9.9-0ubuntu2 amd64
+VAULT_ARTIFACT libunwind8 1.2.1-8ubuntu0.1 amd64
+VAULT_ARTIFACT libuuid1 2.31.1-0.4ubuntu3.7 amd64
+VAULT_ARTIFACT libwind0-heimdal 7.5.0+dfsg-1ubuntu0.4 amd64
+VAULT_ARTIFACT libzstd1 1.3.3+dfsg-2ubuntu1.2 amd64
+VAULT_ARTIFACT login 1:4.5-1ubuntu2.5 amd64
+VAULT_ARTIFACT lsb-base 9.20170808ubuntu1 all
+VAULT_ARTIFACT mawk 1.3.3-17ubuntu3 amd64
+VAULT_ARTIFACT mount 2.31.1-0.4ubuntu3.7 amd64
+VAULT_ARTIFACT ncurses-base 6.1-1ubuntu1.18.04.1 all
+VAULT_ARTIFACT ncurses-bin 6.1-1ubuntu1.18.04.1 amd64
+VAULT_ARTIFACT netstandard-targeting-pack-2.1 2.1.0-1+dotnet-vault+shared.cf64b7c4195dd7b8d78a4ef3 amd64
+VAULT_ARTIFACT openssl 1.1.1-1ubuntu2.1~18.04.23 amd64
+VAULT_ARTIFACT passwd 1:4.5-1ubuntu2.5 amd64
+VAULT_ARTIFACT perl-base 5.26.1-6ubuntu0.7 amd64
+VAULT_ARTIFACT procps 2:3.3.12-3ubuntu1.2 amd64
+VAULT_ARTIFACT sed 4.4-2 amd64
+VAULT_ARTIFACT sensible-utils 0.0.12 all
+VAULT_ARTIFACT sysvinit-utils 2.88dsf-59.10ubuntu1 amd64
+VAULT_ARTIFACT tar 1.29b-2ubuntu0.4 amd64
+VAULT_ARTIFACT tzdata 2023c-0ubuntu0.18.04 all
+VAULT_ARTIFACT ubuntu-keyring 2018.09.18.1~18.04.2 all
+VAULT_ARTIFACT util-linux 2.31.1-0.4ubuntu3.7 amd64
+VAULT_ARTIFACT zlib1g 1:1.2.11.dfsg-0ubuntu2.2 amd64
+VAULT_BASH_LAYOUT bd3e291ebdb3f773a303a82a7e481f5f925771a2f251f382df0552bffeda4e84
 
 VAULT_STAGE install pass
 
@@ -440,9 +589,9 @@ VAULT_STAGE template pass
 
 VAULT_STAGE restore start
   Determining projects to restore...
-  Restored /application-test/application-test.csproj (in 99 ms).
+  Restored /application-test/application-test.csproj (in 83 ms).
   Determining projects to restore...
-  Restored /web-test/web-test.csproj (in 103 ms).
+  Restored /web-test/web-test.csproj (in 90 ms).
 
 VAULT_STAGE restore pass
 
@@ -456,7 +605,7 @@ Build succeeded.
     0 Warning(s)
     0 Error(s)
 
-Time Elapsed 00:00:02.42
+Time Elapsed 00:00:02.24
 Microsoft (R) Build Engine version 17.0.4+85d71072f for .NET
 Copyright (C) Microsoft Corporation. All rights reserved.
 
@@ -466,14 +615,14 @@ Build succeeded.
     0 Warning(s)
     0 Error(s)
 
-Time Elapsed 00:00:01.78
+Time Elapsed 00:00:01.62
 
 VAULT_STAGE build pass
 
 VAULT_STAGE run start
 vault-probe-ok
 [40m[1m[33mwarn[39m[22m[49m: Microsoft.AspNetCore.Server.Kestrel[0]
-      Overriding address(es) &#x27;https://localhost:7083, http://localhost:5083&#x27;. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+      Overriding address(es) &#x27;https://localhost:7181, http://localhost:5064&#x27;. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
 [40m[32minfo[39m[22m[49m: Microsoft.Hosting.Lifetime[14]
       Now listening on: http://127.0.0.1:5080
 [40m[32minfo[39m[22m[49m: Microsoft.Hosting.Lifetime[14]
@@ -510,18 +659,19 @@ VAULT_STAGE runtime-only start
 dpkg: warning: ignoring request to remove dotnet-common which isn&#x27;t installed
 dpkg: warning: ignoring request to remove dotnet-host which isn&#x27;t installed
 (Reading database ... 10540 files and directories currently installed.)
-Removing dotnet-sdk-6.0 (6.0.136-1+dotnet-vault+ubuntu18.04) ...
-Purging configuration files for dotnet-sdk-6.0 (6.0.136-1+dotnet-vault+ubuntu18.04) ...
-Removing dotnet-targeting-pack-6.0 (6.0.36-1+dotnet-vault+ubuntu18.04) ...
-Purging configuration files for dotnet-targeting-pack-6.0 (6.0.36-1+dotnet-vault+ubuntu18.04) ...
-Removing dotnet-templates-6.0 (6.0.136-1+dotnet-vault+ubuntu18.04) ...
-Purging configuration files for dotnet-templates-6.0 (6.0.136-1+dotnet-vault+ubuntu18.04) ...
-Removing netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+ubuntu18.04) ...
-Purging configuration files for netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+ubuntu18.04) ...
-Removing aspnetcore-targeting-pack-6.0 (6.0.36-1+dotnet-vault+ubuntu18.04) ...
-Purging configuration files for aspnetcore-targeting-pack-6.0 (6.0.36-1+dotnet-vault+ubuntu18.04) ...
-Removing dotnet-apphost-pack-6.0 (6.0.36-1+dotnet-vault+ubuntu18.04) ...
-Purging configuration files for dotnet-apphost-pack-6.0 (6.0.36-1+dotnet-vault+ubuntu18.04) ...
+Removing dotnet6 (6.0.136-1+dotnet-vault+ubuntu18.04) ...
+Removing dotnet-sdk-6.0 (6.0.136-1+dotnet-vault+shared.0c34bef5133e31e88d98c502) ...
+Purging configuration files for dotnet-sdk-6.0 (6.0.136-1+dotnet-vault+shared.0c34bef5133e31e88d98c502) ...
+Removing dotnet-targeting-pack-6.0 (6.0.36-1+dotnet-vault+shared.75b0416989d5ba73b511b950) ...
+Purging configuration files for dotnet-targeting-pack-6.0 (6.0.36-1+dotnet-vault+shared.75b0416989d5ba73b511b950) ...
+Removing dotnet-templates-6.0 (6.0.136-1+dotnet-vault+shared.d7db5b74b64978dcd0116580) ...
+Purging configuration files for dotnet-templates-6.0 (6.0.136-1+dotnet-vault+shared.d7db5b74b64978dcd0116580) ...
+Removing netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+shared.cf64b7c4195dd7b8d78a4ef3) ...
+Purging configuration files for netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+shared.cf64b7c4195dd7b8d78a4ef3) ...
+Removing aspnetcore-targeting-pack-6.0 (6.0.36-1+dotnet-vault+shared.4b5fc0b48912d17f9351fe2d) ...
+Purging configuration files for aspnetcore-targeting-pack-6.0 (6.0.36-1+dotnet-vault+shared.4b5fc0b48912d17f9351fe2d) ...
+Removing dotnet-apphost-pack-6.0 (6.0.36-1+dotnet-vault+shared.163ba992cf0263d30e387338) ...
+Purging configuration files for dotnet-apphost-pack-6.0 (6.0.36-1+dotnet-vault+shared.163ba992cf0263d30e387338) ...
 vault-probe-ok
 [40m[32minfo[39m[22m[49m: Microsoft.Hosting.Lifetime[14]
       Now listening on: http://127.0.0.1:5080
@@ -540,7 +690,7 @@ vault-probe-ok
 [40m[32minfo[39m[22m[49m: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
       Executed endpoint &#x27;HTTP: GET /probe&#x27;
 [40m[32minfo[39m[22m[49m: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:5080/probe - - - 200 - text/plain;+charset=utf-8 23.5072ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:5080/probe - - - 200 - text/plain;+charset=utf-8 20.4270ms
 [40m[32minfo[39m[22m[49m: Microsoft.AspNetCore.Hosting.Diagnostics[1]
       Request starting HTTP/1.1 GET https://127.0.0.1:5443/probe - -
 [40m[32minfo[39m[22m[49m: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
@@ -548,7 +698,7 @@ vault-probe-ok
 [40m[32minfo[39m[22m[49m: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
       Executed endpoint &#x27;HTTP: GET /probe&#x27;
 [40m[32minfo[39m[22m[49m: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET https://127.0.0.1:5443/probe - - - 200 - text/plain;+charset=utf-8 1.4770ms
+      Request finished HTTP/1.1 GET https://127.0.0.1:5443/probe - - - 200 - text/plain;+charset=utf-8 2.2417ms
 Verified local HTTPS using Tls12
 [40m[32minfo[39m[22m[49m: Microsoft.AspNetCore.Hosting.Diagnostics[1]
       Request starting HTTP/1.1 GET https://127.0.0.1:5443/probe - -
@@ -557,7 +707,7 @@ Verified local HTTPS using Tls12
 [40m[32minfo[39m[22m[49m: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
       Executed endpoint &#x27;HTTP: GET /probe&#x27;
 [40m[32minfo[39m[22m[49m: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET https://127.0.0.1:5443/probe - - - 200 - text/plain;+charset=utf-8 0.1429ms
+      Request finished HTTP/1.1 GET https://127.0.0.1:5443/probe - - - 200 - text/plain;+charset=utf-8 0.1307ms
 Verified local HTTPS using Tls13
 vault-http-tls-ok
 [40m[32minfo[39m[22m[49m: Microsoft.Hosting.Lifetime[0]
@@ -567,14 +717,14 @@ VAULT_STAGE runtime-only pass
 
 VAULT_STAGE purge start
 (Reading database ... 6844 files and directories currently installed.)
-Removing aspnetcore-runtime-6.0 (6.0.36-1+dotnet-vault+ubuntu18.04) ...
-Purging configuration files for aspnetcore-runtime-6.0 (6.0.36-1+dotnet-vault+ubuntu18.04) ...
-Removing dotnet-runtime-6.0 (6.0.36-1+dotnet-vault+ubuntu18.04) ...
-Purging configuration files for dotnet-runtime-6.0 (6.0.36-1+dotnet-vault+ubuntu18.04) ...
-Removing dotnet-hostfxr-6.0 (6.0.36-1+dotnet-vault+ubuntu18.04) ...
-Purging configuration files for dotnet-hostfxr-6.0 (6.0.36-1+dotnet-vault+ubuntu18.04) ...
-Removing dotnet-host-6.0 (6.0.36-1+dotnet-vault+ubuntu18.04) ...
-Purging configuration files for dotnet-host-6.0 (6.0.36-1+dotnet-vault+ubuntu18.04) ...
+Removing aspnetcore-runtime-6.0 (6.0.36-1+dotnet-vault+shared.89d0055a5ba2cc69854cded9) ...
+Purging configuration files for aspnetcore-runtime-6.0 (6.0.36-1+dotnet-vault+shared.89d0055a5ba2cc69854cded9) ...
+Removing dotnet-runtime-6.0 (6.0.36-1+dotnet-vault+shared.d92aa0342a575fd24dbd88c0) ...
+Purging configuration files for dotnet-runtime-6.0 (6.0.36-1+dotnet-vault+shared.d92aa0342a575fd24dbd88c0) ...
+Removing dotnet-hostfxr-6.0 (6.0.36-1+dotnet-vault+shared.6d00e0cc3fcfe6b14d2db5e0) ...
+Purging configuration files for dotnet-hostfxr-6.0 (6.0.36-1+dotnet-vault+shared.6d00e0cc3fcfe6b14d2db5e0) ...
+Removing dotnet-host-6.0 (6.0.36-1+dotnet-vault+shared.f1d388549223bbe1026e74be) ...
+Purging configuration files for dotnet-host-6.0 (6.0.36-1+dotnet-vault+shared.f1d388549223bbe1026e74be) ...
 dpkg: warning: while removing dotnet-host-6.0, directory &#x27;/usr/lib/dotnet&#x27; not empty so not removed
 Removing dotnet-runtime-deps-6.0 (6.0.36-1+dotnet-vault+ubuntu18.04) ...
 Removing dotnet-integration (1-1+dotnet-vault+ubuntu18.04) ...
@@ -714,7 +864,7 @@ BUG_REPORT_URL=&quot;https://bugs.launchpad.net/ubuntu/&quot;
 PRIVACY_POLICY_URL=&quot;https://www.ubuntu.com/legal/terms-and-policies/privacy-policy&quot;
 VERSION_CODENAME=bionic
 UBUNTU_CODENAME=bionic
-Linux dfef3bd07d30 7.0.0-44-generic #44-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov  6 02:38:04 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+Linux c9abfeaae0df 7.0.0-44-generic #44-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov  6 02:38:04 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
 </pre>
 </main>
 <footer>Observed test evidence, not a general support guarantee. Packages preserve upstream lifecycle status.</footer>

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Observed Debian and Ubuntu compatibility with reproducible test evidence.">
-  <title>ubuntu26.04-amd64 / ubuntu26.04-sdk9.0-r1-baseline · Dotnet Vault</title>
+  <title>ubuntu26.04-amd64 / ubuntu26.04-amd64-sdk9.0-baseline-r1 · Dotnet Vault</title>
   <link rel="icon" href="../favicon.ico">
   <link rel="stylesheet" href="../site.css">
   <script defer src="../site.js"></script>
@@ -20,7 +20,7 @@
 <p><a href="../compatibility.html">Back to compatibility</a></p>
 <div class="eyebrow">Test evidence</div>
 <h1>ubuntu26.04-amd64</h1>
-<p class="intro">ubuntu26.04-sdk9.0-r1-baseline</p>
+<p class="intro">ubuntu26.04-amd64-sdk9.0-baseline-r1</p>
 <span class="badge pass">Pass</span>
 <div class="note">The recorded stages passed for these exact package bytes and this OS image. Legacy compiler checks have a narrower scope than modern console/native-library checks.</div>
 <div class="detail-grid">
@@ -28,9 +28,9 @@
     <h2>What was tested</h2>
     <dl>
       <dt>Scope</dt>
-      <dd>console-native-libraries+aspnet-http-tls12-tls13</dd>
+      <dd>console-native-libraries+aspnet-http-tls12-tls13+signed-apt+r1-bash-integration</dd>
       <dt>Recorded at</dt>
-      <dd>2026-12-01T09:07:15.739472+00:00</dd>
+      <dd>2026-12-01T12:21:15.253044+00:00</dd>
       <dt>Execution</dt>
       <dd>native</dd>
       <dt>Expected SDK</dt>
@@ -64,18 +64,19 @@
       <tr><th>Package</th><th>Version</th><th>SHA-256</th></tr>
     </thead>
     <tbody>
-      <tr><th>aspnetcore-runtime-9.0</th><td>9.0.23-1+dotnet-vault+ubuntu26.04</td><td><code>9a3de5864c603c949ca3714badd23eaf6e7834da6824c6f12b7a928373fd9668</code></td></tr>
-      <tr><th>aspnetcore-targeting-pack-9.0</th><td>9.0.23-1+dotnet-vault+ubuntu26.04</td><td><code>c4f7d9c3229e777bca65d5b8d137437618fe5096b38350b2ac22946d7a3d0226</code></td></tr>
-      <tr><th>dotnet-apphost-pack-9.0</th><td>9.0.23-1+dotnet-vault+ubuntu26.04</td><td><code>c62bcdb19b6e004b419623ccebd7cb966f4d7303d95ae1bddcf789a673724bd9</code></td></tr>
-      <tr><th>dotnet-host-9.0</th><td>9.0.23-1+dotnet-vault+ubuntu26.04</td><td><code>e07b19ebc194ba179556834ed201ab0bfed3c8cbadc0df3ae9a44d3a1893ea0a</code></td></tr>
-      <tr><th>dotnet-hostfxr-9.0</th><td>9.0.23-1+dotnet-vault+ubuntu26.04</td><td><code>cf737ce1d0eb35de540ecb1e9a5c5024cf3b07fb201abe9256d9be721ce4f54f</code></td></tr>
-      <tr><th>dotnet-integration</th><td>1-1+dotnet-vault+ubuntu26.04</td><td><code>eae9cef99ceba91e699689b97ca0c3aba79298073ce13d51663c70ff2bc1914e</code></td></tr>
-      <tr><th>dotnet-runtime-9.0</th><td>9.0.23-1+dotnet-vault+ubuntu26.04</td><td><code>4f81a6216b42bb6d1dc4963f03bda52114f45b9e1274643c7c044c5cd462c3f6</code></td></tr>
-      <tr><th>dotnet-runtime-deps-9.0</th><td>9.0.23-1+dotnet-vault+ubuntu26.04</td><td><code>df26fbe5cef957b6ea06bdf703550c55c5b98034c92565dbee0b71a36f06893c</code></td></tr>
-      <tr><th>dotnet-sdk-9.0</th><td>9.0.124-1+dotnet-vault+ubuntu26.04</td><td><code>2834c0cef8dd28d40321cc0b083d1b44dc6d9db1f33b9ca3ced75e35bc94aa88</code></td></tr>
-      <tr><th>dotnet-targeting-pack-9.0</th><td>9.0.23-1+dotnet-vault+ubuntu26.04</td><td><code>ebf97428fea395629edd3b1032fcecc22ba053da294f221a27fd4f6d9270b757</code></td></tr>
-      <tr><th>dotnet-templates-9.0</th><td>9.0.124-1+dotnet-vault+ubuntu26.04</td><td><code>de766124a4faedd11255cffa41af06e2e2b820c57ceadd3dc2911dbe179afda4</code></td></tr>
-      <tr><th>netstandard-targeting-pack-2.1</th><td>2.1.0-1+dotnet-vault+ubuntu26.04</td><td><code>99d9588cb467c4479510eb28d68437838c11c450421a5a56ebbf67600b9d9147</code></td></tr>
+      <tr><th>aspnetcore-runtime-9.0</th><td>9.0.23-1+dotnet-vault+shared.8938252db8a0f856dc3ee2c2</td><td><code>03a822714245cc46c611c604f8a4a4624284a53d9b943b65bf83350c502f5524</code></td></tr>
+      <tr><th>aspnetcore-targeting-pack-9.0</th><td>9.0.23-1+dotnet-vault+shared.493bf1e3d83b4ede22b33618</td><td><code>3675af260a8c3146691eb8e9591a2779aae99c78e0d070ebf0038098ac9046b6</code></td></tr>
+      <tr><th>dotnet-apphost-pack-9.0</th><td>9.0.23-1+dotnet-vault+shared.64f1871272cdf5a35595df1f</td><td><code>c482b5ba52e2baba588632ec6096da755351bac11555cb8a084b7da724f88cd8</code></td></tr>
+      <tr><th>dotnet-host-9.0</th><td>9.0.23-1+dotnet-vault+shared.64c5890083f3f15c92e54b09</td><td><code>99c1867e89abb9f47dd39db3d0d8165410e1d73ad5eb45025d777dbf3648f4d0</code></td></tr>
+      <tr><th>dotnet-hostfxr-9.0</th><td>9.0.23-1+dotnet-vault+shared.38d92a23845b9627b50ba013</td><td><code>7fb69f55b659004cac460c1bb38f209b1f1d1b11b3cc9e9a37f88359d29102fc</code></td></tr>
+      <tr><th>dotnet-integration</th><td>1-1+dotnet-vault+ubuntu26.04</td><td><code>9641bdc72c34c8d703299df19f11b260e03652933fbeded3bb92545dc20a6bdf</code></td></tr>
+      <tr><th>dotnet-runtime-9.0</th><td>9.0.23-1+dotnet-vault+shared.6b0e6bce71def3672a268062</td><td><code>b39f27b7bdc15d2fc421291718fb75db6d074dd17764e86573afe54af7ccfe51</code></td></tr>
+      <tr><th>dotnet-runtime-deps-9.0</th><td>9.0.23-1+dotnet-vault+ubuntu26.04</td><td><code>9750c45428da91c90ccb7f5b3b7a5ba05afb5f73ebaee03886e3567d1feee920</code></td></tr>
+      <tr><th>dotnet-sdk-9.0</th><td>9.0.124-1+dotnet-vault+shared.a69b2ffa356230fda91771a8</td><td><code>091d7ec692df5d9e3069a25f68f550a4f023445630f1bababa945a5c8cb71a41</code></td></tr>
+      <tr><th>dotnet-targeting-pack-9.0</th><td>9.0.23-1+dotnet-vault+shared.b924f7798803e777c1b3228e</td><td><code>d823c1e422ea470238dc0d4190f7d5934eac010144ae8c1b170c86e1cc5fb581</code></td></tr>
+      <tr><th>dotnet-templates-9.0</th><td>9.0.124-1+dotnet-vault+shared.c7041961729926e56a80d526</td><td><code>60b39a4f2c2de2dbccb323d74d25ddbc0f1488bc3778154b430e2c5f8cadb2af</code></td></tr>
+      <tr><th>dotnet9</th><td>9.0.124-1+dotnet-vault+ubuntu26.04</td><td><code>06ec553ac76316612300511d9223f730ab2dd75ee403beb8f98db8b4d3cb5d1c</code></td></tr>
+      <tr><th>netstandard-targeting-pack-2.1</th><td>2.1.0-1+dotnet-vault+shared.f59360c681b9803774000974</td><td><code>b137230965223dc2f184e6eb7c2612d18e0d68fb7b12cccca3548a79f91a71ed</code></td></tr>
     </tbody>
   </table>
 </div>
@@ -85,22 +86,26 @@
 VAULT_STAGE apt start
 Get:1 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
 Get:2 http://archive.ubuntu.com/ubuntu resolute InRelease [136 kB]
-Get:3 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages [288 kB]
-Get:4 http://archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
-Get:5 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [943 kB]
-Get:6 http://security.ubuntu.com/ubuntu resolute-security/multiverse amd64 Packages [24.6 kB]
-Get:7 http://security.ubuntu.com/ubuntu resolute-security/restricted amd64 Packages [758 kB]
-Get:8 http://archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
-Get:9 http://archive.ubuntu.com/ubuntu resolute/main amd64 Packages [1874 kB]
-Get:10 http://archive.ubuntu.com/ubuntu resolute/multiverse amd64 Packages [352 kB]
-Get:11 http://archive.ubuntu.com/ubuntu resolute/universe amd64 Packages [20.1 MB]
+Get:3 http://archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:4 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages [288 kB]
+Get:5 http://archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+Get:6 http://archive.ubuntu.com/ubuntu resolute/multiverse amd64 Packages [352 kB]
+Get:7 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [943 kB]
+Get:8 http://archive.ubuntu.com/ubuntu resolute/universe amd64 Packages [20.1 MB]
+Get:9 http://security.ubuntu.com/ubuntu resolute-security/restricted amd64 Packages [758 kB]
+Get:10 http://security.ubuntu.com/ubuntu resolute-security/multiverse amd64 Packages [24.6 kB]
+Get:11 http://archive.ubuntu.com/ubuntu resolute/main amd64 Packages [1874 kB]
 Get:12 http://archive.ubuntu.com/ubuntu resolute/restricted amd64 Packages [189 kB]
-Get:13 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [1147 kB]
-Get:14 http://archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [510 kB]
-Get:15 http://archive.ubuntu.com/ubuntu resolute-updates/restricted amd64 Packages [788 kB]
-Get:16 http://archive.ubuntu.com/ubuntu resolute-updates/multiverse amd64 Packages [26.1 kB]
+Get:13 http://archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [510 kB]
+Get:14 http://archive.ubuntu.com/ubuntu resolute-updates/restricted amd64 Packages [788 kB]
+Get:15 http://archive.ubuntu.com/ubuntu resolute-updates/multiverse amd64 Packages [26.1 kB]
+Get:16 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [1147 kB]
 Get:17 http://archive.ubuntu.com/ubuntu resolute-backports/universe amd64 Packages [3308 B]
-Fetched 27.6 MB in 2s (18.2 MB/s)
+Fetched 27.6 MB in 1s (20.6 MB/s)
+Reading package lists...
+Get:1 file:/vault-repo ubuntu26.04 InRelease [1440 B]
+Get:1 file:/vault-repo ubuntu26.04 InRelease [1440 B]
+Get:2 file:/vault-repo ubuntu26.04/main amd64 Packages [15.2 kB]
 Reading package lists...
 
 VAULT_STAGE apt pass
@@ -111,8 +116,12 @@ Building dependency tree...
 Reading state information...
 Solving dependencies...
 The following additional packages will be installed:
-  ca-certificates jq libbrotli1 libgssapi-krb5-2 libicu78 libjq1 libk5crypto3
-  libkeyutils1 libkrb5-3 libkrb5support0 libonig5 openssl tzdata
+  aspnetcore-runtime-9.0 aspnetcore-targeting-pack-9.0 ca-certificates
+  dotnet-apphost-pack-9.0 dotnet-host-9.0 dotnet-hostfxr-9.0
+  dotnet-integration dotnet-runtime-9.0 dotnet-runtime-deps-9.0 dotnet-sdk-9.0
+  dotnet-targeting-pack-9.0 dotnet-templates-9.0 jq libbrotli1
+  libgssapi-krb5-2 libicu78 libjq1 libk5crypto3 libkeyutils1 libkrb5-3
+  libkrb5support0 libonig5 netstandard-targeting-pack-2.1 openssl tzdata
 Suggested packages:
   krb5-doc krb5-user
 Recommended packages:
@@ -121,39 +130,40 @@ The following NEW packages will be installed:
   aspnetcore-runtime-9.0 aspnetcore-targeting-pack-9.0 ca-certificates
   dotnet-apphost-pack-9.0 dotnet-host-9.0 dotnet-hostfxr-9.0
   dotnet-integration dotnet-runtime-9.0 dotnet-runtime-deps-9.0 dotnet-sdk-9.0
-  dotnet-targeting-pack-9.0 dotnet-templates-9.0 jq libbrotli1
+  dotnet-targeting-pack-9.0 dotnet-templates-9.0 dotnet9 jq libbrotli1
   libgssapi-krb5-2 libicu78 libjq1 libk5crypto3 libkeyutils1 libkrb5-3
   libkrb5support0 libonig5 netstandard-targeting-pack-2.1 openssl tzdata
-0 upgraded, 25 newly installed, 0 to remove and 8 not upgraded.
+0 upgraded, 26 newly installed, 0 to remove and 8 not upgraded.
 Need to get 14.4 MB/247 MB of archives.
 After this operation, 623 MB of additional disk space will be used.
-Get:1 /packages/dotnet-integration_1-1+dotnet-vault+ubuntu26.04_all.deb dotnet-integration all 1-1+dotnet-vault+ubuntu26.04 [12.9 kB]
-Get:2 /packages/dotnet-runtime-deps-9.0_9.0.23-1+dotnet-vault+ubuntu26.04_amd64.deb dotnet-runtime-deps-9.0 amd64 9.0.23-1+dotnet-vault+ubuntu26.04 [1834 B]
-Get:3 /packages/dotnet-host-9.0_9.0.23-1+dotnet-vault+ubuntu26.04_amd64.deb dotnet-host-9.0 amd64 9.0.23-1+dotnet-vault+ubuntu26.04 [65.8 kB]
-Get:4 /packages/dotnet-hostfxr-9.0_9.0.23-1+dotnet-vault+ubuntu26.04_amd64.deb dotnet-hostfxr-9.0 amd64 9.0.23-1+dotnet-vault+ubuntu26.04 [177 kB]
-Get:5 /packages/dotnet-runtime-9.0_9.0.23-1+dotnet-vault+ubuntu26.04_amd64.deb dotnet-runtime-9.0 amd64 9.0.23-1+dotnet-vault+ubuntu26.04 [36.0 MB]
-Get:6 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 openssl amd64 3.5.5-1ubuntu3.7 [1243 kB]
-Get:7 /packages/aspnetcore-runtime-9.0_9.0.23-1+dotnet-vault+ubuntu26.04_amd64.deb aspnetcore-runtime-9.0 amd64 9.0.23-1+dotnet-vault+ubuntu26.04 [11.8 MB]
-Get:8 /packages/aspnetcore-targeting-pack-9.0_9.0.23-1+dotnet-vault+ubuntu26.04_amd64.deb aspnetcore-targeting-pack-9.0 amd64 9.0.23-1+dotnet-vault+ubuntu26.04 [4798 kB]
-Get:9 /packages/dotnet-apphost-pack-9.0_9.0.23-1+dotnet-vault+ubuntu26.04_amd64.deb dotnet-apphost-pack-9.0 amd64 9.0.23-1+dotnet-vault+ubuntu26.04 [5809 kB]
-Get:10 /packages/dotnet-targeting-pack-9.0_9.0.23-1+dotnet-vault+ubuntu26.04_amd64.deb dotnet-targeting-pack-9.0 amd64 9.0.23-1+dotnet-vault+ubuntu26.04 [7985 kB]
-Get:11 /packages/dotnet-templates-9.0_9.0.124-1+dotnet-vault+ubuntu26.04_amd64.deb dotnet-templates-9.0 amd64 9.0.124-1+dotnet-vault+ubuntu26.04 [9866 kB]
-Get:12 /packages/netstandard-targeting-pack-2.1_2.1.0-1+dotnet-vault+ubuntu26.04_amd64.deb netstandard-targeting-pack-2.1 amd64 2.1.0-1+dotnet-vault+ubuntu26.04 [3039 kB]
-Get:13 /packages/dotnet-sdk-9.0_9.0.124-1+dotnet-vault+ubuntu26.04_amd64.deb dotnet-sdk-9.0 amd64 9.0.124-1+dotnet-vault+ubuntu26.04 [153 MB]
-Get:14 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 ca-certificates all 20261130ubuntu0.26.04.1 [131 kB]
-Get:15 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 libkrb5support0 amd64 1.22.1-2ubuntu4.3 [34.8 kB]
-Get:16 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 libk5crypto3 amd64 1.22.1-2ubuntu4.3 [82.0 kB]
-Get:17 http://archive.ubuntu.com/ubuntu resolute/main amd64 libkeyutils1 amd64 1.6.3-6ubuntu3 [10.6 kB]
-Get:18 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 libkrb5-3 amd64 1.22.1-2ubuntu4.3 [361 kB]
-Get:19 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 libgssapi-krb5-2 amd64 1.22.1-2ubuntu4.3 [147 kB]
-Get:20 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 tzdata all 2026f-0ubuntu0.26.04.1 [193 kB]
-Get:21 http://archive.ubuntu.com/ubuntu resolute/main amd64 libonig5 amd64 6.9.10-1build1 [174 kB]
-Get:22 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 libjq1 amd64 1.8.1-4ubuntu2 [146 kB]
-Get:23 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 jq amd64 1.8.1-4ubuntu2 [72.4 kB]
+Get:1 file:/vault-repo ubuntu26.04/main amd64 dotnet-integration all 1-1+dotnet-vault+ubuntu26.04 [12.9 kB]
+Get:2 file:/vault-repo ubuntu26.04/main amd64 dotnet-runtime-deps-9.0 amd64 9.0.23-1+dotnet-vault+ubuntu26.04 [1798 B]
+Get:3 file:/vault-repo ubuntu26.04/main amd64 dotnet-host-9.0 amd64 9.0.23-1+dotnet-vault+shared.64c5890083f3f15c92e54b09 [65.5 kB]
+Get:4 file:/vault-repo ubuntu26.04/main amd64 dotnet-hostfxr-9.0 amd64 9.0.23-1+dotnet-vault+shared.38d92a23845b9627b50ba013 [177 kB]
+Get:5 file:/vault-repo ubuntu26.04/main amd64 dotnet-runtime-9.0 amd64 9.0.23-1+dotnet-vault+shared.6b0e6bce71def3672a268062 [36.0 MB]
+Get:6 http://security.ubuntu.com/ubuntu resolute-security/main amd64 libjq1 amd64 1.8.1-4ubuntu2.1 [147 kB]
+Get:7 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 openssl amd64 3.5.5-1ubuntu3.7 [1243 kB]
+Get:8 file:/vault-repo ubuntu26.04/main amd64 aspnetcore-runtime-9.0 amd64 9.0.23-1+dotnet-vault+shared.8938252db8a0f856dc3ee2c2 [11.8 MB]
+Get:9 file:/vault-repo ubuntu26.04/main amd64 aspnetcore-targeting-pack-9.0 amd64 9.0.23-1+dotnet-vault+shared.493bf1e3d83b4ede22b33618 [4797 kB]
+Get:10 file:/vault-repo ubuntu26.04/main amd64 dotnet-apphost-pack-9.0 amd64 9.0.23-1+dotnet-vault+shared.64f1871272cdf5a35595df1f [5809 kB]
+Get:11 file:/vault-repo ubuntu26.04/main amd64 dotnet-targeting-pack-9.0 amd64 9.0.23-1+dotnet-vault+shared.b924f7798803e777c1b3228e [7982 kB]
+Get:12 file:/vault-repo ubuntu26.04/main amd64 dotnet-templates-9.0 amd64 9.0.124-1+dotnet-vault+shared.c7041961729926e56a80d526 [9865 kB]
+Get:13 http://security.ubuntu.com/ubuntu resolute-security/main amd64 jq amd64 1.8.1-4ubuntu2.1 [72.5 kB]
+Get:14 file:/vault-repo ubuntu26.04/main amd64 netstandard-targeting-pack-2.1 amd64 2.1.0-1+dotnet-vault+shared.f59360c681b9803774000974 [3038 kB]
+Get:15 file:/vault-repo ubuntu26.04/main amd64 dotnet-sdk-9.0 amd64 9.0.124-1+dotnet-vault+shared.a69b2ffa356230fda91771a8 [153 MB]
+Get:16 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 ca-certificates all 20261130ubuntu0.26.04.1 [131 kB]
+Get:17 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 libkrb5support0 amd64 1.22.1-2ubuntu4.3 [34.8 kB]
+Get:18 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 libk5crypto3 amd64 1.22.1-2ubuntu4.3 [82.0 kB]
+Get:19 http://archive.ubuntu.com/ubuntu resolute/main amd64 libkeyutils1 amd64 1.6.3-6ubuntu3 [10.6 kB]
+Get:20 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 libkrb5-3 amd64 1.22.1-2ubuntu4.3 [361 kB]
+Get:21 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 libgssapi-krb5-2 amd64 1.22.1-2ubuntu4.3 [147 kB]
+Get:22 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 tzdata all 2026f-0ubuntu0.26.04.1 [193 kB]
+Get:23 http://archive.ubuntu.com/ubuntu resolute/main amd64 libonig5 amd64 6.9.10-1build1 [174 kB]
 Get:24 http://archive.ubuntu.com/ubuntu resolute-updates/main amd64 libbrotli1 amd64 1.2.0-3ubuntu0.1 [343 kB]
 Get:25 http://archive.ubuntu.com/ubuntu resolute/main amd64 libicu78 amd64 78.2-2ubuntu1 [11.5 MB]
+Get:26 file:/vault-repo ubuntu26.04/main amd64 dotnet9 amd64 9.0.124-1+dotnet-vault+ubuntu26.04 [828 B]
 Preconfiguring packages ...
-Fetched 14.4 MB in 1s (15.9 MB/s)
+Fetched 14.4 MB in 1s (23.0 MB/s)
 Selecting previously unselected package openssl.
 (Reading database ... 
 (Reading database ... 5%
@@ -204,11 +214,11 @@ Selecting previously unselected package libonig5:amd64.
 Preparing to unpack .../08-libonig5_6.9.10-1build1_amd64.deb ...
 Unpacking libonig5:amd64 (6.9.10-1build1) ...
 Selecting previously unselected package libjq1:amd64.
-Preparing to unpack .../09-libjq1_1.8.1-4ubuntu2_amd64.deb ...
-Unpacking libjq1:amd64 (1.8.1-4ubuntu2) ...
+Preparing to unpack .../09-libjq1_1.8.1-4ubuntu2.1_amd64.deb ...
+Unpacking libjq1:amd64 (1.8.1-4ubuntu2.1) ...
 Selecting previously unselected package jq.
-Preparing to unpack .../10-jq_1.8.1-4ubuntu2_amd64.deb ...
-Unpacking jq (1.8.1-4ubuntu2) ...
+Preparing to unpack .../10-jq_1.8.1-4ubuntu2.1_amd64.deb ...
+Unpacking jq (1.8.1-4ubuntu2.1) ...
 Selecting previously unselected package dotnet-integration.
 Preparing to unpack .../11-dotnet-integration_1-1+dotnet-vault+ubuntu26.04_all.deb ...
 Unpacking dotnet-integration (1-1+dotnet-vault+ubuntu26.04) ...
@@ -222,43 +232,46 @@ Selecting previously unselected package dotnet-runtime-deps-9.0.
 Preparing to unpack .../14-dotnet-runtime-deps-9.0_9.0.23-1+dotnet-vault+ubuntu26.04_amd64.deb ...
 Unpacking dotnet-runtime-deps-9.0 (9.0.23-1+dotnet-vault+ubuntu26.04) ...
 Selecting previously unselected package dotnet-host-9.0.
-Preparing to unpack .../15-dotnet-host-9.0_9.0.23-1+dotnet-vault+ubuntu26.04_amd64.deb ...
-Unpacking dotnet-host-9.0 (9.0.23-1+dotnet-vault+ubuntu26.04) ...
+Preparing to unpack .../15-dotnet-host-9.0_9.0.23-1+dotnet-vault+shared.64c5890083f3f15c92e54b09_amd64.deb ...
+Unpacking dotnet-host-9.0 (9.0.23-1+dotnet-vault+shared.64c5890083f3f15c92e54b09) ...
 Selecting previously unselected package dotnet-hostfxr-9.0.
-Preparing to unpack .../16-dotnet-hostfxr-9.0_9.0.23-1+dotnet-vault+ubuntu26.04_amd64.deb ...
-Unpacking dotnet-hostfxr-9.0 (9.0.23-1+dotnet-vault+ubuntu26.04) ...
+Preparing to unpack .../16-dotnet-hostfxr-9.0_9.0.23-1+dotnet-vault+shared.38d92a23845b9627b50ba013_amd64.deb ...
+Unpacking dotnet-hostfxr-9.0 (9.0.23-1+dotnet-vault+shared.38d92a23845b9627b50ba013) ...
 Selecting previously unselected package dotnet-runtime-9.0.
-Preparing to unpack .../17-dotnet-runtime-9.0_9.0.23-1+dotnet-vault+ubuntu26.04_amd64.deb ...
-Unpacking dotnet-runtime-9.0 (9.0.23-1+dotnet-vault+ubuntu26.04) ...
+Preparing to unpack .../17-dotnet-runtime-9.0_9.0.23-1+dotnet-vault+shared.6b0e6bce71def3672a268062_amd64.deb ...
+Unpacking dotnet-runtime-9.0 (9.0.23-1+dotnet-vault+shared.6b0e6bce71def3672a268062) ...
 Selecting previously unselected package aspnetcore-runtime-9.0.
-Preparing to unpack .../18-aspnetcore-runtime-9.0_9.0.23-1+dotnet-vault+ubuntu26.04_amd64.deb ...
-Unpacking aspnetcore-runtime-9.0 (9.0.23-1+dotnet-vault+ubuntu26.04) ...
+Preparing to unpack .../18-aspnetcore-runtime-9.0_9.0.23-1+dotnet-vault+shared.8938252db8a0f856dc3ee2c2_amd64.deb ...
+Unpacking aspnetcore-runtime-9.0 (9.0.23-1+dotnet-vault+shared.8938252db8a0f856dc3ee2c2) ...
 Selecting previously unselected package aspnetcore-targeting-pack-9.0.
-Preparing to unpack .../19-aspnetcore-targeting-pack-9.0_9.0.23-1+dotnet-vault+ubuntu26.04_amd64.deb ...
-Unpacking aspnetcore-targeting-pack-9.0 (9.0.23-1+dotnet-vault+ubuntu26.04) ...
+Preparing to unpack .../19-aspnetcore-targeting-pack-9.0_9.0.23-1+dotnet-vault+shared.493bf1e3d83b4ede22b33618_amd64.deb ...
+Unpacking aspnetcore-targeting-pack-9.0 (9.0.23-1+dotnet-vault+shared.493bf1e3d83b4ede22b33618) ...
 Selecting previously unselected package dotnet-apphost-pack-9.0.
-Preparing to unpack .../20-dotnet-apphost-pack-9.0_9.0.23-1+dotnet-vault+ubuntu26.04_amd64.deb ...
-Unpacking dotnet-apphost-pack-9.0 (9.0.23-1+dotnet-vault+ubuntu26.04) ...
+Preparing to unpack .../20-dotnet-apphost-pack-9.0_9.0.23-1+dotnet-vault+shared.64f1871272cdf5a35595df1f_amd64.deb ...
+Unpacking dotnet-apphost-pack-9.0 (9.0.23-1+dotnet-vault+shared.64f1871272cdf5a35595df1f) ...
 Selecting previously unselected package dotnet-targeting-pack-9.0.
-Preparing to unpack .../21-dotnet-targeting-pack-9.0_9.0.23-1+dotnet-vault+ubuntu26.04_amd64.deb ...
-Unpacking dotnet-targeting-pack-9.0 (9.0.23-1+dotnet-vault+ubuntu26.04) ...
+Preparing to unpack .../21-dotnet-targeting-pack-9.0_9.0.23-1+dotnet-vault+shared.b924f7798803e777c1b3228e_amd64.deb ...
+Unpacking dotnet-targeting-pack-9.0 (9.0.23-1+dotnet-vault+shared.b924f7798803e777c1b3228e) ...
 Selecting previously unselected package dotnet-templates-9.0.
-Preparing to unpack .../22-dotnet-templates-9.0_9.0.124-1+dotnet-vault+ubuntu26.04_amd64.deb ...
-Unpacking dotnet-templates-9.0 (9.0.124-1+dotnet-vault+ubuntu26.04) ...
+Preparing to unpack .../22-dotnet-templates-9.0_9.0.124-1+dotnet-vault+shared.c7041961729926e56a80d526_amd64.deb ...
+Unpacking dotnet-templates-9.0 (9.0.124-1+dotnet-vault+shared.c7041961729926e56a80d526) ...
 Selecting previously unselected package netstandard-targeting-pack-2.1.
-Preparing to unpack .../23-netstandard-targeting-pack-2.1_2.1.0-1+dotnet-vault+ubuntu26.04_amd64.deb ...
-Unpacking netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+ubuntu26.04) ...
+Preparing to unpack .../23-netstandard-targeting-pack-2.1_2.1.0-1+dotnet-vault+shared.f59360c681b9803774000974_amd64.deb ...
+Unpacking netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+shared.f59360c681b9803774000974) ...
 Selecting previously unselected package dotnet-sdk-9.0.
-Preparing to unpack .../24-dotnet-sdk-9.0_9.0.124-1+dotnet-vault+ubuntu26.04_amd64.deb ...
-Unpacking dotnet-sdk-9.0 (9.0.124-1+dotnet-vault+ubuntu26.04) ...
+Preparing to unpack .../24-dotnet-sdk-9.0_9.0.124-1+dotnet-vault+shared.a69b2ffa356230fda91771a8_amd64.deb ...
+Unpacking dotnet-sdk-9.0 (9.0.124-1+dotnet-vault+shared.a69b2ffa356230fda91771a8) ...
+Selecting previously unselected package dotnet9.
+Preparing to unpack .../25-dotnet9_9.0.124-1+dotnet-vault+ubuntu26.04_amd64.deb ...
+Unpacking dotnet9 (9.0.124-1+dotnet-vault+ubuntu26.04) ...
 Setting up libkeyutils1:amd64 (1.6.3-6ubuntu3) ...
 Setting up libbrotli1:amd64 (1.2.0-3ubuntu0.1) ...
 Setting up libkrb5support0:amd64 (1.22.1-2ubuntu4.3) ...
 Setting up tzdata (2026f-0ubuntu0.26.04.1) ...
 
 Current default time zone: &#x27;Etc/UTC&#x27;
-Local time is now:      Tue Dec  1 09:07:31 UTC 2026.
-Universal Time is now:  Tue Dec  1 09:07:31 UTC 2026.
+Local time is now:      Tue Dec  1 12:21:29 UTC 2026.
+Universal Time is now:  Tue Dec  1 12:21:29 UTC 2026.
 Run &#x27;dpkg-reconfigure tzdata&#x27; if you wish to change it.
 
 Setting up libicu78:amd64 (78.2-2ubuntu1) ...
@@ -266,27 +279,142 @@ Setting up libk5crypto3:amd64 (1.22.1-2ubuntu4.3) ...
 Setting up libkrb5-3:amd64 (1.22.1-2ubuntu4.3) ...
 Setting up openssl (3.5.5-1ubuntu3.7) ...
 Setting up libonig5:amd64 (6.9.10-1build1) ...
-Setting up libjq1:amd64 (1.8.1-4ubuntu2) ...
+Setting up libjq1:amd64 (1.8.1-4ubuntu2.1) ...
 Setting up ca-certificates (20261130ubuntu0.26.04.1) ...
 Updating certificates in /etc/ssl/certs...
 112 added, 0 removed; done.
 Running hooks in /etc/ca-certificates/update.d...
 done.
 Setting up libgssapi-krb5-2:amd64 (1.22.1-2ubuntu4.3) ...
-Setting up jq (1.8.1-4ubuntu2) ...
+Setting up jq (1.8.1-4ubuntu2.1) ...
 Setting up dotnet-integration (1-1+dotnet-vault+ubuntu26.04) ...
-Setting up netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+ubuntu26.04) ...
-Setting up dotnet-templates-9.0 (9.0.124-1+dotnet-vault+ubuntu26.04) ...
+Setting up netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+shared.f59360c681b9803774000974) ...
+Setting up dotnet-templates-9.0 (9.0.124-1+dotnet-vault+shared.c7041961729926e56a80d526) ...
 Setting up dotnet-runtime-deps-9.0 (9.0.23-1+dotnet-vault+ubuntu26.04) ...
-Setting up dotnet-targeting-pack-9.0 (9.0.23-1+dotnet-vault+ubuntu26.04) ...
-Setting up dotnet-apphost-pack-9.0 (9.0.23-1+dotnet-vault+ubuntu26.04) ...
-Setting up aspnetcore-targeting-pack-9.0 (9.0.23-1+dotnet-vault+ubuntu26.04) ...
-Setting up dotnet-host-9.0 (9.0.23-1+dotnet-vault+ubuntu26.04) ...
-Setting up dotnet-hostfxr-9.0 (9.0.23-1+dotnet-vault+ubuntu26.04) ...
-Setting up dotnet-runtime-9.0 (9.0.23-1+dotnet-vault+ubuntu26.04) ...
-Setting up aspnetcore-runtime-9.0 (9.0.23-1+dotnet-vault+ubuntu26.04) ...
-Setting up dotnet-sdk-9.0 (9.0.124-1+dotnet-vault+ubuntu26.04) ...
+Setting up dotnet-targeting-pack-9.0 (9.0.23-1+dotnet-vault+shared.b924f7798803e777c1b3228e) ...
+Setting up dotnet-apphost-pack-9.0 (9.0.23-1+dotnet-vault+shared.64f1871272cdf5a35595df1f) ...
+Setting up aspnetcore-targeting-pack-9.0 (9.0.23-1+dotnet-vault+shared.493bf1e3d83b4ede22b33618) ...
+Setting up dotnet-host-9.0 (9.0.23-1+dotnet-vault+shared.64c5890083f3f15c92e54b09) ...
+Setting up dotnet-hostfxr-9.0 (9.0.23-1+dotnet-vault+shared.38d92a23845b9627b50ba013) ...
+Setting up dotnet-runtime-9.0 (9.0.23-1+dotnet-vault+shared.6b0e6bce71def3672a268062) ...
+Setting up aspnetcore-runtime-9.0 (9.0.23-1+dotnet-vault+shared.8938252db8a0f856dc3ee2c2) ...
+Setting up dotnet-sdk-9.0 (9.0.124-1+dotnet-vault+shared.a69b2ffa356230fda91771a8) ...
+Setting up dotnet9 (9.0.124-1+dotnet-vault+ubuntu26.04) ...
 Processing triggers for libc-bin (2.43-2ubuntu2.4) ...
+VAULT_ARTIFACT apt 3.2.0 amd64
+VAULT_ARTIFACT aspnetcore-runtime-9.0 9.0.23-1+dotnet-vault+shared.8938252db8a0f856dc3ee2c2 amd64
+VAULT_ARTIFACT aspnetcore-targeting-pack-9.0 9.0.23-1+dotnet-vault+shared.493bf1e3d83b4ede22b33618 amd64
+VAULT_ARTIFACT base-files 14ubuntu6.2 amd64
+VAULT_ARTIFACT base-passwd 3.6.8 amd64
+VAULT_ARTIFACT bash 5.3-2ubuntu1 amd64
+VAULT_ARTIFACT bsdutils 1:2.41.3-3ubuntu2.2 amd64
+VAULT_ARTIFACT ca-certificates 20261130ubuntu0.26.04.1 all
+VAULT_ARTIFACT coreutils 9.5-1ubuntu2+0.0.0~ubuntu25 all
+VAULT_ARTIFACT coreutils-from-uutils 0.0.0~ubuntu25 all
+VAULT_ARTIFACT dash 0.5.12-12ubuntu3 amd64
+VAULT_ARTIFACT debconf 1.5.92 all
+VAULT_ARTIFACT debianutils 5.23.2build1 amd64
+VAULT_ARTIFACT diffutils 1:3.12-1ubuntu0.1 amd64
+VAULT_ARTIFACT dotnet-apphost-pack-9.0 9.0.23-1+dotnet-vault+shared.64f1871272cdf5a35595df1f amd64
+VAULT_ARTIFACT dotnet-host-9.0 9.0.23-1+dotnet-vault+shared.64c5890083f3f15c92e54b09 amd64
+VAULT_ARTIFACT dotnet-hostfxr-9.0 9.0.23-1+dotnet-vault+shared.38d92a23845b9627b50ba013 amd64
+VAULT_ARTIFACT dotnet-integration 1-1+dotnet-vault+ubuntu26.04 all
+VAULT_ARTIFACT dotnet-runtime-9.0 9.0.23-1+dotnet-vault+shared.6b0e6bce71def3672a268062 amd64
+VAULT_ARTIFACT dotnet-runtime-deps-9.0 9.0.23-1+dotnet-vault+ubuntu26.04 amd64
+VAULT_ARTIFACT dotnet-sdk-9.0 9.0.124-1+dotnet-vault+shared.a69b2ffa356230fda91771a8 amd64
+VAULT_ARTIFACT dotnet-targeting-pack-9.0 9.0.23-1+dotnet-vault+shared.b924f7798803e777c1b3228e amd64
+VAULT_ARTIFACT dotnet-templates-9.0 9.0.124-1+dotnet-vault+shared.c7041961729926e56a80d526 amd64
+VAULT_ARTIFACT dotnet9 9.0.124-1+dotnet-vault+ubuntu26.04 amd64
+VAULT_ARTIFACT dpkg 1.23.7ubuntu1 amd64
+VAULT_ARTIFACT e2fsprogs 1.47.2-3ubuntu4 amd64
+VAULT_ARTIFACT findutils 4.10.0-3build2 amd64
+VAULT_ARTIFACT gcc-16-base 16-20260322-1ubuntu1 amd64
+VAULT_ARTIFACT gnu-coreutils 9.7-3ubuntu2.1 amd64
+VAULT_ARTIFACT gpgv 2.4.8-4ubuntu3.1 amd64
+VAULT_ARTIFACT grep 3.12-1 amd64
+VAULT_ARTIFACT gzip 1.14-1~exp2ubuntu1.1 amd64
+VAULT_ARTIFACT hostname 3.25build1 amd64
+VAULT_ARTIFACT init-system-helpers 1.69 all
+VAULT_ARTIFACT jq 1.8.1-4ubuntu2.1 amd64
+VAULT_ARTIFACT libacl1 2.3.2-2 amd64
+VAULT_ARTIFACT libapt-pkg7.0 3.2.0 amd64
+VAULT_ARTIFACT libattr1 1:2.5.2-4ubuntu0.1 amd64
+VAULT_ARTIFACT libaudit-common 1:4.1.2-1ubuntu0.1 all
+VAULT_ARTIFACT libaudit1 1:4.1.2-1ubuntu0.1 amd64
+VAULT_ARTIFACT libblkid1 2.41.3-3ubuntu2.2 amd64
+VAULT_ARTIFACT libbrotli1 1.2.0-3ubuntu0.1 amd64
+VAULT_ARTIFACT libbsd0 0.12.2-2build2 amd64
+VAULT_ARTIFACT libbz2-1.0 1.0.8-6ubuntu0.1 amd64
+VAULT_ARTIFACT libc-bin 2.43-2ubuntu2.4 amd64
+VAULT_ARTIFACT libc-gconv-modules-extra 2.43-2ubuntu2.4 amd64
+VAULT_ARTIFACT libc6 2.43-2ubuntu2.4 amd64
+VAULT_ARTIFACT libcap-ng0 0.8.5-4build5 amd64
+VAULT_ARTIFACT libcom-err2 1.47.2-3ubuntu4 amd64
+VAULT_ARTIFACT libcrypt1 1:4.5.1-1 amd64
+VAULT_ARTIFACT libdb5.3t64 5.3.28+dfsg2-10ubuntu1 amd64
+VAULT_ARTIFACT libdebconfclient0 0.280ubuntu1 amd64
+VAULT_ARTIFACT libext2fs2t64 1.47.2-3ubuntu4 amd64
+VAULT_ARTIFACT libgcc-s1 16-20260322-1ubuntu1 amd64
+VAULT_ARTIFACT libgcrypt20 1.12.0-2ubuntu1.1 amd64
+VAULT_ARTIFACT libgmp10 2:6.3.0+dfsg-5ubuntu2 amd64
+VAULT_ARTIFACT libgpg-error0 1.58-2 amd64
+VAULT_ARTIFACT libgssapi-krb5-2 1.22.1-2ubuntu4.3 amd64
+VAULT_ARTIFACT libicu78 78.2-2ubuntu1 amd64
+VAULT_ARTIFACT libjq1 1.8.1-4ubuntu2.1 amd64
+VAULT_ARTIFACT libk5crypto3 1.22.1-2ubuntu4.3 amd64
+VAULT_ARTIFACT libkeyutils1 1.6.3-6ubuntu3 amd64
+VAULT_ARTIFACT libkrb5-3 1.22.1-2ubuntu4.3 amd64
+VAULT_ARTIFACT libkrb5support0 1.22.1-2ubuntu4.3 amd64
+VAULT_ARTIFACT liblz4-1 1.10.0-8 amd64
+VAULT_ARTIFACT liblzma5 5.8.3-1ubuntu0.1 amd64
+VAULT_ARTIFACT libmd0 1.1.0-2build4 amd64
+VAULT_ARTIFACT libmount1 2.41.3-3ubuntu2.2 amd64
+VAULT_ARTIFACT libncursesw6 6.6+20251231-1 amd64
+VAULT_ARTIFACT libonig5 6.9.10-1build1 amd64
+VAULT_ARTIFACT libpam-modules 1.7.0-5ubuntu3.2 amd64
+VAULT_ARTIFACT libpam-modules-bin 1.7.0-5ubuntu3.2 amd64
+VAULT_ARTIFACT libpam-runtime 1.7.0-5ubuntu3.2 all
+VAULT_ARTIFACT libpam0g 1.7.0-5ubuntu3.2 amd64
+VAULT_ARTIFACT libpcre2-8-0 10.46-1build1 amd64
+VAULT_ARTIFACT libproc2-0 2:4.0.4-9ubuntu1 amd64
+VAULT_ARTIFACT libseccomp2 2.6.0-2ubuntu5 amd64
+VAULT_ARTIFACT libselinux1 3.9-4build1 amd64
+VAULT_ARTIFACT libsemanage-common 3.9-1build1 all
+VAULT_ARTIFACT libsemanage2 3.9-1build1 amd64
+VAULT_ARTIFACT libsepol2 3.9-2 amd64
+VAULT_ARTIFACT libsmartcols1 2.41.3-3ubuntu2.2 amd64
+VAULT_ARTIFACT libss2 1.47.2-3ubuntu4 amd64
+VAULT_ARTIFACT libssl3t64 3.5.5-1ubuntu3.7 amd64
+VAULT_ARTIFACT libstdc++6 16-20260322-1ubuntu1 amd64
+VAULT_ARTIFACT libsystemd0 259.9-0ubuntu0.1 amd64
+VAULT_ARTIFACT libtinfo6 6.6+20251231-1 amd64
+VAULT_ARTIFACT libudev1 259.9-0ubuntu0.1 amd64
+VAULT_ARTIFACT libuuid1 2.41.3-3ubuntu2.2 amd64
+VAULT_ARTIFACT libxxhash0 0.8.3-2build1 amd64
+VAULT_ARTIFACT libzstd1 1.5.7+dfsg-3 amd64
+VAULT_ARTIFACT login 1:4.16.0-2+really2.41.3-3ubuntu2.2 amd64
+VAULT_ARTIFACT login.defs 1:4.17.4-2ubuntu3 all
+VAULT_ARTIFACT logsave 1.47.2-3ubuntu4 amd64
+VAULT_ARTIFACT mawk 1.3.4.20260129-1 amd64
+VAULT_ARTIFACT mount 2.41.3-3ubuntu2.2 amd64
+VAULT_ARTIFACT ncurses-base 6.6+20251231-1 all
+VAULT_ARTIFACT ncurses-bin 6.6+20251231-1 amd64
+VAULT_ARTIFACT netstandard-targeting-pack-2.1 2.1.0-1+dotnet-vault+shared.f59360c681b9803774000974 amd64
+VAULT_ARTIFACT openssl 3.5.5-1ubuntu3.7 amd64
+VAULT_ARTIFACT openssl-provider-legacy 3.5.5-1ubuntu3.7 amd64
+VAULT_ARTIFACT passwd 1:4.17.4-2ubuntu3 amd64
+VAULT_ARTIFACT perl-base 5.40.1-7ubuntu0.3 amd64
+VAULT_ARTIFACT procps 2:4.0.4-9ubuntu1 amd64
+VAULT_ARTIFACT rust-coreutils 0.10.0-1ubuntu2~26.04.1 amd64
+VAULT_ARTIFACT sed 4.9-2ubuntu1 amd64
+VAULT_ARTIFACT sensible-utils 0.0.26build1 all
+VAULT_ARTIFACT sysvinit-utils 3.15-5ubuntu1 amd64
+VAULT_ARTIFACT tar 1.35+dfsg-4ubuntu0.4 amd64
+VAULT_ARTIFACT tzdata 2026f-0ubuntu0.26.04.1 all
+VAULT_ARTIFACT ubuntu-keyring 2023.11.28.1build1 all
+VAULT_ARTIFACT util-linux 2.41.3-3ubuntu2.2 amd64
+VAULT_ARTIFACT zlib1g 1:1.3.dfsg+really1.3.1-1ubuntu3.2 amd64
+VAULT_BASH_LAYOUT bd3e291ebdb3f773a303a82a7e481f5f925771a2f251f382df0552bffeda4e84
 
 VAULT_STAGE install pass
 
@@ -347,9 +475,9 @@ VAULT_STAGE template pass
 
 VAULT_STAGE restore start
   Determining projects to restore...
-  Restored /application-test/application-test.csproj (in 128 ms).
+  Restored /application-test/application-test.csproj (in 116 ms).
   Determining projects to restore...
-  Restored /web-test/web-test.csproj (in 108 ms).
+  Restored /web-test/web-test.csproj (in 105 ms).
 
 VAULT_STAGE restore pass
 
@@ -360,14 +488,14 @@ Build succeeded.
     0 Warning(s)
     0 Error(s)
 
-Time Elapsed 00:00:03.51
+Time Elapsed 00:00:03.61
   web-test -&gt; /web-test/bin/Debug/net9.0/web-test.dll
 
 Build succeeded.
     0 Warning(s)
     0 Error(s)
 
-Time Elapsed 00:00:02.09
+Time Elapsed 00:00:02.16
 
 VAULT_STAGE build pass
 
@@ -375,7 +503,7 @@ VAULT_STAGE run start
 vault-probe-ok
 Using launch settings from /web-test/Properties/launchSettings.json...
 warn: Microsoft.AspNetCore.Server.Kestrel[0]
-      Overriding address(es) &#x27;http://localhost:5074&#x27;. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+      Overriding address(es) &#x27;http://localhost:5013&#x27;. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
 info: Microsoft.Hosting.Lifetime[14]
       Now listening on: http://127.0.0.1:5080
 info: Microsoft.Hosting.Lifetime[14]
@@ -406,18 +534,19 @@ VAULT_STAGE runtime-only start
 dpkg: warning: ignoring request to remove dotnet-common which is not installed
 dpkg: warning: ignoring request to remove dotnet-host which is not installed
 (Reading database ... 14478 files and directories currently installed.)
-Removing dotnet-sdk-9.0 (9.0.124-1+dotnet-vault+ubuntu26.04) ...
-Purging configuration files for dotnet-sdk-9.0 (9.0.124-1+dotnet-vault+ubuntu26.04) ...
-Removing dotnet-targeting-pack-9.0 (9.0.23-1+dotnet-vault+ubuntu26.04) ...
-Purging configuration files for dotnet-targeting-pack-9.0 (9.0.23-1+dotnet-vault+ubuntu26.04) ...
-Removing dotnet-templates-9.0 (9.0.124-1+dotnet-vault+ubuntu26.04) ...
-Purging configuration files for dotnet-templates-9.0 (9.0.124-1+dotnet-vault+ubuntu26.04) ...
-Removing netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+ubuntu26.04) ...
-Purging configuration files for netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+ubuntu26.04) ...
-Removing aspnetcore-targeting-pack-9.0 (9.0.23-1+dotnet-vault+ubuntu26.04) ...
-Purging configuration files for aspnetcore-targeting-pack-9.0 (9.0.23-1+dotnet-vault+ubuntu26.04) ...
-Removing dotnet-apphost-pack-9.0 (9.0.23-1+dotnet-vault+ubuntu26.04) ...
-Purging configuration files for dotnet-apphost-pack-9.0 (9.0.23-1+dotnet-vault+ubuntu26.04) ...
+Removing dotnet9 (9.0.124-1+dotnet-vault+ubuntu26.04) ...
+Removing dotnet-sdk-9.0 (9.0.124-1+dotnet-vault+shared.a69b2ffa356230fda91771a8) ...
+Purging configuration files for dotnet-sdk-9.0 (9.0.124-1+dotnet-vault+shared.a69b2ffa356230fda91771a8) ...
+Removing dotnet-targeting-pack-9.0 (9.0.23-1+dotnet-vault+shared.b924f7798803e777c1b3228e) ...
+Purging configuration files for dotnet-targeting-pack-9.0 (9.0.23-1+dotnet-vault+shared.b924f7798803e777c1b3228e) ...
+Removing dotnet-templates-9.0 (9.0.124-1+dotnet-vault+shared.c7041961729926e56a80d526) ...
+Purging configuration files for dotnet-templates-9.0 (9.0.124-1+dotnet-vault+shared.c7041961729926e56a80d526) ...
+Removing netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+shared.f59360c681b9803774000974) ...
+Purging configuration files for netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+shared.f59360c681b9803774000974) ...
+Removing aspnetcore-targeting-pack-9.0 (9.0.23-1+dotnet-vault+shared.493bf1e3d83b4ede22b33618) ...
+Purging configuration files for aspnetcore-targeting-pack-9.0 (9.0.23-1+dotnet-vault+shared.493bf1e3d83b4ede22b33618) ...
+Removing dotnet-apphost-pack-9.0 (9.0.23-1+dotnet-vault+shared.64f1871272cdf5a35595df1f) ...
+Purging configuration files for dotnet-apphost-pack-9.0 (9.0.23-1+dotnet-vault+shared.64f1871272cdf5a35595df1f) ...
 vault-probe-ok
 info: Microsoft.Hosting.Lifetime[14]
       Now listening on: http://127.0.0.1:5080
@@ -436,7 +565,7 @@ info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
 info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
       Executed endpoint &#x27;HTTP: GET /probe&#x27;
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:5080/probe - 200 - text/plain;+charset=utf-8 40.3442ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:5080/probe - 200 - text/plain;+charset=utf-8 39.8599ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
       Request starting HTTP/1.1 GET https://127.0.0.1:5443/probe - - -
 info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
@@ -444,7 +573,7 @@ info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
 info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
       Executed endpoint &#x27;HTTP: GET /probe&#x27;
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET https://127.0.0.1:5443/probe - 200 - text/plain;+charset=utf-8 1.5118ms
+      Request finished HTTP/1.1 GET https://127.0.0.1:5443/probe - 200 - text/plain;+charset=utf-8 1.4797ms
 Verified local HTTPS using Tls12
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
       Request starting HTTP/1.1 GET https://127.0.0.1:5443/probe - - -
@@ -453,7 +582,7 @@ info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
 info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
       Executed endpoint &#x27;HTTP: GET /probe&#x27;
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET https://127.0.0.1:5443/probe - 200 - text/plain;+charset=utf-8 0.1846ms
+      Request finished HTTP/1.1 GET https://127.0.0.1:5443/probe - 200 - text/plain;+charset=utf-8 0.1514ms
 Verified local HTTPS using Tls13
 vault-http-tls-ok
 info: Microsoft.Hosting.Lifetime[0]
@@ -463,14 +592,14 @@ VAULT_STAGE runtime-only pass
 
 VAULT_STAGE purge start
 (Reading database ... 9293 files and directories currently installed.)
-Removing aspnetcore-runtime-9.0 (9.0.23-1+dotnet-vault+ubuntu26.04) ...
-Purging configuration files for aspnetcore-runtime-9.0 (9.0.23-1+dotnet-vault+ubuntu26.04) ...
-Removing dotnet-runtime-9.0 (9.0.23-1+dotnet-vault+ubuntu26.04) ...
-Purging configuration files for dotnet-runtime-9.0 (9.0.23-1+dotnet-vault+ubuntu26.04) ...
-Removing dotnet-hostfxr-9.0 (9.0.23-1+dotnet-vault+ubuntu26.04) ...
-Purging configuration files for dotnet-hostfxr-9.0 (9.0.23-1+dotnet-vault+ubuntu26.04) ...
-Removing dotnet-host-9.0 (9.0.23-1+dotnet-vault+ubuntu26.04) ...
-Purging configuration files for dotnet-host-9.0 (9.0.23-1+dotnet-vault+ubuntu26.04) ...
+Removing aspnetcore-runtime-9.0 (9.0.23-1+dotnet-vault+shared.8938252db8a0f856dc3ee2c2) ...
+Purging configuration files for aspnetcore-runtime-9.0 (9.0.23-1+dotnet-vault+shared.8938252db8a0f856dc3ee2c2) ...
+Removing dotnet-runtime-9.0 (9.0.23-1+dotnet-vault+shared.6b0e6bce71def3672a268062) ...
+Purging configuration files for dotnet-runtime-9.0 (9.0.23-1+dotnet-vault+shared.6b0e6bce71def3672a268062) ...
+Removing dotnet-hostfxr-9.0 (9.0.23-1+dotnet-vault+shared.38d92a23845b9627b50ba013) ...
+Purging configuration files for dotnet-hostfxr-9.0 (9.0.23-1+dotnet-vault+shared.38d92a23845b9627b50ba013) ...
+Removing dotnet-host-9.0 (9.0.23-1+dotnet-vault+shared.64c5890083f3f15c92e54b09) ...
+Purging configuration files for dotnet-host-9.0 (9.0.23-1+dotnet-vault+shared.64c5890083f3f15c92e54b09) ...
 dpkg: warning: while removing dotnet-host-9.0, directory &#x27;/usr/lib/dotnet&#x27; not empty so not removed
 Removing dotnet-runtime-deps-9.0 (9.0.23-1+dotnet-vault+ubuntu26.04) ...
 Removing dotnet-integration (1-1+dotnet-vault+ubuntu26.04) ...
@@ -499,7 +628,7 @@ grep 3.12-1 amd64
 gzip 1.14-1~exp2ubuntu1.1 amd64
 hostname 3.25build1 amd64
 init-system-helpers 1.69 all
-jq 1.8.1-4ubuntu2 amd64
+jq 1.8.1-4ubuntu2.1 amd64
 libacl1 2.3.2-2 amd64
 libapt-pkg7.0 3.2.0 amd64
 libattr1 1:2.5.2-4ubuntu0.1 amd64
@@ -524,7 +653,7 @@ libgmp10 2:6.3.0+dfsg-5ubuntu2 amd64
 libgpg-error0 1.58-2 amd64
 libgssapi-krb5-2 1.22.1-2ubuntu4.3 amd64
 libicu78 78.2-2ubuntu1 amd64
-libjq1 1.8.1-4ubuntu2 amd64
+libjq1 1.8.1-4ubuntu2.1 amd64
 libk5crypto3 1.22.1-2ubuntu4.3 amd64
 libkeyutils1 1.6.3-6ubuntu3 amd64
 libkrb5-3 1.22.1-2ubuntu4.3 amd64
@@ -590,7 +719,7 @@ BUG_REPORT_URL=&quot;https://bugs.launchpad.net/ubuntu/&quot;
 PRIVACY_POLICY_URL=&quot;https://www.ubuntu.com/legal/terms-and-policies/privacy-policy&quot;
 UBUNTU_CODENAME=resolute
 LOGO=ubuntu-logo
-Linux 608c35d93f42 7.0.0-44-generic #44-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov  6 02:38:04 UTC 2026 x86_64 GNU/Linux
+Linux d52882695c54 7.0.0-44-generic #44-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov  6 02:38:04 UTC 2026 x86_64 GNU/Linux
 </pre>
 </main>
 <footer>Observed test evidence, not a general support guarantee. Packages preserve upstream lifecycle status.</footer>

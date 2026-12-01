@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Observed Debian and Ubuntu compatibility with reproducible test evidence.">
-  <title>debian9-arm64 / debian9-arm64-sdk3.0-r1-baseline · Dotnet Vault</title>
+  <title>debian9-arm64 / debian9-arm64-sdk3.0-baseline-r1 · Dotnet Vault</title>
   <link rel="icon" href="../favicon.ico">
   <link rel="stylesheet" href="../site.css">
   <script defer src="../site.js"></script>
@@ -20,7 +20,7 @@
 <p><a href="../compatibility.html">Back to compatibility</a></p>
 <div class="eyebrow">Test evidence</div>
 <h1>debian9-arm64</h1>
-<p class="intro">debian9-arm64-sdk3.0-r1-baseline</p>
+<p class="intro">debian9-arm64-sdk3.0-baseline-r1</p>
 <span class="badge pass">Pass</span>
 <div class="note">The recorded stages passed for these exact package bytes and this OS image. Legacy compiler checks have a narrower scope than modern console/native-library checks.</div>
 <div class="detail-grid">
@@ -28,9 +28,9 @@
     <h2>What was tested</h2>
     <dl>
       <dt>Scope</dt>
-      <dd>console-native-libraries</dd>
+      <dd>console-native-libraries+signed-apt+r1-bash-integration</dd>
       <dt>Recorded at</dt>
-      <dd>2026-12-01T09:00:47.479481+00:00</dd>
+      <dd>2026-12-01T12:38:53.322648+00:00</dd>
       <dt>Execution</dt>
       <dd>native</dd>
       <dt>Expected SDK</dt>
@@ -64,18 +64,19 @@
       <tr><th>Package</th><th>Version</th><th>SHA-256</th></tr>
     </thead>
     <tbody>
-      <tr><th>aspnetcore-runtime-3.0</th><td>3.0.3-1+dotnet-vault+debian9</td><td><code>50d35f462dfb1e78242d37b5580596e6fdf5817308cc029899fa58ca4e8e8bf9</code></td></tr>
-      <tr><th>aspnetcore-targeting-pack-3.0</th><td>3.0.1-1+dotnet-vault+debian9</td><td><code>f5c80694272c4f94866602cdf90b8309746ece1ca0030d600ae42b9c75b4ce6e</code></td></tr>
-      <tr><th>dotnet-apphost-pack-3.0</th><td>3.0.3-1+dotnet-vault+debian9</td><td><code>6977435e3801b8d7110542e4168708d062f8eb5cf9eeccf4639021e82423cbe4</code></td></tr>
-      <tr><th>dotnet-host-3.0</th><td>3.0.3-1+dotnet-vault+debian9</td><td><code>57fc6095b10a7c69478abbbb0ef997051525543dcd6903482000b503a066166c</code></td></tr>
-      <tr><th>dotnet-hostfxr-3.0</th><td>3.0.3-1+dotnet-vault+debian9</td><td><code>77e76204070ab37a9506f0864a3a81019c9b06473d3a7b69c1c20e32d21d0636</code></td></tr>
-      <tr><th>dotnet-integration</th><td>1-1+dotnet-vault+debian9</td><td><code>dd5166250fa9d8494cebada182ac57cb2f04d18ba26ee65884f0dd195108a516</code></td></tr>
-      <tr><th>dotnet-runtime-3.0</th><td>3.0.3-1+dotnet-vault+debian9</td><td><code>eeb3336a4a1f3eb7caad6aa615230ec195d644df020a73859c1977338489fc46</code></td></tr>
-      <tr><th>dotnet-runtime-deps-3.0</th><td>3.0.3-1+dotnet-vault+debian9</td><td><code>0d49026c835244a0b54567d0cfc7f552bcd56b1987c698602df830a6936a67ad</code></td></tr>
-      <tr><th>dotnet-sdk-3.0</th><td>3.0.103-1+dotnet-vault+debian9</td><td><code>47019346b208033411dc82619f0fe2cf6f4c39d277717eb70fd3110103580bb6</code></td></tr>
-      <tr><th>dotnet-targeting-pack-3.0</th><td>3.0.0-1+dotnet-vault+debian9</td><td><code>cadaf7831d0e4301da57dde3b7b21ad358c818fadb2b880074bd2ebfe4aa3079</code></td></tr>
-      <tr><th>dotnet-templates-3.0</th><td>3.0.103-1+dotnet-vault+debian9</td><td><code>7c0a42ec12ea530ed2c4a6206c4251cf780d0025c5791ed2ad8d3b57cb40c87e</code></td></tr>
-      <tr><th>netstandard-targeting-pack-2.1</th><td>2.1.0-1+dotnet-vault+debian9</td><td><code>edcce1d943657ac7417d2a6176c7a383d63da78786010e7b11dcdf2251c351fc</code></td></tr>
+      <tr><th>aspnetcore-runtime-3.0</th><td>3.0.3-1+dotnet-vault+shared.6a4c0ac77a5a74540878a906</td><td><code>1c87af99a787a6fc745f112c3483605f766619137cd6c21644af675e9c3da249</code></td></tr>
+      <tr><th>aspnetcore-targeting-pack-3.0</th><td>3.0.1-1+dotnet-vault+shared.6e513ed11d8abfd63b46a38f</td><td><code>fbec910e3e6123cf428d650a27546acd6f004a94ad8487a396118f7b38e8b4d8</code></td></tr>
+      <tr><th>dotnet-apphost-pack-3.0</th><td>3.0.3-1+dotnet-vault+shared.dab3c16cdc9815970de6c056</td><td><code>a6f242889d4e5e509942cb21de0a37a2053a315897b520eaff2afbe3d251c2f9</code></td></tr>
+      <tr><th>dotnet-host-3.0</th><td>3.0.3-1+dotnet-vault+shared.eff8b33f828fa8daa54f2a9c</td><td><code>7195cf9e14841d7c46cc28ab0c700ec8cff15bede6a519637a348a46cff4ce84</code></td></tr>
+      <tr><th>dotnet-hostfxr-3.0</th><td>3.0.3-1+dotnet-vault+shared.af0674dc66fd62ba97133769</td><td><code>e651a4cf29397b07b7241f26762379697c92320ffa4d089c347617204f597add</code></td></tr>
+      <tr><th>dotnet-integration</th><td>1-1+dotnet-vault+debian9</td><td><code>59bcb13da2109f035f62bac387ee848fbdcf7ef86658ac0493101085934040a2</code></td></tr>
+      <tr><th>dotnet-runtime-3.0</th><td>3.0.3-1+dotnet-vault+shared.59cb7a39db8c088285b53b14</td><td><code>ea0e306910f675554f6914ae82605ef10685097a4f2d27ecbbb5fb12bf6c6329</code></td></tr>
+      <tr><th>dotnet-runtime-deps-3.0</th><td>3.0.3-1+dotnet-vault+debian9</td><td><code>15d5eb185c94b63f4b125047d445894f17571cc31bd9aff2cb51ec0d73107e9a</code></td></tr>
+      <tr><th>dotnet-sdk-3.0</th><td>3.0.103-1+dotnet-vault+shared.b0be49c60d124296da1ca82d</td><td><code>b77a4bb7f69b3edd2600def8eab2db6e389cd55227c8859d2f4d10e95f0b069e</code></td></tr>
+      <tr><th>dotnet-targeting-pack-3.0</th><td>3.0.0-1+dotnet-vault+shared.a8e913a71ac3efb31e124478</td><td><code>b6351e2027e17a956e39efc2071a0ef56854b1d7e9f9072777bafe81cbb843df</code></td></tr>
+      <tr><th>dotnet-templates-3.0</th><td>3.0.103-1+dotnet-vault+shared.eaa1d7ac2ac236fd8cf1637b</td><td><code>4fbb60575aa90ac1d5e79ad4b29aa8fe55deb8a47f1107c818dfff29a1ddd83f</code></td></tr>
+      <tr><th>dotnet3</th><td>3.0.103-1+dotnet-vault+debian9</td><td><code>00657a34e5d41b92474e9272c76880dadea6afa44be582a49a193a5815e33b02</code></td></tr>
+      <tr><th>netstandard-targeting-pack-2.1</th><td>2.1.0-1+dotnet-vault+shared.787a715e2f2f17fc36eb473a</td><td><code>8d85e657a436ff00641003bf50a31bae1f89f38ca5ede3f7f266a181e91d3f91</code></td></tr>
     </tbody>
   </table>
 </div>
@@ -89,7 +90,11 @@ Get:3 http://archive.debian.org/debian stretch Release [118 kB]
 Get:4 http://archive.debian.org/debian stretch Release.gpg [3177 B]
 Get:5 http://archive.debian.org/debian-security stretch/updates/main arm64 Packages [762 kB]
 Get:6 http://archive.debian.org/debian stretch/main arm64 Packages [6921 kB]
-Fetched 7863 kB in 1s (5389 kB/s)
+Fetched 7863 kB in 2s (3612 kB/s)
+Reading package lists...
+Get:1 file:/vault-repo debian9 InRelease [2596 B]
+Get:1 file:/vault-repo debian9 InRelease [2596 B]
+Get:2 file:/vault-repo debian9/main arm64 Packages [17.6 kB]
 Reading package lists...
 
 VAULT_STAGE apt pass
@@ -99,16 +104,6 @@ Reading package lists...
 Building dependency tree...
 Reading state information...
 The following additional packages will be installed:
-  ca-certificates jq libcurl3 libffi6 libgmp10 libgnutls30 libgssapi-krb5-2
-  libhogweed4 libicu57 libidn2-0 libjq1 libk5crypto3 libkeyutils1 libkrb5-3
-  libkrb5support0 libldap-2.4-2 libldap-common libnghttp2-14 libonig4
-  libp11-kit0 libpsl5 librtmp1 libsasl2-2 libsasl2-modules-db libssh2-1
-  libssl1.0.2 libssl1.1 libtasn1-6 libunistring0 libunwind8 openssl
-Suggested packages:
-  gnutls-bin krb5-doc krb5-user
-Recommended packages:
-  krb5-locales publicsuffix libsasl2-modules
-The following NEW packages will be installed:
   aspnetcore-runtime-3.0 aspnetcore-targeting-pack-3.0 ca-certificates
   dotnet-apphost-pack-3.0 dotnet-host-3.0 dotnet-hostfxr-3.0
   dotnet-integration dotnet-runtime-3.0 dotnet-runtime-deps-3.0 dotnet-sdk-3.0
@@ -118,13 +113,27 @@ The following NEW packages will be installed:
   libldap-common libnghttp2-14 libonig4 libp11-kit0 libpsl5 librtmp1
   libsasl2-2 libsasl2-modules-db libssh2-1 libssl1.0.2 libssl1.1 libtasn1-6
   libunistring0 libunwind8 netstandard-targeting-pack-2.1 openssl
-0 upgraded, 43 newly installed, 0 to remove and 2 not upgraded.
+Suggested packages:
+  gnutls-bin krb5-doc krb5-user
+Recommended packages:
+  krb5-locales publicsuffix libsasl2-modules
+The following NEW packages will be installed:
+  aspnetcore-runtime-3.0 aspnetcore-targeting-pack-3.0 ca-certificates
+  dotnet-apphost-pack-3.0 dotnet-host-3.0 dotnet-hostfxr-3.0
+  dotnet-integration dotnet-runtime-3.0 dotnet-runtime-deps-3.0 dotnet-sdk-3.0
+  dotnet-targeting-pack-3.0 dotnet-templates-3.0 dotnet3 jq libcurl3 libffi6
+  libgmp10 libgnutls30 libgssapi-krb5-2 libhogweed4 libicu57 libidn2-0 libjq1
+  libk5crypto3 libkeyutils1 libkrb5-3 libkrb5support0 libldap-2.4-2
+  libldap-common libnghttp2-14 libonig4 libp11-kit0 libpsl5 librtmp1
+  libsasl2-2 libsasl2-modules-db libssh2-1 libssl1.0.2 libssl1.1 libtasn1-6
+  libunistring0 libunwind8 netstandard-targeting-pack-2.1 openssl
+0 upgraded, 44 newly installed, 0 to remove and 2 not upgraded.
 Need to get 14.0 MB/142 MB of archives.
 After this operation, 409 MB of additional disk space will be used.
-Get:1 /packages/dotnet-integration_1-1+dotnet-vault+debian9_all.deb dotnet-integration all 1-1+dotnet-vault+debian9 [12.9 kB]
-Get:2 /packages/dotnet-runtime-deps-3.0_3.0.3-1+dotnet-vault+debian9_arm64.deb dotnet-runtime-deps-3.0 arm64 3.0.3-1+dotnet-vault+debian9 [1674 B]
-Get:3 /packages/dotnet-host-3.0_3.0.3-1+dotnet-vault+debian9_arm64.deb dotnet-host-3.0 arm64 3.0.3-1+dotnet-vault+debian9 [46.3 kB]
-Get:4 /packages/dotnet-hostfxr-3.0_3.0.3-1+dotnet-vault+debian9_arm64.deb dotnet-hostfxr-3.0 arm64 3.0.3-1+dotnet-vault+debian9 [168 kB]
+Get:1 file:/vault-repo debian9/main arm64 dotnet-integration all 1-1+dotnet-vault+debian9 [12.9 kB]
+Get:2 file:/vault-repo debian9/main arm64 dotnet-runtime-deps-3.0 arm64 3.0.3-1+dotnet-vault+debian9 [1674 B]
+Get:3 file:/vault-repo debian9/main arm64 dotnet-host-3.0 arm64 3.0.3-1+dotnet-vault+shared.eff8b33f828fa8daa54f2a9c [46.0 kB]
+Get:4 file:/vault-repo debian9/main arm64 dotnet-hostfxr-3.0 arm64 3.0.3-1+dotnet-vault+shared.af0674dc66fd62ba97133769 [168 kB]
 Get:5 http://archive.debian.org/debian-security stretch/updates/main arm64 libssl1.0.2 arm64 1.0.2u-1~deb9u7 [915 kB]
 Get:6 http://archive.debian.org/debian-security stretch/updates/main arm64 libssl1.1 arm64 1.1.0l-1~deb9u6 [1126 kB]
 Get:7 http://archive.debian.org/debian-security stretch/updates/main arm64 libgmp10 arm64 2:6.1.2+dfsg-1+deb9u1 [213 kB]
@@ -135,37 +144,38 @@ Get:11 http://archive.debian.org/debian stretch/main arm64 libtasn1-6 arm64 4.10
 Get:12 http://archive.debian.org/debian-security stretch/updates/main arm64 libgnutls30 arm64 3.5.8-5+deb9u6 [784 kB]
 Get:13 http://archive.debian.org/debian stretch/main arm64 libkeyutils1 arm64 1.5.9-9 [12.0 kB]
 Get:14 http://archive.debian.org/debian-security stretch/updates/main arm64 libkrb5support0 arm64 1.15-1+deb9u3 [59.1 kB]
-Get:15 http://archive.debian.org/debian-security stretch/updates/main arm64 libk5crypto3 arm64 1.15-1+deb9u3 [111 kB]
-Get:16 http://archive.debian.org/debian-security stretch/updates/main arm64 libkrb5-3 arm64 1.15-1+deb9u3 [270 kB]
-Get:17 http://archive.debian.org/debian-security stretch/updates/main arm64 libgssapi-krb5-2 arm64 1.15-1+deb9u3 [133 kB]
-Get:18 http://archive.debian.org/debian-security stretch/updates/main arm64 libsasl2-modules-db arm64 2.1.27~101-g0780600+dfsg-3+deb9u2 [67.0 kB]
-Get:19 http://archive.debian.org/debian-security stretch/updates/main arm64 libsasl2-2 arm64 2.1.27~101-g0780600+dfsg-3+deb9u2 [97.8 kB]
-Get:20 http://archive.debian.org/debian-security stretch/updates/main arm64 libldap-common all 2.4.44+dfsg-5+deb9u9 [86.3 kB]
-Get:21 http://archive.debian.org/debian-security stretch/updates/main arm64 libldap-2.4-2 arm64 2.4.44+dfsg-5+deb9u9 [195 kB]
-Get:22 http://archive.debian.org/debian-security stretch/updates/main arm64 libonig4 arm64 6.1.3-2+deb9u2 [135 kB]
-Get:23 http://archive.debian.org/debian stretch/main arm64 libjq1 arm64 1.5+dfsg-1.3 [102 kB]
-Get:24 http://archive.debian.org/debian stretch/main arm64 jq arm64 1.5+dfsg-1.3 [58.3 kB]
-Get:25 http://archive.debian.org/debian-security stretch/updates/main arm64 openssl arm64 1.1.0l-1~deb9u6 [720 kB]
-Get:26 http://archive.debian.org/debian-security stretch/updates/main arm64 ca-certificates all 20200601~deb9u2 [168 kB]
-Get:27 http://archive.debian.org/debian stretch/main arm64 libunistring0 arm64 0.9.6+really0.9.3-0.1 [257 kB]
-Get:28 http://archive.debian.org/debian stretch/main arm64 libidn2-0 arm64 0.16-1+deb9u1 [59.5 kB]
-Get:29 http://archive.debian.org/debian-security stretch/updates/main arm64 libnghttp2-14 arm64 1.18.1-1+deb9u2 [69.3 kB]
-Get:30 http://archive.debian.org/debian stretch/main arm64 libpsl5 arm64 0.17.0-3 [41.0 kB]
-Get:31 http://archive.debian.org/debian stretch/main arm64 librtmp1 arm64 2.4+20151223.gitfa8646d.1-1+b1 [54.3 kB]
-Get:32 http://archive.debian.org/debian-security stretch/updates/main arm64 libssh2-1 arm64 1.7.0-1+deb9u2 [127 kB]
-Get:33 http://archive.debian.org/debian-security stretch/updates/main arm64 libcurl3 arm64 7.52.1-5+deb9u16 [260 kB]
-Get:34 http://archive.debian.org/debian-security stretch/updates/main arm64 libicu57 arm64 57.1-6+deb9u5 [7556 kB]
-Get:35 http://archive.debian.org/debian stretch/main arm64 libunwind8 arm64 1.1-4.1 [42.5 kB]
-Get:36 /packages/dotnet-runtime-3.0_3.0.3-1+dotnet-vault+debian9_arm64.deb dotnet-runtime-3.0 arm64 3.0.3-1+dotnet-vault+debian9 [33.2 MB]
-Get:37 /packages/aspnetcore-runtime-3.0_3.0.3-1+dotnet-vault+debian9_arm64.deb aspnetcore-runtime-3.0 arm64 3.0.3-1+dotnet-vault+debian9 [8634 kB]
-Get:38 /packages/aspnetcore-targeting-pack-3.0_3.0.1-1+dotnet-vault+debian9_arm64.deb aspnetcore-targeting-pack-3.0 arm64 3.0.1-1+dotnet-vault+debian9 [2301 kB]
-Get:39 /packages/dotnet-apphost-pack-3.0_3.0.3-1+dotnet-vault+debian9_arm64.deb dotnet-apphost-pack-3.0 arm64 3.0.3-1+dotnet-vault+debian9 [83.0 kB]
-Get:40 /packages/dotnet-targeting-pack-3.0_3.0.0-1+dotnet-vault+debian9_arm64.deb dotnet-targeting-pack-3.0 arm64 3.0.0-1+dotnet-vault+debian9 [4539 kB]
-Get:41 /packages/dotnet-templates-3.0_3.0.103-1+dotnet-vault+debian9_arm64.deb dotnet-templates-3.0 arm64 3.0.103-1+dotnet-vault+debian9 [3926 kB]
-Get:42 /packages/netstandard-targeting-pack-2.1_2.1.0-1+dotnet-vault+debian9_arm64.deb netstandard-targeting-pack-2.1 arm64 2.1.0-1+dotnet-vault+debian9 [3021 kB]
-Get:43 /packages/dotnet-sdk-3.0_3.0.103-1+dotnet-vault+debian9_arm64.deb dotnet-sdk-3.0 arm64 3.0.103-1+dotnet-vault+debian9 [71.6 MB]
+Get:15 file:/vault-repo debian9/main arm64 dotnet-runtime-3.0 arm64 3.0.3-1+dotnet-vault+shared.59cb7a39db8c088285b53b14 [33.2 MB]
+Get:16 http://archive.debian.org/debian-security stretch/updates/main arm64 libk5crypto3 arm64 1.15-1+deb9u3 [111 kB]
+Get:17 http://archive.debian.org/debian-security stretch/updates/main arm64 libkrb5-3 arm64 1.15-1+deb9u3 [270 kB]
+Get:18 http://archive.debian.org/debian-security stretch/updates/main arm64 libgssapi-krb5-2 arm64 1.15-1+deb9u3 [133 kB]
+Get:19 file:/vault-repo debian9/main arm64 aspnetcore-runtime-3.0 arm64 3.0.3-1+dotnet-vault+shared.6a4c0ac77a5a74540878a906 [8633 kB]
+Get:20 http://archive.debian.org/debian-security stretch/updates/main arm64 libsasl2-modules-db arm64 2.1.27~101-g0780600+dfsg-3+deb9u2 [67.0 kB]
+Get:21 http://archive.debian.org/debian-security stretch/updates/main arm64 libsasl2-2 arm64 2.1.27~101-g0780600+dfsg-3+deb9u2 [97.8 kB]
+Get:22 file:/vault-repo debian9/main arm64 aspnetcore-targeting-pack-3.0 arm64 3.0.1-1+dotnet-vault+shared.6e513ed11d8abfd63b46a38f [2300 kB]
+Get:23 file:/vault-repo debian9/main arm64 dotnet-apphost-pack-3.0 arm64 3.0.3-1+dotnet-vault+shared.dab3c16cdc9815970de6c056 [82.6 kB]
+Get:24 file:/vault-repo debian9/main arm64 dotnet-targeting-pack-3.0 arm64 3.0.0-1+dotnet-vault+shared.a8e913a71ac3efb31e124478 [4538 kB]
+Get:25 file:/vault-repo debian9/main arm64 dotnet-templates-3.0 arm64 3.0.103-1+dotnet-vault+shared.eaa1d7ac2ac236fd8cf1637b [3925 kB]
+Get:26 file:/vault-repo debian9/main arm64 netstandard-targeting-pack-2.1 arm64 2.1.0-1+dotnet-vault+shared.787a715e2f2f17fc36eb473a [3038 kB]
+Get:27 http://archive.debian.org/debian-security stretch/updates/main arm64 libldap-common all 2.4.44+dfsg-5+deb9u9 [86.3 kB]
+Get:28 http://archive.debian.org/debian-security stretch/updates/main arm64 libldap-2.4-2 arm64 2.4.44+dfsg-5+deb9u9 [195 kB]
+Get:29 http://archive.debian.org/debian-security stretch/updates/main arm64 libonig4 arm64 6.1.3-2+deb9u2 [135 kB]
+Get:30 http://archive.debian.org/debian stretch/main arm64 libjq1 arm64 1.5+dfsg-1.3 [102 kB]
+Get:31 http://archive.debian.org/debian stretch/main arm64 jq arm64 1.5+dfsg-1.3 [58.3 kB]
+Get:32 http://archive.debian.org/debian-security stretch/updates/main arm64 openssl arm64 1.1.0l-1~deb9u6 [720 kB]
+Get:33 http://archive.debian.org/debian-security stretch/updates/main arm64 ca-certificates all 20200601~deb9u2 [168 kB]
+Get:34 http://archive.debian.org/debian stretch/main arm64 libunistring0 arm64 0.9.6+really0.9.3-0.1 [257 kB]
+Get:35 http://archive.debian.org/debian stretch/main arm64 libidn2-0 arm64 0.16-1+deb9u1 [59.5 kB]
+Get:36 http://archive.debian.org/debian-security stretch/updates/main arm64 libnghttp2-14 arm64 1.18.1-1+deb9u2 [69.3 kB]
+Get:37 http://archive.debian.org/debian stretch/main arm64 libpsl5 arm64 0.17.0-3 [41.0 kB]
+Get:38 http://archive.debian.org/debian stretch/main arm64 librtmp1 arm64 2.4+20151223.gitfa8646d.1-1+b1 [54.3 kB]
+Get:39 http://archive.debian.org/debian-security stretch/updates/main arm64 libssh2-1 arm64 1.7.0-1+deb9u2 [127 kB]
+Get:40 http://archive.debian.org/debian-security stretch/updates/main arm64 libcurl3 arm64 7.52.1-5+deb9u16 [260 kB]
+Get:41 http://archive.debian.org/debian-security stretch/updates/main arm64 libicu57 arm64 57.1-6+deb9u5 [7556 kB]
+Get:42 file:/vault-repo debian9/main arm64 dotnet-sdk-3.0 arm64 3.0.103-1+dotnet-vault+shared.b0be49c60d124296da1ca82d [71.6 MB]
+Get:43 file:/vault-repo debian9/main arm64 dotnet3 arm64 3.0.103-1+dotnet-vault+debian9 [826 B]
+Get:44 http://archive.debian.org/debian stretch/main arm64 libunwind8 arm64 1.1-4.1 [42.5 kB]
 debconf: delaying package configuration, since apt-utils is not installed
-Fetched 14.0 MB in 1s (8524 kB/s)
+Fetched 14.0 MB in 1s (12.5 MB/s)
 Selecting previously unselected package libssl1.0.2:arm64.
 (Reading database ... 
 (Reading database ... 5%
@@ -288,35 +298,38 @@ Selecting previously unselected package dotnet-runtime-deps-3.0.
 Preparing to unpack .../32-dotnet-runtime-deps-3.0_3.0.3-1+dotnet-vault+debian9_arm64.deb ...
 Unpacking dotnet-runtime-deps-3.0 (3.0.3-1+dotnet-vault+debian9) ...
 Selecting previously unselected package dotnet-host-3.0.
-Preparing to unpack .../33-dotnet-host-3.0_3.0.3-1+dotnet-vault+debian9_arm64.deb ...
-Unpacking dotnet-host-3.0 (3.0.3-1+dotnet-vault+debian9) ...
+Preparing to unpack .../33-dotnet-host-3.0_3.0.3-1+dotnet-vault+shared.eff8b33f828fa8daa54f2a9c_arm64.deb ...
+Unpacking dotnet-host-3.0 (3.0.3-1+dotnet-vault+shared.eff8b33f828fa8daa54f2a9c) ...
 Selecting previously unselected package dotnet-hostfxr-3.0.
-Preparing to unpack .../34-dotnet-hostfxr-3.0_3.0.3-1+dotnet-vault+debian9_arm64.deb ...
-Unpacking dotnet-hostfxr-3.0 (3.0.3-1+dotnet-vault+debian9) ...
+Preparing to unpack .../34-dotnet-hostfxr-3.0_3.0.3-1+dotnet-vault+shared.af0674dc66fd62ba97133769_arm64.deb ...
+Unpacking dotnet-hostfxr-3.0 (3.0.3-1+dotnet-vault+shared.af0674dc66fd62ba97133769) ...
 Selecting previously unselected package dotnet-runtime-3.0.
-Preparing to unpack .../35-dotnet-runtime-3.0_3.0.3-1+dotnet-vault+debian9_arm64.deb ...
-Unpacking dotnet-runtime-3.0 (3.0.3-1+dotnet-vault+debian9) ...
+Preparing to unpack .../35-dotnet-runtime-3.0_3.0.3-1+dotnet-vault+shared.59cb7a39db8c088285b53b14_arm64.deb ...
+Unpacking dotnet-runtime-3.0 (3.0.3-1+dotnet-vault+shared.59cb7a39db8c088285b53b14) ...
 Selecting previously unselected package aspnetcore-runtime-3.0.
-Preparing to unpack .../36-aspnetcore-runtime-3.0_3.0.3-1+dotnet-vault+debian9_arm64.deb ...
-Unpacking aspnetcore-runtime-3.0 (3.0.3-1+dotnet-vault+debian9) ...
+Preparing to unpack .../36-aspnetcore-runtime-3.0_3.0.3-1+dotnet-vault+shared.6a4c0ac77a5a74540878a906_arm64.deb ...
+Unpacking aspnetcore-runtime-3.0 (3.0.3-1+dotnet-vault+shared.6a4c0ac77a5a74540878a906) ...
 Selecting previously unselected package aspnetcore-targeting-pack-3.0.
-Preparing to unpack .../37-aspnetcore-targeting-pack-3.0_3.0.1-1+dotnet-vault+debian9_arm64.deb ...
-Unpacking aspnetcore-targeting-pack-3.0 (3.0.1-1+dotnet-vault+debian9) ...
+Preparing to unpack .../37-aspnetcore-targeting-pack-3.0_3.0.1-1+dotnet-vault+shared.6e513ed11d8abfd63b46a38f_arm64.deb ...
+Unpacking aspnetcore-targeting-pack-3.0 (3.0.1-1+dotnet-vault+shared.6e513ed11d8abfd63b46a38f) ...
 Selecting previously unselected package dotnet-apphost-pack-3.0.
-Preparing to unpack .../38-dotnet-apphost-pack-3.0_3.0.3-1+dotnet-vault+debian9_arm64.deb ...
-Unpacking dotnet-apphost-pack-3.0 (3.0.3-1+dotnet-vault+debian9) ...
+Preparing to unpack .../38-dotnet-apphost-pack-3.0_3.0.3-1+dotnet-vault+shared.dab3c16cdc9815970de6c056_arm64.deb ...
+Unpacking dotnet-apphost-pack-3.0 (3.0.3-1+dotnet-vault+shared.dab3c16cdc9815970de6c056) ...
 Selecting previously unselected package dotnet-targeting-pack-3.0.
-Preparing to unpack .../39-dotnet-targeting-pack-3.0_3.0.0-1+dotnet-vault+debian9_arm64.deb ...
-Unpacking dotnet-targeting-pack-3.0 (3.0.0-1+dotnet-vault+debian9) ...
+Preparing to unpack .../39-dotnet-targeting-pack-3.0_3.0.0-1+dotnet-vault+shared.a8e913a71ac3efb31e124478_arm64.deb ...
+Unpacking dotnet-targeting-pack-3.0 (3.0.0-1+dotnet-vault+shared.a8e913a71ac3efb31e124478) ...
 Selecting previously unselected package dotnet-templates-3.0.
-Preparing to unpack .../40-dotnet-templates-3.0_3.0.103-1+dotnet-vault+debian9_arm64.deb ...
-Unpacking dotnet-templates-3.0 (3.0.103-1+dotnet-vault+debian9) ...
+Preparing to unpack .../40-dotnet-templates-3.0_3.0.103-1+dotnet-vault+shared.eaa1d7ac2ac236fd8cf1637b_arm64.deb ...
+Unpacking dotnet-templates-3.0 (3.0.103-1+dotnet-vault+shared.eaa1d7ac2ac236fd8cf1637b) ...
 Selecting previously unselected package netstandard-targeting-pack-2.1.
-Preparing to unpack .../41-netstandard-targeting-pack-2.1_2.1.0-1+dotnet-vault+debian9_arm64.deb ...
-Unpacking netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+debian9) ...
+Preparing to unpack .../41-netstandard-targeting-pack-2.1_2.1.0-1+dotnet-vault+shared.787a715e2f2f17fc36eb473a_arm64.deb ...
+Unpacking netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+shared.787a715e2f2f17fc36eb473a) ...
 Selecting previously unselected package dotnet-sdk-3.0.
-Preparing to unpack .../42-dotnet-sdk-3.0_3.0.103-1+dotnet-vault+debian9_arm64.deb ...
-Unpacking dotnet-sdk-3.0 (3.0.103-1+dotnet-vault+debian9) ...
+Preparing to unpack .../42-dotnet-sdk-3.0_3.0.103-1+dotnet-vault+shared.b0be49c60d124296da1ca82d_arm64.deb ...
+Unpacking dotnet-sdk-3.0 (3.0.103-1+dotnet-vault+shared.b0be49c60d124296da1ca82d) ...
+Selecting previously unselected package dotnet3.
+Preparing to unpack .../43-dotnet3_3.0.103-1+dotnet-vault+debian9_arm64.deb ...
+Unpacking dotnet3 (3.0.103-1+dotnet-vault+debian9) ...
 Setting up libnghttp2-14:arm64 (1.18.1-1+deb9u2) ...
 Setting up libldap-common (2.4.44+dfsg-5+deb9u9) ...
 Setting up libonig4:arm64 (6.1.3-2+deb9u2) ...
@@ -348,27 +361,156 @@ Setting up dotnet-integration (1-1+dotnet-vault+debian9) ...
 Setting up libk5crypto3:arm64 (1.15-1+deb9u3) ...
 Setting up libgnutls30:arm64 (3.5.8-5+deb9u6) ...
 Setting up librtmp1:arm64 (2.4+20151223.gitfa8646d.1-1+b1) ...
-Setting up netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+debian9) ...
+Setting up netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+shared.787a715e2f2f17fc36eb473a) ...
 Setting up libldap-2.4-2:arm64 (2.4.44+dfsg-5+deb9u9) ...
-Setting up dotnet-apphost-pack-3.0 (3.0.3-1+dotnet-vault+debian9) ...
-Setting up dotnet-templates-3.0 (3.0.103-1+dotnet-vault+debian9) ...
+Setting up dotnet-apphost-pack-3.0 (3.0.3-1+dotnet-vault+shared.dab3c16cdc9815970de6c056) ...
+Setting up dotnet-templates-3.0 (3.0.103-1+dotnet-vault+shared.eaa1d7ac2ac236fd8cf1637b) ...
 Setting up libkrb5-3:arm64 (1.15-1+deb9u3) ...
-Setting up aspnetcore-targeting-pack-3.0 (3.0.1-1+dotnet-vault+debian9) ...
-Setting up dotnet-targeting-pack-3.0 (3.0.0-1+dotnet-vault+debian9) ...
+Setting up aspnetcore-targeting-pack-3.0 (3.0.1-1+dotnet-vault+shared.6e513ed11d8abfd63b46a38f) ...
+Setting up dotnet-targeting-pack-3.0 (3.0.0-1+dotnet-vault+shared.a8e913a71ac3efb31e124478) ...
 Setting up libgssapi-krb5-2:arm64 (1.15-1+deb9u3) ...
 Setting up libcurl3:arm64 (7.52.1-5+deb9u16) ...
 Setting up dotnet-runtime-deps-3.0 (3.0.3-1+dotnet-vault+debian9) ...
-Setting up dotnet-host-3.0 (3.0.3-1+dotnet-vault+debian9) ...
-Setting up dotnet-hostfxr-3.0 (3.0.3-1+dotnet-vault+debian9) ...
-Setting up dotnet-runtime-3.0 (3.0.3-1+dotnet-vault+debian9) ...
-Setting up aspnetcore-runtime-3.0 (3.0.3-1+dotnet-vault+debian9) ...
-Setting up dotnet-sdk-3.0 (3.0.103-1+dotnet-vault+debian9) ...
+Setting up dotnet-host-3.0 (3.0.3-1+dotnet-vault+shared.eff8b33f828fa8daa54f2a9c) ...
+Setting up dotnet-hostfxr-3.0 (3.0.3-1+dotnet-vault+shared.af0674dc66fd62ba97133769) ...
+Setting up dotnet-runtime-3.0 (3.0.3-1+dotnet-vault+shared.59cb7a39db8c088285b53b14) ...
+Setting up aspnetcore-runtime-3.0 (3.0.3-1+dotnet-vault+shared.6a4c0ac77a5a74540878a906) ...
+Setting up dotnet-sdk-3.0 (3.0.103-1+dotnet-vault+shared.b0be49c60d124296da1ca82d) ...
+Setting up dotnet3 (3.0.103-1+dotnet-vault+debian9) ...
 Processing triggers for libc-bin (2.24-11+deb9u4) ...
 Processing triggers for ca-certificates (20200601~deb9u2) ...
 Updating certificates in /etc/ssl/certs...
 0 added, 0 removed; done.
 Running hooks in /etc/ca-certificates/update.d...
 done.
+VAULT_ARTIFACT adduser 3.115 all
+VAULT_ARTIFACT apt 1.4.11 arm64
+VAULT_ARTIFACT aspnetcore-runtime-3.0 3.0.3-1+dotnet-vault+shared.6a4c0ac77a5a74540878a906 arm64
+VAULT_ARTIFACT aspnetcore-targeting-pack-3.0 3.0.1-1+dotnet-vault+shared.6e513ed11d8abfd63b46a38f arm64
+VAULT_ARTIFACT base-files 9.9+deb9u13 arm64
+VAULT_ARTIFACT base-passwd 3.5.43 arm64
+VAULT_ARTIFACT bash 4.4-5 arm64
+VAULT_ARTIFACT bsdutils 1:2.29.2-1+deb9u1 arm64
+VAULT_ARTIFACT ca-certificates 20200601~deb9u2 all
+VAULT_ARTIFACT coreutils 8.26-3 arm64
+VAULT_ARTIFACT dash 0.5.8-2.4 arm64
+VAULT_ARTIFACT debconf 1.5.61 all
+VAULT_ARTIFACT debian-archive-keyring 2017.5+deb9u2 all
+VAULT_ARTIFACT debianutils 4.8.1.1 arm64
+VAULT_ARTIFACT diffutils 1:3.5-3 arm64
+VAULT_ARTIFACT dotnet-apphost-pack-3.0 3.0.3-1+dotnet-vault+shared.dab3c16cdc9815970de6c056 arm64
+VAULT_ARTIFACT dotnet-host-3.0 3.0.3-1+dotnet-vault+shared.eff8b33f828fa8daa54f2a9c arm64
+VAULT_ARTIFACT dotnet-hostfxr-3.0 3.0.3-1+dotnet-vault+shared.af0674dc66fd62ba97133769 arm64
+VAULT_ARTIFACT dotnet-integration 1-1+dotnet-vault+debian9 all
+VAULT_ARTIFACT dotnet-runtime-3.0 3.0.3-1+dotnet-vault+shared.59cb7a39db8c088285b53b14 arm64
+VAULT_ARTIFACT dotnet-runtime-deps-3.0 3.0.3-1+dotnet-vault+debian9 arm64
+VAULT_ARTIFACT dotnet-sdk-3.0 3.0.103-1+dotnet-vault+shared.b0be49c60d124296da1ca82d arm64
+VAULT_ARTIFACT dotnet-targeting-pack-3.0 3.0.0-1+dotnet-vault+shared.a8e913a71ac3efb31e124478 arm64
+VAULT_ARTIFACT dotnet-templates-3.0 3.0.103-1+dotnet-vault+shared.eaa1d7ac2ac236fd8cf1637b arm64
+VAULT_ARTIFACT dotnet3 3.0.103-1+dotnet-vault+debian9 arm64
+VAULT_ARTIFACT dpkg 1.18.26 arm64
+VAULT_ARTIFACT e2fslibs 1.43.4-2+deb9u2 arm64
+VAULT_ARTIFACT e2fsprogs 1.43.4-2+deb9u2 arm64
+VAULT_ARTIFACT findutils 4.6.0+git+20161106-2 arm64
+VAULT_ARTIFACT gcc-6-base 6.3.0-18+deb9u1 arm64
+VAULT_ARTIFACT gpgv 2.1.18-8~deb9u4 arm64
+VAULT_ARTIFACT grep 2.27-2 arm64
+VAULT_ARTIFACT gzip 1.6-5+deb9u1 arm64
+VAULT_ARTIFACT hostname 3.18+b1 arm64
+VAULT_ARTIFACT init-system-helpers 1.48 all
+VAULT_ARTIFACT iproute2 4.9.0-1+deb9u1 arm64
+VAULT_ARTIFACT iputils-ping 3:20161105-1 arm64
+VAULT_ARTIFACT jq 1.5+dfsg-1.3 arm64
+VAULT_ARTIFACT libacl1 2.2.52-3+b1 arm64
+VAULT_ARTIFACT libapt-pkg5.0 1.4.11 arm64
+VAULT_ARTIFACT libattr1 1:2.4.47-2+b2 arm64
+VAULT_ARTIFACT libaudit-common 1:2.6.7-2 all
+VAULT_ARTIFACT libaudit1 1:2.6.7-2 arm64
+VAULT_ARTIFACT libblkid1 2.29.2-1+deb9u1 arm64
+VAULT_ARTIFACT libbz2-1.0 1.0.6-8.1 arm64
+VAULT_ARTIFACT libc-bin 2.24-11+deb9u4 arm64
+VAULT_ARTIFACT libc6 2.24-11+deb9u4 arm64
+VAULT_ARTIFACT libcap-ng0 0.7.7-3+b1 arm64
+VAULT_ARTIFACT libcap2 1:2.25-1 arm64
+VAULT_ARTIFACT libcomerr2 1.43.4-2+deb9u2 arm64
+VAULT_ARTIFACT libcurl3 7.52.1-5+deb9u16 arm64
+VAULT_ARTIFACT libdb5.3 5.3.28-12+deb9u1 arm64
+VAULT_ARTIFACT libdebconfclient0 0.227 arm64
+VAULT_ARTIFACT libelf1 0.168-1+deb9u1 arm64
+VAULT_ARTIFACT libfdisk1 2.29.2-1+deb9u1 arm64
+VAULT_ARTIFACT libffi6 3.2.1-6 arm64
+VAULT_ARTIFACT libgcc1 1:6.3.0-18+deb9u1 arm64
+VAULT_ARTIFACT libgcrypt20 1.7.6-2+deb9u4 arm64
+VAULT_ARTIFACT libgmp10 2:6.1.2+dfsg-1+deb9u1 arm64
+VAULT_ARTIFACT libgnutls30 3.5.8-5+deb9u6 arm64
+VAULT_ARTIFACT libgpg-error0 1.26-2 arm64
+VAULT_ARTIFACT libgssapi-krb5-2 1.15-1+deb9u3 arm64
+VAULT_ARTIFACT libhogweed4 3.3-1+deb9u1 arm64
+VAULT_ARTIFACT libicu57 57.1-6+deb9u5 arm64
+VAULT_ARTIFACT libidn11 1.33-1+deb9u1 arm64
+VAULT_ARTIFACT libidn2-0 0.16-1+deb9u1 arm64
+VAULT_ARTIFACT libjq1 1.5+dfsg-1.3 arm64
+VAULT_ARTIFACT libk5crypto3 1.15-1+deb9u3 arm64
+VAULT_ARTIFACT libkeyutils1 1.5.9-9 arm64
+VAULT_ARTIFACT libkrb5-3 1.15-1+deb9u3 arm64
+VAULT_ARTIFACT libkrb5support0 1.15-1+deb9u3 arm64
+VAULT_ARTIFACT libldap-2.4-2 2.4.44+dfsg-5+deb9u9 arm64
+VAULT_ARTIFACT libldap-common 2.4.44+dfsg-5+deb9u9 all
+VAULT_ARTIFACT liblz4-1 0.0~r131-2+deb9u1 arm64
+VAULT_ARTIFACT liblzma5 5.2.2-1.2+deb9u1 arm64
+VAULT_ARTIFACT libmnl0 1.0.4-2 arm64
+VAULT_ARTIFACT libmount1 2.29.2-1+deb9u1 arm64
+VAULT_ARTIFACT libncursesw5 6.0+20161126-1+deb9u2 arm64
+VAULT_ARTIFACT libnettle6 3.3-1+deb9u1 arm64
+VAULT_ARTIFACT libnghttp2-14 1.18.1-1+deb9u2 arm64
+VAULT_ARTIFACT libonig4 6.1.3-2+deb9u2 arm64
+VAULT_ARTIFACT libp11-kit0 0.23.3-2+deb9u1 arm64
+VAULT_ARTIFACT libpam-modules 1.1.8-3.6 arm64
+VAULT_ARTIFACT libpam-modules-bin 1.1.8-3.6 arm64
+VAULT_ARTIFACT libpam-runtime 1.1.8-3.6 all
+VAULT_ARTIFACT libpam0g 1.1.8-3.6 arm64
+VAULT_ARTIFACT libpcre3 2:8.39-3 arm64
+VAULT_ARTIFACT libpsl5 0.17.0-3 arm64
+VAULT_ARTIFACT librtmp1 2.4+20151223.gitfa8646d.1-1+b1 arm64
+VAULT_ARTIFACT libsasl2-2 2.1.27~101-g0780600+dfsg-3+deb9u2 arm64
+VAULT_ARTIFACT libsasl2-modules-db 2.1.27~101-g0780600+dfsg-3+deb9u2 arm64
+VAULT_ARTIFACT libselinux1 2.6-3+b3 arm64
+VAULT_ARTIFACT libsemanage-common 2.6-2 all
+VAULT_ARTIFACT libsemanage1 2.6-2 arm64
+VAULT_ARTIFACT libsepol1 2.6-2 arm64
+VAULT_ARTIFACT libsmartcols1 2.29.2-1+deb9u1 arm64
+VAULT_ARTIFACT libss2 1.43.4-2+deb9u2 arm64
+VAULT_ARTIFACT libssh2-1 1.7.0-1+deb9u2 arm64
+VAULT_ARTIFACT libssl1.0.2 1.0.2u-1~deb9u7 arm64
+VAULT_ARTIFACT libssl1.1 1.1.0l-1~deb9u6 arm64
+VAULT_ARTIFACT libstdc++6 6.3.0-18+deb9u1 arm64
+VAULT_ARTIFACT libsystemd0 232-25+deb9u13 arm64
+VAULT_ARTIFACT libtasn1-6 4.10-1.1+deb9u1 arm64
+VAULT_ARTIFACT libtinfo5 6.0+20161126-1+deb9u2 arm64
+VAULT_ARTIFACT libudev1 232-25+deb9u13 arm64
+VAULT_ARTIFACT libunistring0 0.9.6+really0.9.3-0.1 arm64
+VAULT_ARTIFACT libunwind8 1.1-4.1 arm64
+VAULT_ARTIFACT libustr-1.0-1 1.0.4-6 arm64
+VAULT_ARTIFACT libuuid1 2.29.2-1+deb9u1 arm64
+VAULT_ARTIFACT login 1:4.4-4.1+deb9u1 arm64
+VAULT_ARTIFACT lsb-base 9.20161125 all
+VAULT_ARTIFACT mawk 1.3.3-17+b3 arm64
+VAULT_ARTIFACT mount 2.29.2-1+deb9u1 arm64
+VAULT_ARTIFACT multiarch-support 2.24-11+deb9u4 arm64
+VAULT_ARTIFACT ncurses-base 6.0+20161126-1+deb9u2 all
+VAULT_ARTIFACT ncurses-bin 6.0+20161126-1+deb9u2 arm64
+VAULT_ARTIFACT netstandard-targeting-pack-2.1 2.1.0-1+dotnet-vault+shared.787a715e2f2f17fc36eb473a arm64
+VAULT_ARTIFACT openssl 1.1.0l-1~deb9u6 arm64
+VAULT_ARTIFACT passwd 1:4.4-4.1+deb9u1 arm64
+VAULT_ARTIFACT perl-base 5.24.1-3+deb9u7 arm64
+VAULT_ARTIFACT sed 4.4-1 arm64
+VAULT_ARTIFACT sensible-utils 0.0.9+deb9u1 all
+VAULT_ARTIFACT sysvinit-utils 2.88dsf-59.9 arm64
+VAULT_ARTIFACT tar 1.29b-1.1+deb9u1 arm64
+VAULT_ARTIFACT tzdata 2021a-0+deb9u4 all
+VAULT_ARTIFACT util-linux 2.29.2-1+deb9u1 arm64
+VAULT_ARTIFACT zlib1g 1:1.2.8.dfsg-5+deb9u1 arm64
+VAULT_BASH_LAYOUT bd3e291ebdb3f773a303a82a7e481f5f925771a2f251f382df0552bffeda4e84
 
 VAULT_STAGE install pass
 
@@ -420,7 +562,7 @@ The template &quot;Console Application&quot; was created successfully.
 VAULT_STAGE template pass
 
 VAULT_STAGE restore start
-  Restore completed in 87.32 ms for /application-test/application-test.csproj.
+  Restore completed in 105.85 ms for /application-test/application-test.csproj.
 
 VAULT_STAGE restore pass
 
@@ -434,7 +576,7 @@ Build succeeded.
     0 Warning(s)
     0 Error(s)
 
-Time Elapsed 00:00:02.13
+Time Elapsed 00:00:02.38
 
 VAULT_STAGE build pass
 
@@ -456,32 +598,33 @@ VAULT_STAGE runtime-only start
 dpkg: warning: ignoring request to remove dotnet-common which isn&#x27;t installed
 dpkg: warning: ignoring request to remove dotnet-host which isn&#x27;t installed
 (Reading database ... 9856 files and directories currently installed.)
-Removing dotnet-sdk-3.0 (3.0.103-1+dotnet-vault+debian9) ...
-Purging configuration files for dotnet-sdk-3.0 (3.0.103-1+dotnet-vault+debian9) ...
-Removing dotnet-targeting-pack-3.0 (3.0.0-1+dotnet-vault+debian9) ...
-Purging configuration files for dotnet-targeting-pack-3.0 (3.0.0-1+dotnet-vault+debian9) ...
-Removing dotnet-templates-3.0 (3.0.103-1+dotnet-vault+debian9) ...
-Purging configuration files for dotnet-templates-3.0 (3.0.103-1+dotnet-vault+debian9) ...
-Removing netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+debian9) ...
-Purging configuration files for netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+debian9) ...
-Removing aspnetcore-runtime-3.0 (3.0.3-1+dotnet-vault+debian9) ...
-Purging configuration files for aspnetcore-runtime-3.0 (3.0.3-1+dotnet-vault+debian9) ...
-Removing aspnetcore-targeting-pack-3.0 (3.0.1-1+dotnet-vault+debian9) ...
-Purging configuration files for aspnetcore-targeting-pack-3.0 (3.0.1-1+dotnet-vault+debian9) ...
-Removing dotnet-apphost-pack-3.0 (3.0.3-1+dotnet-vault+debian9) ...
-Purging configuration files for dotnet-apphost-pack-3.0 (3.0.3-1+dotnet-vault+debian9) ...
+Removing dotnet3 (3.0.103-1+dotnet-vault+debian9) ...
+Removing dotnet-sdk-3.0 (3.0.103-1+dotnet-vault+shared.b0be49c60d124296da1ca82d) ...
+Purging configuration files for dotnet-sdk-3.0 (3.0.103-1+dotnet-vault+shared.b0be49c60d124296da1ca82d) ...
+Removing dotnet-targeting-pack-3.0 (3.0.0-1+dotnet-vault+shared.a8e913a71ac3efb31e124478) ...
+Purging configuration files for dotnet-targeting-pack-3.0 (3.0.0-1+dotnet-vault+shared.a8e913a71ac3efb31e124478) ...
+Removing dotnet-templates-3.0 (3.0.103-1+dotnet-vault+shared.eaa1d7ac2ac236fd8cf1637b) ...
+Purging configuration files for dotnet-templates-3.0 (3.0.103-1+dotnet-vault+shared.eaa1d7ac2ac236fd8cf1637b) ...
+Removing netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+shared.787a715e2f2f17fc36eb473a) ...
+Purging configuration files for netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+shared.787a715e2f2f17fc36eb473a) ...
+Removing aspnetcore-runtime-3.0 (3.0.3-1+dotnet-vault+shared.6a4c0ac77a5a74540878a906) ...
+Purging configuration files for aspnetcore-runtime-3.0 (3.0.3-1+dotnet-vault+shared.6a4c0ac77a5a74540878a906) ...
+Removing aspnetcore-targeting-pack-3.0 (3.0.1-1+dotnet-vault+shared.6e513ed11d8abfd63b46a38f) ...
+Purging configuration files for aspnetcore-targeting-pack-3.0 (3.0.1-1+dotnet-vault+shared.6e513ed11d8abfd63b46a38f) ...
+Removing dotnet-apphost-pack-3.0 (3.0.3-1+dotnet-vault+shared.dab3c16cdc9815970de6c056) ...
+Purging configuration files for dotnet-apphost-pack-3.0 (3.0.3-1+dotnet-vault+shared.dab3c16cdc9815970de6c056) ...
 vault-probe-ok
 
 VAULT_STAGE runtime-only pass
 
 VAULT_STAGE purge start
 (Reading database ... 7304 files and directories currently installed.)
-Removing dotnet-runtime-3.0 (3.0.3-1+dotnet-vault+debian9) ...
-Purging configuration files for dotnet-runtime-3.0 (3.0.3-1+dotnet-vault+debian9) ...
-Removing dotnet-hostfxr-3.0 (3.0.3-1+dotnet-vault+debian9) ...
-Purging configuration files for dotnet-hostfxr-3.0 (3.0.3-1+dotnet-vault+debian9) ...
-Removing dotnet-host-3.0 (3.0.3-1+dotnet-vault+debian9) ...
-Purging configuration files for dotnet-host-3.0 (3.0.3-1+dotnet-vault+debian9) ...
+Removing dotnet-runtime-3.0 (3.0.3-1+dotnet-vault+shared.59cb7a39db8c088285b53b14) ...
+Purging configuration files for dotnet-runtime-3.0 (3.0.3-1+dotnet-vault+shared.59cb7a39db8c088285b53b14) ...
+Removing dotnet-hostfxr-3.0 (3.0.3-1+dotnet-vault+shared.af0674dc66fd62ba97133769) ...
+Purging configuration files for dotnet-hostfxr-3.0 (3.0.3-1+dotnet-vault+shared.af0674dc66fd62ba97133769) ...
+Removing dotnet-host-3.0 (3.0.3-1+dotnet-vault+shared.eff8b33f828fa8daa54f2a9c) ...
+Purging configuration files for dotnet-host-3.0 (3.0.3-1+dotnet-vault+shared.eff8b33f828fa8daa54f2a9c) ...
 Removing dotnet-runtime-deps-3.0 (3.0.3-1+dotnet-vault+debian9) ...
 Removing dotnet-integration (1-1+dotnet-vault+debian9) ...
 Purging configuration files for dotnet-integration (1-1+dotnet-vault+debian9) ...
@@ -610,7 +753,7 @@ ID=debian
 HOME_URL=&quot;https://www.debian.org/&quot;
 SUPPORT_URL=&quot;https://www.debian.org/support&quot;
 BUG_REPORT_URL=&quot;https://bugs.debian.org/&quot;
-Linux 70e9c58200c1 7.0.0-1018-aws #19~24.04.1-Ubuntu SMP PREEMPT Thu Nov 12 17:51:09 UTC 2026 aarch64 GNU/Linux
+Linux c6b69a52ad86 7.0.0-1018-aws #19~24.04.1-Ubuntu SMP PREEMPT Thu Nov 12 17:51:09 UTC 2026 aarch64 GNU/Linux
 </pre>
 </main>
 <footer>Observed test evidence, not a general support guarantee. Packages preserve upstream lifecycle status.</footer>

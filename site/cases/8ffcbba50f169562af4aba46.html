@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Observed Debian and Ubuntu compatibility with reproducible test evidence.">
-  <title>debian10-armhf / debian10-armhf-sdk2.1-r1-baseline · Dotnet Vault</title>
+  <title>debian10-armhf / debian10-armhf-sdk2.1-baseline-r1 · Dotnet Vault</title>
   <link rel="icon" href="../favicon.ico">
   <link rel="stylesheet" href="../site.css">
   <script defer src="../site.js"></script>
@@ -20,7 +20,7 @@
 <p><a href="../compatibility.html">Back to compatibility</a></p>
 <div class="eyebrow">Test evidence</div>
 <h1>debian10-armhf</h1>
-<p class="intro">debian10-armhf-sdk2.1-r1-baseline</p>
+<p class="intro">debian10-armhf-sdk2.1-baseline-r1</p>
 <span class="badge pass">Pass</span>
 <div class="note">The recorded stages passed for these exact package bytes and this OS image. Legacy compiler checks have a narrower scope than modern console/native-library checks.</div>
 <div class="detail-grid">
@@ -28,9 +28,9 @@
     <h2>What was tested</h2>
     <dl>
       <dt>Scope</dt>
-      <dd>console-native-libraries</dd>
+      <dd>console-native-libraries+signed-apt+r1-bash-integration</dd>
       <dt>Recorded at</dt>
-      <dd>2026-12-01T09:06:18.013309+00:00</dd>
+      <dd>2026-12-01T12:54:07.066929+00:00</dd>
       <dt>Execution</dt>
       <dd>armhf userspace on ARM64 kernel</dd>
       <dt>Expected SDK</dt>
@@ -64,13 +64,14 @@
       <tr><th>Package</th><th>Version</th><th>SHA-256</th></tr>
     </thead>
     <tbody>
-      <tr><th>aspnetcore-runtime-2.1</th><td>2.1.30-1+dotnet-vault+debian10</td><td><code>0542cabefd4912ea207a68b957b625728f8a603d747a62503393388e445a519a</code></td></tr>
-      <tr><th>dotnet-host-2.1</th><td>2.1.30-1+dotnet-vault+debian10</td><td><code>c79ab7734f5a03c454dee8729765abe5fa074cab984aa74414ae725646938b10</code></td></tr>
-      <tr><th>dotnet-hostfxr-2.1</th><td>2.1.30-1+dotnet-vault+debian10</td><td><code>884dea232e6ade2793b7eab8342f061412d80658907f3a08808b56d0e8cddec6</code></td></tr>
-      <tr><th>dotnet-integration</th><td>1-1+dotnet-vault+debian10</td><td><code>71502803758fb742414d95cce92f55c8c640986ea298e9d65ad1812a27d38280</code></td></tr>
-      <tr><th>dotnet-runtime-2.1</th><td>2.1.30-1+dotnet-vault+debian10</td><td><code>fb31b865aa48b723534a83576d5789c7e863d5a24fa6f874bc89615aa8f7e3a7</code></td></tr>
-      <tr><th>dotnet-runtime-deps-2.1</th><td>2.1.30-1+dotnet-vault+debian10</td><td><code>e12ec00cff88f8a0847ee8fc95a0346f67dcfe8d48ca1909a6e2f770f1eb606b</code></td></tr>
-      <tr><th>dotnet-sdk-2.1</th><td>2.1.818-1+dotnet-vault+debian10</td><td><code>36d7f321d5367d39137844abd32756fe4562283126d96bd13b6a28184bae3d69</code></td></tr>
+      <tr><th>aspnetcore-runtime-2.1</th><td>2.1.30-1+dotnet-vault+shared.be542d9c2929c278364b42d8</td><td><code>6136bc9eed2d3cf1ed2c7ffcb6f7a126a91e6cb6e11e6f957e31c16894bc5a5e</code></td></tr>
+      <tr><th>dotnet-host-2.1</th><td>2.1.30-1+dotnet-vault+shared.eede5657abe76b61f7290450</td><td><code>c8765ff8c19f7ec476f4961667eebe866d4ca26b70a4965174bf5ca73a73b913</code></td></tr>
+      <tr><th>dotnet-hostfxr-2.1</th><td>2.1.30-1+dotnet-vault+shared.2daf615ce95b59e1147933da</td><td><code>6ae03ceb4c0f2915fb9812ef22a4b4006aaf2528754bdad6fda3245c61ade04c</code></td></tr>
+      <tr><th>dotnet-integration</th><td>1-1+dotnet-vault+debian10</td><td><code>7c1da4f5ace5d0abc0c8e68483ce8ae4798bb22b609718279a141d63239db863</code></td></tr>
+      <tr><th>dotnet-runtime-2.1</th><td>2.1.30-1+dotnet-vault+shared.78797327faf00d9e8a535a04</td><td><code>ecb0c611d970234d989b60ff4198eb8ce002ce7cd19364d494e89a2600a02041</code></td></tr>
+      <tr><th>dotnet-runtime-deps-2.1</th><td>2.1.30-1+dotnet-vault+debian10</td><td><code>24230c4a7d6a1682d9e9cc7377116c85667ae439bd02e57938945da0580272fd</code></td></tr>
+      <tr><th>dotnet-sdk-2.1</th><td>2.1.818-1+dotnet-vault+shared.c3907b6c6cd68705c90f96de</td><td><code>b1aec513536621cc1493b4f733cfae83940c33f189cffc65c6211ea2bf598d11</code></td></tr>
+      <tr><th>dotnet2.1</th><td>2.1.818-1+dotnet-vault+debian10</td><td><code>14a5edb6c85c4e187cb95b9bf192a16641f4edc6bcdbe9b5c3ef9e6caea7b37e</code></td></tr>
     </tbody>
   </table>
 </div>
@@ -82,7 +83,11 @@ Get:1 http://archive.debian.org/debian buster InRelease [122 kB]
 Get:2 http://archive.debian.org/debian-security buster/updates InRelease [34.8 kB]
 Get:3 http://archive.debian.org/debian buster/main armhf Packages [7706 kB]
 Get:4 http://archive.debian.org/debian-security buster/updates/main armhf Packages [602 kB]
-Fetched 8464 kB in 2s (3573 kB/s)
+Fetched 8464 kB in 2s (4936 kB/s)
+Reading package lists...
+Get:1 file:/vault-repo debian10 InRelease [2597 B]
+Get:1 file:/vault-repo debian10 InRelease [2597 B]
+Get:2 file:/vault-repo debian10/main armhf Packages [17.8 kB]
 Reading package lists...
 
 VAULT_STAGE apt pass
@@ -92,10 +97,12 @@ Reading package lists...
 Building dependency tree...
 Reading state information...
 The following additional packages will be installed:
-  ca-certificates jq libcurl4 libgssapi-krb5-2 libicu63 libjq1 libk5crypto3
-  libkeyutils1 libkrb5-3 libkrb5support0 libldap-2.4-2 libldap-common
-  libnghttp2-14 libonig5 libpsl5 librtmp1 libsasl2-2 libsasl2-modules-db
-  libssh2-1 libssl1.1 libunwind8 openssl
+  aspnetcore-runtime-2.1 ca-certificates dotnet-host-2.1 dotnet-hostfxr-2.1
+  dotnet-integration dotnet-runtime-2.1 dotnet-runtime-deps-2.1 dotnet-sdk-2.1
+  jq libcurl4 libgssapi-krb5-2 libicu63 libjq1 libk5crypto3 libkeyutils1
+  libkrb5-3 libkrb5support0 libldap-2.4-2 libldap-common libnghttp2-14
+  libonig5 libpsl5 librtmp1 libsasl2-2 libsasl2-modules-db libssh2-1 libssl1.1
+  libunwind8 openssl
 Suggested packages:
   krb5-doc krb5-user
 Recommended packages:
@@ -103,17 +110,17 @@ Recommended packages:
 The following NEW packages will be installed:
   aspnetcore-runtime-2.1 ca-certificates dotnet-host-2.1 dotnet-hostfxr-2.1
   dotnet-integration dotnet-runtime-2.1 dotnet-runtime-deps-2.1 dotnet-sdk-2.1
-  jq libcurl4 libgssapi-krb5-2 libicu63 libjq1 libk5crypto3 libkeyutils1
-  libkrb5-3 libkrb5support0 libldap-2.4-2 libldap-common libnghttp2-14
-  libonig5 libpsl5 librtmp1 libsasl2-2 libsasl2-modules-db libssh2-1 libssl1.1
-  libunwind8 openssl
-0 upgraded, 29 newly installed, 0 to remove and 2 not upgraded.
+  dotnet2.1 jq libcurl4 libgssapi-krb5-2 libicu63 libjq1 libk5crypto3
+  libkeyutils1 libkrb5-3 libkrb5support0 libldap-2.4-2 libldap-common
+  libnghttp2-14 libonig5 libpsl5 librtmp1 libsasl2-2 libsasl2-modules-db
+  libssh2-1 libssl1.1 libunwind8 openssl
+0 upgraded, 30 newly installed, 0 to remove and 2 not upgraded.
 Need to get 12.4 MB/103 MB of archives.
 After this operation, 243 MB of additional disk space will be used.
-Get:1 /packages/dotnet-integration_1-1+dotnet-vault+debian10_all.deb dotnet-integration all 1-1+dotnet-vault+debian10 [12.9 kB]
-Get:2 /packages/dotnet-runtime-deps-2.1_2.1.30-1+dotnet-vault+debian10_armhf.deb dotnet-runtime-deps-2.1 armhf 2.1.30-1+dotnet-vault+debian10 [1656 B]
-Get:3 /packages/dotnet-host-2.1_2.1.30-1+dotnet-vault+debian10_armhf.deb dotnet-host-2.1 armhf 2.1.30-1+dotnet-vault+debian10 [51.0 kB]
-Get:4 /packages/dotnet-hostfxr-2.1_2.1.30-1+dotnet-vault+debian10_armhf.deb dotnet-hostfxr-2.1 armhf 2.1.30-1+dotnet-vault+debian10 [207 kB]
+Get:1 file:/vault-repo debian10/main armhf dotnet-integration all 1-1+dotnet-vault+debian10 [12.9 kB]
+Get:2 file:/vault-repo debian10/main armhf dotnet-runtime-deps-2.1 armhf 2.1.30-1+dotnet-vault+debian10 [1666 B]
+Get:3 file:/vault-repo debian10/main armhf dotnet-host-2.1 armhf 2.1.30-1+dotnet-vault+shared.eede5657abe76b61f7290450 [50.8 kB]
+Get:4 file:/vault-repo debian10/main armhf dotnet-hostfxr-2.1 armhf 2.1.30-1+dotnet-vault+shared.2daf615ce95b59e1147933da [206 kB]
 Get:5 http://archive.debian.org/debian-security buster/updates/main armhf libssl1.1 armhf 1.1.1n-0+deb10u6 [1312 kB]
 Get:6 http://archive.debian.org/debian buster/main armhf libkeyutils1 armhf 1.6-6 [13.9 kB]
 Get:7 http://archive.debian.org/debian-security buster/updates/main armhf libkrb5support0 armhf 1.17-3+deb10u6 [62.8 kB]
@@ -136,11 +143,12 @@ Get:23 http://archive.debian.org/debian-security buster/updates/main armhf libss
 Get:24 http://archive.debian.org/debian-security buster/updates/main armhf libcurl4 armhf 7.64.0-4+deb10u9 [301 kB]
 Get:25 http://archive.debian.org/debian buster/main armhf libicu63 armhf 63.1-6+deb10u3 [8002 kB]
 Get:26 http://archive.debian.org/debian buster/main armhf libunwind8 armhf 1.2.1-10~deb10u1 [47.4 kB]
-Get:27 /packages/dotnet-runtime-2.1_2.1.30-1+dotnet-vault+debian10_armhf.deb dotnet-runtime-2.1 armhf 2.1.30-1+dotnet-vault+debian10 [30.6 MB]
-Get:28 /packages/aspnetcore-runtime-2.1_2.1.30-1+dotnet-vault+debian10_armhf.deb aspnetcore-runtime-2.1 armhf 2.1.30-1+dotnet-vault+debian10 [13.7 MB]
-Get:29 /packages/dotnet-sdk-2.1_2.1.818-1+dotnet-vault+debian10_armhf.deb dotnet-sdk-2.1 armhf 2.1.818-1+dotnet-vault+debian10 [45.6 MB]
+Get:27 file:/vault-repo debian10/main armhf dotnet-runtime-2.1 armhf 2.1.30-1+dotnet-vault+shared.78797327faf00d9e8a535a04 [30.6 MB]
+Get:28 file:/vault-repo debian10/main armhf aspnetcore-runtime-2.1 armhf 2.1.30-1+dotnet-vault+shared.be542d9c2929c278364b42d8 [13.7 MB]
+Get:29 file:/vault-repo debian10/main armhf dotnet-sdk-2.1 armhf 2.1.818-1+dotnet-vault+shared.c3907b6c6cd68705c90f96de [45.6 MB]
+Get:30 file:/vault-repo debian10/main armhf dotnet2.1 armhf 2.1.818-1+dotnet-vault+debian10 [830 B]
 debconf: delaying package configuration, since apt-utils is not installed
-Fetched 12.4 MB in 2s (5627 kB/s)
+Fetched 12.4 MB in 2s (7040 kB/s)
 Selecting previously unselected package libssl1.1:armhf.
 (Reading database ... 
 (Reading database ... 5%
@@ -236,20 +244,23 @@ Selecting previously unselected package dotnet-runtime-deps-2.1.
 Preparing to unpack .../23-dotnet-runtime-deps-2.1_2.1.30-1+dotnet-vault+debian10_armhf.deb ...
 Unpacking dotnet-runtime-deps-2.1 (2.1.30-1+dotnet-vault+debian10) ...
 Selecting previously unselected package dotnet-host-2.1.
-Preparing to unpack .../24-dotnet-host-2.1_2.1.30-1+dotnet-vault+debian10_armhf.deb ...
-Unpacking dotnet-host-2.1 (2.1.30-1+dotnet-vault+debian10) ...
+Preparing to unpack .../24-dotnet-host-2.1_2.1.30-1+dotnet-vault+shared.eede5657abe76b61f7290450_armhf.deb ...
+Unpacking dotnet-host-2.1 (2.1.30-1+dotnet-vault+shared.eede5657abe76b61f7290450) ...
 Selecting previously unselected package dotnet-hostfxr-2.1.
-Preparing to unpack .../25-dotnet-hostfxr-2.1_2.1.30-1+dotnet-vault+debian10_armhf.deb ...
-Unpacking dotnet-hostfxr-2.1 (2.1.30-1+dotnet-vault+debian10) ...
+Preparing to unpack .../25-dotnet-hostfxr-2.1_2.1.30-1+dotnet-vault+shared.2daf615ce95b59e1147933da_armhf.deb ...
+Unpacking dotnet-hostfxr-2.1 (2.1.30-1+dotnet-vault+shared.2daf615ce95b59e1147933da) ...
 Selecting previously unselected package dotnet-runtime-2.1.
-Preparing to unpack .../26-dotnet-runtime-2.1_2.1.30-1+dotnet-vault+debian10_armhf.deb ...
-Unpacking dotnet-runtime-2.1 (2.1.30-1+dotnet-vault+debian10) ...
+Preparing to unpack .../26-dotnet-runtime-2.1_2.1.30-1+dotnet-vault+shared.78797327faf00d9e8a535a04_armhf.deb ...
+Unpacking dotnet-runtime-2.1 (2.1.30-1+dotnet-vault+shared.78797327faf00d9e8a535a04) ...
 Selecting previously unselected package aspnetcore-runtime-2.1.
-Preparing to unpack .../27-aspnetcore-runtime-2.1_2.1.30-1+dotnet-vault+debian10_armhf.deb ...
-Unpacking aspnetcore-runtime-2.1 (2.1.30-1+dotnet-vault+debian10) ...
+Preparing to unpack .../27-aspnetcore-runtime-2.1_2.1.30-1+dotnet-vault+shared.be542d9c2929c278364b42d8_armhf.deb ...
+Unpacking aspnetcore-runtime-2.1 (2.1.30-1+dotnet-vault+shared.be542d9c2929c278364b42d8) ...
 Selecting previously unselected package dotnet-sdk-2.1.
-Preparing to unpack .../28-dotnet-sdk-2.1_2.1.818-1+dotnet-vault+debian10_armhf.deb ...
-Unpacking dotnet-sdk-2.1 (2.1.818-1+dotnet-vault+debian10) ...
+Preparing to unpack .../28-dotnet-sdk-2.1_2.1.818-1+dotnet-vault+shared.c3907b6c6cd68705c90f96de_armhf.deb ...
+Unpacking dotnet-sdk-2.1 (2.1.818-1+dotnet-vault+shared.c3907b6c6cd68705c90f96de) ...
+Selecting previously unselected package dotnet2.1.
+Preparing to unpack .../29-dotnet2.1_2.1.818-1+dotnet-vault+debian10_armhf.deb ...
+Unpacking dotnet2.1 (2.1.818-1+dotnet-vault+debian10) ...
 Setting up libkeyutils1:armhf (1.6-6) ...
 Setting up libpsl5:armhf (0.20.2-2) ...
 Setting up libssl1.1:armhf (1.1.1n-0+deb10u6) ...
@@ -276,17 +287,140 @@ Setting up jq (1.5+dfsg-2+b1) ...
 Setting up libcurl4:armhf (7.64.0-4+deb10u9) ...
 Setting up dotnet-integration (1-1+dotnet-vault+debian10) ...
 Setting up dotnet-runtime-deps-2.1 (2.1.30-1+dotnet-vault+debian10) ...
-Setting up dotnet-host-2.1 (2.1.30-1+dotnet-vault+debian10) ...
-Setting up dotnet-hostfxr-2.1 (2.1.30-1+dotnet-vault+debian10) ...
-Setting up dotnet-runtime-2.1 (2.1.30-1+dotnet-vault+debian10) ...
-Setting up aspnetcore-runtime-2.1 (2.1.30-1+dotnet-vault+debian10) ...
-Setting up dotnet-sdk-2.1 (2.1.818-1+dotnet-vault+debian10) ...
+Setting up dotnet-host-2.1 (2.1.30-1+dotnet-vault+shared.eede5657abe76b61f7290450) ...
+Setting up dotnet-hostfxr-2.1 (2.1.30-1+dotnet-vault+shared.2daf615ce95b59e1147933da) ...
+Setting up dotnet-runtime-2.1 (2.1.30-1+dotnet-vault+shared.78797327faf00d9e8a535a04) ...
+Setting up aspnetcore-runtime-2.1 (2.1.30-1+dotnet-vault+shared.be542d9c2929c278364b42d8) ...
+Setting up dotnet-sdk-2.1 (2.1.818-1+dotnet-vault+shared.c3907b6c6cd68705c90f96de) ...
+Setting up dotnet2.1 (2.1.818-1+dotnet-vault+debian10) ...
 Processing triggers for libc-bin (2.28-10+deb10u3) ...
 Processing triggers for ca-certificates (20200601~deb10u2) ...
 Updating certificates in /etc/ssl/certs...
 0 added, 0 removed; done.
 Running hooks in /etc/ca-certificates/update.d...
 done.
+VAULT_ARTIFACT adduser 3.118 all
+VAULT_ARTIFACT apt 1.8.2.3 armhf
+VAULT_ARTIFACT aspnetcore-runtime-2.1 2.1.30-1+dotnet-vault+shared.be542d9c2929c278364b42d8 armhf
+VAULT_ARTIFACT base-files 10.3+deb10u13 armhf
+VAULT_ARTIFACT base-passwd 3.5.46 armhf
+VAULT_ARTIFACT bash 5.0-4 armhf
+VAULT_ARTIFACT bsdutils 1:2.33.1-0.1+deb10u1 armhf
+VAULT_ARTIFACT ca-certificates 20200601~deb10u2 all
+VAULT_ARTIFACT coreutils 8.30-3 armhf
+VAULT_ARTIFACT dash 0.5.10.2-5 armhf
+VAULT_ARTIFACT debconf 1.5.71+deb10u1 all
+VAULT_ARTIFACT debian-archive-keyring 2019.1+deb10u2 all
+VAULT_ARTIFACT debianutils 4.8.6.1 armhf
+VAULT_ARTIFACT diffutils 1:3.7-3 armhf
+VAULT_ARTIFACT dotnet-host-2.1 2.1.30-1+dotnet-vault+shared.eede5657abe76b61f7290450 armhf
+VAULT_ARTIFACT dotnet-hostfxr-2.1 2.1.30-1+dotnet-vault+shared.2daf615ce95b59e1147933da armhf
+VAULT_ARTIFACT dotnet-integration 1-1+dotnet-vault+debian10 all
+VAULT_ARTIFACT dotnet-runtime-2.1 2.1.30-1+dotnet-vault+shared.78797327faf00d9e8a535a04 armhf
+VAULT_ARTIFACT dotnet-runtime-deps-2.1 2.1.30-1+dotnet-vault+debian10 armhf
+VAULT_ARTIFACT dotnet-sdk-2.1 2.1.818-1+dotnet-vault+shared.c3907b6c6cd68705c90f96de armhf
+VAULT_ARTIFACT dotnet2.1 2.1.818-1+dotnet-vault+debian10 armhf
+VAULT_ARTIFACT dpkg 1.19.8 armhf
+VAULT_ARTIFACT e2fsprogs 1.44.5-1+deb10u3 armhf
+VAULT_ARTIFACT fdisk 2.33.1-0.1+deb10u1 armhf
+VAULT_ARTIFACT findutils 4.6.0+git+20190209-2 armhf
+VAULT_ARTIFACT gcc-8-base 8.3.0-6 armhf
+VAULT_ARTIFACT gpgv 2.2.12-1+deb10u2 armhf
+VAULT_ARTIFACT grep 3.3-1 armhf
+VAULT_ARTIFACT gzip 1.9-3+deb10u1 armhf
+VAULT_ARTIFACT hostname 3.21 armhf
+VAULT_ARTIFACT init-system-helpers 1.56+nmu1 all
+VAULT_ARTIFACT iproute2 4.20.0-2+deb10u1 armhf
+VAULT_ARTIFACT iputils-ping 3:20180629-2+deb10u2 armhf
+VAULT_ARTIFACT jq 1.5+dfsg-2+b1 armhf
+VAULT_ARTIFACT libacl1 2.2.53-4 armhf
+VAULT_ARTIFACT libapt-pkg5.0 1.8.2.3 armhf
+VAULT_ARTIFACT libattr1 1:2.4.48-4 armhf
+VAULT_ARTIFACT libaudit-common 1:2.8.4-3 all
+VAULT_ARTIFACT libaudit1 1:2.8.4-3 armhf
+VAULT_ARTIFACT libblkid1 2.33.1-0.1+deb10u1 armhf
+VAULT_ARTIFACT libbz2-1.0 1.0.6-9.2~deb10u2 armhf
+VAULT_ARTIFACT libc-bin 2.28-10+deb10u3 armhf
+VAULT_ARTIFACT libc6 2.28-10+deb10u3 armhf
+VAULT_ARTIFACT libcap-ng0 0.7.9-2 armhf
+VAULT_ARTIFACT libcap2 1:2.25-2 armhf
+VAULT_ARTIFACT libcap2-bin 1:2.25-2 armhf
+VAULT_ARTIFACT libcom-err2 1.44.5-1+deb10u3 armhf
+VAULT_ARTIFACT libcurl4 7.64.0-4+deb10u9 armhf
+VAULT_ARTIFACT libdb5.3 5.3.28+dfsg1-0.5 armhf
+VAULT_ARTIFACT libdebconfclient0 0.249 armhf
+VAULT_ARTIFACT libelf1 0.176-1.1+deb10u1 armhf
+VAULT_ARTIFACT libext2fs2 1.44.5-1+deb10u3 armhf
+VAULT_ARTIFACT libfdisk1 2.33.1-0.1+deb10u1 armhf
+VAULT_ARTIFACT libffi6 3.2.1-9 armhf
+VAULT_ARTIFACT libgcc1 1:8.3.0-6 armhf
+VAULT_ARTIFACT libgcrypt20 1.8.4-5+deb10u1 armhf
+VAULT_ARTIFACT libgmp10 2:6.1.2+dfsg-4+deb10u1 armhf
+VAULT_ARTIFACT libgnutls30 3.6.7-4+deb10u12 armhf
+VAULT_ARTIFACT libgpg-error0 1.35-1 armhf
+VAULT_ARTIFACT libgssapi-krb5-2 1.17-3+deb10u6 armhf
+VAULT_ARTIFACT libhogweed4 3.4.1-1+deb10u1 armhf
+VAULT_ARTIFACT libicu63 63.1-6+deb10u3 armhf
+VAULT_ARTIFACT libidn2-0 2.0.5-1+deb10u1 armhf
+VAULT_ARTIFACT libjq1 1.5+dfsg-2+b1 armhf
+VAULT_ARTIFACT libk5crypto3 1.17-3+deb10u6 armhf
+VAULT_ARTIFACT libkeyutils1 1.6-6 armhf
+VAULT_ARTIFACT libkrb5-3 1.17-3+deb10u6 armhf
+VAULT_ARTIFACT libkrb5support0 1.17-3+deb10u6 armhf
+VAULT_ARTIFACT libldap-2.4-2 2.4.47+dfsg-3+deb10u7 armhf
+VAULT_ARTIFACT libldap-common 2.4.47+dfsg-3+deb10u7 all
+VAULT_ARTIFACT liblz4-1 1.8.3-1+deb10u1 armhf
+VAULT_ARTIFACT liblzma5 5.2.4-1+deb10u1 armhf
+VAULT_ARTIFACT libmnl0 1.0.4-2 armhf
+VAULT_ARTIFACT libmount1 2.33.1-0.1+deb10u1 armhf
+VAULT_ARTIFACT libncursesw6 6.1+20181013-2+deb10u5 armhf
+VAULT_ARTIFACT libnettle6 3.4.1-1+deb10u1 armhf
+VAULT_ARTIFACT libnghttp2-14 1.36.0-2+deb10u3 armhf
+VAULT_ARTIFACT libonig5 6.9.1-1 armhf
+VAULT_ARTIFACT libp11-kit0 0.23.15-2+deb10u1 armhf
+VAULT_ARTIFACT libpam-modules 1.3.1-5 armhf
+VAULT_ARTIFACT libpam-modules-bin 1.3.1-5 armhf
+VAULT_ARTIFACT libpam-runtime 1.3.1-5 all
+VAULT_ARTIFACT libpam0g 1.3.1-5 armhf
+VAULT_ARTIFACT libpcre3 2:8.39-12 armhf
+VAULT_ARTIFACT libpsl5 0.20.2-2 armhf
+VAULT_ARTIFACT librtmp1 2.4+20151223.gitfa8646d.1-2 armhf
+VAULT_ARTIFACT libsasl2-2 2.1.27+dfsg-1+deb10u2 armhf
+VAULT_ARTIFACT libsasl2-modules-db 2.1.27+dfsg-1+deb10u2 armhf
+VAULT_ARTIFACT libseccomp2 2.3.3-4 armhf
+VAULT_ARTIFACT libselinux1 2.8-1+b1 armhf
+VAULT_ARTIFACT libsemanage-common 2.8-2 all
+VAULT_ARTIFACT libsemanage1 2.8-2 armhf
+VAULT_ARTIFACT libsepol1 2.8-1 armhf
+VAULT_ARTIFACT libsmartcols1 2.33.1-0.1+deb10u1 armhf
+VAULT_ARTIFACT libss2 1.44.5-1+deb10u3 armhf
+VAULT_ARTIFACT libssh2-1 1.8.0-2.1+deb10u1 armhf
+VAULT_ARTIFACT libssl1.1 1.1.1n-0+deb10u6 armhf
+VAULT_ARTIFACT libstdc++6 8.3.0-6 armhf
+VAULT_ARTIFACT libsystemd0 241-7~deb10u10 armhf
+VAULT_ARTIFACT libtasn1-6 4.13-3+deb10u1 armhf
+VAULT_ARTIFACT libtinfo6 6.1+20181013-2+deb10u5 armhf
+VAULT_ARTIFACT libudev1 241-7~deb10u10 armhf
+VAULT_ARTIFACT libunistring2 0.9.10-1 armhf
+VAULT_ARTIFACT libunwind8 1.2.1-10~deb10u1 armhf
+VAULT_ARTIFACT libuuid1 2.33.1-0.1+deb10u1 armhf
+VAULT_ARTIFACT libxtables12 1.8.2-4 armhf
+VAULT_ARTIFACT libzstd1 1.3.8+dfsg-3+deb10u2 armhf
+VAULT_ARTIFACT login 1:4.5-1.1 armhf
+VAULT_ARTIFACT mawk 1.3.3-17+b3 armhf
+VAULT_ARTIFACT mount 2.33.1-0.1+deb10u1 armhf
+VAULT_ARTIFACT ncurses-base 6.1+20181013-2+deb10u5 all
+VAULT_ARTIFACT ncurses-bin 6.1+20181013-2+deb10u5 armhf
+VAULT_ARTIFACT openssl 1.1.1n-0+deb10u6 armhf
+VAULT_ARTIFACT passwd 1:4.5-1.1 armhf
+VAULT_ARTIFACT perl-base 5.28.1-6+deb10u1 armhf
+VAULT_ARTIFACT sed 4.7-1 armhf
+VAULT_ARTIFACT sysvinit-utils 2.93-8 armhf
+VAULT_ARTIFACT tar 1.30+dfsg-6+deb10u1 armhf
+VAULT_ARTIFACT tzdata 2024a-0+deb10u1 all
+VAULT_ARTIFACT util-linux 2.33.1-0.1+deb10u1 armhf
+VAULT_ARTIFACT zlib1g 1:1.2.11.dfsg-1+deb10u2 armhf
+VAULT_BASH_LAYOUT bd3e291ebdb3f773a303a82a7e481f5f925771a2f251f382df0552bffeda4e84
 
 VAULT_STAGE install pass
 
@@ -340,7 +474,7 @@ Build succeeded.
     0 Warning(s)
     0 Error(s)
 
-Time Elapsed 00:00:40.99
+Time Elapsed 00:00:40.20
 
 VAULT_STAGE build pass
 
@@ -362,23 +496,24 @@ VAULT_STAGE runtime-only start
 dpkg: warning: ignoring request to remove dotnet-common which isn&#x27;t installed
 dpkg: warning: ignoring request to remove dotnet-host which isn&#x27;t installed
 (Reading database ... 8250 files and directories currently installed.)
-Removing dotnet-sdk-2.1 (2.1.818-1+dotnet-vault+debian10) ...
-Purging configuration files for dotnet-sdk-2.1 (2.1.818-1+dotnet-vault+debian10) ...
+Removing dotnet2.1 (2.1.818-1+dotnet-vault+debian10) ...
+Removing dotnet-sdk-2.1 (2.1.818-1+dotnet-vault+shared.c3907b6c6cd68705c90f96de) ...
+Purging configuration files for dotnet-sdk-2.1 (2.1.818-1+dotnet-vault+shared.c3907b6c6cd68705c90f96de) ...
 dpkg: warning: while removing dotnet-sdk-2.1, directory &#x27;/usr/lib/dotnet/.packages/dotnet-sdk-2.1/sdk&#x27; not empty so not removed
-Removing aspnetcore-runtime-2.1 (2.1.30-1+dotnet-vault+debian10) ...
-Purging configuration files for aspnetcore-runtime-2.1 (2.1.30-1+dotnet-vault+debian10) ...
+Removing aspnetcore-runtime-2.1 (2.1.30-1+dotnet-vault+shared.be542d9c2929c278364b42d8) ...
+Purging configuration files for aspnetcore-runtime-2.1 (2.1.30-1+dotnet-vault+shared.be542d9c2929c278364b42d8) ...
 vault-probe-ok
 
 VAULT_STAGE runtime-only pass
 
 VAULT_STAGE purge start
 (Reading database ... 7349 files and directories currently installed.)
-Removing dotnet-runtime-2.1 (2.1.30-1+dotnet-vault+debian10) ...
-Purging configuration files for dotnet-runtime-2.1 (2.1.30-1+dotnet-vault+debian10) ...
-Removing dotnet-hostfxr-2.1 (2.1.30-1+dotnet-vault+debian10) ...
-Purging configuration files for dotnet-hostfxr-2.1 (2.1.30-1+dotnet-vault+debian10) ...
-Removing dotnet-host-2.1 (2.1.30-1+dotnet-vault+debian10) ...
-Purging configuration files for dotnet-host-2.1 (2.1.30-1+dotnet-vault+debian10) ...
+Removing dotnet-runtime-2.1 (2.1.30-1+dotnet-vault+shared.78797327faf00d9e8a535a04) ...
+Purging configuration files for dotnet-runtime-2.1 (2.1.30-1+dotnet-vault+shared.78797327faf00d9e8a535a04) ...
+Removing dotnet-hostfxr-2.1 (2.1.30-1+dotnet-vault+shared.2daf615ce95b59e1147933da) ...
+Purging configuration files for dotnet-hostfxr-2.1 (2.1.30-1+dotnet-vault+shared.2daf615ce95b59e1147933da) ...
+Removing dotnet-host-2.1 (2.1.30-1+dotnet-vault+shared.eede5657abe76b61f7290450) ...
+Purging configuration files for dotnet-host-2.1 (2.1.30-1+dotnet-vault+shared.eede5657abe76b61f7290450) ...
 dpkg: warning: while removing dotnet-host-2.1, directory &#x27;/usr/lib/dotnet/.packages&#x27; not empty so not removed
 Removing dotnet-runtime-deps-2.1 (2.1.30-1+dotnet-vault+debian10) ...
 Removing dotnet-integration (1-1+dotnet-vault+debian10) ...
@@ -507,7 +642,7 @@ ID=debian
 HOME_URL=&quot;https://www.debian.org/&quot;
 SUPPORT_URL=&quot;https://www.debian.org/support&quot;
 BUG_REPORT_URL=&quot;https://bugs.debian.org/&quot;
-Linux 68e135a4816e 7.0.0-1018-aws #19~24.04.1-Ubuntu SMP PREEMPT Thu Nov 12 17:51:09 UTC 2026 aarch64 GNU/Linux
+Linux b270135b476b 7.0.0-1018-aws #19~24.04.1-Ubuntu SMP PREEMPT Thu Nov 12 17:51:09 UTC 2026 aarch64 GNU/Linux
 </pre>
 </main>
 <footer>Observed test evidence, not a general support guarantee. Packages preserve upstream lifecycle status.</footer>

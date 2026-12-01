@@ -18,7 +18,11 @@ Get:15 http://archive.ubuntu.com/ubuntu xenial-updates/universe amd64 Packages [
 Get:16 http://archive.ubuntu.com/ubuntu xenial-updates/multiverse amd64 Packages [24.9 kB]
 Get:17 http://archive.ubuntu.com/ubuntu xenial-backports/main amd64 Packages [11.3 kB]
 Get:18 http://archive.ubuntu.com/ubuntu xenial-backports/universe amd64 Packages [12.8 kB]
-Fetched 17.4 MB in 2s (6942 kB/s)
+Fetched 17.4 MB in 2s (6422 kB/s)
+Reading package lists...
+Get:1 file:/vault-repo ubuntu16.04 InRelease [1440 B]
+Get:1 file:/vault-repo ubuntu16.04 InRelease [1440 B]
+Get:2 file:/vault-repo ubuntu16.04/main amd64 Packages [22.8 kB]
 Reading package lists...
 
 VAULT_STAGE apt pass
@@ -28,8 +32,10 @@ Reading package lists...
 Building dependency tree...
 Reading state information...
 The following additional packages will be installed:
-  ca-certificates jq libasn1-8-heimdal libcurl3 libffi6 libgmp10 libgnutls30
-  libgssapi-krb5-2 libgssapi3-heimdal libhcrypto4-heimdal libheimbase1-heimdal
+  aspnetcore-runtime-2.1 ca-certificates dotnet-host-2.1 dotnet-hostfxr-2.1
+  dotnet-integration dotnet-runtime-2.1 dotnet-runtime-deps-2.1 dotnet-sdk-2.1
+  jq libasn1-8-heimdal libcurl3 libffi6 libgmp10 libgnutls30 libgssapi-krb5-2
+  libgssapi3-heimdal libhcrypto4-heimdal libheimbase1-heimdal
   libheimntlm0-heimdal libhogweed4 libhx509-5-heimdal libicu55 libidn11
   libk5crypto3 libkeyutils1 libkrb5-26-heimdal libkrb5-3 libkrb5support0
   libldap-2.4-2 libnettle6 libonig2 libp11-kit0 libroken18-heimdal librtmp1
@@ -42,25 +48,25 @@ Recommended packages:
 The following NEW packages will be installed:
   aspnetcore-runtime-2.1 ca-certificates dotnet-host-2.1 dotnet-hostfxr-2.1
   dotnet-integration dotnet-runtime-2.1 dotnet-runtime-deps-2.1 dotnet-sdk-2.1
-  jq libasn1-8-heimdal libcurl3 libffi6 libgmp10 libgnutls30 libgssapi-krb5-2
-  libgssapi3-heimdal libhcrypto4-heimdal libheimbase1-heimdal
+  dotnet2.1 jq libasn1-8-heimdal libcurl3 libffi6 libgmp10 libgnutls30
+  libgssapi-krb5-2 libgssapi3-heimdal libhcrypto4-heimdal libheimbase1-heimdal
   libheimntlm0-heimdal libhogweed4 libhx509-5-heimdal libicu55 libidn11
   libk5crypto3 libkeyutils1 libkrb5-26-heimdal libkrb5-3 libkrb5support0
   libldap-2.4-2 libnettle6 libonig2 libp11-kit0 libroken18-heimdal librtmp1
   libsasl2-2 libsasl2-modules-db libsqlite3-0 libssl1.0.0 libtasn1-6
   libunwind8 libwind0-heimdal openssl tzdata
-0 upgraded, 43 newly installed, 0 to remove and 2 not upgraded.
+0 upgraded, 44 newly installed, 0 to remove and 2 not upgraded.
 Need to get 13.2 MB/191 MB of archives.
 After this operation, 401 MB of additional disk space will be used.
-Get:1 /packages/dotnet-integration_1-1+dotnet-vault+ubuntu16.04_all.deb dotnet-integration all 1-1+dotnet-vault+ubuntu16.04 [12.9 kB]
-Get:2 /packages/dotnet-runtime-deps-2.1_2.1.30-1+dotnet-vault+ubuntu16.04_amd64.deb dotnet-runtime-deps-2.1 amd64 2.1.30-1+dotnet-vault+ubuntu16.04 [1746 B]
-Get:3 /packages/dotnet-host-2.1_2.1.30-1+dotnet-vault+ubuntu16.04_amd64.deb dotnet-host-2.1 amd64 2.1.30-1+dotnet-vault+ubuntu16.04 [55.9 kB]
-Get:4 /packages/dotnet-hostfxr-2.1_2.1.30-1+dotnet-vault+ubuntu16.04_amd64.deb dotnet-hostfxr-2.1 amd64 2.1.30-1+dotnet-vault+ubuntu16.04 [249 kB]
+Get:1 file:/vault-repo ubuntu16.04/main amd64 dotnet-integration all 1-1+dotnet-vault+ubuntu16.04 [12.9 kB]
+Get:2 file:/vault-repo ubuntu16.04/main amd64 dotnet-runtime-deps-2.1 amd64 2.1.30-1+dotnet-vault+ubuntu16.04 [1742 B]
+Get:3 file:/vault-repo ubuntu16.04/main amd64 dotnet-host-2.1 amd64 2.1.30-1+dotnet-vault+shared.e573df13f497027cd095f505 [55.6 kB]
+Get:4 file:/vault-repo ubuntu16.04/main amd64 dotnet-hostfxr-2.1 amd64 2.1.30-1+dotnet-vault+shared.459c652583d12660b3923604 [248 kB]
 Get:5 http://archive.ubuntu.com/ubuntu xenial-updates/main amd64 tzdata all 2021a-0ubuntu0.16.04 [167 kB]
-Get:6 /packages/dotnet-runtime-2.1_2.1.30-1+dotnet-vault+ubuntu16.04_amd64.deb dotnet-runtime-2.1 amd64 2.1.30-1+dotnet-vault+ubuntu16.04 [30.9 MB]
-Get:7 http://archive.ubuntu.com/ubuntu xenial/main amd64 libffi6 amd64 3.2.1-4 [17.8 kB]
-Get:8 http://archive.ubuntu.com/ubuntu xenial/main amd64 libgmp10 amd64 2:6.1.0+dfsg-2 [240 kB]
-Get:9 /packages/aspnetcore-runtime-2.1_2.1.30-1+dotnet-vault+ubuntu16.04_amd64.deb aspnetcore-runtime-2.1 amd64 2.1.30-1+dotnet-vault+ubuntu16.04 [31.3 MB]
+Get:6 file:/vault-repo ubuntu16.04/main amd64 dotnet-runtime-2.1 amd64 2.1.30-1+dotnet-vault+shared.c8f19c017c78149923a4eef1 [30.9 MB]
+Get:7 file:/vault-repo ubuntu16.04/main amd64 aspnetcore-runtime-2.1 amd64 2.1.30-1+dotnet-vault+shared.b2863fe14e763efa01e00791 [31.3 MB]
+Get:8 http://archive.ubuntu.com/ubuntu xenial/main amd64 libffi6 amd64 3.2.1-4 [17.8 kB]
+Get:9 http://archive.ubuntu.com/ubuntu xenial/main amd64 libgmp10 amd64 2:6.1.0+dfsg-2 [240 kB]
 Get:10 http://archive.ubuntu.com/ubuntu xenial-updates/main amd64 libnettle6 amd64 3.2-1ubuntu0.16.04.2 [93.7 kB]
 Get:11 http://archive.ubuntu.com/ubuntu xenial-updates/main amd64 libhogweed4 amd64 3.2-1ubuntu0.16.04.2 [136 kB]
 Get:12 http://archive.ubuntu.com/ubuntu xenial-updates/main amd64 libidn11 amd64 1.32-3ubuntu1.2 [46.5 kB]
@@ -94,9 +100,10 @@ Get:39 http://archive.ubuntu.com/ubuntu xenial-updates/universe amd64 libonig2 a
 Get:40 http://archive.ubuntu.com/ubuntu xenial-updates/universe amd64 jq amd64 1.5+dfsg-1ubuntu0.1 [144 kB]
 Get:41 http://archive.ubuntu.com/ubuntu xenial-updates/main amd64 libcurl3 amd64 7.47.0-1ubuntu2.19 [192 kB]
 Get:42 http://archive.ubuntu.com/ubuntu xenial/main amd64 libunwind8 amd64 1.1-4.1 [46.5 kB]
-Get:43 /packages/dotnet-sdk-2.1_2.1.818-1+dotnet-vault+ubuntu16.04_amd64.deb dotnet-sdk-2.1 amd64 2.1.818-1+dotnet-vault+ubuntu16.04 [116 MB]
+Get:43 file:/vault-repo ubuntu16.04/main amd64 dotnet-sdk-2.1 amd64 2.1.818-1+dotnet-vault+shared.6c072960e2fa83e829dcb427 [116 MB]
+Get:44 file:/vault-repo ubuntu16.04/main amd64 dotnet2.1 amd64 2.1.818-1+dotnet-vault+ubuntu16.04 [830 B]
 debconf: delaying package configuration, since apt-utils is not installed
-Fetched 13.2 MB in 2s (6306 kB/s)
+Fetched 13.2 MB in 1s (7832 kB/s)
 Selecting previously unselected package tzdata.
 (Reading database ... 
 (Reading database ... 5%
@@ -234,26 +241,29 @@ Selecting previously unselected package dotnet-runtime-deps-2.1.
 Preparing to unpack .../dotnet-runtime-deps-2.1_2.1.30-1+dotnet-vault+ubuntu16.04_amd64.deb ...
 Unpacking dotnet-runtime-deps-2.1 (2.1.30-1+dotnet-vault+ubuntu16.04) ...
 Selecting previously unselected package dotnet-host-2.1.
-Preparing to unpack .../dotnet-host-2.1_2.1.30-1+dotnet-vault+ubuntu16.04_amd64.deb ...
-Unpacking dotnet-host-2.1 (2.1.30-1+dotnet-vault+ubuntu16.04) ...
+Preparing to unpack .../dotnet-host-2.1_2.1.30-1+dotnet-vault+shared.e573df13f497027cd095f505_amd64.deb ...
+Unpacking dotnet-host-2.1 (2.1.30-1+dotnet-vault+shared.e573df13f497027cd095f505) ...
 Selecting previously unselected package dotnet-hostfxr-2.1.
-Preparing to unpack .../dotnet-hostfxr-2.1_2.1.30-1+dotnet-vault+ubuntu16.04_amd64.deb ...
-Unpacking dotnet-hostfxr-2.1 (2.1.30-1+dotnet-vault+ubuntu16.04) ...
+Preparing to unpack .../dotnet-hostfxr-2.1_2.1.30-1+dotnet-vault+shared.459c652583d12660b3923604_amd64.deb ...
+Unpacking dotnet-hostfxr-2.1 (2.1.30-1+dotnet-vault+shared.459c652583d12660b3923604) ...
 Selecting previously unselected package dotnet-runtime-2.1.
-Preparing to unpack .../dotnet-runtime-2.1_2.1.30-1+dotnet-vault+ubuntu16.04_amd64.deb ...
-Unpacking dotnet-runtime-2.1 (2.1.30-1+dotnet-vault+ubuntu16.04) ...
+Preparing to unpack .../dotnet-runtime-2.1_2.1.30-1+dotnet-vault+shared.c8f19c017c78149923a4eef1_amd64.deb ...
+Unpacking dotnet-runtime-2.1 (2.1.30-1+dotnet-vault+shared.c8f19c017c78149923a4eef1) ...
 Selecting previously unselected package aspnetcore-runtime-2.1.
-Preparing to unpack .../aspnetcore-runtime-2.1_2.1.30-1+dotnet-vault+ubuntu16.04_amd64.deb ...
-Unpacking aspnetcore-runtime-2.1 (2.1.30-1+dotnet-vault+ubuntu16.04) ...
+Preparing to unpack .../aspnetcore-runtime-2.1_2.1.30-1+dotnet-vault+shared.b2863fe14e763efa01e00791_amd64.deb ...
+Unpacking aspnetcore-runtime-2.1 (2.1.30-1+dotnet-vault+shared.b2863fe14e763efa01e00791) ...
 Selecting previously unselected package dotnet-sdk-2.1.
-Preparing to unpack .../dotnet-sdk-2.1_2.1.818-1+dotnet-vault+ubuntu16.04_amd64.deb ...
-Unpacking dotnet-sdk-2.1 (2.1.818-1+dotnet-vault+ubuntu16.04) ...
+Preparing to unpack .../dotnet-sdk-2.1_2.1.818-1+dotnet-vault+shared.6c072960e2fa83e829dcb427_amd64.deb ...
+Unpacking dotnet-sdk-2.1 (2.1.818-1+dotnet-vault+shared.6c072960e2fa83e829dcb427) ...
+Selecting previously unselected package dotnet2.1.
+Preparing to unpack .../dotnet2.1_2.1.818-1+dotnet-vault+ubuntu16.04_amd64.deb ...
+Unpacking dotnet2.1 (2.1.818-1+dotnet-vault+ubuntu16.04) ...
 Processing triggers for libc-bin (2.23-0ubuntu11.3) ...
 Setting up tzdata (2021a-0ubuntu0.16.04) ...
 
 Current default time zone: 'Etc/UTC'
-Local time is now:      Tue Dec  1 08:43:45 UTC 2026.
-Universal Time is now:  Tue Dec  1 08:43:45 UTC 2026.
+Local time is now:      Tue Dec  1 11:57:42 UTC 2026.
+Universal Time is now:  Tue Dec  1 11:57:42 UTC 2026.
 Run 'dpkg-reconfigure tzdata' if you wish to change it.
 
 Setting up libffi6:amd64 (3.2.1-4) ...
@@ -293,17 +303,160 @@ Setting up dotnet-integration (1-1+dotnet-vault+ubuntu16.04) ...
 Setting up libcurl3:amd64 (7.47.0-1ubuntu2.19) ...
 Setting up libunwind8 (1.1-4.1) ...
 Setting up dotnet-runtime-deps-2.1 (2.1.30-1+dotnet-vault+ubuntu16.04) ...
-Setting up dotnet-host-2.1 (2.1.30-1+dotnet-vault+ubuntu16.04) ...
-Setting up dotnet-hostfxr-2.1 (2.1.30-1+dotnet-vault+ubuntu16.04) ...
-Setting up dotnet-runtime-2.1 (2.1.30-1+dotnet-vault+ubuntu16.04) ...
-Setting up aspnetcore-runtime-2.1 (2.1.30-1+dotnet-vault+ubuntu16.04) ...
-Setting up dotnet-sdk-2.1 (2.1.818-1+dotnet-vault+ubuntu16.04) ...
+Setting up dotnet-host-2.1 (2.1.30-1+dotnet-vault+shared.e573df13f497027cd095f505) ...
+Setting up dotnet-hostfxr-2.1 (2.1.30-1+dotnet-vault+shared.459c652583d12660b3923604) ...
+Setting up dotnet-runtime-2.1 (2.1.30-1+dotnet-vault+shared.c8f19c017c78149923a4eef1) ...
+Setting up aspnetcore-runtime-2.1 (2.1.30-1+dotnet-vault+shared.b2863fe14e763efa01e00791) ...
+Setting up dotnet-sdk-2.1 (2.1.818-1+dotnet-vault+shared.6c072960e2fa83e829dcb427) ...
+Setting up dotnet2.1 (2.1.818-1+dotnet-vault+ubuntu16.04) ...
 Processing triggers for libc-bin (2.23-0ubuntu11.3) ...
 Processing triggers for ca-certificates (20210119~16.04.1) ...
 Updating certificates in /etc/ssl/certs...
 129 added, 0 removed; done.
 Running hooks in /etc/ca-certificates/update.d...
 done.
+VAULT_ARTIFACT adduser 3.113+nmu3ubuntu4 all
+VAULT_ARTIFACT apt 1.2.35 amd64
+VAULT_ARTIFACT aspnetcore-runtime-2.1 2.1.30-1+dotnet-vault+shared.b2863fe14e763efa01e00791 amd64
+VAULT_ARTIFACT base-files 9.4ubuntu4.13 amd64
+VAULT_ARTIFACT base-passwd 3.5.39 amd64
+VAULT_ARTIFACT bash 4.3-14ubuntu1.4 amd64
+VAULT_ARTIFACT bsdutils 1:2.27.1-6ubuntu3.10 amd64
+VAULT_ARTIFACT ca-certificates 20210119~16.04.1 all
+VAULT_ARTIFACT coreutils 8.25-2ubuntu3~16.04 amd64
+VAULT_ARTIFACT dash 0.5.8-2.1ubuntu2 amd64
+VAULT_ARTIFACT debconf 1.5.58ubuntu2 all
+VAULT_ARTIFACT debianutils 4.7 amd64
+VAULT_ARTIFACT diffutils 1:3.3-3 amd64
+VAULT_ARTIFACT dotnet-host-2.1 2.1.30-1+dotnet-vault+shared.e573df13f497027cd095f505 amd64
+VAULT_ARTIFACT dotnet-hostfxr-2.1 2.1.30-1+dotnet-vault+shared.459c652583d12660b3923604 amd64
+VAULT_ARTIFACT dotnet-integration 1-1+dotnet-vault+ubuntu16.04 all
+VAULT_ARTIFACT dotnet-runtime-2.1 2.1.30-1+dotnet-vault+shared.c8f19c017c78149923a4eef1 amd64
+VAULT_ARTIFACT dotnet-runtime-deps-2.1 2.1.30-1+dotnet-vault+ubuntu16.04 amd64
+VAULT_ARTIFACT dotnet-sdk-2.1 2.1.818-1+dotnet-vault+shared.6c072960e2fa83e829dcb427 amd64
+VAULT_ARTIFACT dotnet2.1 2.1.818-1+dotnet-vault+ubuntu16.04 amd64
+VAULT_ARTIFACT dpkg 1.18.4ubuntu1.7 amd64
+VAULT_ARTIFACT e2fslibs 1.42.13-1ubuntu1.2 amd64
+VAULT_ARTIFACT e2fsprogs 1.42.13-1ubuntu1.2 amd64
+VAULT_ARTIFACT findutils 4.6.0+git+20160126-2 amd64
+VAULT_ARTIFACT gcc-5-base 5.4.0-6ubuntu1~16.04.12 amd64
+VAULT_ARTIFACT gcc-6-base 6.0.1-0ubuntu1 amd64
+VAULT_ARTIFACT gnupg 1.4.20-1ubuntu3.3 amd64
+VAULT_ARTIFACT gpgv 1.4.20-1ubuntu3.3 amd64
+VAULT_ARTIFACT grep 2.25-1~16.04.1 amd64
+VAULT_ARTIFACT gzip 1.6-4ubuntu1 amd64
+VAULT_ARTIFACT hostname 3.16ubuntu2 amd64
+VAULT_ARTIFACT init 1.29ubuntu4 amd64
+VAULT_ARTIFACT init-system-helpers 1.29ubuntu4 all
+VAULT_ARTIFACT initscripts 2.88dsf-59.3ubuntu2 amd64
+VAULT_ARTIFACT insserv 1.14.0-5ubuntu3 amd64
+VAULT_ARTIFACT jq 1.5+dfsg-1ubuntu0.1 amd64
+VAULT_ARTIFACT libacl1 2.2.52-3 amd64
+VAULT_ARTIFACT libapparmor1 2.10.95-0ubuntu2.11 amd64
+VAULT_ARTIFACT libapt-pkg5.0 1.2.35 amd64
+VAULT_ARTIFACT libasn1-8-heimdal 1.7~git20150920+dfsg-4ubuntu1.16.04.1 amd64
+VAULT_ARTIFACT libattr1 1:2.4.47-2 amd64
+VAULT_ARTIFACT libaudit-common 1:2.4.5-1ubuntu2.1 all
+VAULT_ARTIFACT libaudit1 1:2.4.5-1ubuntu2.1 amd64
+VAULT_ARTIFACT libblkid1 2.27.1-6ubuntu3.10 amd64
+VAULT_ARTIFACT libbz2-1.0 1.0.6-8ubuntu0.2 amd64
+VAULT_ARTIFACT libc-bin 2.23-0ubuntu11.3 amd64
+VAULT_ARTIFACT libc6 2.23-0ubuntu11.3 amd64
+VAULT_ARTIFACT libcap2 1:2.24-12 amd64
+VAULT_ARTIFACT libcap2-bin 1:2.24-12 amd64
+VAULT_ARTIFACT libcomerr2 1.42.13-1ubuntu1.2 amd64
+VAULT_ARTIFACT libcryptsetup4 2:1.6.6-5ubuntu2.1 amd64
+VAULT_ARTIFACT libcurl3 7.47.0-1ubuntu2.19 amd64
+VAULT_ARTIFACT libdb5.3 5.3.28-11ubuntu0.2 amd64
+VAULT_ARTIFACT libdebconfclient0 0.198ubuntu1 amd64
+VAULT_ARTIFACT libdevmapper1.02.1 2:1.02.110-1ubuntu10 amd64
+VAULT_ARTIFACT libfdisk1 2.27.1-6ubuntu3.10 amd64
+VAULT_ARTIFACT libffi6 3.2.1-4 amd64
+VAULT_ARTIFACT libgcc1 1:6.0.1-0ubuntu1 amd64
+VAULT_ARTIFACT libgcrypt20 1.6.5-2ubuntu0.6 amd64
+VAULT_ARTIFACT libgmp10 2:6.1.0+dfsg-2 amd64
+VAULT_ARTIFACT libgnutls30 3.4.10-4ubuntu1.9 amd64
+VAULT_ARTIFACT libgpg-error0 1.21-2ubuntu1 amd64
+VAULT_ARTIFACT libgssapi-krb5-2 1.13.2+dfsg-5ubuntu2.2 amd64
+VAULT_ARTIFACT libgssapi3-heimdal 1.7~git20150920+dfsg-4ubuntu1.16.04.1 amd64
+VAULT_ARTIFACT libhcrypto4-heimdal 1.7~git20150920+dfsg-4ubuntu1.16.04.1 amd64
+VAULT_ARTIFACT libheimbase1-heimdal 1.7~git20150920+dfsg-4ubuntu1.16.04.1 amd64
+VAULT_ARTIFACT libheimntlm0-heimdal 1.7~git20150920+dfsg-4ubuntu1.16.04.1 amd64
+VAULT_ARTIFACT libhogweed4 3.2-1ubuntu0.16.04.2 amd64
+VAULT_ARTIFACT libhx509-5-heimdal 1.7~git20150920+dfsg-4ubuntu1.16.04.1 amd64
+VAULT_ARTIFACT libicu55 55.1-7ubuntu0.5 amd64
+VAULT_ARTIFACT libidn11 1.32-3ubuntu1.2 amd64
+VAULT_ARTIFACT libk5crypto3 1.13.2+dfsg-5ubuntu2.2 amd64
+VAULT_ARTIFACT libkeyutils1 1.5.9-8ubuntu1 amd64
+VAULT_ARTIFACT libkmod2 22-1ubuntu5.2 amd64
+VAULT_ARTIFACT libkrb5-26-heimdal 1.7~git20150920+dfsg-4ubuntu1.16.04.1 amd64
+VAULT_ARTIFACT libkrb5-3 1.13.2+dfsg-5ubuntu2.2 amd64
+VAULT_ARTIFACT libkrb5support0 1.13.2+dfsg-5ubuntu2.2 amd64
+VAULT_ARTIFACT libldap-2.4-2 2.4.42+dfsg-2ubuntu3.13 amd64
+VAULT_ARTIFACT liblz4-1 0.0~r131-2ubuntu2 amd64
+VAULT_ARTIFACT liblzma5 5.1.1alpha+20120614-2ubuntu2 amd64
+VAULT_ARTIFACT libmount1 2.27.1-6ubuntu3.10 amd64
+VAULT_ARTIFACT libncurses5 6.0+20160213-1ubuntu1 amd64
+VAULT_ARTIFACT libncursesw5 6.0+20160213-1ubuntu1 amd64
+VAULT_ARTIFACT libnettle6 3.2-1ubuntu0.16.04.2 amd64
+VAULT_ARTIFACT libonig2 5.9.6-1ubuntu0.1 amd64
+VAULT_ARTIFACT libp11-kit0 0.23.2-5~ubuntu16.04.2 amd64
+VAULT_ARTIFACT libpam-modules 1.1.8-3.2ubuntu2.3 amd64
+VAULT_ARTIFACT libpam-modules-bin 1.1.8-3.2ubuntu2.3 amd64
+VAULT_ARTIFACT libpam-runtime 1.1.8-3.2ubuntu2.3 all
+VAULT_ARTIFACT libpam0g 1.1.8-3.2ubuntu2.3 amd64
+VAULT_ARTIFACT libpcre3 2:8.38-3.1 amd64
+VAULT_ARTIFACT libprocps4 2:3.3.10-4ubuntu2.5 amd64
+VAULT_ARTIFACT libreadline6 6.3-8ubuntu2 amd64
+VAULT_ARTIFACT libroken18-heimdal 1.7~git20150920+dfsg-4ubuntu1.16.04.1 amd64
+VAULT_ARTIFACT librtmp1 2.4+20151223.gitfa8646d-1ubuntu0.1 amd64
+VAULT_ARTIFACT libsasl2-2 2.1.26.dfsg1-14ubuntu0.2 amd64
+VAULT_ARTIFACT libsasl2-modules-db 2.1.26.dfsg1-14ubuntu0.2 amd64
+VAULT_ARTIFACT libseccomp2 2.5.1-1ubuntu1~16.04.1 amd64
+VAULT_ARTIFACT libselinux1 2.4-3build2 amd64
+VAULT_ARTIFACT libsemanage-common 2.3-1build3 all
+VAULT_ARTIFACT libsemanage1 2.3-1build3 amd64
+VAULT_ARTIFACT libsepol1 2.4-2 amd64
+VAULT_ARTIFACT libsmartcols1 2.27.1-6ubuntu3.10 amd64
+VAULT_ARTIFACT libsqlite3-0 3.11.0-1ubuntu1.5 amd64
+VAULT_ARTIFACT libss2 1.42.13-1ubuntu1.2 amd64
+VAULT_ARTIFACT libssl1.0.0 1.0.2g-1ubuntu4.20 amd64
+VAULT_ARTIFACT libstdc++6 5.4.0-6ubuntu1~16.04.12 amd64
+VAULT_ARTIFACT libsystemd0 229-4ubuntu21.31 amd64
+VAULT_ARTIFACT libtasn1-6 4.7-3ubuntu0.16.04.3 amd64
+VAULT_ARTIFACT libtinfo5 6.0+20160213-1ubuntu1 amd64
+VAULT_ARTIFACT libudev1 229-4ubuntu21.31 amd64
+VAULT_ARTIFACT libunwind8 1.1-4.1 amd64
+VAULT_ARTIFACT libusb-0.1-4 2:0.1.12-28 amd64
+VAULT_ARTIFACT libustr-1.0-1 1.0.4-5 amd64
+VAULT_ARTIFACT libuuid1 2.27.1-6ubuntu3.10 amd64
+VAULT_ARTIFACT libwind0-heimdal 1.7~git20150920+dfsg-4ubuntu1.16.04.1 amd64
+VAULT_ARTIFACT libzstd1 1.3.1+dfsg-1~ubuntu0.16.04.1 amd64
+VAULT_ARTIFACT login 1:4.2-3.1ubuntu5.4 amd64
+VAULT_ARTIFACT lsb-base 9.20160110ubuntu0.2 all
+VAULT_ARTIFACT makedev 2.3.1-93ubuntu2~ubuntu16.04.1 all
+VAULT_ARTIFACT mawk 1.3.3-17ubuntu2 amd64
+VAULT_ARTIFACT mount 2.27.1-6ubuntu3.10 amd64
+VAULT_ARTIFACT multiarch-support 2.23-0ubuntu11.3 amd64
+VAULT_ARTIFACT ncurses-base 6.0+20160213-1ubuntu1 all
+VAULT_ARTIFACT ncurses-bin 6.0+20160213-1ubuntu1 amd64
+VAULT_ARTIFACT openssl 1.0.2g-1ubuntu4.20 amd64
+VAULT_ARTIFACT passwd 1:4.2-3.1ubuntu5.4 amd64
+VAULT_ARTIFACT perl-base 5.22.1-9ubuntu0.9 amd64
+VAULT_ARTIFACT procps 2:3.3.10-4ubuntu2.5 amd64
+VAULT_ARTIFACT readline-common 6.3-8ubuntu2 all
+VAULT_ARTIFACT sed 4.2.2-7 amd64
+VAULT_ARTIFACT sensible-utils 0.0.9ubuntu0.16.04.1 all
+VAULT_ARTIFACT systemd 229-4ubuntu21.31 amd64
+VAULT_ARTIFACT systemd-sysv 229-4ubuntu21.31 amd64
+VAULT_ARTIFACT sysv-rc 2.88dsf-59.3ubuntu2 all
+VAULT_ARTIFACT sysvinit-utils 2.88dsf-59.3ubuntu2 amd64
+VAULT_ARTIFACT tar 1.28-2.1ubuntu0.2 amd64
+VAULT_ARTIFACT tzdata 2021a-0ubuntu0.16.04 all
+VAULT_ARTIFACT ubuntu-keyring 2012.05.19.1 all
+VAULT_ARTIFACT util-linux 2.27.1-6ubuntu3.10 amd64
+VAULT_ARTIFACT zlib1g 1:1.2.8.dfsg-2ubuntu4.3 amd64
+VAULT_BASH_LAYOUT bd3e291ebdb3f773a303a82a7e481f5f925771a2f251f382df0552bffeda4e84
 
 VAULT_STAGE install pass
 
@@ -343,7 +496,7 @@ The template "Console Application" was created successfully.
 VAULT_STAGE template pass
 
 VAULT_STAGE restore start
-  Restore completed in 1.37 sec for /application-test/application-test.csproj.
+  Restore completed in 1.41 sec for /application-test/application-test.csproj.
 
 VAULT_STAGE restore pass
 
@@ -357,7 +510,7 @@ Build succeeded.
     0 Warning(s)
     0 Error(s)
 
-Time Elapsed 00:00:02.20
+Time Elapsed 00:00:02.73
 
 VAULT_STAGE build pass
 
@@ -379,23 +532,24 @@ VAULT_STAGE runtime-only start
 dpkg: warning: ignoring request to remove dotnet-common which isn't installed
 dpkg: warning: ignoring request to remove dotnet-host which isn't installed
 (Reading database ... 8307 files and directories currently installed.)
-Removing dotnet-sdk-2.1 (2.1.818-1+dotnet-vault+ubuntu16.04) ...
-Purging configuration files for dotnet-sdk-2.1 (2.1.818-1+dotnet-vault+ubuntu16.04) ...
+Removing dotnet2.1 (2.1.818-1+dotnet-vault+ubuntu16.04) ...
+Removing dotnet-sdk-2.1 (2.1.818-1+dotnet-vault+shared.6c072960e2fa83e829dcb427) ...
+Purging configuration files for dotnet-sdk-2.1 (2.1.818-1+dotnet-vault+shared.6c072960e2fa83e829dcb427) ...
 dpkg: warning: while removing dotnet-sdk-2.1, directory '/usr/lib/dotnet/.packages/dotnet-sdk-2.1/sdk' not empty so not removed
-Removing aspnetcore-runtime-2.1 (2.1.30-1+dotnet-vault+ubuntu16.04) ...
-Purging configuration files for aspnetcore-runtime-2.1 (2.1.30-1+dotnet-vault+ubuntu16.04) ...
+Removing aspnetcore-runtime-2.1 (2.1.30-1+dotnet-vault+shared.b2863fe14e763efa01e00791) ...
+Purging configuration files for aspnetcore-runtime-2.1 (2.1.30-1+dotnet-vault+shared.b2863fe14e763efa01e00791) ...
 vault-probe-ok
 
 VAULT_STAGE runtime-only pass
 
 VAULT_STAGE purge start
 (Reading database ... 7405 files and directories currently installed.)
-Removing dotnet-runtime-2.1 (2.1.30-1+dotnet-vault+ubuntu16.04) ...
-Purging configuration files for dotnet-runtime-2.1 (2.1.30-1+dotnet-vault+ubuntu16.04) ...
-Removing dotnet-hostfxr-2.1 (2.1.30-1+dotnet-vault+ubuntu16.04) ...
-Purging configuration files for dotnet-hostfxr-2.1 (2.1.30-1+dotnet-vault+ubuntu16.04) ...
-Removing dotnet-host-2.1 (2.1.30-1+dotnet-vault+ubuntu16.04) ...
-Purging configuration files for dotnet-host-2.1 (2.1.30-1+dotnet-vault+ubuntu16.04) ...
+Removing dotnet-runtime-2.1 (2.1.30-1+dotnet-vault+shared.c8f19c017c78149923a4eef1) ...
+Purging configuration files for dotnet-runtime-2.1 (2.1.30-1+dotnet-vault+shared.c8f19c017c78149923a4eef1) ...
+Removing dotnet-hostfxr-2.1 (2.1.30-1+dotnet-vault+shared.459c652583d12660b3923604) ...
+Purging configuration files for dotnet-hostfxr-2.1 (2.1.30-1+dotnet-vault+shared.459c652583d12660b3923604) ...
+Removing dotnet-host-2.1 (2.1.30-1+dotnet-vault+shared.e573df13f497027cd095f505) ...
+Purging configuration files for dotnet-host-2.1 (2.1.30-1+dotnet-vault+shared.e573df13f497027cd095f505) ...
 dpkg: warning: while removing dotnet-host-2.1, directory '/usr/lib/dotnet/.packages' not empty so not removed
 Removing dotnet-runtime-deps-2.1 (2.1.30-1+dotnet-vault+ubuntu16.04) ...
 Removing dotnet-integration (1-1+dotnet-vault+ubuntu16.04) ...
@@ -546,4 +700,4 @@ SUPPORT_URL="http://help.ubuntu.com/"
 BUG_REPORT_URL="http://bugs.launchpad.net/ubuntu/"
 VERSION_CODENAME=xenial
 UBUNTU_CODENAME=xenial
-Linux aa17c3af19c2 7.0.0-44-generic #44-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov  6 02:38:04 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+Linux 474c89ed0041 7.0.0-44-generic #44-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov  6 02:38:04 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux

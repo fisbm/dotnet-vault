@@ -45,10 +45,10 @@
 
   <section id="apt-setup" class="home-section" aria-labelledby="apt-title">
     <h2 id="apt-title">Set up the Vault in APT</h2>
-    <p>All listed suites publish an <code>amd64</code> index. Suites marked with an asterisk also publish <code>arm64</code> and <code>armhf</code> indexes.</p>
+    <p>Each Debian and Ubuntu suite below publishes <code>amd64</code>, <code>arm64</code>, and <code>armhf</code> indexes.</p>
     <ul>
-      <li><strong>Debian</strong> <code>debian9</code>, <code>debian10</code>*, <code>debian11</code>, <code>debian12</code>*, <code>debian13</code>*</li>
-      <li><strong>Ubuntu</strong> <code>ubuntu16.04</code>, <code>ubuntu18.04</code>, <code>ubuntu20.04</code>, <code>ubuntu22.04</code>, <code>ubuntu24.04</code>*, <code>ubuntu26.04</code>*</li>
+      <li><strong>Debian</strong> <code>debian9</code>, <code>debian10</code>, <code>debian11</code>, <code>debian12</code>, <code>debian13</code></li>
+      <li><strong>Ubuntu</strong> <code>ubuntu16.04</code>, <code>ubuntu18.04</code>, <code>ubuntu20.04</code>, <code>ubuntu22.04</code>, <code>ubuntu24.04</code>, <code>ubuntu26.04</code></li>
       <li><strong>Ubuntu 16.04 portable profile</strong> <code>ubuntu16.04portable</code> for .NET Core 2.0 on <code>amd64</code></li>
     </ul>
     <p>Package availability varies by suite and architecture. See the <a href="compatibility.html">compatibility matrix</a> for tested combinations.</p>
@@ -138,7 +138,7 @@ sudo apt-get install --no-install-recommends jq</code></pre>
         </ul>
         <p>Use <code>--format modern</code> or <code>--format legacy</code> to choose the source format, and <code>--suite</code> to specify a suite yourself. You can use either flag on its own.</p>
         <pre><code>sudo sh ./install.sh --format legacy --suite debian13</code></pre>
-        <p>For .NET Core 2.0 on Ubuntu 16.04 amd64, select the portable profile with <code>--suite ubuntu16.04portable</code>.</p>
+        <p>The standard Ubuntu 16.04 suite includes .NET Core 2.0 on amd64. To use the portable build, pass <code>--suite ubuntu16.04portable</code>.</p>
         <p>By default the script also prefers Vault .NET packages over Debian and Ubuntu builds. The Vault priority of 1001 permits downgrades. Pass <code>--no-deprioritize</code> to skip writing these preferences. See <a href="#apt-priority">Deprioritize distro .NET packages</a> for the rules.</p>
         <p>To remove the Vault from APT, run the command below. It removes the Vault source and its preference file. Installed SDKs and runtimes stay in place.</p>
         <pre><code>sudo sh ./install.sh --remove</code></pre>

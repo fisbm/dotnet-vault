@@ -25,6 +25,7 @@
   <div class="stat"><strong>198</strong>Failed</div>
   <div class="stat"><strong>0</strong>Incomplete / blocked</div>
   <div class="stat"><strong>0</strong>Not tested</div>
+  <div class="stat"><strong>0</strong>No published SDK</div>
 </div>
 <div class="note">A pass applies to the recorded workload and package bytes, not every .NET application. Cross-distro installation failures may reflect package dependencies. Containers share their host kernel; native and emulated execution are identified in each result.</div>
 <div class="legend">
@@ -55,7 +56,7 @@
     <label>Filter OS <input id="filter" type="search" placeholder="e.g. debian13 or ubuntu"></label>
   </div>
 </div>
-<p>Each cell shows a candidate built and tested at package revision 1. Passes qualify for signed APT release validation. Open a result to read its exact SDK version, test stages, and log.</p>
+<p>Passing SDKs are available from the signed revision 1 APT suite for their OS and architecture. Open a result for the exact packages and log. Failed cells show candidate qualification logs. A dash means no SDK is available.</p>
 <p class="meta">Architecture <a href="#amd64">AMD64</a> · <a href="#arm64">ARM64</a> · <a href="#armhf">ARM32 (armhf)</a></p>
 <section id="amd64">
   <h3>AMD64</h3>
@@ -928,7 +929,7 @@
 </div>
 <p class="meta" hidden>No results match these filters.</p>
 </section>
-<p class="meta">Generated 2026-12-01T10:02:11.530374+00:00. Latest supplied result per case; dates are shown in tested cells. <a href="results.json">Download public results JSON</a>.</p>
+<p class="meta">Generated 2026-12-01T16:35:37.463198+00:00. Latest supplied result per case; dates are shown in tested cells. <a href="results.json">Download public results JSON</a>.</p>
 <section class="panel">
   <h2>About this archive</h2>
   <p>Dotnet Vault packages Microsoft’s upstream .NET SDK and runtime tarballs for Debian-family systems, including legacy and preview releases. These observations do not change upstream support or end-of-life status.</p>
