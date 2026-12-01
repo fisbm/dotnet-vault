@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Observed Debian and Ubuntu compatibility with reproducible test evidence.">
+  <title>ubuntu24.04-amd64 / ubuntu24.04-sdk1.1-r1-baseline · Dotnet Vault</title>
+  <link rel="icon" href="../favicon.ico">
+  <link rel="stylesheet" href="../site.css">
+  <script defer src="../site.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <a href="/">Dotnet Vault</a>
+  <nav aria-label="Main navigation">
+    <a href="../compatibility.html">Compatibility</a>
+  </nav>
+</header>
+<main>
+<p><a href="../compatibility.html">Back to compatibility</a></p>
+<div class="eyebrow">Test evidence</div>
+<h1>ubuntu24.04-amd64</h1>
+<p class="intro">ubuntu24.04-sdk1.1-r1-baseline</p>
+<span class="badge failed">Fail</span>
+<div class="note">The test stopped at install. Later stages may not have run. An installation failure can be a distro-specific package dependency mismatch; it does not by itself establish that upstream .NET cannot run on this OS.</div>
+<div class="detail-grid">
+  <section class="panel">
+    <h2>What was tested</h2>
+    <dl>
+      <dt>Scope</dt>
+      <dd>legacy-compiler</dd>
+      <dt>Recorded at</dt>
+      <dd>2026-12-01T09:01:09.680259+00:00</dd>
+      <dt>Execution</dt>
+      <dd>native</dd>
+      <dt>Expected SDK</dt>
+      <dd>1.1.14</dd>
+      <dt>Image ID</dt>
+      <dd>sha256:fe81560990fae86dc4743202b2cb4d3df98d0bcf949173cecef15ce1127ef852</dd>
+    </dl>
+  </section>
+  <section class="panel">
+    <h2>Stage results</h2>
+    <table>
+      <tbody>
+        <tr><th>apt</th><td><span class="badge pass">Pass</span></td></tr>
+        <tr><th>install</th><td><span class="badge failed">Fail</span></td></tr>
+        <tr><th>host</th><td><span class="badge not-run">Not tested</span></td></tr>
+        <tr><th>template</th><td><span class="badge not-run">Not tested</span></td></tr>
+        <tr><th>restore</th><td><span class="badge not-run">Not tested</span></td></tr>
+        <tr><th>build</th><td><span class="badge not-run">Not tested</span></td></tr>
+        <tr><th>run</th><td><span class="badge not-run">Not tested</span></td></tr>
+        <tr><th>publish</th><td><span class="badge not-run">Not tested</span></td></tr>
+        <tr><th>runtime-only</th><td><span class="badge not-run">Not tested</span></td></tr>
+        <tr><th>purge</th><td><span class="badge not-run">Not tested</span></td></tr>
+      </tbody>
+    </table>
+  </section>
+</div>
+<h2>Package evidence</h2>
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr><th>Package</th><th>Version</th><th>SHA-256</th></tr>
+    </thead>
+    <tbody>
+      <tr><th>dotnet-host-1.1</th><td>1.1.13-1+dotnet-vault+ubuntu24.04</td><td><code>e3de8129bd11daf4883b1c405a766c6a42b3ca0685971b1e515ee0ce057568f9</code></td></tr>
+      <tr><th>dotnet-hostfxr-1.1</th><td>1.1.13-1+dotnet-vault+ubuntu24.04</td><td><code>1abfe5084e646a0298f259283207c8ba06744160daad52f140c4ba19fe05eb53</code></td></tr>
+      <tr><th>dotnet-integration</th><td>1-1+dotnet-vault+ubuntu24.04</td><td><code>f14d774912868266d3126a055672129ae41b3c457db1642ff90ff709d395c894</code></td></tr>
+      <tr><th>dotnet-runtime-1.0</th><td>1.0.16-1+dotnet-vault+ubuntu24.04</td><td><code>c234ba17b1707d36dbf631f70b95b3f86c40e59e77ef0303b503d016c5cd8a69</code></td></tr>
+      <tr><th>dotnet-runtime-1.1</th><td>1.1.13-1+dotnet-vault+ubuntu24.04</td><td><code>1dd6dbec3121c6483a2285ed8e433bd5b7986505c3f15bb2ec63848480612d4b</code></td></tr>
+      <tr><th>dotnet-runtime-deps-1.1</th><td>1.1.13-1+dotnet-vault+ubuntu24.04</td><td><code>18a345b7d380118fa4defb9950455656df78a362130cd736958a6d714c14a722</code></td></tr>
+      <tr><th>dotnet-sdk-1.1</th><td>1.1.14-1+dotnet-vault+ubuntu24.04</td><td><code>1d96e55768ccb0b55b12a3efc4ad7928ba7ca95472a7bd34d47d51a7101a2ca6</code></td></tr>
+    </tbody>
+  </table>
+</div>
+<h2>Execution log</h2>
+<p><a href="../logs/8235cdabdee73920a9cb2ffb.txt">Open plain-text log</a> · Local paths and configured private values are redacted.</p>
+<pre>
+VAULT_STAGE apt start
+Get:1 http://archive.ubuntu.com/ubuntu noble InRelease [256 kB]
+Get:2 http://security.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+Get:3 http://archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+Get:4 http://archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+Get:5 http://security.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [55.6 kB]
+Get:6 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages [1536 kB]
+Get:7 http://archive.ubuntu.com/ubuntu noble/universe amd64 Packages [19.3 MB]
+Get:8 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [2316 kB]
+Get:9 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1576 kB]
+Get:10 http://archive.ubuntu.com/ubuntu noble/restricted amd64 Packages [117 kB]
+Get:11 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages [1808 kB]
+Get:12 http://archive.ubuntu.com/ubuntu noble/multiverse amd64 Packages [331 kB]
+Get:13 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1862 kB]
+Get:14 http://archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [61.7 kB]
+Get:15 http://archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2438 kB]
+Get:16 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [2195 kB]
+Get:17 http://archive.ubuntu.com/ubuntu noble-backports/universe amd64 Packages [36.3 kB]
+Get:18 http://archive.ubuntu.com/ubuntu noble-backports/multiverse amd64 Packages [669 B]
+Get:19 http://archive.ubuntu.com/ubuntu noble-backports/main amd64 Packages [49.0 kB]
+Fetched 34.3 MB in 2s (20.1 MB/s)
+Reading package lists...
+
+VAULT_STAGE apt pass
+
+VAULT_STAGE install start
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Some packages could not be installed. This may mean that you have
+requested an impossible situation or if you are using the unstable
+distribution that some required packages have not yet been created
+or been moved out of Incoming.
+The following information may help to resolve the situation:
+
+The following packages have unmet dependencies:
+ dotnet-runtime-deps-1.1 : Depends: libcurl3 but it is not installable
+                           Depends: libssl1.0.0 but it is not installable
+E: Unable to correct problems, you have held broken packages.
+apt 2.8.3 amd64
+base-files 13ubuntu10.5 amd64
+base-passwd 3.6.3build1 amd64
+bash 5.2.21-2ubuntu4 amd64
+bsdutils 1:2.39.3-9ubuntu6.6 amd64
+coreutils 9.4-3ubuntu6.3 amd64
+dash 0.5.12-6ubuntu5 amd64
+debconf 1.5.86ubuntu1 all
+debianutils 5.17build1 amd64
+diffutils 1:3.10-1ubuntu0.1 amd64
+dpkg 1.22.6ubuntu6.6 amd64
+e2fsprogs 1.47.0-2.4~exp1ubuntu4.1 amd64
+findutils 4.9.0-5build1 amd64
+gcc-14-base 14.2.0-4ubuntu2~24.04.1 amd64
+gpgv 2.4.4-2ubuntu17.6 amd64
+grep 3.11-4build1 amd64
+gzip 1.12-1ubuntu3.2 amd64
+hostname 3.23+nmu2ubuntu2 amd64
+init-system-helpers 1.66ubuntu1 all
+libacl1 2.3.2-1build1.1 amd64
+libapt-pkg6.0t64 2.8.3 amd64
+libassuan0 2.5.6-1build1 amd64
+libattr1 1:2.5.2-1ubuntu0.1 amd64
+libaudit-common 1:3.1.2-2.1ubuntu0.1 all
+libaudit1 1:3.1.2-2.1ubuntu0.1 amd64
+libblkid1 2.39.3-9ubuntu6.6 amd64
+libbz2-1.0 1.0.8-5.1ubuntu0.1 amd64
+libc-bin 2.39-0ubuntu8.9 amd64
+libc6 2.39-0ubuntu8.9 amd64
+libcap-ng0 0.8.4-2build2 amd64
+libcap2 1:2.66-5ubuntu2.4 amd64
+libcom-err2 1.47.0-2.4~exp1ubuntu4.1 amd64
+libcrypt1 1:4.4.36-4build1 amd64
+libdb5.3t64 5.3.28+dfsg2-7 amd64
+libdebconfclient0 0.271ubuntu3 amd64
+libext2fs2t64 1.47.0-2.4~exp1ubuntu4.1 amd64
+libffi8 3.4.6-1build1 amd64
+libgcc-s1 14.2.0-4ubuntu2~24.04.1 amd64
+libgcrypt20 1.10.3-2ubuntu0.2 amd64
+libgmp10 2:6.3.0+dfsg-2ubuntu6.1 amd64
+libgnutls30t64 3.8.3-1.1ubuntu3.6 amd64
+libgpg-error0 1.47-3build2.1 amd64
+libhogweed6t64 3.9.1-2.2build1.1 amd64
+libidn2-0 2.3.7-2build1.1 amd64
+liblz4-1 1.9.4-1build1.1 amd64
+liblzma5 5.6.1+really5.4.5-1ubuntu0.4 amd64
+libmd0 1.1.0-2build1.1 amd64
+libmount1 2.39.3-9ubuntu6.6 amd64
+libncursesw6 6.4+20240113-1ubuntu2.2 amd64
+libnettle8t64 3.9.1-2.2build1.1 amd64
+libnpth0t64 1.6-3.1build1 amd64
+libp11-kit0 0.25.3-4ubuntu2.2 amd64
+libpam-modules 1.5.3-5ubuntu5.7 amd64
+libpam-modules-bin 1.5.3-5ubuntu5.7 amd64
+libpam-runtime 1.5.3-5ubuntu5.7 all
+libpam0g 1.5.3-5ubuntu5.7 amd64
+libpcre2-8-0 10.42-4ubuntu2.1 amd64
+libproc2-0 2:4.0.4-4ubuntu3.3 amd64
+libseccomp2 2.5.5-1ubuntu3.1 amd64
+libselinux1 3.5-2ubuntu2.1 amd64
+libsemanage-common 3.5-1build5 all
+libsemanage2 3.5-1build5 amd64
+libsepol2 3.5-2build1 amd64
+libsmartcols1 2.39.3-9ubuntu6.6 amd64
+libss2 1.47.0-2.4~exp1ubuntu4.1 amd64
+libssl3t64 3.0.13-0ubuntu3.16 amd64
+libstdc++6 14.2.0-4ubuntu2~24.04.1 amd64
+libsystemd0 255.4-1ubuntu8.18 amd64
+libtasn1-6 4.19.0-3ubuntu0.24.04.2 amd64
+libtinfo6 6.4+20240113-1ubuntu2.2 amd64
+libudev1 255.4-1ubuntu8.18 amd64
+libunistring5 1.1-2build1.1 amd64
+libuuid1 2.39.3-9ubuntu6.6 amd64
+libxxhash0 0.8.2-2build1 amd64
+libzstd1 1.5.5+dfsg2-2build1.1 amd64
+login 1:4.13+dfsg1-4ubuntu3.2 amd64
+logsave 1.47.0-2.4~exp1ubuntu4.1 amd64
+mawk 1.3.4.20240123-1build1 amd64
+mount 2.39.3-9ubuntu6.6 amd64
+ncurses-base 6.4+20240113-1ubuntu2.2 all
+ncurses-bin 6.4+20240113-1ubuntu2.2 amd64
+passwd 1:4.13+dfsg1-4ubuntu3.2 amd64
+perl-base 5.38.2-3.2ubuntu0.6 amd64
+procps 2:4.0.4-4ubuntu3.3 amd64
+sed 4.9-2ubuntu0.24.04.1 amd64
+sensible-utils 0.0.22 all
+sysvinit-utils 3.08-6ubuntu3 amd64
+tar 1.35+dfsg-3ubuntu0.4 amd64
+ubuntu-keyring 2023.11.28.1 all
+unminimize 0.2.1 amd64
+util-linux 2.39.3-9ubuntu6.6 amd64
+zlib1g 1:1.3.dfsg-3.1ubuntu2.3 amd64
+PRETTY_NAME=&quot;Ubuntu 24.04.5 LTS&quot;
+NAME=&quot;Ubuntu&quot;
+VERSION_ID=&quot;24.04&quot;
+VERSION=&quot;24.04.5 LTS (Noble Numbat)&quot;
+VERSION_CODENAME=noble
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL=&quot;https://www.ubuntu.com/&quot;
+SUPPORT_URL=&quot;https://help.ubuntu.com/&quot;
+BUG_REPORT_URL=&quot;https://bugs.launchpad.net/ubuntu/&quot;
+PRIVACY_POLICY_URL=&quot;https://www.ubuntu.com/legal/terms-and-policies/privacy-policy&quot;
+UBUNTU_CODENAME=noble
+LOGO=ubuntu-logo
+Linux 9a39f1b3cbfc 7.0.0-44-generic #44-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov  6 02:38:04 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+</pre>
+</main>
+<footer>Observed test evidence, not a general support guarantee. Packages preserve upstream lifecycle status.</footer>
+</body>
+</html>

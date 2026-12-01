@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Observed Debian and Ubuntu compatibility with reproducible test evidence.">
+  <title>debian10-arm64 / debian10-arm64-sdk2.2-r1-baseline · Dotnet Vault</title>
+  <link rel="icon" href="../favicon.ico">
+  <link rel="stylesheet" href="../site.css">
+  <script defer src="../site.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <a href="/">Dotnet Vault</a>
+  <nav aria-label="Main navigation">
+    <a href="../compatibility.html">Compatibility</a>
+  </nav>
+</header>
+<main>
+<p><a href="../compatibility.html">Back to compatibility</a></p>
+<div class="eyebrow">Test evidence</div>
+<h1>debian10-arm64</h1>
+<p class="intro">debian10-arm64-sdk2.2-r1-baseline</p>
+<span class="badge failed">Fail</span>
+<div class="note">The test stopped at build. Later stages may not have run. An installation failure can be a distro-specific package dependency mismatch; it does not by itself establish that upstream .NET cannot run on this OS.</div>
+<div class="detail-grid">
+  <section class="panel">
+    <h2>What was tested</h2>
+    <dl>
+      <dt>Scope</dt>
+      <dd>console-native-libraries</dd>
+      <dt>Recorded at</dt>
+      <dd>2026-12-01T09:04:16.788996+00:00</dd>
+      <dt>Execution</dt>
+      <dd>native</dd>
+      <dt>Expected SDK</dt>
+      <dd>2.2.402</dd>
+      <dt>Image ID</dt>
+      <dd>sha256:fba020fe61e2b15959ef887ea67c7fc61f77943d074889debe8d92e29402191f</dd>
+    </dl>
+  </section>
+  <section class="panel">
+    <h2>Stage results</h2>
+    <table>
+      <tbody>
+        <tr><th>apt</th><td><span class="badge pass">Pass</span></td></tr>
+        <tr><th>install</th><td><span class="badge pass">Pass</span></td></tr>
+        <tr><th>host</th><td><span class="badge pass">Pass</span></td></tr>
+        <tr><th>template</th><td><span class="badge pass">Pass</span></td></tr>
+        <tr><th>restore</th><td><span class="badge pass">Pass</span></td></tr>
+        <tr><th>build</th><td><span class="badge failed">Fail</span></td></tr>
+        <tr><th>run</th><td><span class="badge not-run">Not tested</span></td></tr>
+        <tr><th>publish</th><td><span class="badge not-run">Not tested</span></td></tr>
+        <tr><th>runtime-only</th><td><span class="badge not-run">Not tested</span></td></tr>
+        <tr><th>purge</th><td><span class="badge not-run">Not tested</span></td></tr>
+      </tbody>
+    </table>
+  </section>
+</div>
+<h2>Package evidence</h2>
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr><th>Package</th><th>Version</th><th>SHA-256</th></tr>
+    </thead>
+    <tbody>
+      <tr><th>dotnet-host-2.2</th><td>2.2.8-1+dotnet-vault+debian10</td><td><code>a2aa7c82f95d76df1d228ac8e4cf347b5e7b4b51193d2909fc9e04c36b795943</code></td></tr>
+      <tr><th>dotnet-hostfxr-2.2</th><td>2.2.8-1+dotnet-vault+debian10</td><td><code>9665e637481cb207e67daa31caa7609d77c34a8ee772948564b29bb8418a7a38</code></td></tr>
+      <tr><th>dotnet-integration</th><td>1-1+dotnet-vault+debian10</td><td><code>9121bfc95cd666cefedefd79fc5958004e6ee5def1b89fec4d721684b0fd7b95</code></td></tr>
+      <tr><th>dotnet-runtime-2.2</th><td>2.2.8-1+dotnet-vault+debian10</td><td><code>5f5d0019268c3ac5bf983f125f4c7a76b24fe089bfa96cc8518265442b3a0f36</code></td></tr>
+      <tr><th>dotnet-runtime-deps-2.2</th><td>2.2.8-1+dotnet-vault+debian10</td><td><code>a274398345ec296f39d60bb93a9dc96b1fa5274bd2f45637133823e9bfc4e055</code></td></tr>
+      <tr><th>dotnet-sdk-2.2</th><td>2.2.402-1+dotnet-vault+debian10</td><td><code>3df6e30ce13ed0cf2fce6eb04fdd73bf18b466430be609cc4bb985718e988d02</code></td></tr>
+    </tbody>
+  </table>
+</div>
+<h2>Execution log</h2>
+<p><a href="../logs/19534886ee53b6671f67a0f1.txt">Open plain-text log</a> · Local paths and configured private values are redacted.</p>
+<pre>
+VAULT_STAGE apt start
+Get:1 http://archive.debian.org/debian buster InRelease [122 kB]
+Get:2 http://archive.debian.org/debian-security buster/updates InRelease [34.8 kB]
+Get:3 http://archive.debian.org/debian buster/main arm64 Packages [7737 kB]
+Get:4 http://archive.debian.org/debian-security buster/updates/main arm64 Packages [600 kB]
+Fetched 8494 kB in 2s (3717 kB/s)
+Reading package lists...
+
+VAULT_STAGE apt pass
+
+VAULT_STAGE install start
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  ca-certificates jq libcurl4 libgssapi-krb5-2 libicu63 libjq1 libk5crypto3
+  libkeyutils1 libkrb5-3 libkrb5support0 libldap-2.4-2 libldap-common
+  libnghttp2-14 libonig5 libpsl5 librtmp1 libsasl2-2 libsasl2-modules-db
+  libssh2-1 libssl1.1 libunwind8 openssl
+Suggested packages:
+  krb5-doc krb5-user
+Recommended packages:
+  krb5-locales publicsuffix libsasl2-modules
+The following NEW packages will be installed:
+  ca-certificates dotnet-host-2.2 dotnet-hostfxr-2.2 dotnet-integration
+  dotnet-runtime-2.2 dotnet-runtime-deps-2.2 dotnet-sdk-2.2 jq libcurl4
+  libgssapi-krb5-2 libicu63 libjq1 libk5crypto3 libkeyutils1 libkrb5-3
+  libkrb5support0 libldap-2.4-2 libldap-common libnghttp2-14 libonig5 libpsl5
+  librtmp1 libsasl2-2 libsasl2-modules-db libssh2-1 libssl1.1 libunwind8
+  openssl
+0 upgraded, 28 newly installed, 0 to remove and 2 not upgraded.
+Need to get 12.8 MB/152 MB of archives.
+After this operation, 398 MB of additional disk space will be used.
+Get:1 /packages/dotnet-integration_1-1+dotnet-vault+debian10_all.deb dotnet-integration all 1-1+dotnet-vault+debian10 [12.9 kB]
+Get:2 /packages/dotnet-runtime-deps-2.2_2.2.8-1+dotnet-vault+debian10_arm64.deb dotnet-runtime-deps-2.2 arm64 2.2.8-1+dotnet-vault+debian10 [1656 B]
+Get:3 /packages/dotnet-host-2.2_2.2.8-1+dotnet-vault+debian10_arm64.deb dotnet-host-2.2 arm64 2.2.8-1+dotnet-vault+debian10 [58.0 kB]
+Get:4 http://archive.debian.org/debian-security buster/updates/main arm64 libssl1.1 arm64 1.1.1n-0+deb10u6 [1395 kB]
+Get:5 /packages/dotnet-hostfxr-2.2_2.2.8-1+dotnet-vault+debian10_arm64.deb dotnet-hostfxr-2.2 arm64 2.2.8-1+dotnet-vault+debian10 [485 kB]
+Get:6 http://archive.debian.org/debian buster/main arm64 libkeyutils1 arm64 1.6-6 [14.9 kB]
+Get:7 http://archive.debian.org/debian-security buster/updates/main arm64 libkrb5support0 arm64 1.17-3+deb10u6 [65.2 kB]
+Get:8 http://archive.debian.org/debian-security buster/updates/main arm64 libk5crypto3 arm64 1.17-3+deb10u6 [123 kB]
+Get:9 http://archive.debian.org/debian-security buster/updates/main arm64 libkrb5-3 arm64 1.17-3+deb10u6 [351 kB]
+Get:10 http://archive.debian.org/debian-security buster/updates/main arm64 libgssapi-krb5-2 arm64 1.17-3+deb10u6 [150 kB]
+Get:11 http://archive.debian.org/debian-security buster/updates/main arm64 openssl arm64 1.1.1n-0+deb10u6 [834 kB]
+Get:12 http://archive.debian.org/debian buster/main arm64 ca-certificates all 20200601~deb10u2 [166 kB]
+Get:13 http://archive.debian.org/debian buster/main arm64 libonig5 arm64 6.9.1-1 [163 kB]
+Get:14 http://archive.debian.org/debian buster/main arm64 libjq1 arm64 1.5+dfsg-2+b1 [103 kB]
+Get:15 http://archive.debian.org/debian buster/main arm64 jq arm64 1.5+dfsg-2+b1 [58.7 kB]
+Get:16 http://archive.debian.org/debian buster/main arm64 libsasl2-modules-db arm64 2.1.27+dfsg-1+deb10u2 [69.4 kB]
+Get:17 http://archive.debian.org/debian buster/main arm64 libsasl2-2 arm64 2.1.27+dfsg-1+deb10u2 [105 kB]
+Get:18 http://archive.debian.org/debian buster/main arm64 libldap-common all 2.4.47+dfsg-3+deb10u7 [90.1 kB]
+Get:19 http://archive.debian.org/debian buster/main arm64 libldap-2.4-2 arm64 2.4.47+dfsg-3+deb10u7 [216 kB]
+Get:20 http://archive.debian.org/debian-security buster/updates/main arm64 libnghttp2-14 arm64 1.36.0-2+deb10u3 [82.9 kB]
+Get:21 http://archive.debian.org/debian buster/main arm64 libpsl5 arm64 0.20.2-2 [53.6 kB]
+Get:22 http://archive.debian.org/debian buster/main arm64 librtmp1 arm64 2.4+20151223.gitfa8646d.1-2 [55.7 kB]
+Get:23 http://archive.debian.org/debian-security buster/updates/main arm64 libssh2-1 arm64 1.8.0-2.1+deb10u1 [136 kB]
+Get:24 http://archive.debian.org/debian-security buster/updates/main arm64 libcurl4 arm64 7.64.0-4+deb10u9 [315 kB]
+Get:25 http://archive.debian.org/debian buster/main arm64 libicu63 arm64 63.1-6+deb10u3 [8154 kB]
+Get:26 http://archive.debian.org/debian buster/main arm64 libunwind8 arm64 1.2.1-10~deb10u1 [50.6 kB]
+Get:27 /packages/dotnet-runtime-2.2_2.2.8-1+dotnet-vault+debian10_arm64.deb dotnet-runtime-2.2 arm64 2.2.8-1+dotnet-vault+debian10 [59.8 MB]
+Get:28 /packages/dotnet-sdk-2.2_2.2.402-1+dotnet-vault+debian10_arm64.deb dotnet-sdk-2.2 arm64 2.2.402-1+dotnet-vault+debian10 [79.2 MB]
+debconf: delaying package configuration, since apt-utils is not installed
+Fetched 12.8 MB in 2s (7203 kB/s)
+Selecting previously unselected package libssl1.1:arm64.
+(Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 6643 files and directories currently installed.)
+Preparing to unpack .../00-libssl1.1_1.1.1n-0+deb10u6_arm64.deb ...
+Unpacking libssl1.1:arm64 (1.1.1n-0+deb10u6) ...
+Selecting previously unselected package libkeyutils1:arm64.
+Preparing to unpack .../01-libkeyutils1_1.6-6_arm64.deb ...
+Unpacking libkeyutils1:arm64 (1.6-6) ...
+Selecting previously unselected package libkrb5support0:arm64.
+Preparing to unpack .../02-libkrb5support0_1.17-3+deb10u6_arm64.deb ...
+Unpacking libkrb5support0:arm64 (1.17-3+deb10u6) ...
+Selecting previously unselected package libk5crypto3:arm64.
+Preparing to unpack .../03-libk5crypto3_1.17-3+deb10u6_arm64.deb ...
+Unpacking libk5crypto3:arm64 (1.17-3+deb10u6) ...
+Selecting previously unselected package libkrb5-3:arm64.
+Preparing to unpack .../04-libkrb5-3_1.17-3+deb10u6_arm64.deb ...
+Unpacking libkrb5-3:arm64 (1.17-3+deb10u6) ...
+Selecting previously unselected package libgssapi-krb5-2:arm64.
+Preparing to unpack .../05-libgssapi-krb5-2_1.17-3+deb10u6_arm64.deb ...
+Unpacking libgssapi-krb5-2:arm64 (1.17-3+deb10u6) ...
+Selecting previously unselected package openssl.
+Preparing to unpack .../06-openssl_1.1.1n-0+deb10u6_arm64.deb ...
+Unpacking openssl (1.1.1n-0+deb10u6) ...
+Selecting previously unselected package ca-certificates.
+Preparing to unpack .../07-ca-certificates_20200601~deb10u2_all.deb ...
+Unpacking ca-certificates (20200601~deb10u2) ...
+Selecting previously unselected package libonig5:arm64.
+Preparing to unpack .../08-libonig5_6.9.1-1_arm64.deb ...
+Unpacking libonig5:arm64 (6.9.1-1) ...
+Selecting previously unselected package libjq1:arm64.
+Preparing to unpack .../09-libjq1_1.5+dfsg-2+b1_arm64.deb ...
+Unpacking libjq1:arm64 (1.5+dfsg-2+b1) ...
+Selecting previously unselected package jq.
+Preparing to unpack .../10-jq_1.5+dfsg-2+b1_arm64.deb ...
+Unpacking jq (1.5+dfsg-2+b1) ...
+Selecting previously unselected package dotnet-integration.
+Preparing to unpack .../11-dotnet-integration_1-1+dotnet-vault+debian10_all.deb ...
+Unpacking dotnet-integration (1-1+dotnet-vault+debian10) ...
+Selecting previously unselected package libsasl2-modules-db:arm64.
+Preparing to unpack .../12-libsasl2-modules-db_2.1.27+dfsg-1+deb10u2_arm64.deb ...
+Unpacking libsasl2-modules-db:arm64 (2.1.27+dfsg-1+deb10u2) ...
+Selecting previously unselected package libsasl2-2:arm64.
+Preparing to unpack .../13-libsasl2-2_2.1.27+dfsg-1+deb10u2_arm64.deb ...
+Unpacking libsasl2-2:arm64 (2.1.27+dfsg-1+deb10u2) ...
+Selecting previously unselected package libldap-common.
+Preparing to unpack .../14-libldap-common_2.4.47+dfsg-3+deb10u7_all.deb ...
+Unpacking libldap-common (2.4.47+dfsg-3+deb10u7) ...
+Selecting previously unselected package libldap-2.4-2:arm64.
+Preparing to unpack .../15-libldap-2.4-2_2.4.47+dfsg-3+deb10u7_arm64.deb ...
+Unpacking libldap-2.4-2:arm64 (2.4.47+dfsg-3+deb10u7) ...
+Selecting previously unselected package libnghttp2-14:arm64.
+Preparing to unpack .../16-libnghttp2-14_1.36.0-2+deb10u3_arm64.deb ...
+Unpacking libnghttp2-14:arm64 (1.36.0-2+deb10u3) ...
+Selecting previously unselected package libpsl5:arm64.
+Preparing to unpack .../17-libpsl5_0.20.2-2_arm64.deb ...
+Unpacking libpsl5:arm64 (0.20.2-2) ...
+Selecting previously unselected package librtmp1:arm64.
+Preparing to unpack .../18-librtmp1_2.4+20151223.gitfa8646d.1-2_arm64.deb ...
+Unpacking librtmp1:arm64 (2.4+20151223.gitfa8646d.1-2) ...
+Selecting previously unselected package libssh2-1:arm64.
+Preparing to unpack .../19-libssh2-1_1.8.0-2.1+deb10u1_arm64.deb ...
+Unpacking libssh2-1:arm64 (1.8.0-2.1+deb10u1) ...
+Selecting previously unselected package libcurl4:arm64.
+Preparing to unpack .../20-libcurl4_7.64.0-4+deb10u9_arm64.deb ...
+Unpacking libcurl4:arm64 (7.64.0-4+deb10u9) ...
+Selecting previously unselected package libicu63:arm64.
+Preparing to unpack .../21-libicu63_63.1-6+deb10u3_arm64.deb ...
+Unpacking libicu63:arm64 (63.1-6+deb10u3) ...
+Selecting previously unselected package libunwind8:arm64.
+Preparing to unpack .../22-libunwind8_1.2.1-10~deb10u1_arm64.deb ...
+Unpacking libunwind8:arm64 (1.2.1-10~deb10u1) ...
+Selecting previously unselected package dotnet-runtime-deps-2.2.
+Preparing to unpack .../23-dotnet-runtime-deps-2.2_2.2.8-1+dotnet-vault+debian10_arm64.deb ...
+Unpacking dotnet-runtime-deps-2.2 (2.2.8-1+dotnet-vault+debian10) ...
+Selecting previously unselected package dotnet-host-2.2.
+Preparing to unpack .../24-dotnet-host-2.2_2.2.8-1+dotnet-vault+debian10_arm64.deb ...
+Unpacking dotnet-host-2.2 (2.2.8-1+dotnet-vault+debian10) ...
+Selecting previously unselected package dotnet-hostfxr-2.2.
+Preparing to unpack .../25-dotnet-hostfxr-2.2_2.2.8-1+dotnet-vault+debian10_arm64.deb ...
+Unpacking dotnet-hostfxr-2.2 (2.2.8-1+dotnet-vault+debian10) ...
+Selecting previously unselected package dotnet-runtime-2.2.
+Preparing to unpack .../26-dotnet-runtime-2.2_2.2.8-1+dotnet-vault+debian10_arm64.deb ...
+Unpacking dotnet-runtime-2.2 (2.2.8-1+dotnet-vault+debian10) ...
+Selecting previously unselected package dotnet-sdk-2.2.
+Preparing to unpack .../27-dotnet-sdk-2.2_2.2.402-1+dotnet-vault+debian10_arm64.deb ...
+Unpacking dotnet-sdk-2.2 (2.2.402-1+dotnet-vault+debian10) ...
+Setting up libkeyutils1:arm64 (1.6-6) ...
+Setting up libpsl5:arm64 (0.20.2-2) ...
+Setting up libssl1.1:arm64 (1.1.1n-0+deb10u6) ...
+Setting up libnghttp2-14:arm64 (1.36.0-2+deb10u3) ...
+Setting up libldap-common (2.4.47+dfsg-3+deb10u7) ...
+Setting up libunwind8:arm64 (1.2.1-10~deb10u1) ...
+Setting up libicu63:arm64 (63.1-6+deb10u3) ...
+Setting up libkrb5support0:arm64 (1.17-3+deb10u6) ...
+Setting up libsasl2-modules-db:arm64 (2.1.27+dfsg-1+deb10u2) ...
+Setting up librtmp1:arm64 (2.4+20151223.gitfa8646d.1-2) ...
+Setting up libk5crypto3:arm64 (1.17-3+deb10u6) ...
+Setting up libsasl2-2:arm64 (2.1.27+dfsg-1+deb10u2) ...
+Setting up libssh2-1:arm64 (1.8.0-2.1+deb10u1) ...
+Setting up libkrb5-3:arm64 (1.17-3+deb10u6) ...
+Setting up openssl (1.1.1n-0+deb10u6) ...
+Setting up libonig5:arm64 (6.9.1-1) ...
+Setting up libjq1:arm64 (1.5+dfsg-2+b1) ...
+Setting up libldap-2.4-2:arm64 (2.4.47+dfsg-3+deb10u7) ...
+Setting up ca-certificates (20200601~deb10u2) ...
+Updating certificates in /etc/ssl/certs...
+137 added, 0 removed; done.
+Setting up libgssapi-krb5-2:arm64 (1.17-3+deb10u6) ...
+Setting up jq (1.5+dfsg-2+b1) ...
+Setting up libcurl4:arm64 (7.64.0-4+deb10u9) ...
+Setting up dotnet-integration (1-1+dotnet-vault+debian10) ...
+Setting up dotnet-runtime-deps-2.2 (2.2.8-1+dotnet-vault+debian10) ...
+Setting up dotnet-host-2.2 (2.2.8-1+dotnet-vault+debian10) ...
+Setting up dotnet-hostfxr-2.2 (2.2.8-1+dotnet-vault+debian10) ...
+Setting up dotnet-runtime-2.2 (2.2.8-1+dotnet-vault+debian10) ...
+Setting up dotnet-sdk-2.2 (2.2.402-1+dotnet-vault+debian10) ...
+Processing triggers for libc-bin (2.28-10+deb10u3) ...
+Processing triggers for ca-certificates (20200601~deb10u2) ...
+Updating certificates in /etc/ssl/certs...
+0 added, 0 removed; done.
+Running hooks in /etc/ca-certificates/update.d...
+done.
+
+VAULT_STAGE install pass
+
+VAULT_STAGE host start
+.NET Core SDK (reflecting any global.json):
+ Version:   2.2.402
+ Commit:    c7f2f96116
+
+Runtime Environment:
+ OS Name:     debian
+ OS Version:  10
+ OS Platform: Linux
+ RID:         debian.10-arm64
+ Base Path:   /usr/lib/dotnet/.packages/dotnet-sdk-2.2/sdk/2.2.402/
+
+Host (useful for support):
+  Version: 2.2.8
+  Commit:  b9aa1abc51
+
+.NET Core SDKs installed:
+  2.2.402 [/usr/lib/dotnet/sdk]
+
+.NET Core runtimes installed:
+  Microsoft.NETCore.App 2.2.7 [/usr/lib/dotnet/shared/Microsoft.NETCore.App]
+  Microsoft.NETCore.App 2.2.8 [/usr/lib/dotnet/shared/Microsoft.NETCore.App]
+
+To install additional .NET Core runtimes or SDKs:
+  https://aka.ms/dotnet-download
+
+VAULT_STAGE host pass
+
+VAULT_STAGE template start
+Getting ready...
+The template &quot;Console Application&quot; was created successfully.
+
+VAULT_STAGE template pass
+
+VAULT_STAGE restore start
+  Restore completed in 1.51 sec for /application-test/application-test.csproj.
+
+VAULT_STAGE restore pass
+
+VAULT_STAGE build start
+Microsoft (R) Build Engine version 16.2.32702+c4012a063 for .NET Core
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+/usr/lib/dotnet/.packages/dotnet-sdk-2.2/sdk/2.2.402/Roslyn/Microsoft.CSharp.Core.targets(59,5): error MSB6006: &quot;csc.dll&quot; exited with code 139. [/application-test/application-test.csproj]
+
+Build FAILED.
+
+/usr/lib/dotnet/.packages/dotnet-sdk-2.2/sdk/2.2.402/Roslyn/Microsoft.CSharp.Core.targets(59,5): error MSB6006: &quot;csc.dll&quot; exited with code 139. [/application-test/application-test.csproj]
+    0 Warning(s)
+    1 Error(s)
+
+Time Elapsed 00:00:03.61
+adduser 3.118 all
+apt 1.8.2.3 arm64
+base-files 10.3+deb10u13 arm64
+base-passwd 3.5.46 arm64
+bash 5.0-4 arm64
+bsdutils 1:2.33.1-0.1+deb10u1 arm64
+ca-certificates 20200601~deb10u2 all
+coreutils 8.30-3 arm64
+dash 0.5.10.2-5 arm64
+debconf 1.5.71+deb10u1 all
+debian-archive-keyring 2019.1+deb10u2 all
+debianutils 4.8.6.1 arm64
+diffutils 1:3.7-3 arm64
+dotnet-host-2.2 2.2.8-1+dotnet-vault+debian10 arm64
+dotnet-hostfxr-2.2 2.2.8-1+dotnet-vault+debian10 arm64
+dotnet-integration 1-1+dotnet-vault+debian10 all
+dotnet-runtime-2.2 2.2.8-1+dotnet-vault+debian10 arm64
+dotnet-runtime-deps-2.2 2.2.8-1+dotnet-vault+debian10 arm64
+dotnet-sdk-2.2 2.2.402-1+dotnet-vault+debian10 arm64
+dpkg 1.19.8 arm64
+e2fsprogs 1.44.5-1+deb10u3 arm64
+fdisk 2.33.1-0.1+deb10u1 arm64
+findutils 4.6.0+git+20190209-2 arm64
+gcc-8-base 8.3.0-6 arm64
+gpgv 2.2.12-1+deb10u2 arm64
+grep 3.3-1 arm64
+gzip 1.9-3+deb10u1 arm64
+hostname 3.21 arm64
+init-system-helpers 1.56+nmu1 all
+iproute2 4.20.0-2+deb10u1 arm64
+iputils-ping 3:20180629-2+deb10u2 arm64
+jq 1.5+dfsg-2+b1 arm64
+libacl1 2.2.53-4 arm64
+libapt-pkg5.0 1.8.2.3 arm64
+libattr1 1:2.4.48-4 arm64
+libaudit-common 1:2.8.4-3 all
+libaudit1 1:2.8.4-3 arm64
+libblkid1 2.33.1-0.1+deb10u1 arm64
+libbz2-1.0 1.0.6-9.2~deb10u2 arm64
+libc-bin 2.28-10+deb10u3 arm64
+libc6 2.28-10+deb10u3 arm64
+libcap-ng0 0.7.9-2 arm64
+libcap2 1:2.25-2 arm64
+libcap2-bin 1:2.25-2 arm64
+libcom-err2 1.44.5-1+deb10u3 arm64
+libcurl4 7.64.0-4+deb10u9 arm64
+libdb5.3 5.3.28+dfsg1-0.5 arm64
+libdebconfclient0 0.249 arm64
+libelf1 0.176-1.1+deb10u1 arm64
+libext2fs2 1.44.5-1+deb10u3 arm64
+libfdisk1 2.33.1-0.1+deb10u1 arm64
+libffi6 3.2.1-9 arm64
+libgcc1 1:8.3.0-6 arm64
+libgcrypt20 1.8.4-5+deb10u1 arm64
+libgmp10 2:6.1.2+dfsg-4+deb10u1 arm64
+libgnutls30 3.6.7-4+deb10u12 arm64
+libgpg-error0 1.35-1 arm64
+libgssapi-krb5-2 1.17-3+deb10u6 arm64
+libhogweed4 3.4.1-1+deb10u1 arm64
+libicu63 63.1-6+deb10u3 arm64
+libidn2-0 2.0.5-1+deb10u1 arm64
+libjq1 1.5+dfsg-2+b1 arm64
+libk5crypto3 1.17-3+deb10u6 arm64
+libkeyutils1 1.6-6 arm64
+libkrb5-3 1.17-3+deb10u6 arm64
+libkrb5support0 1.17-3+deb10u6 arm64
+libldap-2.4-2 2.4.47+dfsg-3+deb10u7 arm64
+libldap-common 2.4.47+dfsg-3+deb10u7 all
+liblz4-1 1.8.3-1+deb10u1 arm64
+liblzma5 5.2.4-1+deb10u1 arm64
+libmnl0 1.0.4-2 arm64
+libmount1 2.33.1-0.1+deb10u1 arm64
+libncursesw6 6.1+20181013-2+deb10u5 arm64
+libnettle6 3.4.1-1+deb10u1 arm64
+libnghttp2-14 1.36.0-2+deb10u3 arm64
+libonig5 6.9.1-1 arm64
+libp11-kit0 0.23.15-2+deb10u1 arm64
+libpam-modules 1.3.1-5 arm64
+libpam-modules-bin 1.3.1-5 arm64
+libpam-runtime 1.3.1-5 all
+libpam0g 1.3.1-5 arm64
+libpcre3 2:8.39-12 arm64
+libpsl5 0.20.2-2 arm64
+librtmp1 2.4+20151223.gitfa8646d.1-2 arm64
+libsasl2-2 2.1.27+dfsg-1+deb10u2 arm64
+libsasl2-modules-db 2.1.27+dfsg-1+deb10u2 arm64
+libseccomp2 2.3.3-4 arm64
+libselinux1 2.8-1+b1 arm64
+libsemanage-common 2.8-2 all
+libsemanage1 2.8-2 arm64
+libsepol1 2.8-1 arm64
+libsmartcols1 2.33.1-0.1+deb10u1 arm64
+libss2 1.44.5-1+deb10u3 arm64
+libssh2-1 1.8.0-2.1+deb10u1 arm64
+libssl1.1 1.1.1n-0+deb10u6 arm64
+libstdc++6 8.3.0-6 arm64
+libsystemd0 241-7~deb10u10 arm64
+libtasn1-6 4.13-3+deb10u1 arm64
+libtinfo6 6.1+20181013-2+deb10u5 arm64
+libudev1 241-7~deb10u10 arm64
+libunistring2 0.9.10-1 arm64
+libunwind8 1.2.1-10~deb10u1 arm64
+libuuid1 2.33.1-0.1+deb10u1 arm64
+libxtables12 1.8.2-4 arm64
+libzstd1 1.3.8+dfsg-3+deb10u2 arm64
+login 1:4.5-1.1 arm64
+mawk 1.3.3-17+b3 arm64
+mount 2.33.1-0.1+deb10u1 arm64
+ncurses-base 6.1+20181013-2+deb10u5 all
+ncurses-bin 6.1+20181013-2+deb10u5 arm64
+openssl 1.1.1n-0+deb10u6 arm64
+passwd 1:4.5-1.1 arm64
+perl-base 5.28.1-6+deb10u1 arm64
+sed 4.7-1 arm64
+sysvinit-utils 2.93-8 arm64
+tar 1.30+dfsg-6+deb10u1 arm64
+tzdata 2024a-0+deb10u1 all
+util-linux 2.33.1-0.1+deb10u1 arm64
+zlib1g 1:1.2.11.dfsg-1+deb10u2 arm64
+PRETTY_NAME=&quot;Debian GNU/Linux 10 (buster)&quot;
+NAME=&quot;Debian GNU/Linux&quot;
+VERSION_ID=&quot;10&quot;
+VERSION=&quot;10 (buster)&quot;
+VERSION_CODENAME=buster
+ID=debian
+HOME_URL=&quot;https://www.debian.org/&quot;
+SUPPORT_URL=&quot;https://www.debian.org/support&quot;
+BUG_REPORT_URL=&quot;https://bugs.debian.org/&quot;
+Linux d059aa30d3fd 7.0.0-1018-aws #19~24.04.1-Ubuntu SMP PREEMPT Thu Nov 12 17:51:09 UTC 2026 aarch64 GNU/Linux
+</pre>
+</main>
+<footer>Observed test evidence, not a general support guarantee. Packages preserve upstream lifecycle status.</footer>
+</body>
+</html>

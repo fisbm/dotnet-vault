@@ -1,0 +1,525 @@
+
+VAULT_STAGE apt start
+Get:1 http://ports.ubuntu.com/ubuntu-ports noble InRelease [256 kB]
+Get:2 http://ports.ubuntu.com/ubuntu-ports noble-updates InRelease [126 kB]
+Get:3 http://ports.ubuntu.com/ubuntu-ports noble-backports InRelease [126 kB]
+Get:4 http://ports.ubuntu.com/ubuntu-ports noble-security InRelease [126 kB]
+Get:5 http://ports.ubuntu.com/ubuntu-ports noble/universe armhf Packages [18.2 MB]
+Get:6 http://ports.ubuntu.com/ubuntu-ports noble/main armhf Packages [1680 kB]
+Get:7 http://ports.ubuntu.com/ubuntu-ports noble/restricted armhf Packages [3815 B]
+Get:8 http://ports.ubuntu.com/ubuntu-ports noble/multiverse armhf Packages [210 kB]
+Get:9 http://ports.ubuntu.com/ubuntu-ports noble-updates/restricted armhf Packages [14.5 kB]
+Get:10 http://ports.ubuntu.com/ubuntu-ports noble-updates/universe armhf Packages [1633 kB]
+Get:11 http://ports.ubuntu.com/ubuntu-ports noble-updates/main armhf Packages [943 kB]
+Get:12 http://ports.ubuntu.com/ubuntu-ports noble-updates/multiverse armhf Packages [5105 B]
+Get:13 http://ports.ubuntu.com/ubuntu-ports noble-backports/main armhf Packages [49.0 kB]
+Get:14 http://ports.ubuntu.com/ubuntu-ports noble-backports/universe armhf Packages [35.1 kB]
+Get:15 http://ports.ubuntu.com/ubuntu-ports noble-backports/multiverse armhf Packages [669 B]
+Get:16 http://ports.ubuntu.com/ubuntu-ports noble-security/multiverse armhf Packages [3580 B]
+Get:17 http://ports.ubuntu.com/ubuntu-ports noble-security/universe armhf Packages [1173 kB]
+Get:18 http://ports.ubuntu.com/ubuntu-ports noble-security/main armhf Packages [653 kB]
+Get:19 http://ports.ubuntu.com/ubuntu-ports noble-security/restricted armhf Packages [11.6 kB]
+Fetched 25.2 MB in 2s (13.8 MB/s)
+Reading package lists...
+
+VAULT_STAGE apt pass
+
+VAULT_STAGE install start
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  ca-certificates jq libgssapi-krb5-2 libicu74 libjq1 libk5crypto3
+  libkeyutils1 libkrb5-3 libkrb5support0 libonig5 openssl tzdata
+Suggested packages:
+  krb5-doc krb5-user
+Recommended packages:
+  krb5-locales
+The following NEW packages will be installed:
+  aspnetcore-runtime-8.0 aspnetcore-targeting-pack-8.0 ca-certificates
+  dotnet-apphost-pack-8.0 dotnet-host-8.0 dotnet-hostfxr-8.0
+  dotnet-integration dotnet-runtime-8.0 dotnet-runtime-deps-8.0 dotnet-sdk-8.0
+  dotnet-sdk-8.0-feature dotnet-targeting-pack-8.0 dotnet-templates-8.0
+  dotnet-templates-8.0-feature jq libgssapi-krb5-2 libicu74 libjq1
+  libk5crypto3 libkeyutils1 libkrb5-3 libkrb5support0 libonig5
+  netstandard-targeting-pack-2.1 openssl tzdata
+0 upgraded, 26 newly installed, 0 to remove and 4 not upgraded.
+Need to get 12.9 MB/413 MB of archives.
+After this operation, 1019 MB of additional disk space will be used.
+Get:1 /packages/dotnet-integration_1-1+dotnet-vault+ubuntu24.04_all.deb dotnet-integration all 1-1+dotnet-vault+ubuntu24.04 [12.9 kB]
+Get:2 /packages/dotnet-runtime-deps-8.0_8.0.34-1+dotnet-vault+ubuntu24.04_armhf.deb dotnet-runtime-deps-8.0 armhf 8.0.34-1+dotnet-vault+ubuntu24.04 [1748 B]
+Get:3 /packages/dotnet-host-8.0_8.0.34-1+dotnet-vault+ubuntu24.04_armhf.deb dotnet-host-8.0 armhf 8.0.34-1+dotnet-vault+ubuntu24.04 [65.1 kB]
+Get:4 /packages/dotnet-hostfxr-8.0_8.0.34-1+dotnet-vault+ubuntu24.04_armhf.deb dotnet-hostfxr-8.0 armhf 8.0.34-1+dotnet-vault+ubuntu24.04 [152 kB]
+Get:5 http://ports.ubuntu.com/ubuntu-ports noble-updates/main armhf openssl armhf 3.0.13-0ubuntu3.16 [976 kB]
+Get:6 /packages/dotnet-runtime-8.0_8.0.34-1+dotnet-vault+ubuntu24.04_armhf.deb dotnet-runtime-8.0 armhf 8.0.34-1+dotnet-vault+ubuntu24.04 [31.5 MB]
+Get:7 /packages/aspnetcore-runtime-8.0_8.0.34-1+dotnet-vault+ubuntu24.04_armhf.deb aspnetcore-runtime-8.0 armhf 8.0.34-1+dotnet-vault+ubuntu24.04 [11.6 MB]
+Get:8 /packages/aspnetcore-targeting-pack-8.0_8.0.34-1+dotnet-vault+ubuntu24.04_armhf.deb aspnetcore-targeting-pack-8.0 armhf 8.0.34-1+dotnet-vault+ubuntu24.04 [4636 kB]
+Get:9 /packages/dotnet-apphost-pack-8.0_8.0.34-1+dotnet-vault+ubuntu24.04_armhf.deb dotnet-apphost-pack-8.0 armhf 8.0.34-1+dotnet-vault+ubuntu24.04 [4131 kB]
+Get:10 /packages/dotnet-targeting-pack-8.0_8.0.34-1+dotnet-vault+ubuntu24.04_armhf.deb dotnet-targeting-pack-8.0 armhf 8.0.34-1+dotnet-vault+ubuntu24.04 [7725 kB]
+Get:11 /packages/dotnet-templates-8.0_8.0.134-1+dotnet-vault+ubuntu24.04_armhf.deb dotnet-templates-8.0 armhf 8.0.134-1+dotnet-vault+ubuntu24.04 [5765 kB]
+Get:12 /packages/netstandard-targeting-pack-2.1_2.1.0-1+dotnet-vault+ubuntu24.04_armhf.deb netstandard-targeting-pack-2.1 armhf 2.1.0-1+dotnet-vault+ubuntu24.04 [3045 kB]
+Get:13 http://ports.ubuntu.com/ubuntu-ports noble-updates/main armhf ca-certificates all 20261130ubuntu0.24.04.1 [131 kB]
+Get:14 http://ports.ubuntu.com/ubuntu-ports noble-updates/main armhf libkrb5support0 armhf 1.20.1-6ubuntu2.12 [34.0 kB]
+Get:15 http://ports.ubuntu.com/ubuntu-ports noble-updates/main armhf libk5crypto3 armhf 1.20.1-6ubuntu2.12 [78.7 kB]
+Get:16 http://ports.ubuntu.com/ubuntu-ports noble/main armhf libkeyutils1 armhf 1.6.3-3build1 [8236 B]
+Get:17 http://ports.ubuntu.com/ubuntu-ports noble-updates/main armhf libkrb5-3 armhf 1.20.1-6ubuntu2.12 [321 kB]
+Get:18 http://ports.ubuntu.com/ubuntu-ports noble-updates/main armhf libgssapi-krb5-2 armhf 1.20.1-6ubuntu2.12 [120 kB]
+Get:19 http://ports.ubuntu.com/ubuntu-ports noble-updates/main armhf libicu74 armhf 74.2-1ubuntu3.2 [10.5 MB]
+Get:20 http://ports.ubuntu.com/ubuntu-ports noble-updates/main armhf tzdata all 2026f-0ubuntu0.24.04.1 [283 kB]
+Get:21 http://ports.ubuntu.com/ubuntu-ports noble/main armhf libonig5 armhf 6.9.9-1build1 [148 kB]
+Get:22 http://ports.ubuntu.com/ubuntu-ports noble-updates/main armhf libjq1 armhf 1.7.1-3ubuntu0.24.04.2 [158 kB]
+Get:23 http://ports.ubuntu.com/ubuntu-ports noble-updates/main armhf jq armhf 1.7.1-3ubuntu0.24.04.2 [65.3 kB]
+Get:24 /packages/dotnet-sdk-8.0_8.0.134-1+dotnet-vault+ubuntu24.04_armhf.deb dotnet-sdk-8.0 armhf 8.0.134-1+dotnet-vault+ubuntu24.04 [161 MB]
+Get:25 /packages/dotnet-templates-8.0-feature_8.0.428-1+dotnet-vault+ubuntu24.04_armhf.deb dotnet-templates-8.0-feature armhf 8.0.428-1+dotnet-vault+ubuntu24.04 [5761 kB]
+Get:26 /packages/dotnet-sdk-8.0-feature_8.0.428-1+dotnet-vault+ubuntu24.04_armhf.deb dotnet-sdk-8.0-feature armhf 8.0.428-1+dotnet-vault+ubuntu24.04 [164 MB]
+debconf: delaying package configuration, since apt-utils is not installed
+Fetched 12.9 MB in 4s (3280 kB/s)
+Selecting previously unselected package openssl.
+(Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 4375 files and directories currently installed.)
+Preparing to unpack .../00-openssl_3.0.13-0ubuntu3.16_armhf.deb ...
+Unpacking openssl (3.0.13-0ubuntu3.16) ...
+Selecting previously unselected package ca-certificates.
+Preparing to unpack .../01-ca-certificates_20261130ubuntu0.24.04.1_all.deb ...
+Unpacking ca-certificates (20261130ubuntu0.24.04.1) ...
+Selecting previously unselected package libkrb5support0:armhf.
+Preparing to unpack .../02-libkrb5support0_1.20.1-6ubuntu2.12_armhf.deb ...
+Unpacking libkrb5support0:armhf (1.20.1-6ubuntu2.12) ...
+Selecting previously unselected package libk5crypto3:armhf.
+Preparing to unpack .../03-libk5crypto3_1.20.1-6ubuntu2.12_armhf.deb ...
+Unpacking libk5crypto3:armhf (1.20.1-6ubuntu2.12) ...
+Selecting previously unselected package libkeyutils1:armhf.
+Preparing to unpack .../04-libkeyutils1_1.6.3-3build1_armhf.deb ...
+Unpacking libkeyutils1:armhf (1.6.3-3build1) ...
+Selecting previously unselected package libkrb5-3:armhf.
+Preparing to unpack .../05-libkrb5-3_1.20.1-6ubuntu2.12_armhf.deb ...
+Unpacking libkrb5-3:armhf (1.20.1-6ubuntu2.12) ...
+Selecting previously unselected package libgssapi-krb5-2:armhf.
+Preparing to unpack .../06-libgssapi-krb5-2_1.20.1-6ubuntu2.12_armhf.deb ...
+Unpacking libgssapi-krb5-2:armhf (1.20.1-6ubuntu2.12) ...
+Selecting previously unselected package libicu74:armhf.
+Preparing to unpack .../07-libicu74_74.2-1ubuntu3.2_armhf.deb ...
+Unpacking libicu74:armhf (74.2-1ubuntu3.2) ...
+Selecting previously unselected package tzdata.
+Preparing to unpack .../08-tzdata_2026f-0ubuntu0.24.04.1_all.deb ...
+Unpacking tzdata (2026f-0ubuntu0.24.04.1) ...
+Selecting previously unselected package libonig5:armhf.
+Preparing to unpack .../09-libonig5_6.9.9-1build1_armhf.deb ...
+Unpacking libonig5:armhf (6.9.9-1build1) ...
+Selecting previously unselected package libjq1:armhf.
+Preparing to unpack .../10-libjq1_1.7.1-3ubuntu0.24.04.2_armhf.deb ...
+Unpacking libjq1:armhf (1.7.1-3ubuntu0.24.04.2) ...
+Selecting previously unselected package jq.
+Preparing to unpack .../11-jq_1.7.1-3ubuntu0.24.04.2_armhf.deb ...
+Unpacking jq (1.7.1-3ubuntu0.24.04.2) ...
+Selecting previously unselected package dotnet-integration.
+Preparing to unpack .../12-dotnet-integration_1-1+dotnet-vault+ubuntu24.04_all.deb ...
+Unpacking dotnet-integration (1-1+dotnet-vault+ubuntu24.04) ...
+Selecting previously unselected package dotnet-runtime-deps-8.0.
+Preparing to unpack .../13-dotnet-runtime-deps-8.0_8.0.34-1+dotnet-vault+ubuntu24.04_armhf.deb ...
+Unpacking dotnet-runtime-deps-8.0 (8.0.34-1+dotnet-vault+ubuntu24.04) ...
+Selecting previously unselected package dotnet-host-8.0.
+Preparing to unpack .../14-dotnet-host-8.0_8.0.34-1+dotnet-vault+ubuntu24.04_armhf.deb ...
+Unpacking dotnet-host-8.0 (8.0.34-1+dotnet-vault+ubuntu24.04) ...
+Selecting previously unselected package dotnet-hostfxr-8.0.
+Preparing to unpack .../15-dotnet-hostfxr-8.0_8.0.34-1+dotnet-vault+ubuntu24.04_armhf.deb ...
+Unpacking dotnet-hostfxr-8.0 (8.0.34-1+dotnet-vault+ubuntu24.04) ...
+Selecting previously unselected package dotnet-runtime-8.0.
+Preparing to unpack .../16-dotnet-runtime-8.0_8.0.34-1+dotnet-vault+ubuntu24.04_armhf.deb ...
+Unpacking dotnet-runtime-8.0 (8.0.34-1+dotnet-vault+ubuntu24.04) ...
+Selecting previously unselected package aspnetcore-runtime-8.0.
+Preparing to unpack .../17-aspnetcore-runtime-8.0_8.0.34-1+dotnet-vault+ubuntu24.04_armhf.deb ...
+Unpacking aspnetcore-runtime-8.0 (8.0.34-1+dotnet-vault+ubuntu24.04) ...
+Selecting previously unselected package aspnetcore-targeting-pack-8.0.
+Preparing to unpack .../18-aspnetcore-targeting-pack-8.0_8.0.34-1+dotnet-vault+ubuntu24.04_armhf.deb ...
+Unpacking aspnetcore-targeting-pack-8.0 (8.0.34-1+dotnet-vault+ubuntu24.04) ...
+Selecting previously unselected package dotnet-apphost-pack-8.0.
+Preparing to unpack .../19-dotnet-apphost-pack-8.0_8.0.34-1+dotnet-vault+ubuntu24.04_armhf.deb ...
+Unpacking dotnet-apphost-pack-8.0 (8.0.34-1+dotnet-vault+ubuntu24.04) ...
+Selecting previously unselected package dotnet-targeting-pack-8.0.
+Preparing to unpack .../20-dotnet-targeting-pack-8.0_8.0.34-1+dotnet-vault+ubuntu24.04_armhf.deb ...
+Unpacking dotnet-targeting-pack-8.0 (8.0.34-1+dotnet-vault+ubuntu24.04) ...
+Selecting previously unselected package dotnet-templates-8.0.
+Preparing to unpack .../21-dotnet-templates-8.0_8.0.134-1+dotnet-vault+ubuntu24.04_armhf.deb ...
+Unpacking dotnet-templates-8.0 (8.0.134-1+dotnet-vault+ubuntu24.04) ...
+Selecting previously unselected package netstandard-targeting-pack-2.1.
+Preparing to unpack .../22-netstandard-targeting-pack-2.1_2.1.0-1+dotnet-vault+ubuntu24.04_armhf.deb ...
+Unpacking netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+ubuntu24.04) ...
+Selecting previously unselected package dotnet-sdk-8.0.
+Preparing to unpack .../23-dotnet-sdk-8.0_8.0.134-1+dotnet-vault+ubuntu24.04_armhf.deb ...
+Unpacking dotnet-sdk-8.0 (8.0.134-1+dotnet-vault+ubuntu24.04) ...
+Selecting previously unselected package dotnet-templates-8.0-feature.
+Preparing to unpack .../24-dotnet-templates-8.0-feature_8.0.428-1+dotnet-vault+ubuntu24.04_armhf.deb ...
+Unpacking dotnet-templates-8.0-feature (8.0.428-1+dotnet-vault+ubuntu24.04) ...
+Selecting previously unselected package dotnet-sdk-8.0-feature.
+Preparing to unpack .../25-dotnet-sdk-8.0-feature_8.0.428-1+dotnet-vault+ubuntu24.04_armhf.deb ...
+Unpacking dotnet-sdk-8.0-feature (8.0.428-1+dotnet-vault+ubuntu24.04) ...
+Setting up libkeyutils1:armhf (1.6.3-3build1) ...
+Setting up libkrb5support0:armhf (1.20.1-6ubuntu2.12) ...
+Setting up tzdata (2026f-0ubuntu0.24.04.1) ...
+
+Current default time zone: 'Etc/UTC'
+Local time is now:      Tue Dec  1 09:50:24 UTC 2026.
+Universal Time is now:  Tue Dec  1 09:50:24 UTC 2026.
+Run 'dpkg-reconfigure tzdata' if you wish to change it.
+
+Setting up libk5crypto3:armhf (1.20.1-6ubuntu2.12) ...
+Setting up libicu74:armhf (74.2-1ubuntu3.2) ...
+Setting up libkrb5-3:armhf (1.20.1-6ubuntu2.12) ...
+Setting up openssl (3.0.13-0ubuntu3.16) ...
+Setting up libonig5:armhf (6.9.9-1build1) ...
+Setting up libjq1:armhf (1.7.1-3ubuntu0.24.04.2) ...
+Setting up ca-certificates (20261130ubuntu0.24.04.1) ...
+Updating certificates in /etc/ssl/certs...
+112 added, 0 removed; done.
+Running hooks in /etc/ca-certificates/update.d...
+done.
+Setting up libgssapi-krb5-2:armhf (1.20.1-6ubuntu2.12) ...
+Setting up jq (1.7.1-3ubuntu0.24.04.2) ...
+Setting up dotnet-integration (1-1+dotnet-vault+ubuntu24.04) ...
+Setting up dotnet-targeting-pack-8.0 (8.0.34-1+dotnet-vault+ubuntu24.04) ...
+Setting up dotnet-templates-8.0-feature (8.0.428-1+dotnet-vault+ubuntu24.04) ...
+Setting up netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+ubuntu24.04) ...
+Setting up aspnetcore-targeting-pack-8.0 (8.0.34-1+dotnet-vault+ubuntu24.04) ...
+Setting up dotnet-templates-8.0 (8.0.134-1+dotnet-vault+ubuntu24.04) ...
+Setting up dotnet-apphost-pack-8.0 (8.0.34-1+dotnet-vault+ubuntu24.04) ...
+Setting up dotnet-runtime-deps-8.0 (8.0.34-1+dotnet-vault+ubuntu24.04) ...
+Setting up dotnet-host-8.0 (8.0.34-1+dotnet-vault+ubuntu24.04) ...
+Setting up dotnet-hostfxr-8.0 (8.0.34-1+dotnet-vault+ubuntu24.04) ...
+Setting up dotnet-runtime-8.0 (8.0.34-1+dotnet-vault+ubuntu24.04) ...
+Setting up aspnetcore-runtime-8.0 (8.0.34-1+dotnet-vault+ubuntu24.04) ...
+Setting up dotnet-sdk-8.0 (8.0.134-1+dotnet-vault+ubuntu24.04) ...
+Setting up dotnet-sdk-8.0-feature (8.0.428-1+dotnet-vault+ubuntu24.04) ...
+Processing triggers for libc-bin (2.39-0ubuntu8.9) ...
+
+VAULT_STAGE install pass
+
+VAULT_STAGE host start
+.NET SDK:
+ Version:           8.0.428
+ Commit:            742a7a66c3
+ Workload version:  8.0.400-manifests.a830daf1
+ MSBuild version:   17.11.71+2613e0705
+
+Runtime Environment:
+ OS Name:     ubuntu
+ OS Version:  24.04
+ OS Platform: Linux
+ RID:         linux-arm
+ Base Path:   /usr/lib/dotnet/.packages/dotnet-sdk-8.0-feature/sdk/8.0.428/
+
+.NET workloads installed:
+Configured to use loose manifests when installing new manifests.
+There are no installed workloads to display.
+
+Host:
+  Version:      8.0.34
+  Architecture: arm
+  Commit:       b455eab3a0
+
+.NET SDKs installed:
+  8.0.134 [/usr/lib/dotnet/sdk]
+  8.0.428 [/usr/lib/dotnet/sdk]
+
+.NET runtimes installed:
+  Microsoft.AspNetCore.App 8.0.34 [/usr/lib/dotnet/shared/Microsoft.AspNetCore.App]
+  Microsoft.NETCore.App 8.0.34 [/usr/lib/dotnet/shared/Microsoft.NETCore.App]
+
+Other architectures found:
+  None
+
+Environment variables:
+  Not set
+
+global.json file:
+  Not found
+
+Learn more:
+  https://aka.ms/dotnet/info
+
+Download .NET:
+  https://aka.ms/dotnet/download
+
+VAULT_STAGE host pass
+
+VAULT_STAGE template start
+The template "Console App" was created successfully.
+
+The template "ASP.NET Core Empty" was created successfully.
+
+
+VAULT_STAGE template pass
+
+VAULT_STAGE restore start
+  Determining projects to restore...
+  Restored /application-test/application-test.csproj (in 191 ms).
+  Determining projects to restore...
+  Restored /web-test/web-test.csproj (in 192 ms).
+
+VAULT_STAGE restore pass
+
+VAULT_STAGE build start
+  application-test -> /application-test/bin/Debug/net8.0/application-test.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:06.28
+  web-test -> /web-test/bin/Debug/net8.0/web-test.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:03.94
+
+VAULT_STAGE build pass
+
+VAULT_STAGE run start
+vault-probe-ok
+warn: Microsoft.AspNetCore.Server.Kestrel[0]
+      Overriding address(es) 'http://localhost:5234'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://127.0.0.1:5080
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: https://127.0.0.1:5443
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /web-test
+Verified local HTTPS using Tls12
+Verified local HTTPS using Tls13
+vault-http-tls-ok
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+
+VAULT_STAGE run pass
+
+VAULT_STAGE publish start
+  application-test -> /application-test/bin/Release/net8.0/application-test.dll
+  application-test -> /published/
+  web-test -> /web-test/bin/Release/net8.0/web-test.dll
+  web-test -> /published-web/
+
+VAULT_STAGE publish pass
+
+VAULT_STAGE runtime-only start
+dpkg: warning: ignoring request to remove dotnet-common which isn't installed
+dpkg: warning: ignoring request to remove dotnet-host which isn't installed
+(Reading database ... 15358 files and directories currently installed.)
+Removing dotnet-sdk-8.0 (8.0.134-1+dotnet-vault+ubuntu24.04) ...
+Purging configuration files for dotnet-sdk-8.0 (8.0.134-1+dotnet-vault+ubuntu24.04) ...
+Removing dotnet-sdk-8.0-feature (8.0.428-1+dotnet-vault+ubuntu24.04) ...
+Purging configuration files for dotnet-sdk-8.0-feature (8.0.428-1+dotnet-vault+ubuntu24.04) ...
+Removing dotnet-targeting-pack-8.0 (8.0.34-1+dotnet-vault+ubuntu24.04) ...
+Purging configuration files for dotnet-targeting-pack-8.0 (8.0.34-1+dotnet-vault+ubuntu24.04) ...
+Removing dotnet-templates-8.0 (8.0.134-1+dotnet-vault+ubuntu24.04) ...
+Purging configuration files for dotnet-templates-8.0 (8.0.134-1+dotnet-vault+ubuntu24.04) ...
+Removing dotnet-templates-8.0-feature (8.0.428-1+dotnet-vault+ubuntu24.04) ...
+Purging configuration files for dotnet-templates-8.0-feature (8.0.428-1+dotnet-vault+ubuntu24.04) ...
+Removing netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+ubuntu24.04) ...
+Purging configuration files for netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+ubuntu24.04) ...
+Removing aspnetcore-targeting-pack-8.0 (8.0.34-1+dotnet-vault+ubuntu24.04) ...
+Purging configuration files for aspnetcore-targeting-pack-8.0 (8.0.34-1+dotnet-vault+ubuntu24.04) ...
+Removing dotnet-apphost-pack-8.0 (8.0.34-1+dotnet-vault+ubuntu24.04) ...
+Purging configuration files for dotnet-apphost-pack-8.0 (8.0.34-1+dotnet-vault+ubuntu24.04) ...
+vault-probe-ok
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://127.0.0.1:5080
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: https://127.0.0.1:5443
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /application-test
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5080/probe - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'HTTP: GET /probe'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'HTTP: GET /probe'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5080/probe - 200 - text/plain;+charset=utf-8 126.0277ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET https://127.0.0.1:5443/probe - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'HTTP: GET /probe'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'HTTP: GET /probe'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET https://127.0.0.1:5443/probe - 200 - text/plain;+charset=utf-8 3.1741ms
+Verified local HTTPS using Tls12
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET https://127.0.0.1:5443/probe - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'HTTP: GET /probe'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'HTTP: GET /probe'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET https://127.0.0.1:5443/probe - 200 - text/plain;+charset=utf-8 0.2699ms
+Verified local HTTPS using Tls13
+vault-http-tls-ok
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+
+VAULT_STAGE runtime-only pass
+
+VAULT_STAGE purge start
+(Reading database ... 5798 files and directories currently installed.)
+Removing aspnetcore-runtime-8.0 (8.0.34-1+dotnet-vault+ubuntu24.04) ...
+Purging configuration files for aspnetcore-runtime-8.0 (8.0.34-1+dotnet-vault+ubuntu24.04) ...
+Removing dotnet-runtime-8.0 (8.0.34-1+dotnet-vault+ubuntu24.04) ...
+Purging configuration files for dotnet-runtime-8.0 (8.0.34-1+dotnet-vault+ubuntu24.04) ...
+Removing dotnet-hostfxr-8.0 (8.0.34-1+dotnet-vault+ubuntu24.04) ...
+Purging configuration files for dotnet-hostfxr-8.0 (8.0.34-1+dotnet-vault+ubuntu24.04) ...
+Removing dotnet-host-8.0 (8.0.34-1+dotnet-vault+ubuntu24.04) ...
+Purging configuration files for dotnet-host-8.0 (8.0.34-1+dotnet-vault+ubuntu24.04) ...
+dpkg: warning: while removing dotnet-host-8.0, directory '/usr/lib/dotnet' not empty so not removed
+Removing dotnet-runtime-deps-8.0 (8.0.34-1+dotnet-vault+ubuntu24.04) ...
+Removing dotnet-integration (1-1+dotnet-vault+ubuntu24.04) ...
+Purging configuration files for dotnet-integration (1-1+dotnet-vault+ubuntu24.04) ...
+
+VAULT_STAGE purge pass
+apt 2.8.4ubuntu0.1 armhf
+base-files 13ubuntu10.5 armhf
+base-passwd 3.6.3build1 armhf
+bash 5.2.21-2ubuntu4 armhf
+bsdutils 1:2.39.3-9ubuntu6.6 armhf
+ca-certificates 20261130ubuntu0.24.04.1 all
+coreutils 9.4-3ubuntu6.3 armhf
+dash 0.5.12-6ubuntu5 armhf
+debconf 1.5.86ubuntu1 all
+debianutils 5.17build1 armhf
+diffutils 1:3.10-1ubuntu0.1 armhf
+dpkg 1.22.6ubuntu6.6 armhf
+e2fsprogs 1.47.0-2.4~exp1ubuntu4.1 armhf
+findutils 4.9.0-5build1 armhf
+gcc-14-base 14.2.0-4ubuntu2~24.04.1 armhf
+gpgv 2.4.4-2ubuntu17.6 armhf
+grep 3.11-4build1 armhf
+gzip 1.12-1ubuntu3.2 armhf
+hostname 3.23+nmu2ubuntu2 armhf
+init-system-helpers 1.66ubuntu1 all
+jq 1.7.1-3ubuntu0.24.04.2 armhf
+libacl1 2.3.2-1build1.1 armhf
+libapt-pkg6.0t64 2.8.4ubuntu0.1 armhf
+libassuan0 2.5.6-1build1 armhf
+libattr1 1:2.5.2-1ubuntu0.1 armhf
+libaudit-common 1:3.1.2-2.1ubuntu0.1 all
+libaudit1 1:3.1.2-2.1ubuntu0.1 armhf
+libblkid1 2.39.3-9ubuntu6.6 armhf
+libbz2-1.0 1.0.8-5.1ubuntu0.1 armhf
+libc-bin 2.39-0ubuntu8.9 armhf
+libc6 2.39-0ubuntu8.9 armhf
+libcap-ng0 0.8.4-2build2 armhf
+libcap2 1:2.66-5ubuntu2.4 armhf
+libcom-err2 1.47.0-2.4~exp1ubuntu4.1 armhf
+libcrypt1 1:4.4.36-4build1 armhf
+libdb5.3t64 5.3.28+dfsg2-7 armhf
+libdebconfclient0 0.271ubuntu3 armhf
+libext2fs2t64 1.47.0-2.4~exp1ubuntu4.1 armhf
+libffi8 3.4.6-1build1 armhf
+libgcc-s1 14.2.0-4ubuntu2~24.04.1 armhf
+libgcrypt20 1.10.3-2ubuntu0.2 armhf
+libgmp10 2:6.3.0+dfsg-2ubuntu6.1 armhf
+libgnutls30t64 3.8.3-1.1ubuntu3.6 armhf
+libgpg-error0 1.47-3build2.1 armhf
+libgssapi-krb5-2 1.20.1-6ubuntu2.12 armhf
+libhogweed6t64 3.9.1-2.2build1.1 armhf
+libicu74 74.2-1ubuntu3.2 armhf
+libidn2-0 2.3.7-2build1.1 armhf
+libjq1 1.7.1-3ubuntu0.24.04.2 armhf
+libk5crypto3 1.20.1-6ubuntu2.12 armhf
+libkeyutils1 1.6.3-3build1 armhf
+libkrb5-3 1.20.1-6ubuntu2.12 armhf
+libkrb5support0 1.20.1-6ubuntu2.12 armhf
+liblz4-1 1.9.4-1build1.1 armhf
+liblzma5 5.6.1+really5.4.5-1ubuntu0.4 armhf
+libmd0 1.1.0-2build1.1 armhf
+libmount1 2.39.3-9ubuntu6.6 armhf
+libncursesw6 6.4+20240113-1ubuntu2.2 armhf
+libnettle8t64 3.9.1-2.2build1.1 armhf
+libnpth0t64 1.6-3.1build1 armhf
+libonig5 6.9.9-1build1 armhf
+libp11-kit0 0.25.3-4ubuntu2.2 armhf
+libpam-modules 1.5.3-5ubuntu5.7 armhf
+libpam-modules-bin 1.5.3-5ubuntu5.7 armhf
+libpam-runtime 1.5.3-5ubuntu5.7 all
+libpam0g 1.5.3-5ubuntu5.7 armhf
+libpcre2-8-0 10.42-4ubuntu2.2 armhf
+libproc2-0 2:4.0.4-4ubuntu3.3 armhf
+libseccomp2 2.5.5-1ubuntu3.1 armhf
+libselinux1 3.5-2ubuntu2.1 armhf
+libsemanage-common 3.5-1build5 all
+libsemanage2 3.5-1build5 armhf
+libsepol2 3.5-2build1 armhf
+libsmartcols1 2.39.3-9ubuntu6.6 armhf
+libss2 1.47.0-2.4~exp1ubuntu4.1 armhf
+libssl3t64 3.0.13-0ubuntu3.16 armhf
+libstdc++6 14.2.0-4ubuntu2~24.04.1 armhf
+libsystemd0 255.4-1ubuntu8.18 armhf
+libtasn1-6 4.19.0-3ubuntu0.24.04.2 armhf
+libtinfo6 6.4+20240113-1ubuntu2.2 armhf
+libudev1 255.4-1ubuntu8.18 armhf
+libunistring5 1.1-2build1.1 armhf
+libuuid1 2.39.3-9ubuntu6.6 armhf
+libxxhash0 0.8.2-2build1 armhf
+libzstd1 1.5.5+dfsg2-2build1.1 armhf
+login 1:4.13+dfsg1-4ubuntu3.2 armhf
+logsave 1.47.0-2.4~exp1ubuntu4.1 armhf
+mawk 1.3.4.20240123-1build1 armhf
+mount 2.39.3-9ubuntu6.6 armhf
+ncurses-base 6.4+20240113-1ubuntu2.2 all
+ncurses-bin 6.4+20240113-1ubuntu2.2 armhf
+openssl 3.0.13-0ubuntu3.16 armhf
+passwd 1:4.13+dfsg1-4ubuntu3.2 armhf
+perl-base 5.38.2-3.2ubuntu0.7 armhf
+procps 2:4.0.4-4ubuntu3.3 armhf
+sed 4.9-2ubuntu0.24.04.1 armhf
+sensible-utils 0.0.22 all
+sysvinit-utils 3.08-6ubuntu3 armhf
+tar 1.35+dfsg-3ubuntu0.4 armhf
+tzdata 2026f-0ubuntu0.24.04.1 all
+ubuntu-keyring 2023.11.28.1 all
+unminimize 0.2.1 armhf
+util-linux 2.39.3-9ubuntu6.6 armhf
+zlib1g 1:1.3.dfsg-3.1ubuntu2.3 armhf
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.5 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=noble
+LOGO=ubuntu-logo
+Linux a6d3bfe3ab65 7.0.0-1018-aws #19~24.04.1-Ubuntu SMP PREEMPT Thu Nov 12 17:51:09 UTC 2026 aarch64 aarch64 aarch64 GNU/Linux

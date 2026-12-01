@@ -1,0 +1,447 @@
+
+VAULT_STAGE apt start
+Get:1 http://deb.debian.org/debian trixie InRelease [140 kB]
+Get:2 http://deb.debian.org/debian trixie-updates InRelease [47.3 kB]
+Get:3 http://deb.debian.org/debian-security trixie-security InRelease [43.4 kB]
+Get:4 http://deb.debian.org/debian trixie/main amd64 Packages [9679 kB]
+Get:5 http://deb.debian.org/debian trixie-updates/main amd64 Packages [1108 B]
+Get:6 http://deb.debian.org/debian-security trixie-security/main amd64 Packages [313 kB]
+Fetched 10.2 MB in 1s (10.3 MB/s)
+Reading package lists...
+
+VAULT_STAGE apt pass
+
+VAULT_STAGE install start
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  ca-certificates jq libbrotli1 libcom-err2 libcurl4t64 libffi8 libgnutls30t64
+  libgssapi-krb5-2 libicu76 libidn2-0 libjq1 libk5crypto3 libkeyutils1
+  libkrb5-3 libkrb5support0 libldap2 libnghttp2-14 libnghttp3-9 libonig5
+  libp11-kit0 libpsl5t64 librtmp1 libsasl2-2 libsasl2-modules-db libssh2-1t64
+  libssl3t64 libtasn1-6 libunistring5 libunwind8 openssl
+  openssl-provider-legacy
+Suggested packages:
+  gnutls-bin krb5-doc krb5-user
+Recommended packages:
+  krb5-locales libldap-common publicsuffix libsasl2-modules
+The following NEW packages will be installed:
+  aspnetcore-runtime-2.1 ca-certificates dotnet-host-2.1 dotnet-hostfxr-2.1
+  dotnet-integration dotnet-runtime-2.1 dotnet-runtime-deps-2.1 dotnet-sdk-2.1
+  jq libbrotli1 libcom-err2 libcurl4t64 libffi8 libgnutls30t64
+  libgssapi-krb5-2 libicu76 libidn2-0 libjq1 libk5crypto3 libkeyutils1
+  libkrb5-3 libkrb5support0 libldap2 libnghttp2-14 libnghttp3-9 libonig5
+  libp11-kit0 libpsl5t64 librtmp1 libsasl2-2 libsasl2-modules-db libssh2-1t64
+  libtasn1-6 libunistring5 libunwind8 openssl
+The following packages will be upgraded:
+  libssl3t64 openssl-provider-legacy
+2 upgraded, 36 newly installed, 0 to remove and 7 not upgraded.
+Need to get 19.3 MB/197 MB of archives.
+After this operation, 408 MB of additional disk space will be used.
+Get:1 /packages/dotnet-integration_1-1+dotnet-vault+debian13_all.deb dotnet-integration all 1-1+dotnet-vault+debian13 [12.9 kB]
+Get:2 /packages/dotnet-runtime-deps-2.1_2.1.30-1+dotnet-vault+debian13_amd64.deb dotnet-runtime-deps-2.1 amd64 2.1.30-1+dotnet-vault+debian13 [1736 B]
+Get:3 /packages/dotnet-host-2.1_2.1.30-1+dotnet-vault+debian13_amd64.deb dotnet-host-2.1 amd64 2.1.30-1+dotnet-vault+debian13 [55.9 kB]
+Get:4 /packages/dotnet-hostfxr-2.1_2.1.30-1+dotnet-vault+debian13_amd64.deb dotnet-hostfxr-2.1 amd64 2.1.30-1+dotnet-vault+debian13 [249 kB]
+Get:5 /packages/dotnet-runtime-2.1_2.1.30-1+dotnet-vault+debian13_amd64.deb dotnet-runtime-2.1 amd64 2.1.30-1+dotnet-vault+debian13 [30.9 MB]
+Get:6 http://deb.debian.org/debian trixie/main amd64 openssl-provider-legacy amd64 3.5.9-1~deb13u1 [322 kB]
+Get:7 http://deb.debian.org/debian trixie/main amd64 libssl3t64 amd64 3.5.9-1~deb13u1 [2465 kB]
+Get:8 http://deb.debian.org/debian trixie/main amd64 openssl amd64 3.5.9-1~deb13u1 [1518 kB]
+Get:9 /packages/aspnetcore-runtime-2.1_2.1.30-1+dotnet-vault+debian13_amd64.deb aspnetcore-runtime-2.1 amd64 2.1.30-1+dotnet-vault+debian13 [31.3 MB]
+Get:10 http://deb.debian.org/debian trixie/main amd64 ca-certificates all 20250419+deb13u1 [161 kB]
+Get:11 http://deb.debian.org/debian trixie/main amd64 libonig5 amd64 6.9.9-1+b1 [189 kB]
+Get:12 http://deb.debian.org/debian trixie/main amd64 libjq1 amd64 1.7.1-6+deb13u4 [168 kB]
+Get:13 http://deb.debian.org/debian trixie/main amd64 jq amd64 1.7.1-6+deb13u4 [78.9 kB]
+Get:14 http://deb.debian.org/debian trixie/main amd64 libbrotli1 amd64 1.1.0-2+deb13u1 [304 kB]
+Get:15 http://deb.debian.org/debian-security trixie-security/main amd64 libkrb5support0 amd64 1.21.3-5+deb13u2 [34.0 kB]
+Get:16 http://deb.debian.org/debian trixie/main amd64 libcom-err2 amd64 1.47.2-3+b12 [25.0 kB]
+Get:17 http://deb.debian.org/debian-security trixie-security/main amd64 libk5crypto3 amd64 1.21.3-5+deb13u2 [82.0 kB]
+Get:18 http://deb.debian.org/debian trixie/main amd64 libkeyutils1 amd64 1.6.3-6 [9456 B]
+Get:19 http://deb.debian.org/debian-security trixie-security/main amd64 libkrb5-3 amd64 1.21.3-5+deb13u2 [328 kB]
+Get:20 http://deb.debian.org/debian-security trixie-security/main amd64 libgssapi-krb5-2 amd64 1.21.3-5+deb13u2 [139 kB]
+Get:21 http://deb.debian.org/debian trixie/main amd64 libunistring5 amd64 1.3-2 [477 kB]
+Get:22 http://deb.debian.org/debian trixie/main amd64 libidn2-0 amd64 2.3.8-2 [109 kB]
+Get:23 http://deb.debian.org/debian trixie/main amd64 libsasl2-modules-db amd64 2.1.28+dfsg1-9 [19.8 kB]
+Get:24 http://deb.debian.org/debian trixie/main amd64 libsasl2-2 amd64 2.1.28+dfsg1-9 [57.5 kB]
+Get:25 http://deb.debian.org/debian trixie/main amd64 libldap2 amd64 2.6.10+dfsg-1 [194 kB]
+Get:26 http://deb.debian.org/debian trixie/main amd64 libnghttp2-14 amd64 1.64.0-1.1+deb13u2 [75.4 kB]
+Get:27 http://deb.debian.org/debian trixie/main amd64 libnghttp3-9 amd64 1.8.0-1 [67.7 kB]
+Get:28 http://deb.debian.org/debian trixie/main amd64 libpsl5t64 amd64 0.21.2-1.1+b1 [57.2 kB]
+Get:29 http://deb.debian.org/debian trixie/main amd64 libffi8 amd64 3.4.8-2 [24.1 kB]
+Get:30 http://deb.debian.org/debian trixie/main amd64 libp11-kit0 amd64 0.25.5-3 [425 kB]
+Get:31 http://deb.debian.org/debian trixie/main amd64 libtasn1-6 amd64 4.20.0-2+deb13u1 [50.1 kB]
+Get:32 http://deb.debian.org/debian trixie/main amd64 libgnutls30t64 amd64 3.8.9-3+deb13u4 [1469 kB]
+Get:33 http://deb.debian.org/debian trixie/main amd64 librtmp1 amd64 2.4+20151223.gitfa8646d.1-2+b5 [58.8 kB]
+Get:34 http://deb.debian.org/debian trixie/main amd64 libssh2-1t64 amd64 1.11.1-1+deb13u2 [245 kB]
+Get:35 http://deb.debian.org/debian trixie/main amd64 libcurl4t64 amd64 8.14.1-2+deb13u7 [392 kB]
+Get:36 http://deb.debian.org/debian trixie/main amd64 libicu76 amd64 76.1-4 [9722 kB]
+Get:37 /packages/dotnet-sdk-2.1_2.1.818-1+dotnet-vault+debian13_amd64.deb dotnet-sdk-2.1 amd64 2.1.818-1+dotnet-vault+debian13 [116 MB]
+Get:38 http://deb.debian.org/debian trixie/main amd64 libunwind8 amd64 1.8.1-0.1 [56.3 kB]
+Preconfiguring packages ...
+Fetched 19.3 MB in 1s (26.7 MB/s)
+(Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 4951 files and directories currently installed.)
+Preparing to unpack .../openssl-provider-legacy_3.5.9-1~deb13u1_amd64.deb ...
+Unpacking openssl-provider-legacy (3.5.9-1~deb13u1) over (3.5.7-1~deb13u3) ...
+Setting up openssl-provider-legacy (3.5.9-1~deb13u1) ...
+(Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 4951 files and directories currently installed.)
+Preparing to unpack .../libssl3t64_3.5.9-1~deb13u1_amd64.deb ...
+Unpacking libssl3t64:amd64 (3.5.9-1~deb13u1) over (3.5.7-1~deb13u3) ...
+Setting up libssl3t64:amd64 (3.5.9-1~deb13u1) ...
+Selecting previously unselected package openssl.
+(Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 4951 files and directories currently installed.)
+Preparing to unpack .../00-openssl_3.5.9-1~deb13u1_amd64.deb ...
+Unpacking openssl (3.5.9-1~deb13u1) ...
+Selecting previously unselected package ca-certificates.
+Preparing to unpack .../01-ca-certificates_20250419+deb13u1_all.deb ...
+Unpacking ca-certificates (20250419+deb13u1) ...
+Selecting previously unselected package libonig5:amd64.
+Preparing to unpack .../02-libonig5_6.9.9-1+b1_amd64.deb ...
+Unpacking libonig5:amd64 (6.9.9-1+b1) ...
+Selecting previously unselected package libjq1:amd64.
+Preparing to unpack .../03-libjq1_1.7.1-6+deb13u4_amd64.deb ...
+Unpacking libjq1:amd64 (1.7.1-6+deb13u4) ...
+Selecting previously unselected package jq.
+Preparing to unpack .../04-jq_1.7.1-6+deb13u4_amd64.deb ...
+Unpacking jq (1.7.1-6+deb13u4) ...
+Selecting previously unselected package dotnet-integration.
+Preparing to unpack .../05-dotnet-integration_1-1+dotnet-vault+debian13_all.deb ...
+Unpacking dotnet-integration (1-1+dotnet-vault+debian13) ...
+Selecting previously unselected package libbrotli1:amd64.
+Preparing to unpack .../06-libbrotli1_1.1.0-2+deb13u1_amd64.deb ...
+Unpacking libbrotli1:amd64 (1.1.0-2+deb13u1) ...
+Selecting previously unselected package libkrb5support0:amd64.
+Preparing to unpack .../07-libkrb5support0_1.21.3-5+deb13u2_amd64.deb ...
+Unpacking libkrb5support0:amd64 (1.21.3-5+deb13u2) ...
+Selecting previously unselected package libcom-err2:amd64.
+Preparing to unpack .../08-libcom-err2_1.47.2-3+b12_amd64.deb ...
+Unpacking libcom-err2:amd64 (1.47.2-3+b12) ...
+Selecting previously unselected package libk5crypto3:amd64.
+Preparing to unpack .../09-libk5crypto3_1.21.3-5+deb13u2_amd64.deb ...
+Unpacking libk5crypto3:amd64 (1.21.3-5+deb13u2) ...
+Selecting previously unselected package libkeyutils1:amd64.
+Preparing to unpack .../10-libkeyutils1_1.6.3-6_amd64.deb ...
+Unpacking libkeyutils1:amd64 (1.6.3-6) ...
+Selecting previously unselected package libkrb5-3:amd64.
+Preparing to unpack .../11-libkrb5-3_1.21.3-5+deb13u2_amd64.deb ...
+Unpacking libkrb5-3:amd64 (1.21.3-5+deb13u2) ...
+Selecting previously unselected package libgssapi-krb5-2:amd64.
+Preparing to unpack .../12-libgssapi-krb5-2_1.21.3-5+deb13u2_amd64.deb ...
+Unpacking libgssapi-krb5-2:amd64 (1.21.3-5+deb13u2) ...
+Selecting previously unselected package libunistring5:amd64.
+Preparing to unpack .../13-libunistring5_1.3-2_amd64.deb ...
+Unpacking libunistring5:amd64 (1.3-2) ...
+Selecting previously unselected package libidn2-0:amd64.
+Preparing to unpack .../14-libidn2-0_2.3.8-2_amd64.deb ...
+Unpacking libidn2-0:amd64 (2.3.8-2) ...
+Selecting previously unselected package libsasl2-modules-db:amd64.
+Preparing to unpack .../15-libsasl2-modules-db_2.1.28+dfsg1-9_amd64.deb ...
+Unpacking libsasl2-modules-db:amd64 (2.1.28+dfsg1-9) ...
+Selecting previously unselected package libsasl2-2:amd64.
+Preparing to unpack .../16-libsasl2-2_2.1.28+dfsg1-9_amd64.deb ...
+Unpacking libsasl2-2:amd64 (2.1.28+dfsg1-9) ...
+Selecting previously unselected package libldap2:amd64.
+Preparing to unpack .../17-libldap2_2.6.10+dfsg-1_amd64.deb ...
+Unpacking libldap2:amd64 (2.6.10+dfsg-1) ...
+Selecting previously unselected package libnghttp2-14:amd64.
+Preparing to unpack .../18-libnghttp2-14_1.64.0-1.1+deb13u2_amd64.deb ...
+Unpacking libnghttp2-14:amd64 (1.64.0-1.1+deb13u2) ...
+Selecting previously unselected package libnghttp3-9:amd64.
+Preparing to unpack .../19-libnghttp3-9_1.8.0-1_amd64.deb ...
+Unpacking libnghttp3-9:amd64 (1.8.0-1) ...
+Selecting previously unselected package libpsl5t64:amd64.
+Preparing to unpack .../20-libpsl5t64_0.21.2-1.1+b1_amd64.deb ...
+Unpacking libpsl5t64:amd64 (0.21.2-1.1+b1) ...
+Selecting previously unselected package libffi8:amd64.
+Preparing to unpack .../21-libffi8_3.4.8-2_amd64.deb ...
+Unpacking libffi8:amd64 (3.4.8-2) ...
+Selecting previously unselected package libp11-kit0:amd64.
+Preparing to unpack .../22-libp11-kit0_0.25.5-3_amd64.deb ...
+Unpacking libp11-kit0:amd64 (0.25.5-3) ...
+Selecting previously unselected package libtasn1-6:amd64.
+Preparing to unpack .../23-libtasn1-6_4.20.0-2+deb13u1_amd64.deb ...
+Unpacking libtasn1-6:amd64 (4.20.0-2+deb13u1) ...
+Selecting previously unselected package libgnutls30t64:amd64.
+Preparing to unpack .../24-libgnutls30t64_3.8.9-3+deb13u4_amd64.deb ...
+Unpacking libgnutls30t64:amd64 (3.8.9-3+deb13u4) ...
+Selecting previously unselected package librtmp1:amd64.
+Preparing to unpack .../25-librtmp1_2.4+20151223.gitfa8646d.1-2+b5_amd64.deb ...
+Unpacking librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2+b5) ...
+Selecting previously unselected package libssh2-1t64:amd64.
+Preparing to unpack .../26-libssh2-1t64_1.11.1-1+deb13u2_amd64.deb ...
+Unpacking libssh2-1t64:amd64 (1.11.1-1+deb13u2) ...
+Selecting previously unselected package libcurl4t64:amd64.
+Preparing to unpack .../27-libcurl4t64_8.14.1-2+deb13u7_amd64.deb ...
+Unpacking libcurl4t64:amd64 (8.14.1-2+deb13u7) ...
+Selecting previously unselected package libicu76:amd64.
+Preparing to unpack .../28-libicu76_76.1-4_amd64.deb ...
+Unpacking libicu76:amd64 (76.1-4) ...
+Selecting previously unselected package libunwind8:amd64.
+Preparing to unpack .../29-libunwind8_1.8.1-0.1_amd64.deb ...
+Unpacking libunwind8:amd64 (1.8.1-0.1) ...
+Selecting previously unselected package dotnet-runtime-deps-2.1.
+Preparing to unpack .../30-dotnet-runtime-deps-2.1_2.1.30-1+dotnet-vault+debian13_amd64.deb ...
+Unpacking dotnet-runtime-deps-2.1 (2.1.30-1+dotnet-vault+debian13) ...
+Selecting previously unselected package dotnet-host-2.1.
+Preparing to unpack .../31-dotnet-host-2.1_2.1.30-1+dotnet-vault+debian13_amd64.deb ...
+Unpacking dotnet-host-2.1 (2.1.30-1+dotnet-vault+debian13) ...
+Selecting previously unselected package dotnet-hostfxr-2.1.
+Preparing to unpack .../32-dotnet-hostfxr-2.1_2.1.30-1+dotnet-vault+debian13_amd64.deb ...
+Unpacking dotnet-hostfxr-2.1 (2.1.30-1+dotnet-vault+debian13) ...
+Selecting previously unselected package dotnet-runtime-2.1.
+Preparing to unpack .../33-dotnet-runtime-2.1_2.1.30-1+dotnet-vault+debian13_amd64.deb ...
+Unpacking dotnet-runtime-2.1 (2.1.30-1+dotnet-vault+debian13) ...
+Selecting previously unselected package aspnetcore-runtime-2.1.
+Preparing to unpack .../34-aspnetcore-runtime-2.1_2.1.30-1+dotnet-vault+debian13_amd64.deb ...
+Unpacking aspnetcore-runtime-2.1 (2.1.30-1+dotnet-vault+debian13) ...
+Selecting previously unselected package dotnet-sdk-2.1.
+Preparing to unpack .../35-dotnet-sdk-2.1_2.1.818-1+dotnet-vault+debian13_amd64.deb ...
+Unpacking dotnet-sdk-2.1 (2.1.818-1+dotnet-vault+debian13) ...
+Setting up libkeyutils1:amd64 (1.6.3-6) ...
+Setting up libbrotli1:amd64 (1.1.0-2+deb13u1) ...
+Setting up libnghttp2-14:amd64 (1.64.0-1.1+deb13u2) ...
+Setting up libcom-err2:amd64 (1.47.2-3+b12) ...
+Setting up libunwind8:amd64 (1.8.1-0.1) ...
+Setting up libkrb5support0:amd64 (1.21.3-5+deb13u2) ...
+Setting up libsasl2-modules-db:amd64 (2.1.28+dfsg1-9) ...
+Setting up libunistring5:amd64 (1.3-2) ...
+Setting up libk5crypto3:amd64 (1.21.3-5+deb13u2) ...
+Setting up libsasl2-2:amd64 (2.1.28+dfsg1-9) ...
+Setting up libnghttp3-9:amd64 (1.8.0-1) ...
+Setting up libffi8:amd64 (3.4.8-2) ...
+Setting up libtasn1-6:amd64 (4.20.0-2+deb13u1) ...
+Setting up libkrb5-3:amd64 (1.21.3-5+deb13u2) ...
+Setting up libicu76:amd64 (76.1-4) ...
+Setting up libssh2-1t64:amd64 (1.11.1-1+deb13u2) ...
+Setting up openssl (3.5.9-1~deb13u1) ...
+Setting up libldap2:amd64 (2.6.10+dfsg-1) ...
+Setting up libonig5:amd64 (6.9.9-1+b1) ...
+Setting up libjq1:amd64 (1.7.1-6+deb13u4) ...
+Setting up libidn2-0:amd64 (2.3.8-2) ...
+Setting up ca-certificates (20250419+deb13u1) ...
+Updating certificates in /etc/ssl/certs...
+148 added, 0 removed; done.
+Setting up libp11-kit0:amd64 (0.25.5-3) ...
+Setting up libgssapi-krb5-2:amd64 (1.21.3-5+deb13u2) ...
+Setting up jq (1.7.1-6+deb13u4) ...
+Setting up dotnet-integration (1-1+dotnet-vault+debian13) ...
+Setting up libgnutls30t64:amd64 (3.8.9-3+deb13u4) ...
+Setting up libpsl5t64:amd64 (0.21.2-1.1+b1) ...
+Setting up librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2+b5) ...
+Setting up libcurl4t64:amd64 (8.14.1-2+deb13u7) ...
+Setting up dotnet-runtime-deps-2.1 (2.1.30-1+dotnet-vault+debian13) ...
+Setting up dotnet-host-2.1 (2.1.30-1+dotnet-vault+debian13) ...
+Setting up dotnet-hostfxr-2.1 (2.1.30-1+dotnet-vault+debian13) ...
+Setting up dotnet-runtime-2.1 (2.1.30-1+dotnet-vault+debian13) ...
+Setting up aspnetcore-runtime-2.1 (2.1.30-1+dotnet-vault+debian13) ...
+Setting up dotnet-sdk-2.1 (2.1.818-1+dotnet-vault+debian13) ...
+Processing triggers for libc-bin (2.41-12+deb13u4) ...
+Processing triggers for ca-certificates (20250419+deb13u1) ...
+Updating certificates in /etc/ssl/certs...
+0 added, 0 removed; done.
+Running hooks in /etc/ca-certificates/update.d...
+done.
+
+VAULT_STAGE install pass
+
+VAULT_STAGE host start
+FailFast:
+Couldn't find a valid ICU package installed on the system. Set the configuration flag System.Globalization.Invariant to true if you want to run with no globalization support.
+
+   at System.Environment.FailFast(System.String)
+   at System.Globalization.GlobalizationMode.GetGlobalizationInvariantMode()
+   at System.Globalization.GlobalizationMode..cctor()
+   at System.Globalization.CultureData.CreateCultureWithInvariantData()
+   at System.Globalization.CultureData.get_Invariant()
+   at System.Globalization.CultureInfo..cctor()
+   at System.StringComparer..cctor()
+   at System.AppDomain.InitializeCompatibilityFlags()
+   at System.AppDomain.Setup(System.Object)
+Aborted (core dumped)
+apt 3.0.4 amd64
+aspnetcore-runtime-2.1 2.1.30-1+dotnet-vault+debian13 amd64
+base-files 13.8+deb13u7 amd64
+base-passwd 3.6.7 amd64
+bash 5.2.37-2+b10 amd64
+bsdutils 1:2.41.5-0+deb13u1 amd64
+ca-certificates 20250419+deb13u1 all
+coreutils 9.7-3 amd64
+dash 0.5.12-12 amd64
+debconf 1.5.91 all
+debian-archive-keyring 2025.1 all
+debianutils 5.23.2 amd64
+diffutils 1:3.10-4 amd64
+dotnet-host-2.1 2.1.30-1+dotnet-vault+debian13 amd64
+dotnet-hostfxr-2.1 2.1.30-1+dotnet-vault+debian13 amd64
+dotnet-integration 1-1+dotnet-vault+debian13 all
+dotnet-runtime-2.1 2.1.30-1+dotnet-vault+debian13 amd64
+dotnet-runtime-deps-2.1 2.1.30-1+dotnet-vault+debian13 amd64
+dotnet-sdk-2.1 2.1.818-1+dotnet-vault+debian13 amd64
+dpkg 1.22.22 amd64
+findutils 4.10.0-3 amd64
+gcc-14-base 14.2.0-19 amd64
+grep 3.11-4 amd64
+gzip 1.13-1+deb13u1 amd64
+hostname 3.25 amd64
+init-system-helpers 1.69~deb13u1 all
+jq 1.7.1-6+deb13u4 amd64
+libacl1 2.3.2-2+b1 amd64
+libapt-pkg7.0 3.0.4 amd64
+libattr1 1:2.5.2-3 amd64
+libaudit-common 1:4.0.2-2+deb13u1 all
+libaudit1 1:4.0.2-2+deb13u1 amd64
+libblkid1 2.41.5-0+deb13u1 amd64
+libbrotli1 1.1.0-2+deb13u1 amd64
+libbsd0 0.12.2-2 amd64
+libbz2-1.0 1.0.8-6 amd64
+libc-bin 2.41-12+deb13u4 amd64
+libc6 2.41-12+deb13u4 amd64
+libcap-ng0 0.8.5-4+b1 amd64
+libcap2 1:2.75-10+deb13u1+b3 amd64
+libcom-err2 1.47.2-3+b12 amd64
+libcrypt1 1:4.4.38-1 amd64
+libcurl4t64 8.14.1-2+deb13u7 amd64
+libdb5.3t64 5.3.28+dfsg2-9 amd64
+libdebconfclient0 0.280 amd64
+libffi8 3.4.8-2 amd64
+libgcc-s1 14.2.0-19 amd64
+libgmp10 2:6.3.0+dfsg-3 amd64
+libgnutls30t64 3.8.9-3+deb13u4 amd64
+libgssapi-krb5-2 1.21.3-5+deb13u2 amd64
+libhogweed6t64 3.10.1-1 amd64
+libicu76 76.1-4 amd64
+libidn2-0 2.3.8-2 amd64
+libjq1 1.7.1-6+deb13u4 amd64
+libk5crypto3 1.21.3-5+deb13u2 amd64
+libkeyutils1 1.6.3-6 amd64
+libkrb5-3 1.21.3-5+deb13u2 amd64
+libkrb5support0 1.21.3-5+deb13u2 amd64
+liblastlog2-2 2.41.5-0+deb13u1 amd64
+libldap2 2.6.10+dfsg-1 amd64
+liblz4-1 1.10.0-4 amd64
+liblzma5 5.8.1-1+deb13u2 amd64
+libmd0 1.1.0-2+b1 amd64
+libmount1 2.41.5-0+deb13u1 amd64
+libnettle8t64 3.10.1-1 amd64
+libnghttp2-14 1.64.0-1.1+deb13u2 amd64
+libnghttp3-9 1.8.0-1 amd64
+libonig5 6.9.9-1+b1 amd64
+libp11-kit0 0.25.5-3 amd64
+libpam-modules 1.7.0-5 amd64
+libpam-modules-bin 1.7.0-5 amd64
+libpam-runtime 1.7.0-5 all
+libpam0g 1.7.0-5 amd64
+libpcre2-8-0 10.46-1~deb13u3 amd64
+libpsl5t64 0.21.2-1.1+b1 amd64
+librtmp1 2.4+20151223.gitfa8646d.1-2+b5 amd64
+libsasl2-2 2.1.28+dfsg1-9 amd64
+libsasl2-modules-db 2.1.28+dfsg1-9 amd64
+libseccomp2 2.6.0-2 amd64
+libselinux1 3.8.1-1 amd64
+libsemanage-common 3.8.1-1 all
+libsemanage2 3.8.1-1 amd64
+libsepol2 3.8.1-1 amd64
+libsmartcols1 2.41.5-0+deb13u1 amd64
+libsqlite3-0 3.46.1-7+deb13u2 amd64
+libssh2-1t64 1.11.1-1+deb13u2 amd64
+libssl3t64 3.5.9-1~deb13u1 amd64
+libstdc++6 14.2.0-19 amd64
+libsystemd0 257.13-1~deb13u1 amd64
+libtasn1-6 4.20.0-2+deb13u1 amd64
+libtinfo6 6.5+20250216-2 amd64
+libudev1 257.13-1~deb13u1 amd64
+libunistring5 1.3-2 amd64
+libunwind8 1.8.1-0.1 amd64
+libuuid1 2.41.5-0+deb13u1 amd64
+libxxhash0 0.8.3-2 amd64
+libzstd1 1.5.7+dfsg-1 amd64
+login 1:4.16.0-2+really2.41.5-0+deb13u1 amd64
+login.defs 1:4.17.4-2 all
+mawk 1.3.4.20250131-1 amd64
+mount 2.41.5-0+deb13u1 amd64
+ncurses-base 6.5+20250216-2 all
+ncurses-bin 6.5+20250216-2 amd64
+openssl 3.5.9-1~deb13u1 amd64
+openssl-provider-legacy 3.5.9-1~deb13u1 amd64
+passwd 1:4.17.4-2 amd64
+perl-base 5.40.1-6+deb13u1 amd64
+sed 4.9-2+deb13u1 amd64
+sqv 1.3.0-3+b2 amd64
+sysvinit-utils 3.14-4 amd64
+tar 1.35+dfsg-3.1 amd64
+tzdata 2026f-0+deb13u1 all
+util-linux 2.41.5-0+deb13u1 amd64
+zlib1g 1:1.3.dfsg+really1.3.1-1+b1 amd64
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+NAME="Debian GNU/Linux"
+VERSION_ID="13"
+VERSION="13 (trixie)"
+VERSION_CODENAME=trixie
+DEBIAN_VERSION_FULL=13.7
+ID=debian
+HOME_URL="https://www.debian.org/"
+SUPPORT_URL="https://www.debian.org/support"
+BUG_REPORT_URL="https://bugs.debian.org/"
+Linux 09fd0d4be011 7.0.0-44-generic #44-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov  6 02:38:04 UTC 2026 x86_64 GNU/Linux

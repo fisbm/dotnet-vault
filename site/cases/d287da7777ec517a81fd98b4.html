@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Observed Debian and Ubuntu compatibility with reproducible test evidence.">
+  <title>debian13-arm64 / debian13-arm64-sdk2.2-r1-baseline · Dotnet Vault</title>
+  <link rel="icon" href="../favicon.ico">
+  <link rel="stylesheet" href="../site.css">
+  <script defer src="../site.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <a href="/">Dotnet Vault</a>
+  <nav aria-label="Main navigation">
+    <a href="../compatibility.html">Compatibility</a>
+  </nav>
+</header>
+<main>
+<p><a href="../compatibility.html">Back to compatibility</a></p>
+<div class="eyebrow">Test evidence</div>
+<h1>debian13-arm64</h1>
+<p class="intro">debian13-arm64-sdk2.2-r1-baseline</p>
+<span class="badge failed">Fail</span>
+<div class="note">The test stopped at host. Later stages may not have run. An installation failure can be a distro-specific package dependency mismatch; it does not by itself establish that upstream .NET cannot run on this OS.</div>
+<div class="detail-grid">
+  <section class="panel">
+    <h2>What was tested</h2>
+    <dl>
+      <dt>Scope</dt>
+      <dd>console-native-libraries</dd>
+      <dt>Recorded at</dt>
+      <dd>2026-12-01T09:20:31.974034+00:00</dd>
+      <dt>Execution</dt>
+      <dd>native</dd>
+      <dt>Expected SDK</dt>
+      <dd>2.2.402</dd>
+      <dt>Image ID</dt>
+      <dd>sha256:e529717ccc8118a0b9d38525f2b4e78cf150dbe470ad60d733c7c0023cabc3b0</dd>
+    </dl>
+  </section>
+  <section class="panel">
+    <h2>Stage results</h2>
+    <table>
+      <tbody>
+        <tr><th>apt</th><td><span class="badge pass">Pass</span></td></tr>
+        <tr><th>install</th><td><span class="badge pass">Pass</span></td></tr>
+        <tr><th>host</th><td><span class="badge failed">Fail</span></td></tr>
+        <tr><th>template</th><td><span class="badge not-run">Not tested</span></td></tr>
+        <tr><th>restore</th><td><span class="badge not-run">Not tested</span></td></tr>
+        <tr><th>build</th><td><span class="badge not-run">Not tested</span></td></tr>
+        <tr><th>run</th><td><span class="badge not-run">Not tested</span></td></tr>
+        <tr><th>publish</th><td><span class="badge not-run">Not tested</span></td></tr>
+        <tr><th>runtime-only</th><td><span class="badge not-run">Not tested</span></td></tr>
+        <tr><th>purge</th><td><span class="badge not-run">Not tested</span></td></tr>
+      </tbody>
+    </table>
+  </section>
+</div>
+<h2>Package evidence</h2>
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr><th>Package</th><th>Version</th><th>SHA-256</th></tr>
+    </thead>
+    <tbody>
+      <tr><th>dotnet-host-2.2</th><td>2.2.8-1+dotnet-vault+debian13</td><td><code>c69350a9f6663713abdcd2573c5174ff9092649f463c9d65a0ac67b446464024</code></td></tr>
+      <tr><th>dotnet-hostfxr-2.2</th><td>2.2.8-1+dotnet-vault+debian13</td><td><code>9900903088ae086cbe67be9f3300635c4bcee37baa208ad2c83aa62b95becdf8</code></td></tr>
+      <tr><th>dotnet-integration</th><td>1-1+dotnet-vault+debian13</td><td><code>623180413e5a0ac3c525fec509aa23334b875621f9be134ea1bc36d525459a60</code></td></tr>
+      <tr><th>dotnet-runtime-2.2</th><td>2.2.8-1+dotnet-vault+debian13</td><td><code>ef865f1a93b5b2efcb5548d9fd055980cd446de582732c55c4008429c20c0ca8</code></td></tr>
+      <tr><th>dotnet-runtime-deps-2.2</th><td>2.2.8-1+dotnet-vault+debian13</td><td><code>d6031a31d932cb5f33bc2e5295a9406042cec7aea8b19b680728dc462ce3b836</code></td></tr>
+      <tr><th>dotnet-sdk-2.2</th><td>2.2.402-1+dotnet-vault+debian13</td><td><code>917c93c35c01b9e72efd5c64ce471ae3703a08255842799c50d42d527df7947b</code></td></tr>
+    </tbody>
+  </table>
+</div>
+<h2>Execution log</h2>
+<p><a href="../logs/d287da7777ec517a81fd98b4.txt">Open plain-text log</a> · Local paths and configured private values are redacted.</p>
+<pre>
+VAULT_STAGE apt start
+Get:1 http://deb.debian.org/debian trixie InRelease [140 kB]
+Get:2 http://deb.debian.org/debian trixie-updates InRelease [47.3 kB]
+Get:3 http://deb.debian.org/debian-security trixie-security InRelease [43.4 kB]
+Get:4 http://deb.debian.org/debian trixie/main arm64 Packages [9615 kB]
+Get:5 http://deb.debian.org/debian trixie-updates/main arm64 Packages [1108 B]
+Get:6 http://deb.debian.org/debian-security trixie-security/main arm64 Packages [314 kB]
+Fetched 10.2 MB in 2s (6462 kB/s)
+Reading package lists...
+
+VAULT_STAGE apt pass
+
+VAULT_STAGE install start
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  ca-certificates jq libbrotli1 libcom-err2 libcurl4t64 libffi8 libgnutls30t64
+  libgssapi-krb5-2 libicu76 libidn2-0 libjq1 libk5crypto3 libkeyutils1
+  libkrb5-3 libkrb5support0 libldap2 libnghttp2-14 libnghttp3-9 libonig5
+  libp11-kit0 libpsl5t64 librtmp1 libsasl2-2 libsasl2-modules-db libssh2-1t64
+  libssl3t64 libtasn1-6 libunistring5 libunwind8 openssl
+  openssl-provider-legacy
+Suggested packages:
+  gnutls-bin krb5-doc krb5-user
+Recommended packages:
+  krb5-locales libldap-common publicsuffix libsasl2-modules
+The following NEW packages will be installed:
+  ca-certificates dotnet-host-2.2 dotnet-hostfxr-2.2 dotnet-integration
+  dotnet-runtime-2.2 dotnet-runtime-deps-2.2 dotnet-sdk-2.2 jq libbrotli1
+  libcom-err2 libcurl4t64 libffi8 libgnutls30t64 libgssapi-krb5-2 libicu76
+  libidn2-0 libjq1 libk5crypto3 libkeyutils1 libkrb5-3 libkrb5support0
+  libldap2 libnghttp2-14 libnghttp3-9 libonig5 libp11-kit0 libpsl5t64 librtmp1
+  libsasl2-2 libsasl2-modules-db libssh2-1t64 libtasn1-6 libunistring5
+  libunwind8 openssl
+The following packages will be upgraded:
+  libssl3t64 openssl-provider-legacy
+2 upgraded, 35 newly installed, 0 to remove and 7 not upgraded.
+Need to get 19.1 MB/159 MB of archives.
+After this operation, 412 MB of additional disk space will be used.
+Get:1 /packages/dotnet-integration_1-1+dotnet-vault+debian13_all.deb dotnet-integration all 1-1+dotnet-vault+debian13 [12.9 kB]
+Get:2 /packages/dotnet-runtime-deps-2.2_2.2.8-1+dotnet-vault+debian13_arm64.deb dotnet-runtime-deps-2.2 arm64 2.2.8-1+dotnet-vault+debian13 [1662 B]
+Get:3 /packages/dotnet-host-2.2_2.2.8-1+dotnet-vault+debian13_arm64.deb dotnet-host-2.2 arm64 2.2.8-1+dotnet-vault+debian13 [58.0 kB]
+Get:4 /packages/dotnet-hostfxr-2.2_2.2.8-1+dotnet-vault+debian13_arm64.deb dotnet-hostfxr-2.2 arm64 2.2.8-1+dotnet-vault+debian13 [485 kB]
+Get:5 /packages/dotnet-runtime-2.2_2.2.8-1+dotnet-vault+debian13_arm64.deb dotnet-runtime-2.2 arm64 2.2.8-1+dotnet-vault+debian13 [59.8 MB]
+Get:6 http://deb.debian.org/debian trixie/main arm64 openssl-provider-legacy arm64 3.5.9-1~deb13u1 [320 kB]
+Get:7 http://deb.debian.org/debian trixie/main arm64 libssl3t64 arm64 3.5.9-1~deb13u1 [2775 kB]
+Get:8 http://deb.debian.org/debian trixie/main arm64 openssl arm64 3.5.9-1~deb13u1 [1484 kB]
+Get:9 http://deb.debian.org/debian trixie/main arm64 ca-certificates all 20250419+deb13u1 [161 kB]
+Get:10 http://deb.debian.org/debian trixie/main arm64 libonig5 arm64 6.9.9-1+b1 [181 kB]
+Get:11 http://deb.debian.org/debian trixie/main arm64 libjq1 arm64 1.7.1-6+deb13u4 [152 kB]
+Get:12 http://deb.debian.org/debian trixie/main arm64 jq arm64 1.7.1-6+deb13u4 [78.4 kB]
+Get:13 http://deb.debian.org/debian trixie/main arm64 libbrotli1 arm64 1.1.0-2+deb13u1 [294 kB]
+Get:14 http://deb.debian.org/debian-security trixie-security/main arm64 libkrb5support0 arm64 1.21.3-5+deb13u2 [33.2 kB]
+Get:15 http://deb.debian.org/debian trixie/main arm64 libcom-err2 arm64 1.47.2-3+b12 [24.9 kB]
+Get:16 http://deb.debian.org/debian-security trixie-security/main arm64 libk5crypto3 arm64 1.21.3-5+deb13u2 [82.2 kB]
+Get:17 http://deb.debian.org/debian trixie/main arm64 libkeyutils1 arm64 1.6.3-6 [9716 B]
+Get:18 http://deb.debian.org/debian-security trixie-security/main arm64 libkrb5-3 arm64 1.21.3-5+deb13u2 [309 kB]
+Get:19 http://deb.debian.org/debian-security trixie-security/main arm64 libgssapi-krb5-2 arm64 1.21.3-5+deb13u2 [128 kB]
+Get:20 http://deb.debian.org/debian trixie/main arm64 libunistring5 arm64 1.3-2 [453 kB]
+Get:21 http://deb.debian.org/debian trixie/main arm64 libidn2-0 arm64 2.3.8-2 [107 kB]
+Get:22 http://deb.debian.org/debian trixie/main arm64 libsasl2-modules-db arm64 2.1.28+dfsg1-9 [20.1 kB]
+Get:23 http://deb.debian.org/debian trixie/main arm64 libsasl2-2 arm64 2.1.28+dfsg1-9 [55.6 kB]
+Get:24 http://deb.debian.org/debian trixie/main arm64 libldap2 arm64 2.6.10+dfsg-1 [179 kB]
+Get:25 http://deb.debian.org/debian trixie/main arm64 libnghttp2-14 arm64 1.64.0-1.1+deb13u2 [71.6 kB]
+Get:26 http://deb.debian.org/debian trixie/main arm64 libnghttp3-9 arm64 1.8.0-1 [63.2 kB]
+Get:27 http://deb.debian.org/debian trixie/main arm64 libpsl5t64 arm64 0.21.2-1.1+b1 [57.1 kB]
+Get:28 http://deb.debian.org/debian trixie/main arm64 libffi8 arm64 3.4.8-2 [21.3 kB]
+Get:29 http://deb.debian.org/debian trixie/main arm64 libp11-kit0 arm64 0.25.5-3 [409 kB]
+Get:30 http://deb.debian.org/debian trixie/main arm64 libtasn1-6 arm64 4.20.0-2+deb13u1 [47.3 kB]
+Get:31 http://deb.debian.org/debian trixie/main arm64 libgnutls30t64 arm64 3.8.9-3+deb13u4 [1379 kB]
+Get:32 http://deb.debian.org/debian trixie/main arm64 librtmp1 arm64 2.4+20151223.gitfa8646d.1-2+b5 [56.8 kB]
+Get:33 http://deb.debian.org/debian trixie/main arm64 libssh2-1t64 arm64 1.11.1-1+deb13u2 [236 kB]
+Get:34 http://deb.debian.org/debian trixie/main arm64 libcurl4t64 arm64 8.14.1-2+deb13u7 [361 kB]
+Get:35 http://deb.debian.org/debian trixie/main arm64 libicu76 arm64 76.1-4 [9524 kB]
+Get:36 http://deb.debian.org/debian trixie/main arm64 libunwind8 arm64 1.8.1-0.1 [55.2 kB]
+Get:37 /packages/dotnet-sdk-2.2_2.2.402-1+dotnet-vault+debian13_arm64.deb dotnet-sdk-2.2 arm64 2.2.402-1+dotnet-vault+debian13 [79.2 MB]
+Preconfiguring packages ...
+Fetched 19.1 MB in 1s (23.5 MB/s)
+(Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 4948 files and directories currently installed.)
+Preparing to unpack .../openssl-provider-legacy_3.5.9-1~deb13u1_arm64.deb ...
+Unpacking openssl-provider-legacy (3.5.9-1~deb13u1) over (3.5.7-1~deb13u3) ...
+Setting up openssl-provider-legacy (3.5.9-1~deb13u1) ...
+(Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 4948 files and directories currently installed.)
+Preparing to unpack .../libssl3t64_3.5.9-1~deb13u1_arm64.deb ...
+Unpacking libssl3t64:arm64 (3.5.9-1~deb13u1) over (3.5.7-1~deb13u3) ...
+Setting up libssl3t64:arm64 (3.5.9-1~deb13u1) ...
+Selecting previously unselected package openssl.
+(Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 4948 files and directories currently installed.)
+Preparing to unpack .../00-openssl_3.5.9-1~deb13u1_arm64.deb ...
+Unpacking openssl (3.5.9-1~deb13u1) ...
+Selecting previously unselected package ca-certificates.
+Preparing to unpack .../01-ca-certificates_20250419+deb13u1_all.deb ...
+Unpacking ca-certificates (20250419+deb13u1) ...
+Selecting previously unselected package libonig5:arm64.
+Preparing to unpack .../02-libonig5_6.9.9-1+b1_arm64.deb ...
+Unpacking libonig5:arm64 (6.9.9-1+b1) ...
+Selecting previously unselected package libjq1:arm64.
+Preparing to unpack .../03-libjq1_1.7.1-6+deb13u4_arm64.deb ...
+Unpacking libjq1:arm64 (1.7.1-6+deb13u4) ...
+Selecting previously unselected package jq.
+Preparing to unpack .../04-jq_1.7.1-6+deb13u4_arm64.deb ...
+Unpacking jq (1.7.1-6+deb13u4) ...
+Selecting previously unselected package dotnet-integration.
+Preparing to unpack .../05-dotnet-integration_1-1+dotnet-vault+debian13_all.deb ...
+Unpacking dotnet-integration (1-1+dotnet-vault+debian13) ...
+Selecting previously unselected package libbrotli1:arm64.
+Preparing to unpack .../06-libbrotli1_1.1.0-2+deb13u1_arm64.deb ...
+Unpacking libbrotli1:arm64 (1.1.0-2+deb13u1) ...
+Selecting previously unselected package libkrb5support0:arm64.
+Preparing to unpack .../07-libkrb5support0_1.21.3-5+deb13u2_arm64.deb ...
+Unpacking libkrb5support0:arm64 (1.21.3-5+deb13u2) ...
+Selecting previously unselected package libcom-err2:arm64.
+Preparing to unpack .../08-libcom-err2_1.47.2-3+b12_arm64.deb ...
+Unpacking libcom-err2:arm64 (1.47.2-3+b12) ...
+Selecting previously unselected package libk5crypto3:arm64.
+Preparing to unpack .../09-libk5crypto3_1.21.3-5+deb13u2_arm64.deb ...
+Unpacking libk5crypto3:arm64 (1.21.3-5+deb13u2) ...
+Selecting previously unselected package libkeyutils1:arm64.
+Preparing to unpack .../10-libkeyutils1_1.6.3-6_arm64.deb ...
+Unpacking libkeyutils1:arm64 (1.6.3-6) ...
+Selecting previously unselected package libkrb5-3:arm64.
+Preparing to unpack .../11-libkrb5-3_1.21.3-5+deb13u2_arm64.deb ...
+Unpacking libkrb5-3:arm64 (1.21.3-5+deb13u2) ...
+Selecting previously unselected package libgssapi-krb5-2:arm64.
+Preparing to unpack .../12-libgssapi-krb5-2_1.21.3-5+deb13u2_arm64.deb ...
+Unpacking libgssapi-krb5-2:arm64 (1.21.3-5+deb13u2) ...
+Selecting previously unselected package libunistring5:arm64.
+Preparing to unpack .../13-libunistring5_1.3-2_arm64.deb ...
+Unpacking libunistring5:arm64 (1.3-2) ...
+Selecting previously unselected package libidn2-0:arm64.
+Preparing to unpack .../14-libidn2-0_2.3.8-2_arm64.deb ...
+Unpacking libidn2-0:arm64 (2.3.8-2) ...
+Selecting previously unselected package libsasl2-modules-db:arm64.
+Preparing to unpack .../15-libsasl2-modules-db_2.1.28+dfsg1-9_arm64.deb ...
+Unpacking libsasl2-modules-db:arm64 (2.1.28+dfsg1-9) ...
+Selecting previously unselected package libsasl2-2:arm64.
+Preparing to unpack .../16-libsasl2-2_2.1.28+dfsg1-9_arm64.deb ...
+Unpacking libsasl2-2:arm64 (2.1.28+dfsg1-9) ...
+Selecting previously unselected package libldap2:arm64.
+Preparing to unpack .../17-libldap2_2.6.10+dfsg-1_arm64.deb ...
+Unpacking libldap2:arm64 (2.6.10+dfsg-1) ...
+Selecting previously unselected package libnghttp2-14:arm64.
+Preparing to unpack .../18-libnghttp2-14_1.64.0-1.1+deb13u2_arm64.deb ...
+Unpacking libnghttp2-14:arm64 (1.64.0-1.1+deb13u2) ...
+Selecting previously unselected package libnghttp3-9:arm64.
+Preparing to unpack .../19-libnghttp3-9_1.8.0-1_arm64.deb ...
+Unpacking libnghttp3-9:arm64 (1.8.0-1) ...
+Selecting previously unselected package libpsl5t64:arm64.
+Preparing to unpack .../20-libpsl5t64_0.21.2-1.1+b1_arm64.deb ...
+Unpacking libpsl5t64:arm64 (0.21.2-1.1+b1) ...
+Selecting previously unselected package libffi8:arm64.
+Preparing to unpack .../21-libffi8_3.4.8-2_arm64.deb ...
+Unpacking libffi8:arm64 (3.4.8-2) ...
+Selecting previously unselected package libp11-kit0:arm64.
+Preparing to unpack .../22-libp11-kit0_0.25.5-3_arm64.deb ...
+Unpacking libp11-kit0:arm64 (0.25.5-3) ...
+Selecting previously unselected package libtasn1-6:arm64.
+Preparing to unpack .../23-libtasn1-6_4.20.0-2+deb13u1_arm64.deb ...
+Unpacking libtasn1-6:arm64 (4.20.0-2+deb13u1) ...
+Selecting previously unselected package libgnutls30t64:arm64.
+Preparing to unpack .../24-libgnutls30t64_3.8.9-3+deb13u4_arm64.deb ...
+Unpacking libgnutls30t64:arm64 (3.8.9-3+deb13u4) ...
+Selecting previously unselected package librtmp1:arm64.
+Preparing to unpack .../25-librtmp1_2.4+20151223.gitfa8646d.1-2+b5_arm64.deb ...
+Unpacking librtmp1:arm64 (2.4+20151223.gitfa8646d.1-2+b5) ...
+Selecting previously unselected package libssh2-1t64:arm64.
+Preparing to unpack .../26-libssh2-1t64_1.11.1-1+deb13u2_arm64.deb ...
+Unpacking libssh2-1t64:arm64 (1.11.1-1+deb13u2) ...
+Selecting previously unselected package libcurl4t64:arm64.
+Preparing to unpack .../27-libcurl4t64_8.14.1-2+deb13u7_arm64.deb ...
+Unpacking libcurl4t64:arm64 (8.14.1-2+deb13u7) ...
+Selecting previously unselected package libicu76:arm64.
+Preparing to unpack .../28-libicu76_76.1-4_arm64.deb ...
+Unpacking libicu76:arm64 (76.1-4) ...
+Selecting previously unselected package libunwind8:arm64.
+Preparing to unpack .../29-libunwind8_1.8.1-0.1_arm64.deb ...
+Unpacking libunwind8:arm64 (1.8.1-0.1) ...
+Selecting previously unselected package dotnet-runtime-deps-2.2.
+Preparing to unpack .../30-dotnet-runtime-deps-2.2_2.2.8-1+dotnet-vault+debian13_arm64.deb ...
+Unpacking dotnet-runtime-deps-2.2 (2.2.8-1+dotnet-vault+debian13) ...
+Selecting previously unselected package dotnet-host-2.2.
+Preparing to unpack .../31-dotnet-host-2.2_2.2.8-1+dotnet-vault+debian13_arm64.deb ...
+Unpacking dotnet-host-2.2 (2.2.8-1+dotnet-vault+debian13) ...
+Selecting previously unselected package dotnet-hostfxr-2.2.
+Preparing to unpack .../32-dotnet-hostfxr-2.2_2.2.8-1+dotnet-vault+debian13_arm64.deb ...
+Unpacking dotnet-hostfxr-2.2 (2.2.8-1+dotnet-vault+debian13) ...
+Selecting previously unselected package dotnet-runtime-2.2.
+Preparing to unpack .../33-dotnet-runtime-2.2_2.2.8-1+dotnet-vault+debian13_arm64.deb ...
+Unpacking dotnet-runtime-2.2 (2.2.8-1+dotnet-vault+debian13) ...
+Selecting previously unselected package dotnet-sdk-2.2.
+Preparing to unpack .../34-dotnet-sdk-2.2_2.2.402-1+dotnet-vault+debian13_arm64.deb ...
+Unpacking dotnet-sdk-2.2 (2.2.402-1+dotnet-vault+debian13) ...
+Setting up libkeyutils1:arm64 (1.6.3-6) ...
+Setting up libbrotli1:arm64 (1.1.0-2+deb13u1) ...
+Setting up libnghttp2-14:arm64 (1.64.0-1.1+deb13u2) ...
+Setting up libcom-err2:arm64 (1.47.2-3+b12) ...
+Setting up libunwind8:arm64 (1.8.1-0.1) ...
+Setting up libkrb5support0:arm64 (1.21.3-5+deb13u2) ...
+Setting up libsasl2-modules-db:arm64 (2.1.28+dfsg1-9) ...
+Setting up libunistring5:arm64 (1.3-2) ...
+Setting up libk5crypto3:arm64 (1.21.3-5+deb13u2) ...
+Setting up libsasl2-2:arm64 (2.1.28+dfsg1-9) ...
+Setting up libnghttp3-9:arm64 (1.8.0-1) ...
+Setting up libffi8:arm64 (3.4.8-2) ...
+Setting up libtasn1-6:arm64 (4.20.0-2+deb13u1) ...
+Setting up libkrb5-3:arm64 (1.21.3-5+deb13u2) ...
+Setting up libicu76:arm64 (76.1-4) ...
+Setting up libssh2-1t64:arm64 (1.11.1-1+deb13u2) ...
+Setting up openssl (3.5.9-1~deb13u1) ...
+Setting up libldap2:arm64 (2.6.10+dfsg-1) ...
+Setting up libonig5:arm64 (6.9.9-1+b1) ...
+Setting up libjq1:arm64 (1.7.1-6+deb13u4) ...
+Setting up libidn2-0:arm64 (2.3.8-2) ...
+Setting up ca-certificates (20250419+deb13u1) ...
+Updating certificates in /etc/ssl/certs...
+148 added, 0 removed; done.
+Setting up libp11-kit0:arm64 (0.25.5-3) ...
+Setting up libgssapi-krb5-2:arm64 (1.21.3-5+deb13u2) ...
+Setting up jq (1.7.1-6+deb13u4) ...
+Setting up dotnet-integration (1-1+dotnet-vault+debian13) ...
+Setting up libgnutls30t64:arm64 (3.8.9-3+deb13u4) ...
+Setting up libpsl5t64:arm64 (0.21.2-1.1+b1) ...
+Setting up librtmp1:arm64 (2.4+20151223.gitfa8646d.1-2+b5) ...
+Setting up libcurl4t64:arm64 (8.14.1-2+deb13u7) ...
+Setting up dotnet-runtime-deps-2.2 (2.2.8-1+dotnet-vault+debian13) ...
+Setting up dotnet-host-2.2 (2.2.8-1+dotnet-vault+debian13) ...
+Setting up dotnet-hostfxr-2.2 (2.2.8-1+dotnet-vault+debian13) ...
+Setting up dotnet-runtime-2.2 (2.2.8-1+dotnet-vault+debian13) ...
+Setting up dotnet-sdk-2.2 (2.2.402-1+dotnet-vault+debian13) ...
+Processing triggers for libc-bin (2.41-12+deb13u4) ...
+Processing triggers for ca-certificates (20250419+deb13u1) ...
+Updating certificates in /etc/ssl/certs...
+0 added, 0 removed; done.
+Running hooks in /etc/ca-certificates/update.d...
+done.
+
+VAULT_STAGE install pass
+
+VAULT_STAGE host start
+FailFast:
+Couldn&#x27;t find a valid ICU package installed on the system. Set the configuration flag System.Globalization.Invariant to true if you want to run with no globalization support.
+
+   at System.Environment.FailFast(System.String)
+   at System.Globalization.GlobalizationMode.GetGlobalizationInvariantMode()
+   at System.Globalization.GlobalizationMode..cctor()
+   at System.Globalization.CultureData.CreateCultureWithInvariantData()
+   at System.Globalization.CultureData.get_Invariant()
+   at System.Globalization.CultureInfo..cctor()
+   at System.StringComparer..cctor()
+   at System.AppDomain.InitializeCompatibilityFlags()
+   at System.AppDomain.CreateAppDomainManager()
+   at System.AppDomain.Setup(System.Object)
+Aborted (core dumped)
+apt 3.0.4 arm64
+base-files 13.8+deb13u7 arm64
+base-passwd 3.6.7 arm64
+bash 5.2.37-2+b10 arm64
+bsdutils 1:2.41.5-0+deb13u1 arm64
+ca-certificates 20250419+deb13u1 all
+coreutils 9.7-3 arm64
+dash 0.5.12-12 arm64
+debconf 1.5.91 all
+debian-archive-keyring 2025.1 all
+debianutils 5.23.2 arm64
+diffutils 1:3.10-4 arm64
+dotnet-host-2.2 2.2.8-1+dotnet-vault+debian13 arm64
+dotnet-hostfxr-2.2 2.2.8-1+dotnet-vault+debian13 arm64
+dotnet-integration 1-1+dotnet-vault+debian13 all
+dotnet-runtime-2.2 2.2.8-1+dotnet-vault+debian13 arm64
+dotnet-runtime-deps-2.2 2.2.8-1+dotnet-vault+debian13 arm64
+dotnet-sdk-2.2 2.2.402-1+dotnet-vault+debian13 arm64
+dpkg 1.22.22 arm64
+findutils 4.10.0-3 arm64
+gcc-14-base 14.2.0-19 arm64
+grep 3.11-4+b1 arm64
+gzip 1.13-1+deb13u1 arm64
+hostname 3.25 arm64
+init-system-helpers 1.69~deb13u1 all
+jq 1.7.1-6+deb13u4 arm64
+libacl1 2.3.2-2+b1 arm64
+libapt-pkg7.0 3.0.4 arm64
+libattr1 1:2.5.2-3 arm64
+libaudit-common 1:4.0.2-2+deb13u1 all
+libaudit1 1:4.0.2-2+deb13u1 arm64
+libblkid1 2.41.5-0+deb13u1 arm64
+libbrotli1 1.1.0-2+deb13u1 arm64
+libbsd0 0.12.2-2 arm64
+libbz2-1.0 1.0.8-6 arm64
+libc-bin 2.41-12+deb13u4 arm64
+libc6 2.41-12+deb13u4 arm64
+libcap-ng0 0.8.5-4+b1 arm64
+libcap2 1:2.75-10+deb13u1+b3 arm64
+libcom-err2 1.47.2-3+b12 arm64
+libcrypt1 1:4.4.38-1 arm64
+libcurl4t64 8.14.1-2+deb13u7 arm64
+libdb5.3t64 5.3.28+dfsg2-9 arm64
+libdebconfclient0 0.280 arm64
+libffi8 3.4.8-2 arm64
+libgcc-s1 14.2.0-19 arm64
+libgmp10 2:6.3.0+dfsg-3 arm64
+libgnutls30t64 3.8.9-3+deb13u4 arm64
+libgssapi-krb5-2 1.21.3-5+deb13u2 arm64
+libhogweed6t64 3.10.1-1 arm64
+libicu76 76.1-4 arm64
+libidn2-0 2.3.8-2 arm64
+libjq1 1.7.1-6+deb13u4 arm64
+libk5crypto3 1.21.3-5+deb13u2 arm64
+libkeyutils1 1.6.3-6 arm64
+libkrb5-3 1.21.3-5+deb13u2 arm64
+libkrb5support0 1.21.3-5+deb13u2 arm64
+liblastlog2-2 2.41.5-0+deb13u1 arm64
+libldap2 2.6.10+dfsg-1 arm64
+liblz4-1 1.10.0-4 arm64
+liblzma5 5.8.1-1+deb13u2 arm64
+libmd0 1.1.0-2+b1 arm64
+libmount1 2.41.5-0+deb13u1 arm64
+libnettle8t64 3.10.1-1 arm64
+libnghttp2-14 1.64.0-1.1+deb13u2 arm64
+libnghttp3-9 1.8.0-1 arm64
+libonig5 6.9.9-1+b1 arm64
+libp11-kit0 0.25.5-3 arm64
+libpam-modules 1.7.0-5 arm64
+libpam-modules-bin 1.7.0-5 arm64
+libpam-runtime 1.7.0-5 all
+libpam0g 1.7.0-5 arm64
+libpcre2-8-0 10.46-1~deb13u3 arm64
+libpsl5t64 0.21.2-1.1+b1 arm64
+librtmp1 2.4+20151223.gitfa8646d.1-2+b5 arm64
+libsasl2-2 2.1.28+dfsg1-9 arm64
+libsasl2-modules-db 2.1.28+dfsg1-9 arm64
+libseccomp2 2.6.0-2 arm64
+libselinux1 3.8.1-1 arm64
+libsemanage-common 3.8.1-1 all
+libsemanage2 3.8.1-1 arm64
+libsepol2 3.8.1-1 arm64
+libsmartcols1 2.41.5-0+deb13u1 arm64
+libsqlite3-0 3.46.1-7+deb13u2 arm64
+libssh2-1t64 1.11.1-1+deb13u2 arm64
+libssl3t64 3.5.9-1~deb13u1 arm64
+libstdc++6 14.2.0-19 arm64
+libsystemd0 257.13-1~deb13u1 arm64
+libtasn1-6 4.20.0-2+deb13u1 arm64
+libtinfo6 6.5+20250216-2 arm64
+libudev1 257.13-1~deb13u1 arm64
+libunistring5 1.3-2 arm64
+libunwind8 1.8.1-0.1 arm64
+libuuid1 2.41.5-0+deb13u1 arm64
+libxxhash0 0.8.3-2 arm64
+libzstd1 1.5.7+dfsg-1 arm64
+login 1:4.16.0-2+really2.41.5-0+deb13u1 arm64
+login.defs 1:4.17.4-2 all
+mawk 1.3.4.20250131-1 arm64
+mount 2.41.5-0+deb13u1 arm64
+ncurses-base 6.5+20250216-2 all
+ncurses-bin 6.5+20250216-2 arm64
+openssl 3.5.9-1~deb13u1 arm64
+openssl-provider-legacy 3.5.9-1~deb13u1 arm64
+passwd 1:4.17.4-2 arm64
+perl-base 5.40.1-6+deb13u1 arm64
+sed 4.9-2+deb13u1 arm64
+sqv 1.3.0-3+b2 arm64
+sysvinit-utils 3.14-4 arm64
+tar 1.35+dfsg-3.1 arm64
+tzdata 2026f-0+deb13u1 all
+util-linux 2.41.5-0+deb13u1 arm64
+zlib1g 1:1.3.dfsg+really1.3.1-1+b1 arm64
+PRETTY_NAME=&quot;Debian GNU/Linux 13 (trixie)&quot;
+NAME=&quot;Debian GNU/Linux&quot;
+VERSION_ID=&quot;13&quot;
+VERSION=&quot;13 (trixie)&quot;
+VERSION_CODENAME=trixie
+DEBIAN_VERSION_FULL=13.7
+ID=debian
+HOME_URL=&quot;https://www.debian.org/&quot;
+SUPPORT_URL=&quot;https://www.debian.org/support&quot;
+BUG_REPORT_URL=&quot;https://bugs.debian.org/&quot;
+Linux 15a74b46c5d3 7.0.0-1018-aws #19~24.04.1-Ubuntu SMP PREEMPT Thu Nov 12 17:51:09 UTC 2026 aarch64 GNU/Linux
+</pre>
+</main>
+<footer>Observed test evidence, not a general support guarantee. Packages preserve upstream lifecycle status.</footer>
+</body>
+</html>

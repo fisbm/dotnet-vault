@@ -1,0 +1,450 @@
+
+VAULT_STAGE apt start
+Get:1 http://archive.debian.org/debian bullseye InRelease [116 kB]
+Get:2 http://archive.debian.org/debian-security bullseye-security InRelease [27.1 kB]
+Get:3 http://archive.debian.org/debian bullseye/main armhf Packages [7841 kB]
+Get:4 http://archive.debian.org/debian-security bullseye-security/main armhf Packages [465 kB]
+Fetched 8449 kB in 2s (4947 kB/s)
+Reading package lists...
+
+VAULT_STAGE apt pass
+
+VAULT_STAGE install start
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  ca-certificates jq libbrotli1 libcurl4 libicu67 libjq1 libldap-2.4-2
+  libnghttp2-14 libonig5 libpsl5 librtmp1 libsasl2-2 libsasl2-modules-db
+  libssh2-1 libunwind8 openssl
+Recommended packages:
+  libldap-common publicsuffix libsasl2-modules
+The following NEW packages will be installed:
+  aspnetcore-runtime-3.1 aspnetcore-targeting-pack-3.1 ca-certificates
+  dotnet-apphost-pack-3.1 dotnet-host-3.1 dotnet-hostfxr-3.1
+  dotnet-integration dotnet-runtime-3.1 dotnet-runtime-deps-3.1 dotnet-sdk-3.1
+  dotnet-sdk-3.1-feature dotnet-targeting-pack-3.1 dotnet-templates-3.1
+  dotnet-templates-3.1-feature jq libbrotli1 libcurl4 libicu67 libjq1
+  libldap-2.4-2 libnghttp2-14 libonig5 libpsl5 librtmp1 libsasl2-2
+  libsasl2-modules-db libssh2-1 libunwind8 netstandard-targeting-pack-2.1
+  openssl
+0 upgraded, 30 newly installed, 0 to remove and 0 not upgraded.
+Need to get 11.0 MB/275 MB of archives.
+After this operation, 682 MB of additional disk space will be used.
+Get:1 /packages/dotnet-integration_1-1+dotnet-vault+debian11_all.deb dotnet-integration all 1-1+dotnet-vault+debian11 [12.9 kB]
+Get:2 /packages/dotnet-runtime-deps-3.1_3.1.32-1+dotnet-vault+debian11_armhf.deb dotnet-runtime-deps-3.1 armhf 3.1.32-1+dotnet-vault+debian11 [1992 B]
+Get:3 /packages/dotnet-host-3.1_3.1.32-1+dotnet-vault+debian11_armhf.deb dotnet-host-3.1 armhf 3.1.32-1+dotnet-vault+debian11 [50.1 kB]
+Get:4 /packages/dotnet-hostfxr-3.1_3.1.32-1+dotnet-vault+debian11_armhf.deb dotnet-hostfxr-3.1 armhf 3.1.32-1+dotnet-vault+debian11 [349 kB]
+Get:5 http://archive.debian.org/debian-security bullseye-security/main armhf openssl armhf 1.1.1w-0+deb11u8 [836 kB]
+Get:6 http://archive.debian.org/debian-security bullseye-security/main armhf ca-certificates all 20250419~deb12u1~deb11u1 [175 kB]
+Get:7 http://archive.debian.org/debian bullseye/main armhf libonig5 armhf 6.9.6-1.1 [164 kB]
+Get:8 http://archive.debian.org/debian-security bullseye-security/main armhf libjq1 armhf 1.6-2.1+deb11u3 [134 kB]
+Get:9 http://archive.debian.org/debian-security bullseye-security/main armhf jq armhf 1.6-2.1+deb11u3 [65.1 kB]
+Get:10 http://archive.debian.org/debian bullseye/main armhf libbrotli1 armhf 1.0.9-2+b2 [262 kB]
+Get:11 http://archive.debian.org/debian bullseye/main armhf libsasl2-modules-db armhf 2.1.27+dfsg-2.1+deb11u1 [67.7 kB]
+Get:12 http://archive.debian.org/debian bullseye/main armhf libsasl2-2 armhf 2.1.27+dfsg-2.1+deb11u1 [99.2 kB]
+Get:13 http://archive.debian.org/debian bullseye/main armhf libldap-2.4-2 armhf 2.4.57+dfsg-3+deb11u1 [210 kB]
+Get:14 http://archive.debian.org/debian-security bullseye-security/main armhf libnghttp2-14 armhf 1.43.0-1+deb11u3 [66.7 kB]
+Get:15 http://archive.debian.org/debian bullseye/main armhf libpsl5 armhf 0.21.0-1.2 [56.1 kB]
+Get:16 http://archive.debian.org/debian bullseye/main armhf librtmp1 armhf 2.4+20151223.gitfa8646d.1-2+b2 [55.2 kB]
+Get:17 http://archive.debian.org/debian bullseye/main armhf libssh2-1 armhf 1.9.0-2+deb11u1 [143 kB]
+Get:18 http://archive.debian.org/debian-security bullseye-security/main armhf libcurl4 armhf 7.74.0-1.3+deb11u16 [315 kB]
+Get:19 http://archive.debian.org/debian-security bullseye-security/main armhf libicu67 armhf 67.1-7+deb11u1 [8318 kB]
+Get:20 http://archive.debian.org/debian bullseye/main armhf libunwind8 armhf 1.3.2-2 [48.0 kB]
+Get:21 /packages/dotnet-runtime-3.1_3.1.32-1+dotnet-vault+debian11_armhf.deb dotnet-runtime-3.1 armhf 3.1.32-1+dotnet-vault+debian11 [68.5 MB]
+Get:22 /packages/aspnetcore-runtime-3.1_3.1.32-1+dotnet-vault+debian11_armhf.deb aspnetcore-runtime-3.1 armhf 3.1.32-1+dotnet-vault+debian11 [18.2 MB]
+Get:23 /packages/aspnetcore-targeting-pack-3.1_3.1.10-1+dotnet-vault+debian11_armhf.deb aspnetcore-targeting-pack-3.1 armhf 3.1.10-1+dotnet-vault+debian11 [2709 kB]
+Get:24 /packages/dotnet-apphost-pack-3.1_3.1.32-1+dotnet-vault+debian11_armhf.deb dotnet-apphost-pack-3.1 armhf 3.1.32-1+dotnet-vault+debian11 [166 kB]
+Get:25 /packages/dotnet-targeting-pack-3.1_3.1.0-1+dotnet-vault+debian11_armhf.deb dotnet-targeting-pack-3.1 armhf 3.1.0-1+dotnet-vault+debian11 [4594 kB]
+Get:26 /packages/dotnet-templates-3.1_3.1.120-1+dotnet-vault+debian11_armhf.deb dotnet-templates-3.1 armhf 3.1.120-1+dotnet-vault+debian11 [4184 kB]
+Get:27 /packages/netstandard-targeting-pack-2.1_2.1.0-1+dotnet-vault+debian11_armhf.deb netstandard-targeting-pack-2.1 armhf 2.1.0-1+dotnet-vault+debian11 [3021 kB]
+Get:28 /packages/dotnet-sdk-3.1_3.1.120-1+dotnet-vault+debian11_armhf.deb dotnet-sdk-3.1 armhf 3.1.120-1+dotnet-vault+debian11 [74.2 MB]
+Get:29 /packages/dotnet-templates-3.1-feature_3.1.426-1+dotnet-vault+debian11_armhf.deb dotnet-templates-3.1-feature armhf 3.1.426-1+dotnet-vault+debian11 [4429 kB]
+Get:30 /packages/dotnet-sdk-3.1-feature_3.1.426-1+dotnet-vault+debian11_armhf.deb dotnet-sdk-3.1-feature armhf 3.1.426-1+dotnet-vault+debian11 [83.5 MB]
+debconf: delaying package configuration, since apt-utils is not installed
+Fetched 11.0 MB in 3s (4209 kB/s)
+Selecting previously unselected package openssl.
+(Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 6666 files and directories currently installed.)
+Preparing to unpack .../00-openssl_1.1.1w-0+deb11u8_armhf.deb ...
+Unpacking openssl (1.1.1w-0+deb11u8) ...
+Selecting previously unselected package ca-certificates.
+Preparing to unpack .../01-ca-certificates_20250419~deb12u1~deb11u1_all.deb ...
+Unpacking ca-certificates (20250419~deb12u1~deb11u1) ...
+Selecting previously unselected package libonig5:armhf.
+Preparing to unpack .../02-libonig5_6.9.6-1.1_armhf.deb ...
+Unpacking libonig5:armhf (6.9.6-1.1) ...
+Selecting previously unselected package libjq1:armhf.
+Preparing to unpack .../03-libjq1_1.6-2.1+deb11u3_armhf.deb ...
+Unpacking libjq1:armhf (1.6-2.1+deb11u3) ...
+Selecting previously unselected package jq.
+Preparing to unpack .../04-jq_1.6-2.1+deb11u3_armhf.deb ...
+Unpacking jq (1.6-2.1+deb11u3) ...
+Selecting previously unselected package dotnet-integration.
+Preparing to unpack .../05-dotnet-integration_1-1+dotnet-vault+debian11_all.deb ...
+Unpacking dotnet-integration (1-1+dotnet-vault+debian11) ...
+Selecting previously unselected package libbrotli1:armhf.
+Preparing to unpack .../06-libbrotli1_1.0.9-2+b2_armhf.deb ...
+Unpacking libbrotli1:armhf (1.0.9-2+b2) ...
+Selecting previously unselected package libsasl2-modules-db:armhf.
+Preparing to unpack .../07-libsasl2-modules-db_2.1.27+dfsg-2.1+deb11u1_armhf.deb ...
+Unpacking libsasl2-modules-db:armhf (2.1.27+dfsg-2.1+deb11u1) ...
+Selecting previously unselected package libsasl2-2:armhf.
+Preparing to unpack .../08-libsasl2-2_2.1.27+dfsg-2.1+deb11u1_armhf.deb ...
+Unpacking libsasl2-2:armhf (2.1.27+dfsg-2.1+deb11u1) ...
+Selecting previously unselected package libldap-2.4-2:armhf.
+Preparing to unpack .../09-libldap-2.4-2_2.4.57+dfsg-3+deb11u1_armhf.deb ...
+Unpacking libldap-2.4-2:armhf (2.4.57+dfsg-3+deb11u1) ...
+Selecting previously unselected package libnghttp2-14:armhf.
+Preparing to unpack .../10-libnghttp2-14_1.43.0-1+deb11u3_armhf.deb ...
+Unpacking libnghttp2-14:armhf (1.43.0-1+deb11u3) ...
+Selecting previously unselected package libpsl5:armhf.
+Preparing to unpack .../11-libpsl5_0.21.0-1.2_armhf.deb ...
+Unpacking libpsl5:armhf (0.21.0-1.2) ...
+Selecting previously unselected package librtmp1:armhf.
+Preparing to unpack .../12-librtmp1_2.4+20151223.gitfa8646d.1-2+b2_armhf.deb ...
+Unpacking librtmp1:armhf (2.4+20151223.gitfa8646d.1-2+b2) ...
+Selecting previously unselected package libssh2-1:armhf.
+Preparing to unpack .../13-libssh2-1_1.9.0-2+deb11u1_armhf.deb ...
+Unpacking libssh2-1:armhf (1.9.0-2+deb11u1) ...
+Selecting previously unselected package libcurl4:armhf.
+Preparing to unpack .../14-libcurl4_7.74.0-1.3+deb11u16_armhf.deb ...
+Unpacking libcurl4:armhf (7.74.0-1.3+deb11u16) ...
+Selecting previously unselected package libicu67:armhf.
+Preparing to unpack .../15-libicu67_67.1-7+deb11u1_armhf.deb ...
+Unpacking libicu67:armhf (67.1-7+deb11u1) ...
+Selecting previously unselected package libunwind8:armhf.
+Preparing to unpack .../16-libunwind8_1.3.2-2_armhf.deb ...
+Unpacking libunwind8:armhf (1.3.2-2) ...
+Selecting previously unselected package dotnet-runtime-deps-3.1.
+Preparing to unpack .../17-dotnet-runtime-deps-3.1_3.1.32-1+dotnet-vault+debian11_armhf.deb ...
+Unpacking dotnet-runtime-deps-3.1 (3.1.32-1+dotnet-vault+debian11) ...
+Selecting previously unselected package dotnet-host-3.1.
+Preparing to unpack .../18-dotnet-host-3.1_3.1.32-1+dotnet-vault+debian11_armhf.deb ...
+Unpacking dotnet-host-3.1 (3.1.32-1+dotnet-vault+debian11) ...
+Selecting previously unselected package dotnet-hostfxr-3.1.
+Preparing to unpack .../19-dotnet-hostfxr-3.1_3.1.32-1+dotnet-vault+debian11_armhf.deb ...
+Unpacking dotnet-hostfxr-3.1 (3.1.32-1+dotnet-vault+debian11) ...
+Selecting previously unselected package dotnet-runtime-3.1.
+Preparing to unpack .../20-dotnet-runtime-3.1_3.1.32-1+dotnet-vault+debian11_armhf.deb ...
+Unpacking dotnet-runtime-3.1 (3.1.32-1+dotnet-vault+debian11) ...
+Selecting previously unselected package aspnetcore-runtime-3.1.
+Preparing to unpack .../21-aspnetcore-runtime-3.1_3.1.32-1+dotnet-vault+debian11_armhf.deb ...
+Unpacking aspnetcore-runtime-3.1 (3.1.32-1+dotnet-vault+debian11) ...
+Selecting previously unselected package aspnetcore-targeting-pack-3.1.
+Preparing to unpack .../22-aspnetcore-targeting-pack-3.1_3.1.10-1+dotnet-vault+debian11_armhf.deb ...
+Unpacking aspnetcore-targeting-pack-3.1 (3.1.10-1+dotnet-vault+debian11) ...
+Selecting previously unselected package dotnet-apphost-pack-3.1.
+Preparing to unpack .../23-dotnet-apphost-pack-3.1_3.1.32-1+dotnet-vault+debian11_armhf.deb ...
+Unpacking dotnet-apphost-pack-3.1 (3.1.32-1+dotnet-vault+debian11) ...
+Selecting previously unselected package dotnet-targeting-pack-3.1.
+Preparing to unpack .../24-dotnet-targeting-pack-3.1_3.1.0-1+dotnet-vault+debian11_armhf.deb ...
+Unpacking dotnet-targeting-pack-3.1 (3.1.0-1+dotnet-vault+debian11) ...
+Selecting previously unselected package dotnet-templates-3.1.
+Preparing to unpack .../25-dotnet-templates-3.1_3.1.120-1+dotnet-vault+debian11_armhf.deb ...
+Unpacking dotnet-templates-3.1 (3.1.120-1+dotnet-vault+debian11) ...
+Selecting previously unselected package netstandard-targeting-pack-2.1.
+Preparing to unpack .../26-netstandard-targeting-pack-2.1_2.1.0-1+dotnet-vault+debian11_armhf.deb ...
+Unpacking netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+debian11) ...
+Selecting previously unselected package dotnet-sdk-3.1.
+Preparing to unpack .../27-dotnet-sdk-3.1_3.1.120-1+dotnet-vault+debian11_armhf.deb ...
+Unpacking dotnet-sdk-3.1 (3.1.120-1+dotnet-vault+debian11) ...
+Selecting previously unselected package dotnet-templates-3.1-feature.
+Preparing to unpack .../28-dotnet-templates-3.1-feature_3.1.426-1+dotnet-vault+debian11_armhf.deb ...
+Unpacking dotnet-templates-3.1-feature (3.1.426-1+dotnet-vault+debian11) ...
+Selecting previously unselected package dotnet-sdk-3.1-feature.
+Preparing to unpack .../29-dotnet-sdk-3.1-feature_3.1.426-1+dotnet-vault+debian11_armhf.deb ...
+Unpacking dotnet-sdk-3.1-feature (3.1.426-1+dotnet-vault+debian11) ...
+Setting up libpsl5:armhf (0.21.0-1.2) ...
+Setting up libicu67:armhf (67.1-7+deb11u1) ...
+Setting up libbrotli1:armhf (1.0.9-2+b2) ...
+Setting up libnghttp2-14:armhf (1.43.0-1+deb11u3) ...
+Setting up libunwind8:armhf (1.3.2-2) ...
+Setting up libsasl2-modules-db:armhf (2.1.27+dfsg-2.1+deb11u1) ...
+Setting up librtmp1:armhf (2.4+20151223.gitfa8646d.1-2+b2) ...
+Setting up libsasl2-2:armhf (2.1.27+dfsg-2.1+deb11u1) ...
+Setting up libssh2-1:armhf (1.9.0-2+deb11u1) ...
+Setting up openssl (1.1.1w-0+deb11u8) ...
+Setting up libonig5:armhf (6.9.6-1.1) ...
+Setting up libjq1:armhf (1.6-2.1+deb11u3) ...
+Setting up libldap-2.4-2:armhf (2.4.57+dfsg-3+deb11u1) ...
+Setting up ca-certificates (20250419~deb12u1~deb11u1) ...
+Updating certificates in /etc/ssl/certs...
+150 added, 0 removed; done.
+Setting up jq (1.6-2.1+deb11u3) ...
+Setting up libcurl4:armhf (7.74.0-1.3+deb11u16) ...
+Setting up dotnet-integration (1-1+dotnet-vault+debian11) ...
+Setting up dotnet-apphost-pack-3.1 (3.1.32-1+dotnet-vault+debian11) ...
+Setting up netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+debian11) ...
+Setting up dotnet-targeting-pack-3.1 (3.1.0-1+dotnet-vault+debian11) ...
+Setting up aspnetcore-targeting-pack-3.1 (3.1.10-1+dotnet-vault+debian11) ...
+Setting up dotnet-runtime-deps-3.1 (3.1.32-1+dotnet-vault+debian11) ...
+Setting up dotnet-templates-3.1 (3.1.120-1+dotnet-vault+debian11) ...
+Setting up dotnet-templates-3.1-feature (3.1.426-1+dotnet-vault+debian11) ...
+Setting up dotnet-host-3.1 (3.1.32-1+dotnet-vault+debian11) ...
+Setting up dotnet-hostfxr-3.1 (3.1.32-1+dotnet-vault+debian11) ...
+Setting up dotnet-runtime-3.1 (3.1.32-1+dotnet-vault+debian11) ...
+Setting up aspnetcore-runtime-3.1 (3.1.32-1+dotnet-vault+debian11) ...
+Setting up dotnet-sdk-3.1-feature (3.1.426-1+dotnet-vault+debian11) ...
+Setting up dotnet-sdk-3.1 (3.1.120-1+dotnet-vault+debian11) ...
+Processing triggers for libc-bin (2.31-13+deb11u14) ...
+Processing triggers for ca-certificates (20250419~deb12u1~deb11u1) ...
+Updating certificates in /etc/ssl/certs...
+0 added, 0 removed; done.
+Running hooks in /etc/ca-certificates/update.d...
+done.
+
+VAULT_STAGE install pass
+
+VAULT_STAGE host start
+.NET Core SDK (reflecting any global.json):
+ Version:   3.1.426
+ Commit:    e81f6c8565
+
+Runtime Environment:
+ OS Name:     debian
+ OS Version:  11
+ OS Platform: Linux
+ RID:         debian.11-arm
+ Base Path:   /usr/lib/dotnet/.packages/dotnet-sdk-3.1-feature/sdk/3.1.426/
+
+Host (useful for support):
+  Version: 3.1.32
+  Commit:  f94bb2c3ff
+
+.NET Core SDKs installed:
+  3.1.120 [/usr/lib/dotnet/sdk]
+  3.1.426 [/usr/lib/dotnet/sdk]
+
+.NET Core runtimes installed:
+  Microsoft.AspNetCore.App 3.1.20 [/usr/lib/dotnet/shared/Microsoft.AspNetCore.App]
+  Microsoft.AspNetCore.App 3.1.32 [/usr/lib/dotnet/shared/Microsoft.AspNetCore.App]
+  Microsoft.NETCore.App 3.1.20 [/usr/lib/dotnet/shared/Microsoft.NETCore.App]
+  Microsoft.NETCore.App 3.1.32 [/usr/lib/dotnet/shared/Microsoft.NETCore.App]
+
+To install additional .NET Core runtimes or SDKs:
+  https://aka.ms/dotnet-download
+
+VAULT_STAGE host pass
+
+VAULT_STAGE template start
+Getting ready...
+The template "Console Application" was created successfully.
+
+VAULT_STAGE template pass
+
+VAULT_STAGE restore start
+  Determining projects to restore...
+  Restored /application-test/application-test.csproj (in 130 ms).
+
+VAULT_STAGE restore pass
+
+VAULT_STAGE build start
+Microsoft (R) Build Engine version 16.7.3+2f374e28e for .NET
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+  application-test -> /application-test/bin/Debug/netcoreapp3.1/application-test.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:02.84
+
+VAULT_STAGE build pass
+
+VAULT_STAGE run start
+vault-probe-ok
+
+VAULT_STAGE run pass
+
+VAULT_STAGE publish start
+Microsoft (R) Build Engine version 16.7.3+2f374e28e for .NET
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+  application-test -> /application-test/bin/Debug/netcoreapp3.1/application-test.dll
+  application-test -> /published/
+
+VAULT_STAGE publish pass
+
+VAULT_STAGE runtime-only start
+dpkg: warning: ignoring request to remove dotnet-common which isn't installed
+dpkg: warning: ignoring request to remove dotnet-host which isn't installed
+(Reading database ... 11973 files and directories currently installed.)
+Removing dotnet-sdk-3.1 (3.1.120-1+dotnet-vault+debian11) ...
+Purging configuration files for dotnet-sdk-3.1 (3.1.120-1+dotnet-vault+debian11) ...
+Removing dotnet-sdk-3.1-feature (3.1.426-1+dotnet-vault+debian11) ...
+Purging configuration files for dotnet-sdk-3.1-feature (3.1.426-1+dotnet-vault+debian11) ...
+Removing dotnet-targeting-pack-3.1 (3.1.0-1+dotnet-vault+debian11) ...
+Purging configuration files for dotnet-targeting-pack-3.1 (3.1.0-1+dotnet-vault+debian11) ...
+Removing dotnet-templates-3.1 (3.1.120-1+dotnet-vault+debian11) ...
+Purging configuration files for dotnet-templates-3.1 (3.1.120-1+dotnet-vault+debian11) ...
+Removing dotnet-templates-3.1-feature (3.1.426-1+dotnet-vault+debian11) ...
+Purging configuration files for dotnet-templates-3.1-feature (3.1.426-1+dotnet-vault+debian11) ...
+Removing netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+debian11) ...
+Purging configuration files for netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+debian11) ...
+Removing aspnetcore-runtime-3.1 (3.1.32-1+dotnet-vault+debian11) ...
+Purging configuration files for aspnetcore-runtime-3.1 (3.1.32-1+dotnet-vault+debian11) ...
+Removing aspnetcore-targeting-pack-3.1 (3.1.10-1+dotnet-vault+debian11) ...
+Purging configuration files for aspnetcore-targeting-pack-3.1 (3.1.10-1+dotnet-vault+debian11) ...
+Removing dotnet-apphost-pack-3.1 (3.1.32-1+dotnet-vault+debian11) ...
+Purging configuration files for dotnet-apphost-pack-3.1 (3.1.32-1+dotnet-vault+debian11) ...
+vault-probe-ok
+
+VAULT_STAGE runtime-only pass
+
+VAULT_STAGE purge start
+(Reading database ... 7536 files and directories currently installed.)
+Removing dotnet-runtime-3.1 (3.1.32-1+dotnet-vault+debian11) ...
+Purging configuration files for dotnet-runtime-3.1 (3.1.32-1+dotnet-vault+debian11) ...
+Removing dotnet-hostfxr-3.1 (3.1.32-1+dotnet-vault+debian11) ...
+Purging configuration files for dotnet-hostfxr-3.1 (3.1.32-1+dotnet-vault+debian11) ...
+Removing dotnet-host-3.1 (3.1.32-1+dotnet-vault+debian11) ...
+Purging configuration files for dotnet-host-3.1 (3.1.32-1+dotnet-vault+debian11) ...
+Removing dotnet-runtime-deps-3.1 (3.1.32-1+dotnet-vault+debian11) ...
+Removing dotnet-integration (1-1+dotnet-vault+debian11) ...
+Purging configuration files for dotnet-integration (1-1+dotnet-vault+debian11) ...
+
+VAULT_STAGE purge pass
+adduser 3.118+deb11u1 all
+apt 2.2.4 armhf
+base-files 11.1+deb11u11 armhf
+base-passwd 3.5.51 armhf
+bash 5.1-2+deb11u1 armhf
+bsdutils 1:2.36.1-8+deb11u2 armhf
+ca-certificates 20250419~deb12u1~deb11u1 all
+coreutils 8.32-4 armhf
+dash 0.5.11+git20200708+dd9ef66-5 armhf
+debconf 1.5.77 all
+debian-archive-keyring 2021.1.1+deb11u1 all
+debianutils 4.11.2 armhf
+diffutils 1:3.7-5 armhf
+dpkg 1.20.14 armhf
+e2fsprogs 1.46.2-2+deb11u1 armhf
+findutils 4.8.0-1 armhf
+gcc-10-base 10.2.1-6 armhf
+gcc-9-base 9.3.0-22 armhf
+gpgv 2.2.27-2+deb11u3 armhf
+grep 3.6-1+deb11u1 armhf
+gzip 1.10-4+deb11u1 armhf
+hostname 3.23 armhf
+init-system-helpers 1.60 all
+jq 1.6-2.1+deb11u3 armhf
+libacl1 2.2.53-10 armhf
+libapt-pkg6.0 2.2.4 armhf
+libattr1 1:2.4.48-6 armhf
+libaudit-common 1:3.0-2 all
+libaudit1 1:3.0-2 armhf
+libblkid1 2.36.1-8+deb11u2 armhf
+libbrotli1 1.0.9-2+b2 armhf
+libbz2-1.0 1.0.8-4 armhf
+libc-bin 2.31-13+deb11u14 armhf
+libc6 2.31-13+deb11u14 armhf
+libcap-ng0 0.7.9-2.2+b1 armhf
+libcom-err2 1.46.2-2+deb11u1 armhf
+libcrypt1 1:4.4.18-4 armhf
+libcurl4 7.74.0-1.3+deb11u16 armhf
+libdb5.3 5.3.28+dfsg1-0.8 armhf
+libdebconfclient0 0.260 armhf
+libext2fs2 1.46.2-2+deb11u1 armhf
+libffi7 3.3-6 armhf
+libgcc-s1 10.2.1-6 armhf
+libgcrypt20 1.8.7-6 armhf
+libgmp10 2:6.2.1+dfsg-1+deb11u1 armhf
+libgnutls30 3.7.1-5+deb11u10 armhf
+libgpg-error0 1.38-2 armhf
+libgssapi-krb5-2 1.18.3-6+deb11u8 armhf
+libhogweed6 3.7.3-1 armhf
+libicu67 67.1-7+deb11u1 armhf
+libidn2-0 2.3.0-5 armhf
+libjq1 1.6-2.1+deb11u3 armhf
+libk5crypto3 1.18.3-6+deb11u8 armhf
+libkeyutils1 1.6.1-2 armhf
+libkrb5-3 1.18.3-6+deb11u8 armhf
+libkrb5support0 1.18.3-6+deb11u8 armhf
+libldap-2.4-2 2.4.57+dfsg-3+deb11u1 armhf
+liblz4-1 1.9.3-2 armhf
+liblzma5 5.2.5-2.1~deb11u2 armhf
+libmount1 2.36.1-8+deb11u2 armhf
+libnettle8 3.7.3-1 armhf
+libnghttp2-14 1.43.0-1+deb11u3 armhf
+libnsl2 1.3.0-2 armhf
+libonig5 6.9.6-1.1 armhf
+libp11-kit0 0.23.22-1 armhf
+libpam-modules 1.4.0-9+deb11u2 armhf
+libpam-modules-bin 1.4.0-9+deb11u2 armhf
+libpam-runtime 1.4.0-9+deb11u2 all
+libpam0g 1.4.0-9+deb11u2 armhf
+libpcre2-8-0 10.36-2+deb11u1 armhf
+libpcre3 2:8.39-13 armhf
+libpsl5 0.21.0-1.2 armhf
+librtmp1 2.4+20151223.gitfa8646d.1-2+b2 armhf
+libsasl2-2 2.1.27+dfsg-2.1+deb11u1 armhf
+libsasl2-modules-db 2.1.27+dfsg-2.1+deb11u1 armhf
+libseccomp2 2.5.1-1+deb11u1 armhf
+libselinux1 3.1-3 armhf
+libsemanage-common 3.1-1 all
+libsemanage1 3.1-1+b2 armhf
+libsepol1 3.1-1+deb11u1 armhf
+libsmartcols1 2.36.1-8+deb11u2 armhf
+libss2 1.46.2-2+deb11u1 armhf
+libssh2-1 1.9.0-2+deb11u1 armhf
+libssl1.1 1.1.1w-0+deb11u8 armhf
+libstdc++6 10.2.1-6 armhf
+libsystemd0 247.3-7+deb11u8 armhf
+libtasn1-6 4.16.0-2+deb11u2 armhf
+libtinfo6 6.2+20201114-2+deb11u2 armhf
+libtirpc-common 1.3.1-1+deb11u1 all
+libtirpc3 1.3.1-1+deb11u1 armhf
+libudev1 247.3-7+deb11u8 armhf
+libunistring2 0.9.10-4 armhf
+libunwind8 1.3.2-2 armhf
+libuuid1 2.36.1-8+deb11u2 armhf
+libxxhash0 0.8.0-2 armhf
+libzstd1 1.4.8+dfsg-2.1 armhf
+login 1:4.8.1-1+deb11u1 armhf
+logsave 1.46.2-2+deb11u1 armhf
+lsb-base 11.1.0 all
+mawk 1.3.4.20200120-2 armhf
+mount 2.36.1-8+deb11u2 armhf
+ncurses-base 6.2+20201114-2+deb11u2 all
+ncurses-bin 6.2+20201114-2+deb11u2 armhf
+openssl 1.1.1w-0+deb11u8 armhf
+passwd 1:4.8.1-1+deb11u1 armhf
+perl-base 5.32.1-4+deb11u5 armhf
+sed 4.7-1 armhf
+sysvinit-utils 2.96-7+deb11u1 armhf
+tar 1.34+dfsg-1+deb11u1 armhf
+tzdata 2026b-0+deb11u1 all
+util-linux 2.36.1-8+deb11u2 armhf
+zlib1g 1:1.2.11.dfsg-2+deb11u2 armhf
+PRETTY_NAME="Debian GNU/Linux 11 (bullseye)"
+NAME="Debian GNU/Linux"
+VERSION_ID="11"
+VERSION="11 (bullseye)"
+VERSION_CODENAME=bullseye
+ID=debian
+HOME_URL="https://www.debian.org/"
+SUPPORT_URL="https://www.debian.org/support"
+BUG_REPORT_URL="https://bugs.debian.org/"
+Linux 485873b2dcba 7.0.0-1018-aws #19~24.04.1-Ubuntu SMP PREEMPT Thu Nov 12 17:51:09 UTC 2026 aarch64 GNU/Linux

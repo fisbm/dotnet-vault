@@ -95,17 +95,30 @@ def explanation(row):
             "infrastructure-error": "The test infrastructure could not complete the case. This is not an application compatibility verdict."}.get(status, "This combination is outside the configured test scope.")
 
 
+def matrix_case_token(system_id, line, track, architecture):
+    if system_id.endswith(f"-{architecture}"):
+        # Preserve the URLs from the first full matrix. The r2 in this seed
+        # is permanent and has no relationship to the package being exported.
+        target = system_id.removesuffix("-amd64")
+        seed = f"{system_id}--{target}-sdk{line}-r2-{track}"
+    else:
+        seed = json.dumps([system_id, architecture, line, track])
+    return hashlib.sha256(seed.encode()).hexdigest()[:24]
+
+
 def build_site(runs, output, config=None, private_values=()):
     output = Path(output)
     if output.exists():
         raise ValueError("Use a new output directory; published evidence is not overwritten")
     systems, packages, selected = {}, {}, {}
     presentation = {}
+    published_sdks = {}
     experiments = []
     if config:
         data = json.loads(Path(config).read_text())
         plan(data)  # Validate configured case identifiers.
         presentation = data.get("site_package_sets", {})
+        published_sdks = data.get("published_sdks", {})
         experiments = data.get("unverified_experiments", [])
         systems.update((s["id"], s) for s in data["systems"])
         packages.update((p["id"], p) for p in data["package_sets"])
@@ -132,6 +145,27 @@ def build_site(runs, output, config=None, private_values=()):
     for package_id, meta in presentation.items():
         if package_id not in packages or meta.get("target") not in systems:
             raise ValueError("Unknown package set or target in site presentation: " + package_id)
+    if not isinstance(published_sdks, dict) or any(
+        system not in systems or not isinstance(names, list) or any(
+            not isinstance(name, str) or not re.fullmatch(r"dotnet-sdk-\d+\.\d+(?:-feature)?", name)
+            for name in names
+        )
+        for system, names in published_sdks.items()
+    ):
+        raise ValueError("Expected published SDK package names by system ID")
+    current = {}
+    matrix_tokens = {}
+    for package_id, meta in presentation.items():
+        if not meta.get("current"):
+            continue
+        package = packages[package_id]
+        system_id = meta["target"]
+        key = (system_id, package["line"], package.get("track", "baseline"), package["architecture"])
+        if key in current:
+            raise ValueError("Ambiguous current package set for OS/SDK track")
+        current[key] = package_id
+        matrix_tokens[system_id, package_id] = matrix_case_token(*key)
+    reserved_tokens = set(matrix_tokens.values())
     output.mkdir(parents=True)
     (output / "cases").mkdir()
     (output / "logs").mkdir()
@@ -151,7 +185,11 @@ def build_site(runs, output, config=None, private_values=()):
             # every foreign OS/package pairing that was never executed.
             if ident not in selected and package_id in presentation and presentation[package_id]['target'] != system_id:
                 continue
-            token = hashlib.sha256(ident.encode()).hexdigest()[:24]
+            token = matrix_tokens.get((system_id, package_id))
+            if token is None:
+                token = hashlib.sha256(ident.encode()).hexdigest()[:24]
+                if token in reserved_tokens:
+                    token = hashlib.sha256(f"evidence:{ident}".encode()).hexdigest()[:24]
             row, run = selected.get(ident, ({"id": ident, "system": system, "packages": package,
                                            "status": "not-run", "stages": {}}, None))
             status = row.get("status", "infrastructure-error")
@@ -228,18 +266,8 @@ def build_site(runs, output, config=None, private_values=()):
                 details += '<h2>Execution log</h2>\n<p>No test was executed for this combination.</p>'
             (output / href).write_text(page(system_id + " / " + package_id, details, "../"))
         table.append(f'<tr data-search="{escape(system_id.lower())}"><th scope="row">{escape(system_id)}<small>{escape(system["image"])}</small></th>{"".join(cells)}</tr>')
-    # Display metadata is explicit: never infer package targets from a passing test.
-    current = {}
-    for package_id, meta in presentation.items():
-        if package_id not in packages or not meta.get("current"):
-            continue
-        package = packages[package_id]
-        key = (meta["target"], package["line"], package.get("track", "baseline"), package["architecture"])
-        if key in current:
-            raise ValueError("Ambiguous current package set for OS/SDK track")
-        current[key] = package_id
     lookup = {(r["system"], r["package_set"]): r for r in public_rows}
-    main_counts = {"pass": 0, "failed": 0, "other": 0, "not-run": 0}
+    main_counts = {"pass": 0, "failed": 0, "other": 0, "not-run": 0, "unpublished": 0}
 
     def architecture_grid(architecture):
         columns = sorted({(p["line"], p.get("track", "baseline")) for p in packages.values()
@@ -260,7 +288,13 @@ def build_site(runs, output, config=None, private_values=()):
                     cell_attrs += ' class="group-start"'
                 package_id = current.get((system_id, line, track, architecture))
                 result = lookup.get((system_id, package_id))
-                if result:
+                sdk_name = f"dotnet-sdk-{line}" + ("-feature" if track == "feature" else "")
+                unpublished = system_id in published_sdks and sdk_name not in published_sdks[system_id]
+                if unpublished and (result is None or result["status"] == "not-run"):
+                    status = "unpublished"
+                    cells.append(f'        <td{cell_attrs}><span class="meta" role="img" '
+                                 'aria-label="No published SDK" title="No published SDK">—</span></td>')
+                elif result:
                     status = result["status"]
                     cells.append(f'        <td{cell_attrs}>{badge(status, result["detail"])}'
                                  f'<small>{escape((result["started"] or "")[:10])}</small></td>')
@@ -348,6 +382,8 @@ def build_site(runs, output, config=None, private_values=()):
 '''
     for key, label in (("pass", "Passed"), ("failed", "Failed"), ("other", "Incomplete / blocked"), ("not-run", "Not tested")):
         body += f'  <div class="stat"><strong>{main_counts[key]}</strong>{label}</div>\n'
+    if published_sdks:
+        body += f'  <div class="stat"><strong>{main_counts["unpublished"]}</strong>No published SDK</div>\n'
     body += '''</div>
 <div class="note">A pass applies to the recorded workload and package bytes, not every .NET application. Cross-distro installation failures may reflect package dependencies. Containers share their host kernel; native and emulated execution are identified in each result.</div>
 '''
@@ -405,8 +441,12 @@ def build_site(runs, output, config=None, private_values=()):
     <label>Filter OS <input id="filter" type="search" placeholder="e.g. debian13 or ubuntu"></label>
   </div>
 </div>
-<p>Each cell uses the current package set built for that OS. Counts cover this grid only. Not tested means no matching evidence is available; it does not mean unsupported.</p>
 '''
+    if published_sdks:
+        body += ('<p>A dash means the signed Vault index has no SDK for that OS, architecture, and track. '
+                 'Not tested means no matching test result is available.</p>\n')
+    else:
+        body += '<p>Each cell uses the current package set built for that OS. Not tested means no matching test result is available.</p>\n'
     if len(grids) > 1:
         navigation = ' · '.join(f'<a href="#{arch}">{architecture_labels[arch]}</a>' for arch in grids)
         body += '<p class="meta">Architecture ' + navigation + '</p>\n'

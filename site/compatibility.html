@@ -21,10 +21,10 @@
 <h1>Find the environment<br>that actually works.</h1>
 <p class="intro">Explore Dotnet Vault package tests across Debian and Ubuntu. Every result opens the exact test scope, stage-by-stage outcome and execution log.</p>
 <div class="stats">
-  <div class="stat"><strong>151</strong>Passed</div>
-  <div class="stat"><strong>0</strong>Failed</div>
-  <div class="stat"><strong>4</strong>Incomplete / blocked</div>
-  <div class="stat"><strong>256</strong>Not tested</div>
+  <div class="stat"><strong>429</strong>Passed</div>
+  <div class="stat"><strong>198</strong>Failed</div>
+  <div class="stat"><strong>0</strong>Incomplete / blocked</div>
+  <div class="stat"><strong>0</strong>Not tested</div>
 </div>
 <div class="note">A pass applies to the recorded workload and package bytes, not every .NET application. Cross-distro installation failures may reflect package dependencies. Containers share their host kernel; native and emulated execution are identified in each result.</div>
 <div class="legend">
@@ -55,7 +55,7 @@
     <label>Filter OS <input id="filter" type="search" placeholder="e.g. debian13 or ubuntu"></label>
   </div>
 </div>
-<p>Each cell uses the current package set built for that OS. Counts cover this grid only. Not tested means no matching evidence is available; it does not mean unsupported.</p>
+<p>Each cell shows a candidate built and tested at package revision 1. Passes qualify for signed APT release validation. Open a result to read its exact SDK version, test stages, and log.</p>
 <p class="meta">Architecture <a href="#amd64">AMD64</a> · <a href="#arm64">ARM64</a> · <a href="#armhf">ARM32 (armhf)</a></p>
 <section id="amd64">
   <h3>AMD64</h3>
@@ -106,267 +106,267 @@
     <tbody>
       <tr data-search="debian9-amd64">
         <th scope="row">debian9-amd64</th>
-        <td data-dotnet-major="1" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="1" class="group-start"><a class="badge pass" href="cases/0bf13fbefa3aecfcb39f6309.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="5" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="5"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="6" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="6"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="7" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="7"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="8" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="8"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="9" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="9"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="10" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="10"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="11" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
+        <td data-dotnet-major="1" class="group-start"><a class="badge failed" href="cases/5c0ef3ec8c247e36381a16d3.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="1" class="group-start"><a class="badge pass" href="cases/8f3d9260bc5c1e9b06b3ffea.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge pass" href="cases/03179399ce03d52196a02ce7.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge pass" href="cases/257d951dcd955aa3f8d64577.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge pass" href="cases/168ea00326df1afbb65822d0.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/ade0c1590562c0e7429a68e0.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/7f9879d04a68914be6b1e35b.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3"><a class="badge pass" href="cases/af1b2dff705e4f8f1c1eb27b.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5" class="group-start"><a class="badge pass" href="cases/b585fac1b77bd02a3521312f.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5"><a class="badge pass" href="cases/4734df5d24b09529a57f1f05.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/ce99afaa07d431c7b23b8f41.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6"><a class="badge pass" href="cases/4d0160f7b594b6031693a162.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7" class="group-start"><a class="badge pass" href="cases/f7ccfbb67fafbdb93ddab298.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7"><a class="badge pass" href="cases/60136c97ef6a7de5a3910b74.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/a750c2c4afeaa15a39155641.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8"><a class="badge pass" href="cases/4c7bf7c1d2b2594f653370c2.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9" class="group-start"><a class="badge pass" href="cases/5e21ef7002a117b23e058b86.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9"><a class="badge pass" href="cases/6c62129b7968c91bb54df514.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10" class="group-start"><a class="badge failed" href="cases/050b475ac2f5271ecdeeaf7c.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10"><a class="badge failed" href="cases/cd20076d5b961a3fddbb9245.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="11" class="group-start"><a class="badge failed" href="cases/5e81f848d248f7b99a8064f4.html">Fail</a><small>2026-12-01</small></td>
       </tr>
       <tr data-search="debian10-amd64">
         <th scope="row">debian10-amd64</th>
-        <td data-dotnet-major="1" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="1" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="2" class="group-start"><a class="badge pass" href="cases/d4c829db5484ca4459a6e000.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="2" class="group-start"><a class="badge pass" href="cases/939f7de58fc5243899d8cc62.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/7e6e21fbfc5cf58c4845a58e.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/fab1aa49542be0d08b9b5085.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="3"><a class="badge pass" href="cases/ebe81863477fe09d8ffc1594.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="5" class="group-start"><a class="badge pass" href="cases/e781e862b1b54cee3e035a33.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="5"><a class="badge pass" href="cases/d827cff9e04bb1db815ee123.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/8e1f9ab4079271641491d43d.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="6"><a class="badge pass" href="cases/48d321104a28984df28ecc54.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="7" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="7"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="8" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="8"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="9" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="9"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="10" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="10"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="11" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
+        <td data-dotnet-major="1" class="group-start"><a class="badge failed" href="cases/7527276a79c3d3433292bf58.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="1" class="group-start"><a class="badge failed" href="cases/6cb7e6b394656bd69e094545.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/11a7af13ac2a2327e516fb42.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge pass" href="cases/27bcae7f75c02b744019925b.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge pass" href="cases/936bccde5b9539a17e6408f8.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/0b922a28c3cd573a5ae404c1.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/bd0b4c62c146e8bc371a6350.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3"><a class="badge pass" href="cases/8bba747006d6580728f5e7ba.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5" class="group-start"><a class="badge pass" href="cases/5ac30ec4aa5010704cefdc14.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5"><a class="badge pass" href="cases/60159e3f056e539fd7a80fae.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/1ab4aafdea5629fb9065ae2d.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6"><a class="badge pass" href="cases/1a10434e6debd006bfa5181c.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7" class="group-start"><a class="badge pass" href="cases/99b4dd462bdaef6f241e25a8.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7"><a class="badge pass" href="cases/a353189745a0279078feb92a.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/a882e5557390dda43cd62550.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8"><a class="badge pass" href="cases/3f29de8e0b17dfcdd86b6551.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9" class="group-start"><a class="badge pass" href="cases/26cdff98ac82895045e7ed97.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9"><a class="badge pass" href="cases/7561917949542326f2438029.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10" class="group-start"><a class="badge pass" href="cases/d80663ab25bc65d387586deb.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10"><a class="badge pass" href="cases/24b6f2c738f58ecdfe1bfa77.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="11" class="group-start"><a class="badge pass" href="cases/ff93cc6b856d6f529870ce2f.html">Pass</a><small>2026-12-01</small></td>
       </tr>
       <tr data-search="debian11-amd64">
         <th scope="row">debian11-amd64</th>
-        <td data-dotnet-major="1" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="1" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/c3d875c2ee450cb73cbdb8f4.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="3"><a class="badge pass" href="cases/03f7dc6316eb169bd78b371a.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="5" class="group-start"><a class="badge pass" href="cases/1bcee5f06e9dd42efb52a4b3.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="5"><a class="badge pass" href="cases/d2a1d29cef8c4cffd1229bde.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/871f43f75978a59145a87aa0.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="6"><a class="badge pass" href="cases/ce5d603c924b95c961f3c40d.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="7" class="group-start"><a class="badge pass" href="cases/d8173328323ded336714bfcc.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="7"><a class="badge pass" href="cases/d46171c27a9461602e3abd90.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/55db2e987c13009ec53b288b.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="8"><a class="badge pass" href="cases/6144f61c74b3314de5f61182.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="9" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="9"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="10" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="10"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="11" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
+        <td data-dotnet-major="1" class="group-start"><a class="badge failed" href="cases/3c7127735658ecfcfcb9645f.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="1" class="group-start"><a class="badge failed" href="cases/67ee2ac13c4ff4d016d84ce4.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/eeb0b77d466b0dafa2bb6cdd.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge pass" href="cases/59c52de0e0aad269b0ed970d.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge pass" href="cases/05f4f89c508541e544e4471e.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/b85426ec3d7d894bd48aba48.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/f9ce55a48c3c5437ea31ccb6.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3"><a class="badge pass" href="cases/df3f2aee6f4305286ace70e1.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5" class="group-start"><a class="badge pass" href="cases/6c5ead53dfaa9652c7ee833f.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5"><a class="badge pass" href="cases/e3b15198773fdd5cc39e69e5.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/bd9e5feb13f943d65cea847e.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6"><a class="badge pass" href="cases/914e4de889be44e17234a7dd.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7" class="group-start"><a class="badge pass" href="cases/7ced9cc7ce4d374fdedbe138.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7"><a class="badge pass" href="cases/94968452b1223f137a462073.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/4617ad7979278ae581ca7ff1.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8"><a class="badge pass" href="cases/80d3ceecf888ca89130baa8a.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9" class="group-start"><a class="badge pass" href="cases/7cc1b6ca78860263615b6363.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9"><a class="badge pass" href="cases/93a046bde1cdb44e518b1569.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10" class="group-start"><a class="badge pass" href="cases/b0d5f146f2d44b4b958a2568.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10"><a class="badge pass" href="cases/028642387993b7131416fbf4.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="11" class="group-start"><a class="badge pass" href="cases/cf11b7ee2091e5c9ce2b4310.html">Pass</a><small>2026-12-01</small></td>
       </tr>
       <tr data-search="debian12-amd64">
         <th scope="row">debian12-amd64</th>
-        <td data-dotnet-major="1" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="1" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="5" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="5"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/8ddc7707bc00cb1430fb9ff4.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="6"><a class="badge pass" href="cases/eedf35479653577293e6f07b.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="7" class="group-start"><a class="badge pass" href="cases/5f33c24675ef14fb553bf4d8.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="7"><a class="badge pass" href="cases/ae8c215820ad52fda92cfb92.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/16d02e4f0b838fb9218f1529.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="8"><a class="badge pass" href="cases/6cb26db368379284725d721a.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="9" class="group-start"><a class="badge pass" href="cases/19fda6c0bb11d9e113912b2a.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="9"><a class="badge pass" href="cases/0d525d1e0507c894d67c19f8.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="10" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="10"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="11" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
+        <td data-dotnet-major="1" class="group-start"><a class="badge failed" href="cases/a2b0466f84559d862ebf7797.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="1" class="group-start"><a class="badge failed" href="cases/710f95343def17d6705e2423.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/bcf90bf09d11e3f413e43ffc.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/dcce55ed79dfdbd80e5e9067.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/b6e18d46904c59aadbc9662b.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge failed" href="cases/66b1a2f2aaa99105d5092b46.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge failed" href="cases/0a11d8ad99cd7095d0a39865.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3"><a class="badge failed" href="cases/bfed2234db037ff5830b72df.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5" class="group-start"><a class="badge failed" href="cases/d493db8af99bd84715389fc2.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5"><a class="badge failed" href="cases/158732159f1f13a66cb04494.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/6a74e792e7e125e414f8c833.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6"><a class="badge pass" href="cases/70f6c7d49d2f573bc0e6e3dc.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7" class="group-start"><a class="badge pass" href="cases/83157953d58f044e2a78166d.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7"><a class="badge pass" href="cases/989b90746a147f4095d67907.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/60f170534ef1fce568ce6c7a.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8"><a class="badge pass" href="cases/a8822b3a34d7a602aa5fe668.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9" class="group-start"><a class="badge pass" href="cases/c8d6fad4e2d9ecf2a854f5db.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9"><a class="badge pass" href="cases/e601a2e988fa61a0fe73521a.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10" class="group-start"><a class="badge pass" href="cases/70ead2debc0d6b2b50068faf.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10"><a class="badge pass" href="cases/551799aa8f25602976949218.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="11" class="group-start"><a class="badge pass" href="cases/7a7ade59e0fdb19d853b9246.html">Pass</a><small>2026-12-01</small></td>
       </tr>
       <tr data-search="debian13-amd64">
         <th scope="row">debian13-amd64</th>
-        <td data-dotnet-major="1" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="1" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="5" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="5"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="6" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="6"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="7" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="7"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/c9051270f50467494172a097.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="8"><a class="badge pass" href="cases/13cc8372c424516e25ef0fc9.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="9" class="group-start"><a class="badge pass" href="cases/6ca15701fcd30d3163660889.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="9"><a class="badge pass" href="cases/fe4b616c8e74227279b4ca0a.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="10" class="group-start"><a class="badge pass" href="cases/9c38d95b2597b8844e694cf1.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="10"><a class="badge pass" href="cases/1f26e409640b7ac20bea0d9e.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="11" class="group-start"><a class="badge pass" href="cases/750be66653bd36a6a61cd6c5.html">Pass</a><small>2026-11-26</small></td>
+        <td data-dotnet-major="1" class="group-start"><a class="badge failed" href="cases/0fe4451b74db9d66b9380022.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="1" class="group-start"><a class="badge failed" href="cases/ad14458192e1dcc44c9f6d35.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/a05f5ccf05360c5cf5fa59c0.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/30cf0063db4705e4e45b6120.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/69758da62071bd9c1c4e04ee.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge failed" href="cases/7f18ba17185ff5e4d65d9eb2.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge failed" href="cases/71092eb0ebdfdae6b16b8907.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3"><a class="badge failed" href="cases/10248467cdc612755fb93fbb.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5" class="group-start"><a class="badge failed" href="cases/b9c7a498989044c44644d279.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5"><a class="badge failed" href="cases/3fff9e55625db79b9e064a5c.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/be927c5bc4c27b99e08e70f4.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6"><a class="badge pass" href="cases/0a6801c6f2a40fe2454b4caf.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7" class="group-start"><a class="badge pass" href="cases/aa99869190185473622b09d1.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7"><a class="badge pass" href="cases/7bac87862b6891759b7ac3e8.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/65001ab5f113245417604b34.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8"><a class="badge pass" href="cases/af042ea3223bcf26b7b80cf9.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9" class="group-start"><a class="badge pass" href="cases/4444ae60da2b30fa04fe489d.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9"><a class="badge pass" href="cases/15b5f528154788730d9d2208.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10" class="group-start"><a class="badge pass" href="cases/31d964a91c71798ceb719580.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10"><a class="badge pass" href="cases/af219c3297ead0068c06b1af.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="11" class="group-start"><a class="badge pass" href="cases/9bdfcaa46363605e6aef7726.html">Pass</a><small>2026-12-01</small></td>
       </tr>
       <tr data-search="ubuntu16.04-amd64">
         <th scope="row">ubuntu16.04-amd64</th>
-        <td data-dotnet-major="1" class="group-start"><a class="badge pass" href="cases/0f8b353321e927318e25586d.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="1" class="group-start"><a class="badge pass" href="cases/aa03f2e1062b09ddb56d14aa.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="2" class="group-start"><a class="badge pass" href="cases/c34f165b33b9c01551dbdb07.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="5" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="5"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="6" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="6"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="7" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="7"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="8" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="8"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="9" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="9"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="10" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="10"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="11" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
+        <td data-dotnet-major="1" class="group-start"><a class="badge pass" href="cases/06264b15a8ecbfde947be4f2.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="1" class="group-start"><a class="badge pass" href="cases/05e4d11a060abc02c34a9d42.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge pass" href="cases/9ab08afb1a1e7232ee33be39.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge pass" href="cases/247a658a8075586e4d323ac6.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge pass" href="cases/62e07b8703029c8125e969ca.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/3f923958e2c89fc61837e542.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/a3beded63e989b984805554f.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3"><a class="badge pass" href="cases/21f02bb1b08792318b7dbfb7.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5" class="group-start"><a class="badge pass" href="cases/afe0e6f1c70da3c52da22d1b.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5"><a class="badge pass" href="cases/6e38f10f98908f3332fd149b.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/701da96838c55d0826fe8a45.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6"><a class="badge pass" href="cases/52de87d9abef894376f1d556.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7" class="group-start"><a class="badge pass" href="cases/9545bdd8f8d0b5dec68254a9.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7"><a class="badge pass" href="cases/16c5d8a99c54644302ecccba.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/3ba0eef7b25932240b820419.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8"><a class="badge pass" href="cases/b85c662f728714cbaa01cffd.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9" class="group-start"><a class="badge pass" href="cases/2f545592c20431f4b6b5a60a.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9"><a class="badge pass" href="cases/e35d04baf88c3af0c76d58db.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10" class="group-start"><a class="badge failed" href="cases/0cb63ebf9153e462177d9cf9.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10"><a class="badge failed" href="cases/12787440d99558af0c7668d4.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="11" class="group-start"><a class="badge failed" href="cases/91b0644360f3cce75f216222.html">Fail</a><small>2026-12-01</small></td>
       </tr>
       <tr data-search="ubuntu18.04-amd64">
         <th scope="row">ubuntu18.04-amd64</th>
-        <td data-dotnet-major="1" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="1" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="2" class="group-start"><a class="badge pass" href="cases/056c1584e6856444c1162d00.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="2" class="group-start"><a class="badge pass" href="cases/e76007cd8f89a9500a99f3bf.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/c4ca372b1baae01305e0cc27.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/f24617725c781fd8fa76fb73.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="3"><a class="badge pass" href="cases/3c692c283a2ad2216fc24e66.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="5" class="group-start"><a class="badge pass" href="cases/cf234a8d0c59f35439d92950.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="5"><a class="badge pass" href="cases/c607ec5b47f258e50bacefba.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/62f91686a44dc672c958ea6b.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="6"><a class="badge pass" href="cases/41bf44de89ac91616ddcb329.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="7" class="group-start"><a class="badge pass" href="cases/58fc40a722d44b6749461179.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="7"><a class="badge pass" href="cases/137d964a7a0861cb568cc0d7.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="8" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="8"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="9" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="9"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="10" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="10"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="11" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
+        <td data-dotnet-major="1" class="group-start"><a class="badge failed" href="cases/113bb74cf3ffb0d405350f80.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="1" class="group-start"><a class="badge failed" href="cases/75cb9892016df85f738a90ea.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge pass" href="cases/fde2d32ce9b41c4837c63c7d.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge pass" href="cases/32f37e1e4772820d4ecbbaa9.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge pass" href="cases/c6ac588d29af925509dc7485.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/1dab6db96ef136d1282e04d3.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/6c2e87431f7f343c66ea613a.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3"><a class="badge pass" href="cases/a679154b0edd5f2ba554243e.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5" class="group-start"><a class="badge pass" href="cases/95e8d6f7ca2c28cc43de3381.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5"><a class="badge pass" href="cases/55f73785a64e449cfb74c46b.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/4a1e9c7b4cc084973d52a8b0.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6"><a class="badge pass" href="cases/7e359d38056b146e247e531a.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7" class="group-start"><a class="badge pass" href="cases/b3bae95f083ea5619b0a6eb1.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7"><a class="badge pass" href="cases/4c1b67db3a6dd96169b95f89.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/ec7a27e58a4471eb7e389588.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8"><a class="badge pass" href="cases/3b0816b048769afbef6b3f22.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9" class="group-start"><a class="badge pass" href="cases/805373d680a9e3b102c3a56d.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9"><a class="badge pass" href="cases/a5fea1c1561b939f0d6c986a.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10" class="group-start"><a class="badge pass" href="cases/6dc1be02dd0ec188c01e5a42.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10"><a class="badge pass" href="cases/d750e9b95572d1da2dd83f8e.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="11" class="group-start"><a class="badge pass" href="cases/caa4d23b12c63d09f589dad6.html">Pass</a><small>2026-12-01</small></td>
       </tr>
       <tr data-search="ubuntu20.04-amd64">
         <th scope="row">ubuntu20.04-amd64</th>
-        <td data-dotnet-major="1" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="1" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="2" class="group-start"><a class="badge pass" href="cases/cbf5515462c772a02e70d764.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/f59280d659288f54fc70c7c5.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="3"><a class="badge pass" href="cases/432eea494199ecac53119b55.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="5" class="group-start"><a class="badge pass" href="cases/98dd1df87098184defc4ab6e.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="5"><a class="badge pass" href="cases/df099b9d7e95c1900eed5e27.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/145b15d7d9ee21641b647808.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="6"><a class="badge pass" href="cases/6e941850e3078439854c5c24.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="7" class="group-start"><a class="badge pass" href="cases/63e416605d9db41d01fe34b7.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="7"><a class="badge pass" href="cases/2a059f7ce8de279145910898.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/3b9139aaf4d61fe270093ba3.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="8"><a class="badge pass" href="cases/482f6e47612fcc250e6e10d0.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="9" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="9"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="10" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="10"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="11" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
+        <td data-dotnet-major="1" class="group-start"><a class="badge failed" href="cases/9399363a6b073bafbf41466d.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="1" class="group-start"><a class="badge failed" href="cases/d274418f74a1fd0f3ae4a058.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/8bf4ff32ee7b868a028d5088.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge pass" href="cases/dbaa159d0a7a9a0a3d7cb132.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge pass" href="cases/5d0619c4136f1fa1e3c1fb34.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/93253dc4b3b6eaa788670acd.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/8054a09ebb5c9e9dc5083215.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3"><a class="badge pass" href="cases/bd5e0d1b74f2e3c246204534.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5" class="group-start"><a class="badge pass" href="cases/d298894db8cf67b342a038e4.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5"><a class="badge pass" href="cases/dcb34e13e40a611f18fd885e.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/525d122f431a51e5112eb7ae.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6"><a class="badge pass" href="cases/cd87851a110d8a5e3b9800dd.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7" class="group-start"><a class="badge pass" href="cases/70fae583cef75506bdc50aca.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7"><a class="badge pass" href="cases/fffbb3f3ce75d2155073aafe.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/5feade61ecb5c323d4f566ea.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8"><a class="badge pass" href="cases/b41c48b225d882bcf20f32e9.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9" class="group-start"><a class="badge pass" href="cases/393ee17b4e6db94e0b938622.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9"><a class="badge pass" href="cases/e2ad0f0733d95f0d458088ca.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10" class="group-start"><a class="badge pass" href="cases/a3636f90abc1f2d906bfa4cd.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10"><a class="badge pass" href="cases/8fd1440f37dad3b73e83e9c1.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="11" class="group-start"><a class="badge pass" href="cases/0781a7c947d40b195038c813.html">Pass</a><small>2026-12-01</small></td>
       </tr>
       <tr data-search="ubuntu22.04-amd64">
         <th scope="row">ubuntu22.04-amd64</th>
-        <td data-dotnet-major="1" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="1" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="5" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="5"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/87f299e26aa0db16e2b19a1d.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="6"><a class="badge pass" href="cases/30bd91cd7ee7619c89460540.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="7" class="group-start"><a class="badge pass" href="cases/edbaf7d2e5d359e30a640426.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="7"><a class="badge pass" href="cases/37604469da857a91efae7e61.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/68f1cfb4cfd086f9d7ad64c5.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="8"><a class="badge pass" href="cases/e0e2936bd0a64acd049a6d1e.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="9" class="group-start"><a class="badge pass" href="cases/e0252c4b2df55cf732f2a011.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="9"><a class="badge pass" href="cases/f1a681fc19a6bcb3a9c9ea4c.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="10" class="group-start"><a class="badge pass" href="cases/fcb8671858140c2f7fd0e942.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="10"><a class="badge pass" href="cases/bb2bad97d8be2460236d5935.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="11" class="group-start"><a class="badge pass" href="cases/90643e745a10893842513a72.html">Pass</a><small>2026-11-26</small></td>
+        <td data-dotnet-major="1" class="group-start"><a class="badge failed" href="cases/dd6796f7ad4c15152ce05c52.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="1" class="group-start"><a class="badge failed" href="cases/be0f558f8f98af873a56530f.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/dad0a0042c26482df7683026.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/1ff06917d0f35cc022b22989.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/57b2978a396d176c0be4a0ec.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge failed" href="cases/9cd8eac1781139f97ccd8356.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge failed" href="cases/a00b1411600fc2a9bbc361c2.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3"><a class="badge failed" href="cases/0679e254937e4c1ed0df021e.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5" class="group-start"><a class="badge failed" href="cases/2d979bde2e7786f90aa56b3f.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5"><a class="badge failed" href="cases/d8b646f9f68a1f27c64a6ec8.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/acd12df4d4b5bb3be0a991dc.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6"><a class="badge pass" href="cases/17e5a42257ac0eabcaa2576e.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7" class="group-start"><a class="badge pass" href="cases/109f58c5818905d51c3ed342.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7"><a class="badge pass" href="cases/c97e80eefd7869101c884795.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/2df19e45307bff5953996565.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8"><a class="badge pass" href="cases/5052ac5ca40a2c87a4fc992a.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9" class="group-start"><a class="badge pass" href="cases/f9512adf2e25b0859ca3f53d.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9"><a class="badge pass" href="cases/f93c8cb14b070940eaf2bdcf.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10" class="group-start"><a class="badge pass" href="cases/081ca600c5b242525f252ed3.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10"><a class="badge pass" href="cases/1d8a85d48f1901687482a220.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="11" class="group-start"><a class="badge pass" href="cases/8a70baf79f72e870f1d581fa.html">Pass</a><small>2026-12-01</small></td>
       </tr>
       <tr data-search="ubuntu24.04-amd64">
         <th scope="row">ubuntu24.04-amd64</th>
-        <td data-dotnet-major="1" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="1" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="5" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="5"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="6" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="6"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="7" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="7"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/e2d31ceac94f00e9ec7e96b3.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="8"><a class="badge pass" href="cases/2d26eb79e6283283e85b8e3f.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="9" class="group-start"><a class="badge pass" href="cases/9052ffbe6e1b42e1b4861418.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="9"><a class="badge pass" href="cases/4c10c3d780827ab641f679af.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="10" class="group-start"><a class="badge pass" href="cases/7f9dc2eb836b03dc21634aa3.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="10"><a class="badge pass" href="cases/c398454e75be7e7540782237.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="11" class="group-start"><a class="badge pass" href="cases/57dba2bbcd6871fcec77b5a3.html">Pass</a><small>2026-11-26</small></td>
+        <td data-dotnet-major="1" class="group-start"><a class="badge failed" href="cases/2aaacf6e2f6c441f588acdfa.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="1" class="group-start"><a class="badge failed" href="cases/8235cdabdee73920a9cb2ffb.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/d424c667b2c8f43141971369.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/9d83eb88f4a1e18305713ca9.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/51d2fc7b986c92086ae52f9a.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge failed" href="cases/38d1bdff0c47f1a2583de705.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge failed" href="cases/c812917235fe0b1b7b24c148.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3"><a class="badge failed" href="cases/22c803e5a44251ba62407a9a.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5" class="group-start"><a class="badge failed" href="cases/8dd2e1c5e3e66f427ce7f9a0.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5"><a class="badge failed" href="cases/df927e26619a4544c0b92a40.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/4882f35f3aa92a7295b43f77.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6"><a class="badge pass" href="cases/19afaef654a6b2bbd84c39c0.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7" class="group-start"><a class="badge pass" href="cases/1ae437af435600fc898bdcc4.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7"><a class="badge pass" href="cases/92b3ab8929391a412f7fe4dd.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/d7196d92e3ffa3ccf3fd49d2.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8"><a class="badge pass" href="cases/97b60301ad698fbd2bac6e77.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9" class="group-start"><a class="badge pass" href="cases/4ef20b42fb848bb33a26b33d.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9"><a class="badge pass" href="cases/ab058f1af40d57f20c255189.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10" class="group-start"><a class="badge pass" href="cases/d754af4916a633a1a51d28f0.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10"><a class="badge pass" href="cases/77b51716d2e36542f7e4866a.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="11" class="group-start"><a class="badge pass" href="cases/d18dbdabea692b862393b7a8.html">Pass</a><small>2026-12-01</small></td>
       </tr>
       <tr data-search="ubuntu26.04-amd64">
         <th scope="row">ubuntu26.04-amd64</th>
-        <td data-dotnet-major="1" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="1" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="5" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="5"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="6" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="6"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="7" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="7"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/9fe9f84974fddbc7213d67c0.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="8"><a class="badge pass" href="cases/2ae83f886e20470c588b13aa.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="9" class="group-start"><a class="badge pass" href="cases/cf32bfd3bd6210ab7fa09093.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="9"><a class="badge pass" href="cases/4542a162b89bad869ebb6e3b.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="10" class="group-start"><a class="badge pass" href="cases/8369ca2a797b1662b7271371.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="10"><a class="badge pass" href="cases/450052fd7c51f12dc3ea74bd.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="11" class="group-start"><a class="badge pass" href="cases/9f29cf8d28c9cb271a45e8cd.html">Pass</a><small>2026-11-26</small></td>
+        <td data-dotnet-major="1" class="group-start"><a class="badge failed" href="cases/40cc767f2e4ccfb5fea696ab.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="1" class="group-start"><a class="badge failed" href="cases/c551a74528e2864b3ebce8a8.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/52d90f87ef3a3314767e23d7.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/6220c3f76a1435659f056157.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/07b78a2b29bf8b80d41a2914.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge failed" href="cases/bc05817b16b262c1e9b15667.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge failed" href="cases/8cd3752f000d8d7b3ffea1a9.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3"><a class="badge failed" href="cases/5a581bee36efe82a71a1f016.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5" class="group-start"><a class="badge failed" href="cases/ce03847ad3287d708624bef7.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5"><a class="badge failed" href="cases/9227cfd850fea997c2dd626f.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/1062d28f9dd6260ee249a7be.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6"><a class="badge pass" href="cases/e4380569203478e7cffb71d2.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7" class="group-start"><a class="badge pass" href="cases/063b9889aac2ce4168f56f9b.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7"><a class="badge pass" href="cases/45adde6c99888faf6a405988.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/b76bcaecb88f939594d024d1.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8"><a class="badge pass" href="cases/403b0ca2f95500f6b61b2731.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9" class="group-start"><a class="badge pass" href="cases/e04fc12bc30539a0c78a4231.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9"><a class="badge pass" href="cases/3e7a7b3ac0f28707395efa8a.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10" class="group-start"><a class="badge pass" href="cases/1f6b1c3bb129acaed3ec7955.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10"><a class="badge pass" href="cases/534c5bc16484395b6c7e915f.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="11" class="group-start"><a class="badge pass" href="cases/55a0c94776560571ee2e890b.html">Pass</a><small>2026-12-01</small></td>
       </tr>
     </tbody>
   </table>
@@ -414,110 +414,236 @@
       </tr>
     </thead>
     <tbody>
+      <tr data-search="debian9-arm64">
+        <th scope="row">debian9-arm64</th>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/632f8c2bb889c85fb0e72349.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/6e2876c0ad31a7e4622640cc.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/0057412427307ab5e87f2a88.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/0f8e2a1a8b1ee9a48da3d7ea.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3"><a class="badge pass" href="cases/860d62382bc4b27f66cd4b71.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5" class="group-start"><a class="badge pass" href="cases/a641fa7577a8270d0ea7db62.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5"><a class="badge pass" href="cases/84136114d5c570e701e1b676.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/3c88993595e41f447cc6313b.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6"><a class="badge pass" href="cases/75ed8daa01ff8359aac489ac.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7" class="group-start"><a class="badge pass" href="cases/24f7bcdf568cf551b42b2af1.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7"><a class="badge pass" href="cases/ad1e98d42914fbf76ace873e.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/6691882af2b5c61c57789e7c.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8"><a class="badge pass" href="cases/8fb1bf2fe1625f5be99fbbcd.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9" class="group-start"><a class="badge pass" href="cases/0318d070d0688ad2fd7d803d.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9"><a class="badge pass" href="cases/9eb67fb264350a1436051f04.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10" class="group-start"><a class="badge failed" href="cases/48e8b80b4882fe785655b6e1.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10"><a class="badge failed" href="cases/38b8f7fa376bfc3e002c22e8.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="11" class="group-start"><a class="badge failed" href="cases/ef26744d7850c877bee98325.html">Fail</a><small>2026-12-01</small></td>
+      </tr>
       <tr data-search="debian10-arm64">
         <th scope="row">debian10-arm64</th>
-        <td data-dotnet-major="2" class="group-start"><a class="badge missing-packages" href="cases/bf7a4082560f3b3e257115f2.html">Missing packages</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="2" class="group-start"><a class="badge missing-packages" href="cases/c4bb8bccfd3e05786e57082c.html">Missing packages</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/4a1cb23e3213134ea2f6ae44.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/60a5ac10918651e1aae8e6db.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="3"><a class="badge pass" href="cases/063961901e5c8d1e02cd0ceb.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="5" class="group-start"><a class="badge pass" href="cases/7d16326dc81db4a1d64d4e3f.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="5"><a class="badge pass" href="cases/18c7883aede6d79bf1058258.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/5657763b646e5314a03ea68c.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="6"><a class="badge pass" href="cases/7717daa7933e13d120e13f5d.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="7" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="7"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="8" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="8"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="9" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="9"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="10" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="10"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="11" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/3d4a02e5fbf146a5b73b522c.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/19534886ee53b6671f67a0f1.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/c8eb0f80a717e5c7a71b07d2.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/d873f19ae5a11718327718c2.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3"><a class="badge pass" href="cases/c0c79eb48342ae83a2cc8f9f.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5" class="group-start"><a class="badge pass" href="cases/9f68d71242ee671f0cce4682.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5"><a class="badge pass" href="cases/82492e67047759647f7a9173.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/2040a20d37f1ff484cba0a78.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6"><a class="badge pass" href="cases/4f5d2040a6c1cb06bf55775b.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7" class="group-start"><a class="badge pass" href="cases/01c7879e6487c026981d2950.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7"><a class="badge pass" href="cases/4c84a827ba35dad5f5c2c0e6.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/4d21c5cb707caf2c9c049087.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8"><a class="badge pass" href="cases/efcb31e025e0a42c94c87204.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9" class="group-start"><a class="badge pass" href="cases/8881c09232bbdf2b3a161835.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9"><a class="badge pass" href="cases/dc58aadbe1b9e81dfe6f1db1.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10" class="group-start"><a class="badge pass" href="cases/fbb0bcd47aee95eac43d96d2.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10"><a class="badge pass" href="cases/b77b2656e892357a1a2c24b7.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="11" class="group-start"><a class="badge pass" href="cases/78c2f6ae620e2d670f213af7.html">Pass</a><small>2026-12-01</small></td>
+      </tr>
+      <tr data-search="debian11-arm64">
+        <th scope="row">debian11-arm64</th>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/cfcefe17f450204bc3632d27.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/21aad772cc0a95ce99651439.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/a493a72a41d0af7a9e886db1.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/918c67a9708cddef56da0e77.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3"><a class="badge pass" href="cases/68225b26fb7b9dc171ee82ff.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5" class="group-start"><a class="badge pass" href="cases/b88dccc09dd56e19ce71e3c2.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5"><a class="badge pass" href="cases/822ac12420cbbb624eb6ee5f.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/9a1e1d761ec72e76dc42fdca.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6"><a class="badge pass" href="cases/94af3ec86bf942c0c8e50ced.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7" class="group-start"><a class="badge pass" href="cases/ea200209b987e8b4d6c3690b.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7"><a class="badge pass" href="cases/d251715679a7ff7c3894fd5a.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/a34574f729ea3a8b9e9f1518.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8"><a class="badge pass" href="cases/f9e40ff7a40524817cc5213b.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9" class="group-start"><a class="badge pass" href="cases/84f22dcaa9cc3343cfe5be49.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9"><a class="badge pass" href="cases/e26625af6b1722603bd90f17.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10" class="group-start"><a class="badge pass" href="cases/610da1e214a6dd5b87f44dff.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10"><a class="badge pass" href="cases/bce3f7920951496d39f3464a.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="11" class="group-start"><a class="badge pass" href="cases/fbacc67b15ec29e24f5d21e6.html">Pass</a><small>2026-12-01</small></td>
       </tr>
       <tr data-search="debian12-arm64">
         <th scope="row">debian12-arm64</th>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="5" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="5"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/e2ed2881bc259504f5c20634.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="6"><a class="badge pass" href="cases/0c946427ab0c1825009a100d.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="7" class="group-start"><a class="badge pass" href="cases/44d00ac29403a76963c05ed3.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="7"><a class="badge pass" href="cases/58984e104f07e19b48823271.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/ebe7d0eabc0e4f12a77a8e77.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="8"><a class="badge pass" href="cases/ab13c9dc6dbb167dfa3a32d5.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="9" class="group-start"><a class="badge pass" href="cases/3ef6b957110709a081db43b1.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="9"><a class="badge pass" href="cases/73df643d8aaf2d962d862aa7.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="10" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="10"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="11" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/eaafc20ef14e440741028440.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/f810ad0b56f06a84ef65d8d1.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge failed" href="cases/f95f43ac6980f0ae9b37cbf0.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge failed" href="cases/5952dacea4d9bb89331700bf.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3"><a class="badge failed" href="cases/d88b19dfee2bde18db7c7f7f.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5" class="group-start"><a class="badge failed" href="cases/4145a3088033a99b807ea6db.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5"><a class="badge failed" href="cases/4c7f2b92f1f43acd792cc078.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/0773c7f865c84a44461dada5.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6"><a class="badge pass" href="cases/9acf5e59c3d020a50f1173c0.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7" class="group-start"><a class="badge pass" href="cases/1e875e268354d18974d5ea2a.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7"><a class="badge pass" href="cases/610979d9d19b64713b68c1c4.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/2e0a58173fac7dad51396995.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8"><a class="badge pass" href="cases/b651f54a070ace1c69401bb0.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9" class="group-start"><a class="badge pass" href="cases/ac1a793b860d72130e887257.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9"><a class="badge pass" href="cases/0436282b32294f88bb2feb60.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10" class="group-start"><a class="badge pass" href="cases/d513b61e6ffc2ede5947f559.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10"><a class="badge pass" href="cases/f44308381198483a7038993d.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="11" class="group-start"><a class="badge pass" href="cases/fb809728b974fed9ea782f2b.html">Pass</a><small>2026-12-01</small></td>
       </tr>
       <tr data-search="debian13-arm64">
         <th scope="row">debian13-arm64</th>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="5" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="5"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="6" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="6"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="7" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="7"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/a5da3bb33a47a20f64953158.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="8"><a class="badge pass" href="cases/ce850fcb4bfa42077ef3d3ec.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="9" class="group-start"><a class="badge pass" href="cases/54513de6f8e72e25b3106773.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="9"><a class="badge pass" href="cases/a643efcddca13c6a43567a5f.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="10" class="group-start"><a class="badge pass" href="cases/92e8aba53164e2a14960971b.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="10"><a class="badge pass" href="cases/36b8fddfa45473a9c1913405.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="11" class="group-start"><a class="badge pass" href="cases/78d45f682bae9dd2684ef77c.html">Pass</a><small>2026-11-26</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/87bb14a1c7d4fca19ac1a963.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/d287da7777ec517a81fd98b4.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge failed" href="cases/e8be3d50d769ead6063873dd.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge failed" href="cases/6d46478276584ab0321fda4a.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3"><a class="badge failed" href="cases/ee73f76364fe7cf7c53f43a2.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5" class="group-start"><a class="badge failed" href="cases/3b2ac948fe7e1bde3d56fbcf.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5"><a class="badge failed" href="cases/8632e77812701b31ca37c785.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/c799b94f4b6201417e8af676.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6"><a class="badge pass" href="cases/d5db03a31c0beda328b74443.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7" class="group-start"><a class="badge pass" href="cases/b566b0eda44669387e2c6f96.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7"><a class="badge pass" href="cases/1e2a6fd5f2ebcb4c5dd2c38f.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/757307c8583f1562c63ee58a.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8"><a class="badge pass" href="cases/e0e99f65f7de02f931dbe129.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9" class="group-start"><a class="badge pass" href="cases/c44a982823a0c2997bbfe3ed.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9"><a class="badge pass" href="cases/88f332ef16d2716d6142f945.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10" class="group-start"><a class="badge pass" href="cases/21bea9f2d1b494f46aae47ba.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10"><a class="badge pass" href="cases/0c32a1d118319ee94945688e.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="11" class="group-start"><a class="badge pass" href="cases/379b83ae09928a43b5cbb45f.html">Pass</a><small>2026-12-01</small></td>
+      </tr>
+      <tr data-search="ubuntu16.04-arm64">
+        <th scope="row">ubuntu16.04-arm64</th>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/4b110ded91263cbe8b42daff.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/90b7c7702d4aca8d584e6906.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/daf1a29d5bcbc5c6d3590008.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/ffbd46f5c6adbaa00a1c1e07.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3"><a class="badge pass" href="cases/2f85ac512b29ddb05187b3f1.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5" class="group-start"><a class="badge pass" href="cases/cd2d1aba888f0cd6727b41bc.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5"><a class="badge pass" href="cases/d049073fae7ba684a07a01d9.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/eb3dba9930477923f279d420.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6"><a class="badge pass" href="cases/a7a8b16e009220ba8729724c.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7" class="group-start"><a class="badge pass" href="cases/22789e5a9af0f03aa9189c7b.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7"><a class="badge pass" href="cases/db559ed58b5855f9963ad8c2.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/f1d45c9cf9bc501979dc2622.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8"><a class="badge pass" href="cases/b5b22050156ff04f344a5108.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9" class="group-start"><a class="badge pass" href="cases/8d07af46517c76ff46e8372a.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9"><a class="badge pass" href="cases/9cb97a9e65e7337c00712498.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10" class="group-start"><a class="badge failed" href="cases/b8134ea5cf9971c8f79d5406.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10"><a class="badge failed" href="cases/6c8dc99d507cd29029f2f4f3.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="11" class="group-start"><a class="badge failed" href="cases/bd941d69f39e635ed9036686.html">Fail</a><small>2026-12-01</small></td>
+      </tr>
+      <tr data-search="ubuntu18.04-arm64">
+        <th scope="row">ubuntu18.04-arm64</th>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/f8f8bd0c8a8d3cbc6870363b.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/759854b106b84d981104fae6.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/7044520824d1d37180ad4f7d.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/31707acf197312ea2368bb76.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3"><a class="badge pass" href="cases/fd319a70f024642db7c5cf46.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5" class="group-start"><a class="badge pass" href="cases/a95432a25fe46f1c464e8641.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5"><a class="badge pass" href="cases/fa4473d057eb795485ac2f61.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/72f46978eb12b3e6e3828d15.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6"><a class="badge pass" href="cases/9175de39dbf8d7509309b628.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7" class="group-start"><a class="badge pass" href="cases/18659ada7928881bbade0401.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7"><a class="badge pass" href="cases/01ba357e2d0842c0b7465b01.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/586066e4d88920bf50af5009.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8"><a class="badge pass" href="cases/a3ba553b5d5327f361d0146b.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9" class="group-start"><a class="badge pass" href="cases/86c1233fe6cc4dc5d7aba62b.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9"><a class="badge pass" href="cases/519059f49498acbd874b58e1.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10" class="group-start"><a class="badge pass" href="cases/a28f67b9e178a3dd2eeb4cb0.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10"><a class="badge pass" href="cases/6d1a5d9ce535dc0a1344ab5c.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="11" class="group-start"><a class="badge pass" href="cases/fb06532f49aa59955cffd7e3.html">Pass</a><small>2026-12-01</small></td>
+      </tr>
+      <tr data-search="ubuntu20.04-arm64">
+        <th scope="row">ubuntu20.04-arm64</th>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/2e7ccf7a93d04eee188b5fb3.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/f10e387346399fdedd310620.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/a45c3f6be32d81f7d4de65b4.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/ca0a78c7a477aeb398ffd2e1.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3"><a class="badge pass" href="cases/d3710f699a84e892c5ad2a90.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5" class="group-start"><a class="badge pass" href="cases/d30a20a00ab5cdbb6c4d5e05.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5"><a class="badge pass" href="cases/eba7228b15b1709886abf1c8.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/042f323c4e3a8c050943d0b6.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6"><a class="badge pass" href="cases/7cc985096d71c12a52d47849.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7" class="group-start"><a class="badge pass" href="cases/0cadb5cb005816489026b92c.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7"><a class="badge pass" href="cases/2f8da571b89ad747057d2cb2.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/1fc465d2160e0f8079977b4b.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8"><a class="badge pass" href="cases/6ea0db2e8a31561e1b597041.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9" class="group-start"><a class="badge pass" href="cases/a976c12dbe28c2282b822c54.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9"><a class="badge pass" href="cases/0139330fa3ea73d0fce6e0de.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10" class="group-start"><a class="badge pass" href="cases/a5820a342011e257a51439c9.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10"><a class="badge pass" href="cases/768d229bd9da11efe7a844a8.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="11" class="group-start"><a class="badge pass" href="cases/6aeb3b185e4303f2f6599f5d.html">Pass</a><small>2026-12-01</small></td>
+      </tr>
+      <tr data-search="ubuntu22.04-arm64">
+        <th scope="row">ubuntu22.04-arm64</th>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/843a862508f009a2ef6eec9a.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/3f9bc1afa14f0f1a4bac1a8e.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge failed" href="cases/ef4e9edffeaa931011455e22.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge failed" href="cases/934873fc0562e63f82dc0720.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3"><a class="badge failed" href="cases/9e35a3820dc2acf645016f7c.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5" class="group-start"><a class="badge failed" href="cases/f46d68fe2a27b2634624b7bb.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5"><a class="badge failed" href="cases/3b97cfca6ea6bfa3ca86237f.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/ed932413cb1ffdde361da667.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6"><a class="badge pass" href="cases/c9c34309f472b579ded5fc7e.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7" class="group-start"><a class="badge pass" href="cases/34ef3ea4a82490cd9107ebcd.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7"><a class="badge pass" href="cases/a10c0d42f26798ea635f5694.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/11f8981394b41b57bf5b74b6.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8"><a class="badge pass" href="cases/b58713fcfb5e4daa04f3a5cd.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9" class="group-start"><a class="badge pass" href="cases/1aed5e086c61e5e85d4800a9.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9"><a class="badge pass" href="cases/bc265f7ec770cd5c228c880c.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10" class="group-start"><a class="badge pass" href="cases/64c9c39e842e85411801fcbf.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10"><a class="badge pass" href="cases/f663c9bcfd91f1f452971af7.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="11" class="group-start"><a class="badge pass" href="cases/728ffb6d5dbd2be9b443eeb5.html">Pass</a><small>2026-12-01</small></td>
       </tr>
       <tr data-search="ubuntu24.04-arm64">
         <th scope="row">ubuntu24.04-arm64</th>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="5" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="5"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="6" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="6"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="7" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="7"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/1529fa4782a3ccebd0b7973e.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="8"><a class="badge pass" href="cases/feae48ac541d20a6c95d96b6.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="9" class="group-start"><a class="badge pass" href="cases/dcdff21d7af4805952e5c6b2.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="9"><a class="badge pass" href="cases/501545905c6e847fb17bb21f.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="10" class="group-start"><a class="badge pass" href="cases/58b0f47b634d482e2ccbf59b.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="10"><a class="badge pass" href="cases/f606a79f911569f4c1964d34.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="11" class="group-start"><a class="badge pass" href="cases/3278a970cb88f82b9816bfb1.html">Pass</a><small>2026-11-26</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/b948b373bf8f1a68af0299d9.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/9048ba9ec08c1f2115ba4aba.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge failed" href="cases/0ba997032e5182f7a1e0a8a6.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge failed" href="cases/50dce3607753188b4a6ccff9.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3"><a class="badge failed" href="cases/4ad2ecc366f89f2ff03f7910.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5" class="group-start"><a class="badge failed" href="cases/e946eb973c0c41df1797edea.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5"><a class="badge failed" href="cases/2991c9c91bf8d424ba4f76d8.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/31d4d530ddd51e94d2af06ae.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6"><a class="badge pass" href="cases/90016c88076e3ebe4c7b3e47.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7" class="group-start"><a class="badge pass" href="cases/532b2f5efd0dffed09846de7.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7"><a class="badge pass" href="cases/ebeaf87458265ff6a36faae6.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/47a8f7c424a1e7442f226102.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8"><a class="badge pass" href="cases/4dfe2345e6dcfb78e1a6ba07.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9" class="group-start"><a class="badge pass" href="cases/b1e30b1435745e460541890c.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9"><a class="badge pass" href="cases/3edf7167cd6acf59c33b23c5.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10" class="group-start"><a class="badge pass" href="cases/efd5a87f485b0a7fcac89112.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10"><a class="badge pass" href="cases/8645aa24f7a7282bd5bdc531.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="11" class="group-start"><a class="badge pass" href="cases/a0719774c1b3b7cb60a2b0d7.html">Pass</a><small>2026-12-01</small></td>
       </tr>
       <tr data-search="ubuntu26.04-arm64">
         <th scope="row">ubuntu26.04-arm64</th>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="5" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="5"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="6" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="6"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="7" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="7"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/be1b801a0c5b693147fd7048.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="8"><a class="badge pass" href="cases/9d0063d320dd65e47ce1efff.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="9" class="group-start"><a class="badge pass" href="cases/44d3bf373f722566050c5fc6.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="9"><a class="badge pass" href="cases/b3622d79900789c1685c1977.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="10" class="group-start"><a class="badge pass" href="cases/a8dbb2d657141d7e8424515d.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="10"><a class="badge pass" href="cases/d9277615e58539d937ed479b.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="11" class="group-start"><a class="badge pass" href="cases/fb08b25a51b6f2e8eca12d4f.html">Pass</a><small>2026-11-26</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/8f1de8f0ba3c5ef9f0cdc867.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/e1acd5b7d2bc0658d2d1b3e5.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge failed" href="cases/7f0dfbd77042797c64eeeb65.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge failed" href="cases/58edea489d49bb42b972ef36.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3"><a class="badge failed" href="cases/b6529fbda2b521b7f704e848.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5" class="group-start"><a class="badge failed" href="cases/5fb71a04754c353395741e01.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5"><a class="badge failed" href="cases/44eabfdb4e75f65178d0a571.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/b21f44f99fceabb9981dc2e2.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6"><a class="badge pass" href="cases/2db75a1220c5a025b1211422.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7" class="group-start"><a class="badge pass" href="cases/fa0f146027eeda62917d2ce9.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7"><a class="badge pass" href="cases/4eaa73da6cb4ba8ea470798a.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/865321e6403438079e2ca607.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8"><a class="badge pass" href="cases/5f3f4a5b8ad5e1270faeaab2.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9" class="group-start"><a class="badge pass" href="cases/94eee0bcd142c46ddf58cb90.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9"><a class="badge pass" href="cases/69998510d42d078ab28b1ca2.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10" class="group-start"><a class="badge pass" href="cases/b0c962b784e7ea8ae8fb256d.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10"><a class="badge pass" href="cases/7c592b25d163754c557383d6.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="11" class="group-start"><a class="badge pass" href="cases/86d98a6256052889b04bdeb1.html">Pass</a><small>2026-12-01</small></td>
       </tr>
     </tbody>
   </table>
@@ -566,117 +692,243 @@
       </tr>
     </thead>
     <tbody>
+      <tr data-search="debian9-armhf">
+        <th scope="row">debian9-armhf</th>
+        <td data-dotnet-major="2" class="group-start"><a class="badge pass" href="cases/adb325569a0e8958122d646f.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge pass" href="cases/b02a2ba7c19290bafe786a06.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/03971ab288e93987e212e033.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/8394bb366404d24c71c3bbc3.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3"><a class="badge pass" href="cases/47fbb1637a447c633546d7a3.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5" class="group-start"><a class="badge pass" href="cases/c263195d4bc33b37c642276d.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5"><a class="badge pass" href="cases/fd4e6022995daa72c73f9e45.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/ebb4214752ff76aa8b579c41.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6"><a class="badge pass" href="cases/cae64380706710e0a091e8d4.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7" class="group-start"><a class="badge failed" href="cases/c4d67bf58842a8d86cb5413c.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7"><a class="badge failed" href="cases/ad866deb98936d93d267aadd.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/0914fdbbead43664388e9098.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8"><a class="badge pass" href="cases/44e8733fff6b43dfe3ba68d7.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9" class="group-start"><a class="badge failed" href="cases/516393d34671f29aea913d5c.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9"><a class="badge failed" href="cases/8249bed1202cc27a2b60f9fc.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10" class="group-start"><a class="badge failed" href="cases/bafa96a2bed8bbebea35ea1d.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10"><a class="badge failed" href="cases/11ea5f4bd3dc18c203f66e89.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="11" class="group-start"><a class="badge failed" href="cases/35b77223a5a18ce33bb7248b.html">Fail</a><small>2026-12-01</small></td>
+      </tr>
       <tr data-search="debian10-armhf">
         <th scope="row">debian10-armhf</th>
-        <td data-dotnet-major="2" class="group-start"><a class="badge pass" href="cases/63c4c80dae81b26b52c6af0e.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="2" class="group-start"><a class="badge pass" href="cases/09566811e109b85fd93815b3.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/e8af2e84e96ebaaf0a569961.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/5222f032ed593ce0afe4aee2.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="3"><a class="badge pass" href="cases/a94ad052b918e29cd91750a6.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="5" class="group-start"><a class="badge pass" href="cases/13224c0d9344224adae37898.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="5"><a class="badge pass" href="cases/07a655536dddc4a6ed1dfbd2.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/9bac45d36bd86e142a01a98c.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="6"><a class="badge pass" href="cases/b42f59d99dc6522a9766720f.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="7" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="7"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="8" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="8"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="9" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="9"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="10" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="10"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="11" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge pass" href="cases/8ffcbba50f169562af4aba46.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge pass" href="cases/aaff89150e463e1dca8acf57.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/4fabfdda18d68e2bcbaa593f.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/b8ed277922ffea5a14538ff5.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3"><a class="badge pass" href="cases/5001f685aa765e2521662657.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5" class="group-start"><a class="badge pass" href="cases/ee98de0a611616438b9817ab.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5"><a class="badge pass" href="cases/e20ce7ec8a53289a86a94343.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/96b028f19d7a81c636540004.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6"><a class="badge pass" href="cases/04470c4bfe6b612adc5fa35b.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7" class="group-start"><a class="badge pass" href="cases/48e0ae2a2264fa1ae4604ab5.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7"><a class="badge pass" href="cases/843c04ada1e617efde35b9dd.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/b93e23e4f95f565d1431584e.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8"><a class="badge pass" href="cases/856cd32a907ef9193ad62dc5.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9" class="group-start"><a class="badge failed" href="cases/a2acaedcdeee403b03b287ba.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9"><a class="badge failed" href="cases/cc2ac2306f3a21d9af12dbf0.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10" class="group-start"><a class="badge failed" href="cases/5a2a3e8f4d50345a52047120.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10"><a class="badge failed" href="cases/c0188b25dcb960e22b9bcf4a.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="11" class="group-start"><a class="badge failed" href="cases/e274a57c16b53f294e90301d.html">Fail</a><small>2026-12-01</small></td>
+      </tr>
+      <tr data-search="debian11-armhf">
+        <th scope="row">debian11-armhf</th>
+        <td data-dotnet-major="2" class="group-start"><a class="badge pass" href="cases/aa6a0bf076d7b5fc5e18dd8d.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge pass" href="cases/f95c00bf6d08e9258fd9f895.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/f3c0f79e79d27c173cd80b10.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/1e4b857f5cafbe543e39d7b4.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3"><a class="badge pass" href="cases/2646cb3d620ba611913f8740.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5" class="group-start"><a class="badge pass" href="cases/0f8b137f5343b22468c84525.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5"><a class="badge pass" href="cases/f7e786b5e6ead3e781339a29.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/aa44b7a5a2ad5500620969d2.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6"><a class="badge pass" href="cases/a207f1e633e552695aad8365.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7" class="group-start"><a class="badge pass" href="cases/3ef5f11c1928680ee9c428c1.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7"><a class="badge pass" href="cases/8a6db90a50343f053afd1136.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/6df7f3fec99c2fe9ba1f17a9.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8"><a class="badge pass" href="cases/31f80ddc38a44882e9356e5e.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9" class="group-start"><a class="badge failed" href="cases/f67849aab52fafdfb4361bbf.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9"><a class="badge failed" href="cases/dd5edacb7d84252224959652.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10" class="group-start"><a class="badge failed" href="cases/8cdfb28b5d1d0413da57142a.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10"><a class="badge failed" href="cases/42a3eca8a6bba324a61b6609.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="11" class="group-start"><a class="badge failed" href="cases/8ce0a0db7ee4c46af097a855.html">Fail</a><small>2026-12-01</small></td>
       </tr>
       <tr data-search="debian12-armhf">
         <th scope="row">debian12-armhf</th>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="5" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="5"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/f5d14fdf9886501990ffcf15.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="6"><a class="badge pass" href="cases/42679c1cec44ec1f54820232.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="7" class="group-start"><a class="badge pass" href="cases/4e92838bfbf1372795cd6b12.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="7"><a class="badge pass" href="cases/df88e7583dc63aa6dfedbe14.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/55dbf374bc87f79635c95145.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="8"><a class="badge pass" href="cases/e26629648563c75137843386.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="9" class="group-start"><a class="badge pass" href="cases/921bcad63c55355da5b82104.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="9"><a class="badge pass" href="cases/e5e099342d3a6597a7713507.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="10" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="10"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="11" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/637960db7ffeb638c4132212.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/42c824feea3ab26eff066c1f.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge failed" href="cases/b25d4395222e73b87e2af577.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge failed" href="cases/d284fdbb47005a293e80693f.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3"><a class="badge failed" href="cases/bb0b37a3472cf70656ee0b6a.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5" class="group-start"><a class="badge failed" href="cases/512ee140a2c06a283d162c9f.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5"><a class="badge failed" href="cases/95dad1009e5f15a2c55fd73d.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/1082494a4c7b6f2a60e95928.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6"><a class="badge pass" href="cases/7bbe1c4ac99ae11e65fdda79.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7" class="group-start"><a class="badge pass" href="cases/4e0649f98c626c5e4651b088.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7"><a class="badge pass" href="cases/0cd3be07f71353185564fdac.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/0f388471bd780242721955d8.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8"><a class="badge pass" href="cases/15c8e10b79c545207be53d8e.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9" class="group-start"><a class="badge pass" href="cases/83dee892b07e12480184bc6b.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9"><a class="badge pass" href="cases/0f075be53b7cec7f3044ea34.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10" class="group-start"><a class="badge pass" href="cases/3f01ebd541949592ae3eedd6.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10"><a class="badge pass" href="cases/c4c64a8a4966d728a1c4e8ae.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="11" class="group-start"><a class="badge pass" href="cases/147c51f2c0afeaf81f675211.html">Pass</a><small>2026-12-01</small></td>
       </tr>
       <tr data-search="debian13-armhf">
         <th scope="row">debian13-armhf</th>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="5" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="5"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="6" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="6"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="7" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="7"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="8" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="8"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="9" class="group-start"><a class="badge pass" href="cases/375bb3323ff37dd07aa5cfaa.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="9"><a class="badge pass" href="cases/22748427791fdfbf793d582a.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="10" class="group-start"><a class="badge pass" href="cases/cce60f4f3bb11956f4f8d849.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="10"><a class="badge pass" href="cases/70186b3eb241a76d3c7ecf7f.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="11" class="group-start"><a class="badge pass" href="cases/b61127f20790b0a618af584e.html">Pass</a><small>2026-11-26</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/fdb5051899c1f9ffea40a074.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/6fa52f0d7e07fe5166c344fb.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge failed" href="cases/a7d7e1f81ec09c63e8bfeb04.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge failed" href="cases/5cb2fa9cd56307298877495d.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3"><a class="badge failed" href="cases/b8e51ee90a12a89c5a0066d2.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5" class="group-start"><a class="badge failed" href="cases/fd49e0905bced4ad40574fb0.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5"><a class="badge failed" href="cases/a188a8a391f78f196c87afae.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/0f23f86df5aa7e502eeb9cbb.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6"><a class="badge pass" href="cases/9176f1c9ee9f966f542407d4.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7" class="group-start"><a class="badge pass" href="cases/3ef2cca5735ef75ca17e69ac.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7"><a class="badge pass" href="cases/30f91e93cd1b4edac4da577b.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/f9b1bfe163b453b3314b214d.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8"><a class="badge pass" href="cases/2f7a317d72b50e71a10efaea.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9" class="group-start"><a class="badge pass" href="cases/40b13295fe6a0fa1d032a9d2.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9"><a class="badge pass" href="cases/d8a947a2930c721e0c00ec92.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10" class="group-start"><a class="badge pass" href="cases/4dedd6e95a5eae7560309a35.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10"><a class="badge pass" href="cases/fab3c39d4f6b7f7f4b3df6f8.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="11" class="group-start"><a class="badge pass" href="cases/10deb399960c0d6e281b020f.html">Pass</a><small>2026-12-01</small></td>
+      </tr>
+      <tr data-search="ubuntu16.04-armhf">
+        <th scope="row">ubuntu16.04-armhf</th>
+        <td data-dotnet-major="2" class="group-start"><a class="badge pass" href="cases/b9b95d2e147b2ce9029bb9d6.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge pass" href="cases/28462dc5774d1d651f7db482.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/512c84002d6235847c2790e0.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/3adb41153885dd1af88dfc82.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3"><a class="badge pass" href="cases/e2d4b0663a0a0f7abbb51d6f.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5" class="group-start"><a class="badge pass" href="cases/cfb267ca3c4937b5f75c321d.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5"><a class="badge pass" href="cases/7b7d9d2255af972a4c5aa9bf.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/c7a6f633e3c95cc2c33c5c5a.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6"><a class="badge pass" href="cases/cde6f262f5a87cde5d67ba8c.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7" class="group-start"><a class="badge failed" href="cases/9a1ad62178ab99367bf889e6.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7"><a class="badge failed" href="cases/87e7c259c20b5637a4b68fd0.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/37521dfd2a7d558e7470ada9.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8"><a class="badge pass" href="cases/e42ec9fbe05779a87021e3cd.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9" class="group-start"><a class="badge failed" href="cases/5e5608ec8851f369d2ffc8e4.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9"><a class="badge failed" href="cases/e6d3444bc0ae8bf33dde2b49.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10" class="group-start"><a class="badge failed" href="cases/868bfecaa5e7fd35aab3cf27.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10"><a class="badge failed" href="cases/5aa8a76a987e4af610453b74.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="11" class="group-start"><a class="badge failed" href="cases/13963bd6a5e1d0ebb2d0d9fc.html">Fail</a><small>2026-12-01</small></td>
+      </tr>
+      <tr data-search="ubuntu18.04-armhf">
+        <th scope="row">ubuntu18.04-armhf</th>
+        <td data-dotnet-major="2" class="group-start"><a class="badge pass" href="cases/708f0e7739c77cda7a7fbe86.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge pass" href="cases/f2b56f7d13e3727679c568a7.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/b5c9bb0365762a4e2bd4ad82.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/587c85106d0f993a118cef99.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3"><a class="badge pass" href="cases/533f5881ab6d4b4d059fd747.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5" class="group-start"><a class="badge pass" href="cases/30bf94648b82a727ad8db76f.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5"><a class="badge pass" href="cases/296c500d4b31116aec5f2fc8.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/f1c0c962e79d9a6bd78bd73d.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6"><a class="badge pass" href="cases/a9059c4268d90cf632a22913.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7" class="group-start"><a class="badge pass" href="cases/e6e5c9637fedd4a2c3356ec3.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7"><a class="badge pass" href="cases/8fefbda7b16f3b8ec3337cb2.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/6933baec65241887b40fea50.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8"><a class="badge pass" href="cases/1693fa193706672e022959bc.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9" class="group-start"><a class="badge failed" href="cases/ea5c7af157dbb0c6dee22432.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9"><a class="badge failed" href="cases/30584b7a7353473bd181398e.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10" class="group-start"><a class="badge failed" href="cases/9e0d7634899f7ea9b7b282a1.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10"><a class="badge failed" href="cases/06277cb39a43a614f7b9c37f.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="11" class="group-start"><a class="badge failed" href="cases/1070c85d38fabb40018e3043.html">Fail</a><small>2026-12-01</small></td>
+      </tr>
+      <tr data-search="ubuntu20.04-armhf">
+        <th scope="row">ubuntu20.04-armhf</th>
+        <td data-dotnet-major="2" class="group-start"><a class="badge pass" href="cases/e8c1c2543ce883f40c270859.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge pass" href="cases/7cebda5faac185456502f1a4.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/a948a2aa13dc88d5f3214e9b.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge pass" href="cases/f7a863527867e2152ee59083.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3"><a class="badge pass" href="cases/6158b1f9304f75b92906c79f.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5" class="group-start"><a class="badge pass" href="cases/267fd1704480be1fedc29bca.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5"><a class="badge pass" href="cases/cc93e0d4952ff5d27a32e2b7.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/23dbd8c948c194bce60e2c61.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6"><a class="badge pass" href="cases/9c2e49914182970ce31ca435.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7" class="group-start"><a class="badge pass" href="cases/9eed113e866381ab3fe5a48e.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7"><a class="badge pass" href="cases/b8d4f19130016774e68e1844.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/bab0a73a2b51251170ff1b2b.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8"><a class="badge pass" href="cases/de370d5cd8d4c8738ea34084.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9" class="group-start"><a class="badge failed" href="cases/183565a67cc8c06ea202c7c7.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9"><a class="badge failed" href="cases/c8af88103894cc3d86aa28f5.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10" class="group-start"><a class="badge failed" href="cases/2817f19923a21977226afa25.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10"><a class="badge failed" href="cases/a94e3786837b3f3cc91809a1.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="11" class="group-start"><a class="badge failed" href="cases/4f6ddc0d38749a85b439a38e.html">Fail</a><small>2026-12-01</small></td>
+      </tr>
+      <tr data-search="ubuntu22.04-armhf">
+        <th scope="row">ubuntu22.04-armhf</th>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/94bd93f1ab3eb2643f7b4914.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/99d48fb35ec9bddeec9c68aa.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge failed" href="cases/436de13ae88676168922ea35.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge failed" href="cases/4ea6ef4f369747599b5c296f.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3"><a class="badge failed" href="cases/191413c9c5435082672ada94.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5" class="group-start"><a class="badge failed" href="cases/2ada6455c828d76d146e8b24.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5"><a class="badge failed" href="cases/2524bd68a622daa2d64e986e.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/c44ea84904039bdc0b29b7f7.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6"><a class="badge pass" href="cases/35f4103fff754933e4c000fc.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7" class="group-start"><a class="badge pass" href="cases/6d88657d480b80efb00269a6.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7"><a class="badge pass" href="cases/68ced53b49b235925dbbcb7b.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/f073bf8e2cdeef97c33c4c2c.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8"><a class="badge pass" href="cases/cf6d8ef29897ef99bbdeba00.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9" class="group-start"><a class="badge pass" href="cases/d44a86baf595f0007eada819.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9"><a class="badge pass" href="cases/90c7e73521116ed91f77207b.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10" class="group-start"><a class="badge pass" href="cases/6187949475239c07fd9448ea.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10"><a class="badge pass" href="cases/a7ff3556c01b47580bc4981e.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="11" class="group-start"><a class="badge pass" href="cases/d1c84972f629d77c4c0b3b68.html">Pass</a><small>2026-12-01</small></td>
       </tr>
       <tr data-search="ubuntu24.04-armhf">
         <th scope="row">ubuntu24.04-armhf</th>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="5" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="5"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="6" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="6"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="7" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="7"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="8" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="8"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="9" class="group-start"><a class="badge pass" href="cases/8d7e42820d8a8627bceecbb9.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="9"><a class="badge pass" href="cases/ada356749ea36edeecb34635.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="10" class="group-start"><a class="badge pass" href="cases/d67af237a24145975b185147.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="10"><a class="badge pass" href="cases/850e7b64e7281dac1cc8d305.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="11" class="group-start"><a class="badge pass" href="cases/68991ecda0aec82a22b2b8d6.html">Pass</a><small>2026-11-26</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/5de78001fa7efc38dbbd371e.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/75b503ec80683d027abf4f1a.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge failed" href="cases/d0d0db81debe166965e5f657.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge failed" href="cases/fb8ee0ddc798c6aa5ec82608.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3"><a class="badge failed" href="cases/ba0c109f9fd9520f2274ae92.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5" class="group-start"><a class="badge failed" href="cases/88185f2152d0593bc319ce44.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5"><a class="badge failed" href="cases/39f7e88b289b29a6e1e76b68.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6" class="group-start"><a class="badge pass" href="cases/1fd86323176f7f91e62dbf03.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6"><a class="badge pass" href="cases/a3f785c82c8c5450b0df3e6d.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7" class="group-start"><a class="badge pass" href="cases/4377dff21a2c59bfe2842157.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7"><a class="badge pass" href="cases/5655c0764b107c373b1474a4.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8" class="group-start"><a class="badge pass" href="cases/ce1ba5bf0166531ba4d5812d.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8"><a class="badge pass" href="cases/21fd0cf53076e52eb9d78591.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9" class="group-start"><a class="badge pass" href="cases/2102dc6f63c83300837d3e33.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9"><a class="badge pass" href="cases/d9fde0bba7c60525f0ab8bbd.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10" class="group-start"><a class="badge pass" href="cases/45f18fdb42d53adb680c415d.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10"><a class="badge pass" href="cases/fa5fb80a558b4b6c9702d17d.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="11" class="group-start"><a class="badge pass" href="cases/60c9f2ba5f9b7a1e545b0042.html">Pass</a><small>2026-12-01</small></td>
       </tr>
       <tr data-search="ubuntu26.04-armhf">
         <th scope="row">ubuntu26.04-armhf</th>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="2" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="3"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="5" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="5"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="6" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="6"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="7" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="7"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="8" class="group-start"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="8"><span class="badge not-run">Not tested</span><small>No matching package test supplied</small></td>
-        <td data-dotnet-major="9" class="group-start"><a class="badge missing-packages" href="cases/3adf3e06dd6cc30d9d4adda8.html">Missing packages</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="9"><a class="badge missing-packages" href="cases/bb4f6cf978e03c8ae295066e.html">Missing packages</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="10" class="group-start"><a class="badge pass" href="cases/c8bdf12b433fdaf13125cc3a.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="10"><a class="badge pass" href="cases/983406ce3269d47aec17b033.html">Pass</a><small>2026-11-26</small></td>
-        <td data-dotnet-major="11" class="group-start"><a class="badge pass" href="cases/942cce1d8ef95b0f2d1d537b.html">Pass</a><small>2026-11-26</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/909f71bf2c2c31691ccbecd8.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="2" class="group-start"><a class="badge failed" href="cases/45f3105ea83a04b139bab297.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge failed" href="cases/9a3c4d31c5ffca3f03d0ddd2.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3" class="group-start"><a class="badge failed" href="cases/302d7398ec22c7783f245e01.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="3"><a class="badge failed" href="cases/cbf91811ec39f72284f66f8b.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5" class="group-start"><a class="badge failed" href="cases/bf17f3bf192a1143d194d5b6.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="5"><a class="badge failed" href="cases/328fad9a7cf1e300bb2722b5.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6" class="group-start"><a class="badge failed" href="cases/b5e4ca2dd77f825b1e2d529f.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="6"><a class="badge failed" href="cases/3cd1782dfd12af84cc7652ca.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7" class="group-start"><a class="badge failed" href="cases/8434e747f5dfa70d308e052c.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="7"><a class="badge failed" href="cases/ceef2dcee3a316007a3231ce.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8" class="group-start"><a class="badge failed" href="cases/75f26e87c87c8df90f1e1345.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="8"><a class="badge failed" href="cases/e082a321a33725a38bba69e5.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9" class="group-start"><a class="badge failed" href="cases/4f3cd532258c95f049a52d37.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="9"><a class="badge failed" href="cases/20f3b5c6ebf3886a2c6f44f0.html">Fail</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10" class="group-start"><a class="badge pass" href="cases/539e6e38c9f4eb55b995d757.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="10"><a class="badge pass" href="cases/c549cb45aa270c81d8172481.html">Pass</a><small>2026-12-01</small></td>
+        <td data-dotnet-major="11" class="group-start"><a class="badge pass" href="cases/348eba700bc1d7b87caa720e.html">Pass</a><small>2026-12-01</small></td>
       </tr>
     </tbody>
   </table>
 </div>
 <p class="meta" hidden>No results match these filters.</p>
 </section>
-<p class="meta">Generated 2026-11-26T11:20:20.971105+00:00. Latest supplied result per case; dates are shown in tested cells. <a href="results.json">Download public results JSON</a>.</p>
+<p class="meta">Generated 2026-12-01T10:02:11.530374+00:00. Latest supplied result per case; dates are shown in tested cells. <a href="results.json">Download public results JSON</a>.</p>
 <section class="panel">
   <h2>About this archive</h2>
   <p>Dotnet Vault packages Microsoft’s upstream .NET SDK and runtime tarballs for Debian-family systems, including legacy and preview releases. These observations do not change upstream support or end-of-life status.</p>

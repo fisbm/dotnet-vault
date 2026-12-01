@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Observed Debian and Ubuntu compatibility with reproducible test evidence.">
+  <title>ubuntu24.04-arm64 / ubuntu24.04-arm64-sdk5.0-r1-feature · Dotnet Vault</title>
+  <link rel="icon" href="../favicon.ico">
+  <link rel="stylesheet" href="../site.css">
+  <script defer src="../site.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <a href="/">Dotnet Vault</a>
+  <nav aria-label="Main navigation">
+    <a href="../compatibility.html">Compatibility</a>
+  </nav>
+</header>
+<main>
+<p><a href="../compatibility.html">Back to compatibility</a></p>
+<div class="eyebrow">Test evidence</div>
+<h1>ubuntu24.04-arm64</h1>
+<p class="intro">ubuntu24.04-arm64-sdk5.0-r1-feature</p>
+<span class="badge failed">Fail</span>
+<div class="note">The test stopped at template. Later stages may not have run. An installation failure can be a distro-specific package dependency mismatch; it does not by itself establish that upstream .NET cannot run on this OS.</div>
+<div class="detail-grid">
+  <section class="panel">
+    <h2>What was tested</h2>
+    <dl>
+      <dt>Scope</dt>
+      <dd>console-native-libraries</dd>
+      <dt>Recorded at</dt>
+      <dd>2026-12-01T09:46:32.286175+00:00</dd>
+      <dt>Execution</dt>
+      <dd>native</dd>
+      <dt>Expected SDK</dt>
+      <dd>5.0.408</dd>
+      <dt>Image ID</dt>
+      <dd>sha256:c92376659a7f14cc1f51615d73c9f4b7d8e18d59f370e02b4ed683ab4485c66c</dd>
+    </dl>
+  </section>
+  <section class="panel">
+    <h2>Stage results</h2>
+    <table>
+      <tbody>
+        <tr><th>apt</th><td><span class="badge pass">Pass</span></td></tr>
+        <tr><th>install</th><td><span class="badge pass">Pass</span></td></tr>
+        <tr><th>host</th><td><span class="badge pass">Pass</span></td></tr>
+        <tr><th>template</th><td><span class="badge failed">Fail</span></td></tr>
+        <tr><th>restore</th><td><span class="badge not-run">Not tested</span></td></tr>
+        <tr><th>build</th><td><span class="badge not-run">Not tested</span></td></tr>
+        <tr><th>run</th><td><span class="badge not-run">Not tested</span></td></tr>
+        <tr><th>publish</th><td><span class="badge not-run">Not tested</span></td></tr>
+        <tr><th>runtime-only</th><td><span class="badge not-run">Not tested</span></td></tr>
+        <tr><th>purge</th><td><span class="badge not-run">Not tested</span></td></tr>
+      </tbody>
+    </table>
+  </section>
+</div>
+<h2>Package evidence</h2>
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr><th>Package</th><th>Version</th><th>SHA-256</th></tr>
+    </thead>
+    <tbody>
+      <tr><th>aspnetcore-runtime-5.0</th><td>5.0.17-1+dotnet-vault+ubuntu24.04</td><td><code>c6f25b9e9f20003a4d847bec95e14aae435008bd24c6fc69a2749e85bb4def2f</code></td></tr>
+      <tr><th>aspnetcore-targeting-pack-5.0</th><td>5.0.0-1+dotnet-vault+ubuntu24.04</td><td><code>9c1eb7eb5b12dc8fd25dce25c94d7e634718248e28bf116cad80064d7fe18a87</code></td></tr>
+      <tr><th>dotnet-apphost-pack-5.0</th><td>5.0.17-1+dotnet-vault+ubuntu24.04</td><td><code>ad3410fdcaae4d7316e30fbd3be6dde34fd5e3aa62ca12007dec3e76ca84be3c</code></td></tr>
+      <tr><th>dotnet-host-5.0</th><td>5.0.17-1+dotnet-vault+ubuntu24.04</td><td><code>c1085a9b948c11fc4161ec666fd4b03ed9103f952fd37745984b5a0d3075c0fd</code></td></tr>
+      <tr><th>dotnet-hostfxr-5.0</th><td>5.0.17-1+dotnet-vault+ubuntu24.04</td><td><code>a94ae055a5d8fef6ef5c977915f71f5660786b0e43485ec2a0a2ae04a8700d51</code></td></tr>
+      <tr><th>dotnet-integration</th><td>1-1+dotnet-vault+ubuntu24.04</td><td><code>644ce869800e1e14b8fd1005ca93cda1a5c0b57464d35fe79329ae401f71d509</code></td></tr>
+      <tr><th>dotnet-runtime-5.0</th><td>5.0.17-1+dotnet-vault+ubuntu24.04</td><td><code>7b271589a36dccdbdaf5146f08c5bd38abc9d25b6a7f04ba7203b17da7c52a5d</code></td></tr>
+      <tr><th>dotnet-runtime-deps-5.0</th><td>5.0.17-1+dotnet-vault+ubuntu24.04</td><td><code>52142246f6d193dbcbd6d40f57acab9b4787b9f2d437cc88770b410fe303c102</code></td></tr>
+      <tr><th>dotnet-sdk-5.0-feature</th><td>5.0.408-1+dotnet-vault+ubuntu24.04</td><td><code>0ff6ba3b3a87c3fd6d4b137fb349852928956ec4d6d714baecf43229216f6585</code></td></tr>
+      <tr><th>dotnet-sdk-5.0</th><td>5.0.104-1+dotnet-vault+ubuntu24.04</td><td><code>ed32b133a8cde3fffc0b94e0612a88614813d6e1c43142cde297647cecb98012</code></td></tr>
+      <tr><th>dotnet-targeting-pack-5.0</th><td>5.0.0-1+dotnet-vault+ubuntu24.04</td><td><code>9361ff35383d9ebae6e099cacd3e37efd1799ef9f86bab32b56b3439ef737025</code></td></tr>
+      <tr><th>dotnet-templates-5.0-feature</th><td>5.0.408-1+dotnet-vault+ubuntu24.04</td><td><code>4f5dc39a57d1dc12617225cc67a4efd7a57f9bfed7aee45daac1a705349939b8</code></td></tr>
+      <tr><th>dotnet-templates-5.0</th><td>5.0.104-1+dotnet-vault+ubuntu24.04</td><td><code>e38a34c5eb65f8ca05aa81bc93e219499223b8458295ec94f3db21ab0b824138</code></td></tr>
+      <tr><th>netstandard-targeting-pack-2.1</th><td>2.1.0-1+dotnet-vault+ubuntu24.04</td><td><code>d776602770b7aa816858253180a31a5aafc1ef057b16780e32b68350e48fc888</code></td></tr>
+    </tbody>
+  </table>
+</div>
+<h2>Execution log</h2>
+<p><a href="../logs/2991c9c91bf8d424ba4f76d8.txt">Open plain-text log</a> · Local paths and configured private values are redacted.</p>
+<pre>
+VAULT_STAGE apt start
+Get:1 http://ports.ubuntu.com/ubuntu-ports noble InRelease [256 kB]
+Get:2 http://ports.ubuntu.com/ubuntu-ports noble-updates InRelease [126 kB]
+Get:3 http://ports.ubuntu.com/ubuntu-ports noble-backports InRelease [126 kB]
+Get:4 http://ports.ubuntu.com/ubuntu-ports noble-security InRelease [126 kB]
+Get:5 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 Packages [1776 kB]
+Get:6 http://ports.ubuntu.com/ubuntu-ports noble/restricted arm64 Packages [113 kB]
+Get:7 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 Packages [19.0 MB]
+Get:8 http://ports.ubuntu.com/ubuntu-ports noble/multiverse arm64 Packages [274 kB]
+Get:9 http://ports.ubuntu.com/ubuntu-ports noble-updates/restricted arm64 Packages [3585 kB]
+Get:10 http://ports.ubuntu.com/ubuntu-ports noble-updates/multiverse arm64 Packages [110 kB]
+Get:11 http://ports.ubuntu.com/ubuntu-ports noble-updates/universe arm64 Packages [2260 kB]
+Get:12 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 Packages [1932 kB]
+Get:13 http://ports.ubuntu.com/ubuntu-ports noble-backports/universe arm64 Packages [36.3 kB]
+Get:14 http://ports.ubuntu.com/ubuntu-ports noble-backports/multiverse arm64 Packages [669 B]
+Get:15 http://ports.ubuntu.com/ubuntu-ports noble-backports/main arm64 Packages [49.0 kB]
+Get:16 http://ports.ubuntu.com/ubuntu-ports noble-security/restricted arm64 Packages [3463 kB]
+Get:17 http://ports.ubuntu.com/ubuntu-ports noble-security/multiverse arm64 Packages [105 kB]
+Get:18 http://ports.ubuntu.com/ubuntu-ports noble-security/main arm64 Packages [1620 kB]
+Get:19 http://ports.ubuntu.com/ubuntu-ports noble-security/universe arm64 Packages [1682 kB]
+Fetched 36.7 MB in 4s (9758 kB/s)
+Reading package lists...
+
+VAULT_STAGE apt pass
+
+VAULT_STAGE install start
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  ca-certificates jq libbrotli1 libcurl4t64 libgssapi-krb5-2 libicu74 libjq1
+  libk5crypto3 libkeyutils1 libkrb5-3 libkrb5support0 libldap2 libnghttp2-14
+  libonig5 libpsl5t64 librtmp1 libsasl2-2 libsasl2-modules-db libssh-4
+  libunwind8 openssl tzdata
+Suggested packages:
+  krb5-doc krb5-user
+Recommended packages:
+  krb5-locales libldap-common publicsuffix libsasl2-modules
+The following NEW packages will be installed:
+  aspnetcore-runtime-5.0 aspnetcore-targeting-pack-5.0 ca-certificates
+  dotnet-apphost-pack-5.0 dotnet-host-5.0 dotnet-hostfxr-5.0
+  dotnet-integration dotnet-runtime-5.0 dotnet-runtime-deps-5.0 dotnet-sdk-5.0
+  dotnet-sdk-5.0-feature dotnet-targeting-pack-5.0 dotnet-templates-5.0
+  dotnet-templates-5.0-feature jq libbrotli1 libcurl4t64 libgssapi-krb5-2
+  libicu74 libjq1 libk5crypto3 libkeyutils1 libkrb5-3 libkrb5support0 libldap2
+  libnghttp2-14 libonig5 libpsl5t64 librtmp1 libsasl2-2 libsasl2-modules-db
+  libssh-4 libunwind8 netstandard-targeting-pack-2.1 openssl tzdata
+0 upgraded, 36 newly installed, 0 to remove and 4 not upgraded.
+Need to get 14.6 MB/304 MB of archives.
+After this operation, 826 MB of additional disk space will be used.
+Get:1 /packages/dotnet-integration_1-1+dotnet-vault+ubuntu24.04_all.deb dotnet-integration all 1-1+dotnet-vault+ubuntu24.04 [12.9 kB]
+Get:2 /packages/dotnet-runtime-deps-5.0_5.0.17-1+dotnet-vault+ubuntu24.04_arm64.deb dotnet-runtime-deps-5.0 arm64 5.0.17-1+dotnet-vault+ubuntu24.04 [1776 B]
+Get:3 /packages/dotnet-host-5.0_5.0.17-1+dotnet-vault+ubuntu24.04_arm64.deb dotnet-host-5.0 arm64 5.0.17-1+dotnet-vault+ubuntu24.04 [56.7 kB]
+Get:4 /packages/dotnet-hostfxr-5.0_5.0.17-1+dotnet-vault+ubuntu24.04_arm64.deb dotnet-hostfxr-5.0 arm64 5.0.17-1+dotnet-vault+ubuntu24.04 [321 kB]
+Get:5 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 openssl arm64 3.0.13-0ubuntu3.16 [985 kB]
+Get:6 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 ca-certificates all 20261130ubuntu0.24.04.1 [131 kB]
+Get:7 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libkrb5support0 arm64 1.20.1-6ubuntu2.12 [36.5 kB]
+Get:8 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libk5crypto3 arm64 1.20.1-6ubuntu2.12 [85.8 kB]
+Get:9 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libkeyutils1 arm64 1.6.3-3build1 [9654 B]
+Get:10 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libkrb5-3 arm64 1.20.1-6ubuntu2.12 [350 kB]
+Get:11 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libgssapi-krb5-2 arm64 1.20.1-6ubuntu2.12 [142 kB]
+Get:12 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libicu74 arm64 74.2-1ubuntu3.2 [10.8 MB]
+Get:13 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 tzdata all 2026f-0ubuntu0.24.04.1 [283 kB]
+Get:14 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libnghttp2-14 arm64 1.59.0-1ubuntu0.4 [74.8 kB]
+Get:15 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libpsl5t64 arm64 0.21.2-1.1build1 [57.4 kB]
+Get:16 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 libonig5 arm64 6.9.9-1build1 [172 kB]
+Get:17 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libjq1 arm64 1.7.1-3ubuntu0.24.04.2 [135 kB]
+Get:18 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 jq arm64 1.7.1-3ubuntu0.24.04.2 [64.6 kB]
+Get:19 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libbrotli1 arm64 1.1.0-2ubuntu0.1 [340 kB]
+Get:20 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libsasl2-modules-db arm64 2.1.28+dfsg1-5ubuntu3.2 [21.7 kB]
+Get:21 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libsasl2-2 arm64 2.1.28+dfsg1-5ubuntu3.2 [54.7 kB]
+Get:22 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libldap2 arm64 2.6.10+dfsg-0ubuntu0.24.04.1 [196 kB]
+Get:23 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 librtmp1 arm64 2.4+20151223.gitfa8646d.1-2build7 [57.8 kB]
+Get:24 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libssh-4 arm64 0.10.6-2ubuntu0.6 [193 kB]
+Get:25 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libcurl4t64 arm64 8.5.0-2ubuntu10.16 [337 kB]
+Get:26 http://ports.ubuntu.com/ubuntu-ports noble-updates/main arm64 libunwind8 arm64 1.6.2-3build1.1 [53.6 kB]
+Get:27 /packages/dotnet-runtime-5.0_5.0.17-1+dotnet-vault+ubuntu24.04_arm64.deb dotnet-runtime-5.0 arm64 5.0.17-1+dotnet-vault+ubuntu24.04 [62.4 MB]
+Get:28 /packages/aspnetcore-runtime-5.0_5.0.17-1+dotnet-vault+ubuntu24.04_arm64.deb aspnetcore-runtime-5.0 arm64 5.0.17-1+dotnet-vault+ubuntu24.04 [17.7 MB]
+Get:29 /packages/aspnetcore-targeting-pack-5.0_5.0.0-1+dotnet-vault+ubuntu24.04_arm64.deb aspnetcore-targeting-pack-5.0 arm64 5.0.0-1+dotnet-vault+ubuntu24.04 [3209 kB]
+Get:30 /packages/dotnet-apphost-pack-5.0_5.0.17-1+dotnet-vault+ubuntu24.04_arm64.deb dotnet-apphost-pack-5.0 arm64 5.0.17-1+dotnet-vault+ubuntu24.04 [9394 kB]
+Get:31 /packages/dotnet-targeting-pack-5.0_5.0.0-1+dotnet-vault+ubuntu24.04_arm64.deb dotnet-targeting-pack-5.0 arm64 5.0.0-1+dotnet-vault+ubuntu24.04 [5228 kB]
+Get:32 /packages/dotnet-templates-5.0_5.0.104-1+dotnet-vault+ubuntu24.04_arm64.deb dotnet-templates-5.0 arm64 5.0.104-1+dotnet-vault+ubuntu24.04 [4309 kB]
+Get:33 /packages/netstandard-targeting-pack-2.1_2.1.0-1+dotnet-vault+ubuntu24.04_arm64.deb netstandard-targeting-pack-2.1 arm64 2.1.0-1+dotnet-vault+ubuntu24.04 [3029 kB]
+Get:34 /packages/dotnet-sdk-5.0_5.0.104-1+dotnet-vault+ubuntu24.04_arm64.deb dotnet-sdk-5.0 arm64 5.0.104-1+dotnet-vault+ubuntu24.04 [86.4 MB]
+Get:35 /packages/dotnet-templates-5.0-feature_5.0.408-1+dotnet-vault+ubuntu24.04_arm64.deb dotnet-templates-5.0-feature arm64 5.0.408-1+dotnet-vault+ubuntu24.04 [4638 kB]
+Get:36 /packages/dotnet-sdk-5.0-feature_5.0.408-1+dotnet-vault+ubuntu24.04_arm64.deb dotnet-sdk-5.0-feature arm64 5.0.408-1+dotnet-vault+ubuntu24.04 [92.4 MB]
+debconf: delaying package configuration, since apt-utils is not installed
+Fetched 14.6 MB in 2s (7586 kB/s)
+Selecting previously unselected package openssl.
+(Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 4376 files and directories currently installed.)
+Preparing to unpack .../00-openssl_3.0.13-0ubuntu3.16_arm64.deb ...
+Unpacking openssl (3.0.13-0ubuntu3.16) ...
+Selecting previously unselected package ca-certificates.
+Preparing to unpack .../01-ca-certificates_20261130ubuntu0.24.04.1_all.deb ...
+Unpacking ca-certificates (20261130ubuntu0.24.04.1) ...
+Selecting previously unselected package libkrb5support0:arm64.
+Preparing to unpack .../02-libkrb5support0_1.20.1-6ubuntu2.12_arm64.deb ...
+Unpacking libkrb5support0:arm64 (1.20.1-6ubuntu2.12) ...
+Selecting previously unselected package libk5crypto3:arm64.
+Preparing to unpack .../03-libk5crypto3_1.20.1-6ubuntu2.12_arm64.deb ...
+Unpacking libk5crypto3:arm64 (1.20.1-6ubuntu2.12) ...
+Selecting previously unselected package libkeyutils1:arm64.
+Preparing to unpack .../04-libkeyutils1_1.6.3-3build1_arm64.deb ...
+Unpacking libkeyutils1:arm64 (1.6.3-3build1) ...
+Selecting previously unselected package libkrb5-3:arm64.
+Preparing to unpack .../05-libkrb5-3_1.20.1-6ubuntu2.12_arm64.deb ...
+Unpacking libkrb5-3:arm64 (1.20.1-6ubuntu2.12) ...
+Selecting previously unselected package libgssapi-krb5-2:arm64.
+Preparing to unpack .../06-libgssapi-krb5-2_1.20.1-6ubuntu2.12_arm64.deb ...
+Unpacking libgssapi-krb5-2:arm64 (1.20.1-6ubuntu2.12) ...
+Selecting previously unselected package libicu74:arm64.
+Preparing to unpack .../07-libicu74_74.2-1ubuntu3.2_arm64.deb ...
+Unpacking libicu74:arm64 (74.2-1ubuntu3.2) ...
+Selecting previously unselected package tzdata.
+Preparing to unpack .../08-tzdata_2026f-0ubuntu0.24.04.1_all.deb ...
+Unpacking tzdata (2026f-0ubuntu0.24.04.1) ...
+Selecting previously unselected package libnghttp2-14:arm64.
+Preparing to unpack .../09-libnghttp2-14_1.59.0-1ubuntu0.4_arm64.deb ...
+Unpacking libnghttp2-14:arm64 (1.59.0-1ubuntu0.4) ...
+Selecting previously unselected package libpsl5t64:arm64.
+Preparing to unpack .../10-libpsl5t64_0.21.2-1.1build1_arm64.deb ...
+Unpacking libpsl5t64:arm64 (0.21.2-1.1build1) ...
+Selecting previously unselected package libonig5:arm64.
+Preparing to unpack .../11-libonig5_6.9.9-1build1_arm64.deb ...
+Unpacking libonig5:arm64 (6.9.9-1build1) ...
+Selecting previously unselected package libjq1:arm64.
+Preparing to unpack .../12-libjq1_1.7.1-3ubuntu0.24.04.2_arm64.deb ...
+Unpacking libjq1:arm64 (1.7.1-3ubuntu0.24.04.2) ...
+Selecting previously unselected package jq.
+Preparing to unpack .../13-jq_1.7.1-3ubuntu0.24.04.2_arm64.deb ...
+Unpacking jq (1.7.1-3ubuntu0.24.04.2) ...
+Selecting previously unselected package dotnet-integration.
+Preparing to unpack .../14-dotnet-integration_1-1+dotnet-vault+ubuntu24.04_all.deb ...
+Unpacking dotnet-integration (1-1+dotnet-vault+ubuntu24.04) ...
+Selecting previously unselected package libbrotli1:arm64.
+Preparing to unpack .../15-libbrotli1_1.1.0-2ubuntu0.1_arm64.deb ...
+Unpacking libbrotli1:arm64 (1.1.0-2ubuntu0.1) ...
+Selecting previously unselected package libsasl2-modules-db:arm64.
+Preparing to unpack .../16-libsasl2-modules-db_2.1.28+dfsg1-5ubuntu3.2_arm64.deb ...
+Unpacking libsasl2-modules-db:arm64 (2.1.28+dfsg1-5ubuntu3.2) ...
+Selecting previously unselected package libsasl2-2:arm64.
+Preparing to unpack .../17-libsasl2-2_2.1.28+dfsg1-5ubuntu3.2_arm64.deb ...
+Unpacking libsasl2-2:arm64 (2.1.28+dfsg1-5ubuntu3.2) ...
+Selecting previously unselected package libldap2:arm64.
+Preparing to unpack .../18-libldap2_2.6.10+dfsg-0ubuntu0.24.04.1_arm64.deb ...
+Unpacking libldap2:arm64 (2.6.10+dfsg-0ubuntu0.24.04.1) ...
+Selecting previously unselected package librtmp1:arm64.
+Preparing to unpack .../19-librtmp1_2.4+20151223.gitfa8646d.1-2build7_arm64.deb ...
+Unpacking librtmp1:arm64 (2.4+20151223.gitfa8646d.1-2build7) ...
+Selecting previously unselected package libssh-4:arm64.
+Preparing to unpack .../20-libssh-4_0.10.6-2ubuntu0.6_arm64.deb ...
+Unpacking libssh-4:arm64 (0.10.6-2ubuntu0.6) ...
+Selecting previously unselected package libcurl4t64:arm64.
+Preparing to unpack .../21-libcurl4t64_8.5.0-2ubuntu10.16_arm64.deb ...
+Unpacking libcurl4t64:arm64 (8.5.0-2ubuntu10.16) ...
+Selecting previously unselected package libunwind8:arm64.
+Preparing to unpack .../22-libunwind8_1.6.2-3build1.1_arm64.deb ...
+Unpacking libunwind8:arm64 (1.6.2-3build1.1) ...
+Selecting previously unselected package dotnet-runtime-deps-5.0.
+Preparing to unpack .../23-dotnet-runtime-deps-5.0_5.0.17-1+dotnet-vault+ubuntu24.04_arm64.deb ...
+Unpacking dotnet-runtime-deps-5.0 (5.0.17-1+dotnet-vault+ubuntu24.04) ...
+Selecting previously unselected package dotnet-host-5.0.
+Preparing to unpack .../24-dotnet-host-5.0_5.0.17-1+dotnet-vault+ubuntu24.04_arm64.deb ...
+Unpacking dotnet-host-5.0 (5.0.17-1+dotnet-vault+ubuntu24.04) ...
+Selecting previously unselected package dotnet-hostfxr-5.0.
+Preparing to unpack .../25-dotnet-hostfxr-5.0_5.0.17-1+dotnet-vault+ubuntu24.04_arm64.deb ...
+Unpacking dotnet-hostfxr-5.0 (5.0.17-1+dotnet-vault+ubuntu24.04) ...
+Selecting previously unselected package dotnet-runtime-5.0.
+Preparing to unpack .../26-dotnet-runtime-5.0_5.0.17-1+dotnet-vault+ubuntu24.04_arm64.deb ...
+Unpacking dotnet-runtime-5.0 (5.0.17-1+dotnet-vault+ubuntu24.04) ...
+Selecting previously unselected package aspnetcore-runtime-5.0.
+Preparing to unpack .../27-aspnetcore-runtime-5.0_5.0.17-1+dotnet-vault+ubuntu24.04_arm64.deb ...
+Unpacking aspnetcore-runtime-5.0 (5.0.17-1+dotnet-vault+ubuntu24.04) ...
+Selecting previously unselected package aspnetcore-targeting-pack-5.0.
+Preparing to unpack .../28-aspnetcore-targeting-pack-5.0_5.0.0-1+dotnet-vault+ubuntu24.04_arm64.deb ...
+Unpacking aspnetcore-targeting-pack-5.0 (5.0.0-1+dotnet-vault+ubuntu24.04) ...
+Selecting previously unselected package dotnet-apphost-pack-5.0.
+Preparing to unpack .../29-dotnet-apphost-pack-5.0_5.0.17-1+dotnet-vault+ubuntu24.04_arm64.deb ...
+Unpacking dotnet-apphost-pack-5.0 (5.0.17-1+dotnet-vault+ubuntu24.04) ...
+Selecting previously unselected package dotnet-targeting-pack-5.0.
+Preparing to unpack .../30-dotnet-targeting-pack-5.0_5.0.0-1+dotnet-vault+ubuntu24.04_arm64.deb ...
+Unpacking dotnet-targeting-pack-5.0 (5.0.0-1+dotnet-vault+ubuntu24.04) ...
+Selecting previously unselected package dotnet-templates-5.0.
+Preparing to unpack .../31-dotnet-templates-5.0_5.0.104-1+dotnet-vault+ubuntu24.04_arm64.deb ...
+Unpacking dotnet-templates-5.0 (5.0.104-1+dotnet-vault+ubuntu24.04) ...
+Selecting previously unselected package netstandard-targeting-pack-2.1.
+Preparing to unpack .../32-netstandard-targeting-pack-2.1_2.1.0-1+dotnet-vault+ubuntu24.04_arm64.deb ...
+Unpacking netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+ubuntu24.04) ...
+Selecting previously unselected package dotnet-sdk-5.0.
+Preparing to unpack .../33-dotnet-sdk-5.0_5.0.104-1+dotnet-vault+ubuntu24.04_arm64.deb ...
+Unpacking dotnet-sdk-5.0 (5.0.104-1+dotnet-vault+ubuntu24.04) ...
+Selecting previously unselected package dotnet-templates-5.0-feature.
+Preparing to unpack .../34-dotnet-templates-5.0-feature_5.0.408-1+dotnet-vault+ubuntu24.04_arm64.deb ...
+Unpacking dotnet-templates-5.0-feature (5.0.408-1+dotnet-vault+ubuntu24.04) ...
+Selecting previously unselected package dotnet-sdk-5.0-feature.
+Preparing to unpack .../35-dotnet-sdk-5.0-feature_5.0.408-1+dotnet-vault+ubuntu24.04_arm64.deb ...
+Unpacking dotnet-sdk-5.0-feature (5.0.408-1+dotnet-vault+ubuntu24.04) ...
+Setting up libkeyutils1:arm64 (1.6.3-3build1) ...
+Setting up libbrotli1:arm64 (1.1.0-2ubuntu0.1) ...
+Setting up libpsl5t64:arm64 (0.21.2-1.1build1) ...
+Setting up libnghttp2-14:arm64 (1.59.0-1ubuntu0.4) ...
+Setting up libunwind8:arm64 (1.6.2-3build1.1) ...
+Setting up libkrb5support0:arm64 (1.20.1-6ubuntu2.12) ...
+Setting up libsasl2-modules-db:arm64 (2.1.28+dfsg1-5ubuntu3.2) ...
+Setting up tzdata (2026f-0ubuntu0.24.04.1) ...
+
+Current default time zone: &#x27;Etc/UTC&#x27;
+Local time is now:      Tue Dec  1 09:46:55 UTC 2026.
+Universal Time is now:  Tue Dec  1 09:46:55 UTC 2026.
+Run &#x27;dpkg-reconfigure tzdata&#x27; if you wish to change it.
+
+Setting up librtmp1:arm64 (2.4+20151223.gitfa8646d.1-2build7) ...
+Setting up libk5crypto3:arm64 (1.20.1-6ubuntu2.12) ...
+Setting up libsasl2-2:arm64 (2.1.28+dfsg1-5ubuntu3.2) ...
+Setting up libicu74:arm64 (74.2-1ubuntu3.2) ...
+Setting up libkrb5-3:arm64 (1.20.1-6ubuntu2.12) ...
+Setting up openssl (3.0.13-0ubuntu3.16) ...
+Setting up libldap2:arm64 (2.6.10+dfsg-0ubuntu0.24.04.1) ...
+Setting up libonig5:arm64 (6.9.9-1build1) ...
+Setting up libjq1:arm64 (1.7.1-3ubuntu0.24.04.2) ...
+Setting up ca-certificates (20261130ubuntu0.24.04.1) ...
+Updating certificates in /etc/ssl/certs...
+112 added, 0 removed; done.
+Running hooks in /etc/ca-certificates/update.d...
+done.
+Setting up libgssapi-krb5-2:arm64 (1.20.1-6ubuntu2.12) ...
+Setting up libssh-4:arm64 (0.10.6-2ubuntu0.6) ...
+Setting up jq (1.7.1-3ubuntu0.24.04.2) ...
+Setting up dotnet-integration (1-1+dotnet-vault+ubuntu24.04) ...
+Setting up dotnet-templates-5.0 (5.0.104-1+dotnet-vault+ubuntu24.04) ...
+Setting up dotnet-templates-5.0-feature (5.0.408-1+dotnet-vault+ubuntu24.04) ...
+Setting up aspnetcore-targeting-pack-5.0 (5.0.0-1+dotnet-vault+ubuntu24.04) ...
+Setting up netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+ubuntu24.04) ...
+Setting up libcurl4t64:arm64 (8.5.0-2ubuntu10.16) ...
+Setting up dotnet-apphost-pack-5.0 (5.0.17-1+dotnet-vault+ubuntu24.04) ...
+Setting up dotnet-targeting-pack-5.0 (5.0.0-1+dotnet-vault+ubuntu24.04) ...
+Setting up dotnet-runtime-deps-5.0 (5.0.17-1+dotnet-vault+ubuntu24.04) ...
+Setting up dotnet-host-5.0 (5.0.17-1+dotnet-vault+ubuntu24.04) ...
+Setting up dotnet-hostfxr-5.0 (5.0.17-1+dotnet-vault+ubuntu24.04) ...
+Setting up dotnet-runtime-5.0 (5.0.17-1+dotnet-vault+ubuntu24.04) ...
+Setting up aspnetcore-runtime-5.0 (5.0.17-1+dotnet-vault+ubuntu24.04) ...
+Setting up dotnet-sdk-5.0 (5.0.104-1+dotnet-vault+ubuntu24.04) ...
+Setting up dotnet-sdk-5.0-feature (5.0.408-1+dotnet-vault+ubuntu24.04) ...
+Processing triggers for libc-bin (2.39-0ubuntu8.9) ...
+
+VAULT_STAGE install pass
+
+VAULT_STAGE host start
+.NET SDK (reflecting any global.json):
+ Version:   5.0.408
+ Commit:    da985e2a23
+
+Runtime Environment:
+ OS Name:     ubuntu
+ OS Version:  24.04
+ OS Platform: Linux
+ RID:         linux-arm64
+ Base Path:   /usr/lib/dotnet/.packages/dotnet-sdk-5.0-feature/sdk/5.0.408/
+
+Host (useful for support):
+  Version: 5.0.17
+  Commit:  6a98414363
+
+.NET SDKs installed:
+  5.0.104 [/usr/lib/dotnet/sdk]
+  5.0.408 [/usr/lib/dotnet/sdk]
+
+.NET runtimes installed:
+  Microsoft.AspNetCore.App 5.0.4 [/usr/lib/dotnet/shared/Microsoft.AspNetCore.App]
+  Microsoft.AspNetCore.App 5.0.17 [/usr/lib/dotnet/shared/Microsoft.AspNetCore.App]
+  Microsoft.NETCore.App 5.0.4 [/usr/lib/dotnet/shared/Microsoft.NETCore.App]
+  Microsoft.NETCore.App 5.0.17 [/usr/lib/dotnet/shared/Microsoft.NETCore.App]
+
+To install additional .NET runtimes or SDKs:
+  https://aka.ms/dotnet-download
+
+VAULT_STAGE host pass
+
+VAULT_STAGE template start
+No usable version of libssl was found
+Aborted (core dumped)
+apt 2.8.4ubuntu0.1 arm64
+aspnetcore-runtime-5.0 5.0.17-1+dotnet-vault+ubuntu24.04 arm64
+aspnetcore-targeting-pack-5.0 5.0.0-1+dotnet-vault+ubuntu24.04 arm64
+base-files 13ubuntu10.5 arm64
+base-passwd 3.6.3build1 arm64
+bash 5.2.21-2ubuntu4 arm64
+bsdutils 1:2.39.3-9ubuntu6.6 arm64
+ca-certificates 20261130ubuntu0.24.04.1 all
+coreutils 9.4-3ubuntu6.3 arm64
+dash 0.5.12-6ubuntu5 arm64
+debconf 1.5.86ubuntu1 all
+debianutils 5.17build1 arm64
+diffutils 1:3.10-1ubuntu0.1 arm64
+dotnet-apphost-pack-5.0 5.0.17-1+dotnet-vault+ubuntu24.04 arm64
+dotnet-host-5.0 5.0.17-1+dotnet-vault+ubuntu24.04 arm64
+dotnet-hostfxr-5.0 5.0.17-1+dotnet-vault+ubuntu24.04 arm64
+dotnet-integration 1-1+dotnet-vault+ubuntu24.04 all
+dotnet-runtime-5.0 5.0.17-1+dotnet-vault+ubuntu24.04 arm64
+dotnet-runtime-deps-5.0 5.0.17-1+dotnet-vault+ubuntu24.04 arm64
+dotnet-sdk-5.0 5.0.104-1+dotnet-vault+ubuntu24.04 arm64
+dotnet-sdk-5.0-feature 5.0.408-1+dotnet-vault+ubuntu24.04 arm64
+dotnet-targeting-pack-5.0 5.0.0-1+dotnet-vault+ubuntu24.04 arm64
+dotnet-templates-5.0 5.0.104-1+dotnet-vault+ubuntu24.04 arm64
+dotnet-templates-5.0-feature 5.0.408-1+dotnet-vault+ubuntu24.04 arm64
+dpkg 1.22.6ubuntu6.6 arm64
+e2fsprogs 1.47.0-2.4~exp1ubuntu4.1 arm64
+findutils 4.9.0-5build1 arm64
+gcc-14-base 14.2.0-4ubuntu2~24.04.1 arm64
+gpgv 2.4.4-2ubuntu17.6 arm64
+grep 3.11-4build1 arm64
+gzip 1.12-1ubuntu3.2 arm64
+hostname 3.23+nmu2ubuntu2 arm64
+init-system-helpers 1.66ubuntu1 all
+jq 1.7.1-3ubuntu0.24.04.2 arm64
+libacl1 2.3.2-1build1.1 arm64
+libapt-pkg6.0t64 2.8.4ubuntu0.1 arm64
+libassuan0 2.5.6-1build1 arm64
+libattr1 1:2.5.2-1ubuntu0.1 arm64
+libaudit-common 1:3.1.2-2.1ubuntu0.1 all
+libaudit1 1:3.1.2-2.1ubuntu0.1 arm64
+libblkid1 2.39.3-9ubuntu6.6 arm64
+libbrotli1 1.1.0-2ubuntu0.1 arm64
+libbz2-1.0 1.0.8-5.1ubuntu0.1 arm64
+libc-bin 2.39-0ubuntu8.9 arm64
+libc6 2.39-0ubuntu8.9 arm64
+libcap-ng0 0.8.4-2build2 arm64
+libcap2 1:2.66-5ubuntu2.4 arm64
+libcom-err2 1.47.0-2.4~exp1ubuntu4.1 arm64
+libcrypt1 1:4.4.36-4build1 arm64
+libcurl4t64 8.5.0-2ubuntu10.16 arm64
+libdb5.3t64 5.3.28+dfsg2-7 arm64
+libdebconfclient0 0.271ubuntu3 arm64
+libext2fs2t64 1.47.0-2.4~exp1ubuntu4.1 arm64
+libffi8 3.4.6-1build1 arm64
+libgcc-s1 14.2.0-4ubuntu2~24.04.1 arm64
+libgcrypt20 1.10.3-2ubuntu0.2 arm64
+libgmp10 2:6.3.0+dfsg-2ubuntu6.1 arm64
+libgnutls30t64 3.8.3-1.1ubuntu3.6 arm64
+libgpg-error0 1.47-3build2.1 arm64
+libgssapi-krb5-2 1.20.1-6ubuntu2.12 arm64
+libhogweed6t64 3.9.1-2.2build1.1 arm64
+libicu74 74.2-1ubuntu3.2 arm64
+libidn2-0 2.3.7-2build1.1 arm64
+libjq1 1.7.1-3ubuntu0.24.04.2 arm64
+libk5crypto3 1.20.1-6ubuntu2.12 arm64
+libkeyutils1 1.6.3-3build1 arm64
+libkrb5-3 1.20.1-6ubuntu2.12 arm64
+libkrb5support0 1.20.1-6ubuntu2.12 arm64
+libldap2 2.6.10+dfsg-0ubuntu0.24.04.1 arm64
+liblz4-1 1.9.4-1build1.1 arm64
+liblzma5 5.6.1+really5.4.5-1ubuntu0.4 arm64
+libmd0 1.1.0-2build1.1 arm64
+libmount1 2.39.3-9ubuntu6.6 arm64
+libncursesw6 6.4+20240113-1ubuntu2.2 arm64
+libnettle8t64 3.9.1-2.2build1.1 arm64
+libnghttp2-14 1.59.0-1ubuntu0.4 arm64
+libnpth0t64 1.6-3.1build1 arm64
+libonig5 6.9.9-1build1 arm64
+libp11-kit0 0.25.3-4ubuntu2.2 arm64
+libpam-modules 1.5.3-5ubuntu5.7 arm64
+libpam-modules-bin 1.5.3-5ubuntu5.7 arm64
+libpam-runtime 1.5.3-5ubuntu5.7 all
+libpam0g 1.5.3-5ubuntu5.7 arm64
+libpcre2-8-0 10.42-4ubuntu2.2 arm64
+libproc2-0 2:4.0.4-4ubuntu3.3 arm64
+libpsl5t64 0.21.2-1.1build1 arm64
+librtmp1 2.4+20151223.gitfa8646d.1-2build7 arm64
+libsasl2-2 2.1.28+dfsg1-5ubuntu3.2 arm64
+libsasl2-modules-db 2.1.28+dfsg1-5ubuntu3.2 arm64
+libseccomp2 2.5.5-1ubuntu3.1 arm64
+libselinux1 3.5-2ubuntu2.1 arm64
+libsemanage-common 3.5-1build5 all
+libsemanage2 3.5-1build5 arm64
+libsepol2 3.5-2build1 arm64
+libsmartcols1 2.39.3-9ubuntu6.6 arm64
+libss2 1.47.0-2.4~exp1ubuntu4.1 arm64
+libssh-4 0.10.6-2ubuntu0.6 arm64
+libssl3t64 3.0.13-0ubuntu3.16 arm64
+libstdc++6 14.2.0-4ubuntu2~24.04.1 arm64
+libsystemd0 255.4-1ubuntu8.18 arm64
+libtasn1-6 4.19.0-3ubuntu0.24.04.2 arm64
+libtinfo6 6.4+20240113-1ubuntu2.2 arm64
+libudev1 255.4-1ubuntu8.18 arm64
+libunistring5 1.1-2build1.1 arm64
+libunwind8 1.6.2-3build1.1 arm64
+libuuid1 2.39.3-9ubuntu6.6 arm64
+libxxhash0 0.8.2-2build1 arm64
+libzstd1 1.5.5+dfsg2-2build1.1 arm64
+login 1:4.13+dfsg1-4ubuntu3.2 arm64
+logsave 1.47.0-2.4~exp1ubuntu4.1 arm64
+mawk 1.3.4.20240123-1build1 arm64
+mount 2.39.3-9ubuntu6.6 arm64
+ncurses-base 6.4+20240113-1ubuntu2.2 all
+ncurses-bin 6.4+20240113-1ubuntu2.2 arm64
+netstandard-targeting-pack-2.1 2.1.0-1+dotnet-vault+ubuntu24.04 arm64
+openssl 3.0.13-0ubuntu3.16 arm64
+passwd 1:4.13+dfsg1-4ubuntu3.2 arm64
+perl-base 5.38.2-3.2ubuntu0.7 arm64
+procps 2:4.0.4-4ubuntu3.3 arm64
+sed 4.9-2ubuntu0.24.04.1 arm64
+sensible-utils 0.0.22 all
+sysvinit-utils 3.08-6ubuntu3 arm64
+tar 1.35+dfsg-3ubuntu0.4 arm64
+tzdata 2026f-0ubuntu0.24.04.1 all
+ubuntu-keyring 2023.11.28.1 all
+unminimize 0.2.1 arm64
+util-linux 2.39.3-9ubuntu6.6 arm64
+zlib1g 1:1.3.dfsg-3.1ubuntu2.3 arm64
+PRETTY_NAME=&quot;Ubuntu 24.04.5 LTS&quot;
+NAME=&quot;Ubuntu&quot;
+VERSION_ID=&quot;24.04&quot;
+VERSION=&quot;24.04.5 LTS (Noble Numbat)&quot;
+VERSION_CODENAME=noble
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL=&quot;https://www.ubuntu.com/&quot;
+SUPPORT_URL=&quot;https://help.ubuntu.com/&quot;
+BUG_REPORT_URL=&quot;https://bugs.launchpad.net/ubuntu/&quot;
+PRIVACY_POLICY_URL=&quot;https://www.ubuntu.com/legal/terms-and-policies/privacy-policy&quot;
+UBUNTU_CODENAME=noble
+LOGO=ubuntu-logo
+Linux 3238194549ce 7.0.0-1018-aws #19~24.04.1-Ubuntu SMP PREEMPT Thu Nov 12 17:51:09 UTC 2026 aarch64 aarch64 aarch64 GNU/Linux
+</pre>
+</main>
+<footer>Observed test evidence, not a general support guarantee. Packages preserve upstream lifecycle status.</footer>
+</body>
+</html>

@@ -24,7 +24,7 @@ def main():
     parser.add_argument('--targets', type=Path, default=Path('config/targets.json'))
     parser.add_argument('--previous-site-config', type=Path,
                         help='Skip current package sets already supplied in this reviewed site config')
-    parser.add_argument('--revision', default='15')
+    parser.add_argument('--revision', default='1')
     parser.add_argument('--output', type=Path, required=True)
     args = parser.parse_args()
     if sys.prefix == sys.base_prefix:

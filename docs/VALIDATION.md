@@ -1208,3 +1208,98 @@ container installed it through signed HTTPS APT with runtime 10.0.15.
 The package declared `jq (>= 1.5)`, used the Bash helper, and purged
 cleanly without Python. Release records are in
 `artifacts/validation/integration-r1-bash-20261126/`.
+
+## Revision 1 compatibility refresh with Bash integration — 2026-11-28
+
+All 85 amd64 cases passed across the 12 suites using the frozen launch
+images and the signed public release inventory. The cases exercised every
+package in the amd64 indexes, covering 271 distinct packages. All 12
+`InRelease` files and the 12 integration packages matched the public HTTPS
+objects. Each passing case reported a Bash layout helper whose SHA-256
+matched the helper extracted from its suite's signed package.
+
+The only failed attempt was the Debian 10 ASP.NET Core 2.2 test. Its HTTP
+probe invoked Python after the package had installed successfully. A Bash
+loopback HTTP probe verified the HTTP response and selected framework on
+Debian 10 and Ubuntu 18.04, both before and after SDK removal. No failure
+was attributable to the packaged Bash integration scripts.
+
+Reviewed results, original attempts, and audit records are in
+`artifacts/validation/matrix-r1-bash-20261128/`.
+
+On 2026-11-30, the same signed release passed 36 ARM64 cases and 30 armhf
+cases on an AWS Graviton2 runner. The armhf cases used 32-bit userspace
+on a 64-bit ARM kernel without emulation. A native 32-bit ARM kernel
+remains unverified. Signed APT reconfirmed that Debian 10 ARM64 lacks the
+.NET Core 2.1 and 2.2 SDKs and Ubuntu 26.04 armhf lacks both .NET 9 SDK tracks.
+No ARM case failed because of the Bash integration scripts.
+
+The combined audit recorded 151 passes and four package-unavailable results.
+All 581 distinct packages in the 22 signed indexes were exercised by passing
+cases. All 155 case pages and their logs retained their existing URLs in the
+reviewed export. The temporary runner and its dedicated AWS resources were
+removed and verified.
+
+The rolling compatibility matrix was published at `/compatibility.html`.
+All 321 HTTPS checks passed, covering the site assets, root URL, two public
+keyrings, 155 case pages, and 155 logs. The origin contained exactly the
+evidence paths in the reviewed export.
+
+## Full independent candidate sweep — 2026-11-30
+
+The sweep built packages from the frozen catalog and ran the SDK-track
+combinations in fresh containers. The plan used the available upstream
+SDKs and frozen OS images. Earlier test outcomes were excluded from
+candidate selection. These isolated candidate packages used Debian revision 2.
+The signed APT repository stayed at revision 1.
+
+| Architecture | Cases | Passed | Failed |
+| --- | ---: | ---: | ---: |
+| amd64 | 231 | 163 | 68 |
+| ARM64 | 198 | 145 | 53 |
+| armhf | 198 | 121 | 77 |
+| Total | 627 | 429 | 198 |
+
+The Graviton2 runner exercised ARM64 natively and armhf userspace on a
+64-bit ARM kernel without emulation. Native 32-bit ARM kernel behavior
+remains unverified. Docker initially stalled before it started the first
+test containers. A restart, verified image preloading, serialized
+container creation, and higher temporary storage throughput let the full
+run complete.
+
+Of the 198 failures, 24 stopped at package installation, 95 at host
+startup, 67 at template creation, and 12 during application compilation.
+The failure logs showed no errors from the packaged Bash integration
+helper. All 627 outcomes matched the frozen plans, per-case logs, and
+package build receipts.
+
+The comparison with the signed APT inventory found 278 passing
+combinations without a published SDK. Those candidates are ready for
+validation of their signed release packages. Evidence and the admission
+shortlist are under `artifacts/validation/candidate-grid-20261130/`.
+
+The rolling compatibility matrix and its 627 case pages and logs were
+published and verified over HTTPS. The temporary ARM runner and its
+dedicated AWS resources were removed and verified.
+
+## Revision 1 candidate matrix rerun — 2026-12-01
+
+The rerun rebuilt all 396 package sets at Debian revision 1 in fresh output
+directories and executed the same 627 planned cases using the frozen catalog
+and container images. The audit matched each case to its build receipt and
+checked the package revisions, SHA-256 hashes, and logs. All 429 passes and
+198 failures reproduced across amd64, ARM64, and armhf. The .NET 6.0 and 7.0
+feature SDK cases on Ubuntu 26.04 armhf stopped with a bus error during host
+startup. The November 30 run reached template creation in those cases. No
+failure logs showed an error from the Bash integration package.
+
+The ARM runner tested ARM64 natively and 32-bit armhf userspace on a 64-bit ARM
+kernel without emulation. Native 32-bit ARM kernel behavior remains unverified.
+The run plans, build receipts, and audit are under
+`artifacts/validation/candidate-grid-r1-20261201/`. The reviewed export uses the
+same case and log URLs for all 627 cells.
+
+The revision 1 export replaced the rolling website evidence. HTTPS
+verification matched all 1,256 published files to the export, including the
+matrix page, results JSON, 627 case pages, and 627 logs. The temporary ARM
+runner and its dedicated AWS resources were removed and verified.

@@ -67,13 +67,17 @@ change `config/targets.json`, publish APT packages, or execute ARM tests.
 . .venv/bin/activate
 python scripts/prepare-compatibility-grid.py artifacts/validation/my-grid \
   --images source/containers/evidence/RUN_ID/manifest.json \
-  --output artifacts/compatibility/my-grid --revision 15
+  --output artifacts/compatibility/my-grid --revision 1
 python scripts/complete-compatibility.py artifacts/validation/my-grid --workers 4
 ```
 
-Use a new directory and delivery revision for a new experiment. Optionally pass
-`--previous-site-config` to the preparation script to omit cells already covered
-by the reviewed current package sets. Review the generated `job.json`: it records
+Use a new directory for each run. The planner uses delivery revision 1
+by default. Use the current release revision for compatibility reruns and
+isolated candidate builds. Increment it only when preparing an imminent APT
+release, and use that revision consistently for the release packages and
+their test evidence. Run the full candidate grid for release qualification and
+use that run's results to decide what to publish. `--previous-site-config` is for incremental experiments.
+Review the generated `job.json`: it records
 each OS, release line, SDK track, RID and native dependency list. Historical SDK
 1.x inputs preserve the bundled runtimes rather than mixing conflicting host
 bytes from a separate runtime archive. Missing native packages are attempted
@@ -148,9 +152,11 @@ Pass multiple run directories to combine observations. The latest timestamp per
 case wins; equal timestamps with conflicting results fail. Use the same system
 and package-set IDs across runs when they represent the same experiment. A
 `--config` includes configured but untested combinations; omit it to use the
-systems/package sets found in the supplied runs. Each cell links to its own
-explanation, stage outcomes, package versions/hashes, image identity and available
-plain-text log. Green means pass, red means failure, amber means missing inputs,
+systems/package sets found in the supplied runs. Each current matrix cell keeps
+its case page and log paths across package revisions. The paths identify the OS
+release, architecture, .NET release line and SDK track. The case page records
+the exact package versions and hashes, stages, image and available plain-text
+log. Green means pass, red means failure, amber means missing inputs,
 infrastructure error or timeout, and gray means not tested. Text labels preserve
 meaning without color. Failed install stages are not labelled upstream runtime
 incompatibility. Historical compiler-only passes remain explicitly scoped.
@@ -227,9 +233,14 @@ with `target` (the exact system ID) and `current` (boolean). For example:
 This presentation metadata does not alter execution or test outcomes. A current
 package set contributes to the main grid only on its declared target; never infer
 the target from a successful test. Duplicate current sets for the same target,
-line, track and architecture are rejected. Missing matching evidence displays
-“Not tested,” not failure or a support claim. Main-page counts cover only that
-grid. Executed cross-distro experiments and historical package tests appear in
+line, track and architecture are rejected. For a released matrix, supply
+`published_sdks` with the complete SDK package names from the verified signed
+indexes, keyed by exact system ID. For example, `"debian13-amd64"` maps to a list
+of package names such as `"dotnet-sdk-10.0"` and `"dotnet-sdk-10.0-feature"`.
+A dash identifies a combination without a published SDK. “Not tested”
+identifies missing test evidence. Recorded results, including missing-package
+checks, retain their case links. Main-page counts cover only the main grid.
+Executed cross-distro experiments and historical package tests appear in
 separate expandable sections, with original case pages and logs retained. The
 public results JSON continues to contain all exported combinations.
 

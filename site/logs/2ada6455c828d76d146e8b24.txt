@@ -1,0 +1,410 @@
+
+VAULT_STAGE apt start
+Get:1 http://ports.ubuntu.com/ubuntu-ports jammy InRelease [270 kB]
+Get:2 http://ports.ubuntu.com/ubuntu-ports jammy-updates InRelease [128 kB]
+Get:3 http://ports.ubuntu.com/ubuntu-ports jammy-backports InRelease [127 kB]
+Get:4 http://ports.ubuntu.com/ubuntu-ports jammy-security InRelease [129 kB]
+Get:5 http://ports.ubuntu.com/ubuntu-ports jammy/restricted armhf Packages [13.3 kB]
+Get:6 http://ports.ubuntu.com/ubuntu-ports jammy/multiverse armhf Packages [199 kB]
+Get:7 http://ports.ubuntu.com/ubuntu-ports jammy/main armhf Packages [1701 kB]
+Get:8 http://ports.ubuntu.com/ubuntu-ports jammy/universe armhf Packages [16.8 MB]
+Get:9 http://ports.ubuntu.com/ubuntu-ports jammy-updates/main armhf Packages [1945 kB]
+Get:10 http://ports.ubuntu.com/ubuntu-ports jammy-updates/multiverse armhf Packages [7723 B]
+Get:11 http://ports.ubuntu.com/ubuntu-ports jammy-updates/universe armhf Packages [1299 kB]
+Get:12 http://ports.ubuntu.com/ubuntu-ports jammy-updates/restricted armhf Packages [29.3 kB]
+Get:13 http://ports.ubuntu.com/ubuntu-ports jammy-backports/main armhf Packages [82.4 kB]
+Get:14 http://ports.ubuntu.com/ubuntu-ports jammy-backports/universe armhf Packages [33.7 kB]
+Get:15 http://ports.ubuntu.com/ubuntu-ports jammy-security/universe armhf Packages [1015 kB]
+Get:16 http://ports.ubuntu.com/ubuntu-ports jammy-security/restricted armhf Packages [26.3 kB]
+Get:17 http://ports.ubuntu.com/ubuntu-ports jammy-security/multiverse armhf Packages [4390 B]
+Get:18 http://ports.ubuntu.com/ubuntu-ports jammy-security/main armhf Packages [1677 kB]
+Fetched 25.5 MB in 2s (16.4 MB/s)
+Reading package lists...
+
+VAULT_STAGE apt pass
+
+VAULT_STAGE install start
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  ca-certificates jq libbrotli1 libcurl4 libicu70 libjq1 libldap-2.5-0
+  libnghttp2-14 libonig5 libpsl5 librtmp1 libsasl2-2 libsasl2-modules-db
+  libssh-4 libunwind8 openssl tzdata
+Recommended packages:
+  libldap-common publicsuffix libsasl2-modules
+The following NEW packages will be installed:
+  aspnetcore-runtime-5.0 aspnetcore-targeting-pack-5.0 ca-certificates
+  dotnet-apphost-pack-5.0 dotnet-host-5.0 dotnet-hostfxr-5.0
+  dotnet-integration dotnet-runtime-5.0 dotnet-runtime-deps-5.0 dotnet-sdk-5.0
+  dotnet-targeting-pack-5.0 dotnet-templates-5.0 jq libbrotli1 libcurl4
+  libicu70 libjq1 libldap-2.5-0 libnghttp2-14 libonig5 libpsl5 librtmp1
+  libsasl2-2 libsasl2-modules-db libssh-4 libunwind8
+  netstandard-targeting-pack-2.1 openssl tzdata
+0 upgraded, 29 newly installed, 0 to remove and 4 not upgraded.
+Need to get 13.4 MB/205 MB of archives.
+After this operation, 518 MB of additional disk space will be used.
+Get:1 /packages/dotnet-integration_1-1+dotnet-vault+ubuntu22.04_all.deb dotnet-integration all 1-1+dotnet-vault+ubuntu22.04 [12.9 kB]
+Get:2 /packages/dotnet-runtime-deps-5.0_5.0.17-1+dotnet-vault+ubuntu22.04_armhf.deb dotnet-runtime-deps-5.0 armhf 5.0.17-1+dotnet-vault+ubuntu22.04 [1996 B]
+Get:3 /packages/dotnet-host-5.0_5.0.17-1+dotnet-vault+ubuntu22.04_armhf.deb dotnet-host-5.0 armhf 5.0.17-1+dotnet-vault+ubuntu22.04 [53.0 kB]
+Get:4 /packages/dotnet-hostfxr-5.0_5.0.17-1+dotnet-vault+ubuntu22.04_armhf.deb dotnet-hostfxr-5.0 armhf 5.0.17-1+dotnet-vault+ubuntu22.04 [280 kB]
+Get:5 http://ports.ubuntu.com/ubuntu-ports jammy-updates/main armhf openssl armhf 3.0.2-0ubuntu1.30 [1154 kB]
+Get:6 http://ports.ubuntu.com/ubuntu-ports jammy-updates/main armhf ca-certificates all 20261130ubuntu0.22.04.1 [131 kB]
+Get:7 http://ports.ubuntu.com/ubuntu-ports jammy-updates/main armhf libicu70 armhf 70.1-2ubuntu1.1 [10.3 MB]
+Get:8 http://ports.ubuntu.com/ubuntu-ports jammy-updates/main armhf tzdata all 2026f-0ubuntu0.22.04.1 [345 kB]
+Get:9 http://ports.ubuntu.com/ubuntu-ports jammy-updates/main armhf libnghttp2-14 armhf 1.43.0-1ubuntu0.4 [71.1 kB]
+Get:10 http://ports.ubuntu.com/ubuntu-ports jammy/main armhf libpsl5 armhf 0.21.0-1.2build2 [56.9 kB]
+Get:11 http://ports.ubuntu.com/ubuntu-ports jammy/main armhf libonig5 armhf 6.9.7.1-2build1 [150 kB]
+Get:12 http://ports.ubuntu.com/ubuntu-ports jammy-updates/main armhf libjq1 armhf 1.6-2.1ubuntu3.2 [134 kB]
+Get:13 http://ports.ubuntu.com/ubuntu-ports jammy-updates/main armhf jq armhf 1.6-2.1ubuntu3.2 [52.3 kB]
+Get:14 http://ports.ubuntu.com/ubuntu-ports jammy-updates/main armhf libbrotli1 armhf 1.0.9-2ubuntu0.1 [306 kB]
+Get:15 http://ports.ubuntu.com/ubuntu-ports jammy-updates/main armhf libsasl2-modules-db armhf 2.1.27+dfsg2-3ubuntu1.3 [19.0 kB]
+Get:16 http://ports.ubuntu.com/ubuntu-ports jammy-updates/main armhf libsasl2-2 armhf 2.1.27+dfsg2-3ubuntu1.3 [50.7 kB]
+Get:17 http://ports.ubuntu.com/ubuntu-ports jammy-updates/main armhf libldap-2.5-0 armhf 2.5.20+dfsg-0ubuntu0.22.04.1 [160 kB]
+Get:18 http://ports.ubuntu.com/ubuntu-ports jammy/main armhf librtmp1 armhf 2.4+20151223.gitfa8646d.1-2build4 [52.8 kB]
+Get:19 http://ports.ubuntu.com/ubuntu-ports jammy-updates/main armhf libssh-4 armhf 0.9.6-2ubuntu0.22.04.9 [166 kB]
+Get:20 http://ports.ubuntu.com/ubuntu-ports jammy-updates/main armhf libcurl4 armhf 7.81.0-1ubuntu1.30 [255 kB]
+Get:21 http://ports.ubuntu.com/ubuntu-ports jammy-updates/main armhf libunwind8 armhf 1.3.2-2build2.1 [49.5 kB]
+Get:22 /packages/dotnet-runtime-5.0_5.0.17-1+dotnet-vault+ubuntu22.04_armhf.deb dotnet-runtime-5.0 armhf 5.0.17-1+dotnet-vault+ubuntu22.04 [61.9 MB]
+Get:23 /packages/aspnetcore-runtime-5.0_5.0.17-1+dotnet-vault+ubuntu22.04_armhf.deb aspnetcore-runtime-5.0 armhf 5.0.17-1+dotnet-vault+ubuntu22.04 [18.0 MB]
+Get:24 /packages/aspnetcore-targeting-pack-5.0_5.0.0-1+dotnet-vault+ubuntu22.04_armhf.deb aspnetcore-targeting-pack-5.0 armhf 5.0.0-1+dotnet-vault+ubuntu22.04 [3209 kB]
+Get:25 /packages/dotnet-apphost-pack-5.0_5.0.17-1+dotnet-vault+ubuntu22.04_armhf.deb dotnet-apphost-pack-5.0 armhf 5.0.17-1+dotnet-vault+ubuntu22.04 [8206 kB]
+Get:26 /packages/dotnet-targeting-pack-5.0_5.0.0-1+dotnet-vault+ubuntu22.04_armhf.deb dotnet-targeting-pack-5.0 armhf 5.0.0-1+dotnet-vault+ubuntu22.04 [5228 kB]
+Get:27 /packages/dotnet-templates-5.0_5.0.104-1+dotnet-vault+ubuntu22.04_armhf.deb dotnet-templates-5.0 armhf 5.0.104-1+dotnet-vault+ubuntu22.04 [4309 kB]
+Get:28 /packages/netstandard-targeting-pack-2.1_2.1.0-1+dotnet-vault+ubuntu22.04_armhf.deb netstandard-targeting-pack-2.1 armhf 2.1.0-1+dotnet-vault+ubuntu22.04 [3029 kB]
+Get:29 /packages/dotnet-sdk-5.0_5.0.104-1+dotnet-vault+ubuntu22.04_armhf.deb dotnet-sdk-5.0 armhf 5.0.104-1+dotnet-vault+ubuntu22.04 [87.5 MB]
+debconf: delaying package configuration, since apt-utils is not installed
+Fetched 13.4 MB in 2s (7087 kB/s)
+Selecting previously unselected package openssl.
+(Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 4388 files and directories currently installed.)
+Preparing to unpack .../00-openssl_3.0.2-0ubuntu1.30_armhf.deb ...
+Unpacking openssl (3.0.2-0ubuntu1.30) ...
+Selecting previously unselected package ca-certificates.
+Preparing to unpack .../01-ca-certificates_20261130ubuntu0.22.04.1_all.deb ...
+Unpacking ca-certificates (20261130ubuntu0.22.04.1) ...
+Selecting previously unselected package libicu70:armhf.
+Preparing to unpack .../02-libicu70_70.1-2ubuntu1.1_armhf.deb ...
+Unpacking libicu70:armhf (70.1-2ubuntu1.1) ...
+Selecting previously unselected package tzdata.
+Preparing to unpack .../03-tzdata_2026f-0ubuntu0.22.04.1_all.deb ...
+Unpacking tzdata (2026f-0ubuntu0.22.04.1) ...
+Selecting previously unselected package libnghttp2-14:armhf.
+Preparing to unpack .../04-libnghttp2-14_1.43.0-1ubuntu0.4_armhf.deb ...
+Unpacking libnghttp2-14:armhf (1.43.0-1ubuntu0.4) ...
+Selecting previously unselected package libpsl5:armhf.
+Preparing to unpack .../05-libpsl5_0.21.0-1.2build2_armhf.deb ...
+Unpacking libpsl5:armhf (0.21.0-1.2build2) ...
+Selecting previously unselected package libonig5:armhf.
+Preparing to unpack .../06-libonig5_6.9.7.1-2build1_armhf.deb ...
+Unpacking libonig5:armhf (6.9.7.1-2build1) ...
+Selecting previously unselected package libjq1:armhf.
+Preparing to unpack .../07-libjq1_1.6-2.1ubuntu3.2_armhf.deb ...
+Unpacking libjq1:armhf (1.6-2.1ubuntu3.2) ...
+Selecting previously unselected package jq.
+Preparing to unpack .../08-jq_1.6-2.1ubuntu3.2_armhf.deb ...
+Unpacking jq (1.6-2.1ubuntu3.2) ...
+Selecting previously unselected package dotnet-integration.
+Preparing to unpack .../09-dotnet-integration_1-1+dotnet-vault+ubuntu22.04_all.deb ...
+Unpacking dotnet-integration (1-1+dotnet-vault+ubuntu22.04) ...
+Selecting previously unselected package libbrotli1:armhf.
+Preparing to unpack .../10-libbrotli1_1.0.9-2ubuntu0.1_armhf.deb ...
+Unpacking libbrotli1:armhf (1.0.9-2ubuntu0.1) ...
+Selecting previously unselected package libsasl2-modules-db:armhf.
+Preparing to unpack .../11-libsasl2-modules-db_2.1.27+dfsg2-3ubuntu1.3_armhf.deb ...
+Unpacking libsasl2-modules-db:armhf (2.1.27+dfsg2-3ubuntu1.3) ...
+Selecting previously unselected package libsasl2-2:armhf.
+Preparing to unpack .../12-libsasl2-2_2.1.27+dfsg2-3ubuntu1.3_armhf.deb ...
+Unpacking libsasl2-2:armhf (2.1.27+dfsg2-3ubuntu1.3) ...
+Selecting previously unselected package libldap-2.5-0:armhf.
+Preparing to unpack .../13-libldap-2.5-0_2.5.20+dfsg-0ubuntu0.22.04.1_armhf.deb ...
+Unpacking libldap-2.5-0:armhf (2.5.20+dfsg-0ubuntu0.22.04.1) ...
+Selecting previously unselected package librtmp1:armhf.
+Preparing to unpack .../14-librtmp1_2.4+20151223.gitfa8646d.1-2build4_armhf.deb ...
+Unpacking librtmp1:armhf (2.4+20151223.gitfa8646d.1-2build4) ...
+Selecting previously unselected package libssh-4:armhf.
+Preparing to unpack .../15-libssh-4_0.9.6-2ubuntu0.22.04.9_armhf.deb ...
+Unpacking libssh-4:armhf (0.9.6-2ubuntu0.22.04.9) ...
+Selecting previously unselected package libcurl4:armhf.
+Preparing to unpack .../16-libcurl4_7.81.0-1ubuntu1.30_armhf.deb ...
+Unpacking libcurl4:armhf (7.81.0-1ubuntu1.30) ...
+Selecting previously unselected package libunwind8:armhf.
+Preparing to unpack .../17-libunwind8_1.3.2-2build2.1_armhf.deb ...
+Unpacking libunwind8:armhf (1.3.2-2build2.1) ...
+Selecting previously unselected package dotnet-runtime-deps-5.0.
+Preparing to unpack .../18-dotnet-runtime-deps-5.0_5.0.17-1+dotnet-vault+ubuntu22.04_armhf.deb ...
+Unpacking dotnet-runtime-deps-5.0 (5.0.17-1+dotnet-vault+ubuntu22.04) ...
+Selecting previously unselected package dotnet-host-5.0.
+Preparing to unpack .../19-dotnet-host-5.0_5.0.17-1+dotnet-vault+ubuntu22.04_armhf.deb ...
+Unpacking dotnet-host-5.0 (5.0.17-1+dotnet-vault+ubuntu22.04) ...
+Selecting previously unselected package dotnet-hostfxr-5.0.
+Preparing to unpack .../20-dotnet-hostfxr-5.0_5.0.17-1+dotnet-vault+ubuntu22.04_armhf.deb ...
+Unpacking dotnet-hostfxr-5.0 (5.0.17-1+dotnet-vault+ubuntu22.04) ...
+Selecting previously unselected package dotnet-runtime-5.0.
+Preparing to unpack .../21-dotnet-runtime-5.0_5.0.17-1+dotnet-vault+ubuntu22.04_armhf.deb ...
+Unpacking dotnet-runtime-5.0 (5.0.17-1+dotnet-vault+ubuntu22.04) ...
+Selecting previously unselected package aspnetcore-runtime-5.0.
+Preparing to unpack .../22-aspnetcore-runtime-5.0_5.0.17-1+dotnet-vault+ubuntu22.04_armhf.deb ...
+Unpacking aspnetcore-runtime-5.0 (5.0.17-1+dotnet-vault+ubuntu22.04) ...
+Selecting previously unselected package aspnetcore-targeting-pack-5.0.
+Preparing to unpack .../23-aspnetcore-targeting-pack-5.0_5.0.0-1+dotnet-vault+ubuntu22.04_armhf.deb ...
+Unpacking aspnetcore-targeting-pack-5.0 (5.0.0-1+dotnet-vault+ubuntu22.04) ...
+Selecting previously unselected package dotnet-apphost-pack-5.0.
+Preparing to unpack .../24-dotnet-apphost-pack-5.0_5.0.17-1+dotnet-vault+ubuntu22.04_armhf.deb ...
+Unpacking dotnet-apphost-pack-5.0 (5.0.17-1+dotnet-vault+ubuntu22.04) ...
+Selecting previously unselected package dotnet-targeting-pack-5.0.
+Preparing to unpack .../25-dotnet-targeting-pack-5.0_5.0.0-1+dotnet-vault+ubuntu22.04_armhf.deb ...
+Unpacking dotnet-targeting-pack-5.0 (5.0.0-1+dotnet-vault+ubuntu22.04) ...
+Selecting previously unselected package dotnet-templates-5.0.
+Preparing to unpack .../26-dotnet-templates-5.0_5.0.104-1+dotnet-vault+ubuntu22.04_armhf.deb ...
+Unpacking dotnet-templates-5.0 (5.0.104-1+dotnet-vault+ubuntu22.04) ...
+Selecting previously unselected package netstandard-targeting-pack-2.1.
+Preparing to unpack .../27-netstandard-targeting-pack-2.1_2.1.0-1+dotnet-vault+ubuntu22.04_armhf.deb ...
+Unpacking netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+ubuntu22.04) ...
+Selecting previously unselected package dotnet-sdk-5.0.
+Preparing to unpack .../28-dotnet-sdk-5.0_5.0.104-1+dotnet-vault+ubuntu22.04_armhf.deb ...
+Unpacking dotnet-sdk-5.0 (5.0.104-1+dotnet-vault+ubuntu22.04) ...
+Setting up libpsl5:armhf (0.21.0-1.2build2) ...
+Setting up libbrotli1:armhf (1.0.9-2ubuntu0.1) ...
+Setting up libnghttp2-14:armhf (1.43.0-1ubuntu0.4) ...
+Setting up libunwind8:armhf (1.3.2-2build2.1) ...
+Setting up libsasl2-modules-db:armhf (2.1.27+dfsg2-3ubuntu1.3) ...
+Setting up tzdata (2026f-0ubuntu0.22.04.1) ...
+
+Current default time zone: 'Etc/UTC'
+Local time is now:      Tue Dec  1 09:44:54 UTC 2026.
+Universal Time is now:  Tue Dec  1 09:44:54 UTC 2026.
+Run 'dpkg-reconfigure tzdata' if you wish to change it.
+
+Setting up librtmp1:armhf (2.4+20151223.gitfa8646d.1-2build4) ...
+Setting up libsasl2-2:armhf (2.1.27+dfsg2-3ubuntu1.3) ...
+Setting up libssh-4:armhf (0.9.6-2ubuntu0.22.04.9) ...
+Setting up openssl (3.0.2-0ubuntu1.30) ...
+Setting up libonig5:armhf (6.9.7.1-2build1) ...
+Setting up libicu70:armhf (70.1-2ubuntu1.1) ...
+Setting up libjq1:armhf (1.6-2.1ubuntu3.2) ...
+Setting up libldap-2.5-0:armhf (2.5.20+dfsg-0ubuntu0.22.04.1) ...
+Setting up ca-certificates (20261130ubuntu0.22.04.1) ...
+Clearing symlinks in /etc/ssl/certs...
+done.
+Updating certificates in /etc/ssl/certs...
+112 added, 0 removed; done.
+Setting up jq (1.6-2.1ubuntu3.2) ...
+Setting up libcurl4:armhf (7.81.0-1ubuntu1.30) ...
+Setting up dotnet-integration (1-1+dotnet-vault+ubuntu22.04) ...
+Setting up dotnet-templates-5.0 (5.0.104-1+dotnet-vault+ubuntu22.04) ...
+Setting up dotnet-runtime-deps-5.0 (5.0.17-1+dotnet-vault+ubuntu22.04) ...
+Setting up aspnetcore-targeting-pack-5.0 (5.0.0-1+dotnet-vault+ubuntu22.04) ...
+Setting up netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+ubuntu22.04) ...
+Setting up dotnet-host-5.0 (5.0.17-1+dotnet-vault+ubuntu22.04) ...
+Setting up dotnet-apphost-pack-5.0 (5.0.17-1+dotnet-vault+ubuntu22.04) ...
+Setting up dotnet-targeting-pack-5.0 (5.0.0-1+dotnet-vault+ubuntu22.04) ...
+Setting up dotnet-hostfxr-5.0 (5.0.17-1+dotnet-vault+ubuntu22.04) ...
+Setting up dotnet-runtime-5.0 (5.0.17-1+dotnet-vault+ubuntu22.04) ...
+Setting up aspnetcore-runtime-5.0 (5.0.17-1+dotnet-vault+ubuntu22.04) ...
+Setting up dotnet-sdk-5.0 (5.0.104-1+dotnet-vault+ubuntu22.04) ...
+Processing triggers for libc-bin (2.35-0ubuntu3.18) ...
+Processing triggers for ca-certificates (20261130ubuntu0.22.04.1) ...
+Updating certificates in /etc/ssl/certs...
+0 added, 0 removed; done.
+Running hooks in /etc/ca-certificates/update.d...
+done.
+
+VAULT_STAGE install pass
+
+VAULT_STAGE host start
+.NET SDK (reflecting any global.json):
+ Version:   5.0.104
+ Commit:    ca6b6acadb
+
+Runtime Environment:
+ OS Name:     ubuntu
+ OS Version:  22.04
+ OS Platform: Linux
+ RID:         linux-arm
+ Base Path:   /usr/lib/dotnet/.packages/dotnet-sdk-5.0/sdk/5.0.104/
+
+Host (useful for support):
+  Version: 5.0.17
+  Commit:  6a98414363
+
+.NET SDKs installed:
+  5.0.104 [/usr/lib/dotnet/sdk]
+
+.NET runtimes installed:
+  Microsoft.AspNetCore.App 5.0.4 [/usr/lib/dotnet/shared/Microsoft.AspNetCore.App]
+  Microsoft.AspNetCore.App 5.0.17 [/usr/lib/dotnet/shared/Microsoft.AspNetCore.App]
+  Microsoft.NETCore.App 5.0.4 [/usr/lib/dotnet/shared/Microsoft.NETCore.App]
+  Microsoft.NETCore.App 5.0.17 [/usr/lib/dotnet/shared/Microsoft.NETCore.App]
+
+To install additional .NET runtimes or SDKs:
+  https://aka.ms/dotnet-download
+
+VAULT_STAGE host pass
+
+VAULT_STAGE template start
+No usable version of libssl was found
+Aborted (core dumped)
+adduser 3.118ubuntu5 all
+apt 2.4.15ubuntu0.1 armhf
+aspnetcore-runtime-5.0 5.0.17-1+dotnet-vault+ubuntu22.04 armhf
+aspnetcore-targeting-pack-5.0 5.0.0-1+dotnet-vault+ubuntu22.04 armhf
+base-files 12ubuntu4.7 armhf
+base-passwd 3.5.52build1 armhf
+bash 5.1-6ubuntu1.1 armhf
+bsdutils 1:2.37.2-4ubuntu3.6 armhf
+ca-certificates 20261130ubuntu0.22.04.1 all
+coreutils 8.32-4.1ubuntu1.4 armhf
+dash 0.5.11+git20210903+057cd650a4ed-3build1 armhf
+debconf 1.5.79ubuntu1 all
+debianutils 5.5-1ubuntu2 armhf
+diffutils 1:3.8-0ubuntu2.1 armhf
+dotnet-apphost-pack-5.0 5.0.17-1+dotnet-vault+ubuntu22.04 armhf
+dotnet-host-5.0 5.0.17-1+dotnet-vault+ubuntu22.04 armhf
+dotnet-hostfxr-5.0 5.0.17-1+dotnet-vault+ubuntu22.04 armhf
+dotnet-integration 1-1+dotnet-vault+ubuntu22.04 all
+dotnet-runtime-5.0 5.0.17-1+dotnet-vault+ubuntu22.04 armhf
+dotnet-runtime-deps-5.0 5.0.17-1+dotnet-vault+ubuntu22.04 armhf
+dotnet-sdk-5.0 5.0.104-1+dotnet-vault+ubuntu22.04 armhf
+dotnet-targeting-pack-5.0 5.0.0-1+dotnet-vault+ubuntu22.04 armhf
+dotnet-templates-5.0 5.0.104-1+dotnet-vault+ubuntu22.04 armhf
+dpkg 1.21.1ubuntu2.6 armhf
+e2fsprogs 1.46.5-2ubuntu1.2 armhf
+findutils 4.8.0-1ubuntu3 armhf
+gcc-12-base 12.3.0-1ubuntu1~22.04.3 armhf
+gpgv 2.2.27-3ubuntu2.5 armhf
+grep 3.7-1build1 armhf
+gzip 1.10-4ubuntu4.2 armhf
+hostname 3.23ubuntu2 armhf
+init-system-helpers 1.62 all
+jq 1.6-2.1ubuntu3.2 armhf
+libacl1 2.3.1-1 armhf
+libapt-pkg6.0 2.4.15ubuntu0.1 armhf
+libattr1 1:2.5.1-1ubuntu0.1 armhf
+libaudit-common 1:3.0.7-1ubuntu0.1 all
+libaudit1 1:3.0.7-1ubuntu0.1 armhf
+libblkid1 2.37.2-4ubuntu3.6 armhf
+libbrotli1 1.0.9-2ubuntu0.1 armhf
+libbz2-1.0 1.0.8-5ubuntu0.1 armhf
+libc-bin 2.35-0ubuntu3.18 armhf
+libc6 2.35-0ubuntu3.18 armhf
+libcap-ng0 0.7.9-2.2build3 armhf
+libcap2 1:2.44-1ubuntu0.22.04.3 armhf
+libcom-err2 1.46.5-2ubuntu1.2 armhf
+libcrypt1 1:4.4.27-1 armhf
+libcurl4 7.81.0-1ubuntu1.30 armhf
+libdb5.3 5.3.28+dfsg1-0.8ubuntu3 armhf
+libdebconfclient0 0.261ubuntu1 armhf
+libext2fs2 1.46.5-2ubuntu1.2 armhf
+libffi8 3.4.2-4 armhf
+libgcc-s1 12.3.0-1ubuntu1~22.04.3 armhf
+libgcrypt20 1.9.4-3ubuntu3.3 armhf
+libgmp10 2:6.2.1+dfsg-3ubuntu1 armhf
+libgnutls30 3.7.3-4ubuntu1.9 armhf
+libgpg-error0 1.43-3 armhf
+libgssapi-krb5-2 1.19.2-2ubuntu0.10 armhf
+libhogweed6 3.7.3-1build2 armhf
+libicu70 70.1-2ubuntu1.1 armhf
+libidn2-0 2.3.2-2build1 armhf
+libjq1 1.6-2.1ubuntu3.2 armhf
+libk5crypto3 1.19.2-2ubuntu0.10 armhf
+libkeyutils1 1.6.1-2ubuntu3 armhf
+libkrb5-3 1.19.2-2ubuntu0.10 armhf
+libkrb5support0 1.19.2-2ubuntu0.10 armhf
+libldap-2.5-0 2.5.20+dfsg-0ubuntu0.22.04.1 armhf
+liblz4-1 1.9.3-2build2 armhf
+liblzma5 5.2.5-2ubuntu1.2 armhf
+libmount1 2.37.2-4ubuntu3.6 armhf
+libncurses6 6.3-2ubuntu0.3 armhf
+libncursesw6 6.3-2ubuntu0.3 armhf
+libnettle8 3.7.3-1build2 armhf
+libnghttp2-14 1.43.0-1ubuntu0.4 armhf
+libnsl2 1.3.0-2build2 armhf
+libonig5 6.9.7.1-2build1 armhf
+libp11-kit0 0.24.0-6ubuntu0.1 armhf
+libpam-modules 1.4.0-11ubuntu2.8 armhf
+libpam-modules-bin 1.4.0-11ubuntu2.8 armhf
+libpam-runtime 1.4.0-11ubuntu2.8 all
+libpam0g 1.4.0-11ubuntu2.8 armhf
+libpcre2-8-0 10.39-3ubuntu0.2 armhf
+libpcre3 2:8.39-13ubuntu0.22.04.1 armhf
+libprocps8 2:3.3.17-6ubuntu2.1 armhf
+libpsl5 0.21.0-1.2build2 armhf
+librtmp1 2.4+20151223.gitfa8646d.1-2build4 armhf
+libsasl2-2 2.1.27+dfsg2-3ubuntu1.3 armhf
+libsasl2-modules-db 2.1.27+dfsg2-3ubuntu1.3 armhf
+libseccomp2 2.5.3-2ubuntu3~22.04.1 armhf
+libselinux1 3.3-1build2 armhf
+libsemanage-common 3.3-1build2 all
+libsemanage2 3.3-1build2 armhf
+libsepol2 3.3-1build1 armhf
+libsmartcols1 2.37.2-4ubuntu3.6 armhf
+libss2 1.46.5-2ubuntu1.2 armhf
+libssh-4 0.9.6-2ubuntu0.22.04.9 armhf
+libssl3 3.0.2-0ubuntu1.30 armhf
+libstdc++6 12.3.0-1ubuntu1~22.04.3 armhf
+libsystemd0 249.11-0ubuntu3.23 armhf
+libtasn1-6 4.18.0-4ubuntu0.2 armhf
+libtinfo6 6.3-2ubuntu0.3 armhf
+libtirpc-common 1.3.2-2ubuntu0.1 all
+libtirpc3 1.3.2-2ubuntu0.1 armhf
+libudev1 249.11-0ubuntu3.23 armhf
+libunistring2 1.0-1 armhf
+libunwind8 1.3.2-2build2.1 armhf
+libuuid1 2.37.2-4ubuntu3.6 armhf
+libxxhash0 0.8.1-1 armhf
+libzstd1 1.4.8+dfsg-3build1 armhf
+login 1:4.8.1-2ubuntu2.2 armhf
+logsave 1.46.5-2ubuntu1.2 armhf
+lsb-base 11.1.0ubuntu4 all
+mawk 1.3.4.20200120-3 armhf
+mount 2.37.2-4ubuntu3.6 armhf
+ncurses-base 6.3-2ubuntu0.3 all
+ncurses-bin 6.3-2ubuntu0.3 armhf
+netstandard-targeting-pack-2.1 2.1.0-1+dotnet-vault+ubuntu22.04 armhf
+openssl 3.0.2-0ubuntu1.30 armhf
+passwd 1:4.8.1-2ubuntu2.2 armhf
+perl-base 5.34.0-3ubuntu1.10 armhf
+procps 2:3.3.17-6ubuntu2.1 armhf
+sed 4.8-1ubuntu2.1 armhf
+sensible-utils 0.0.17 all
+sysvinit-utils 3.01-1ubuntu1 armhf
+tar 1.34+dfsg-1ubuntu0.1.22.04.6 armhf
+tzdata 2026f-0ubuntu0.22.04.1 all
+ubuntu-keyring 2021.03.26 all
+usrmerge 25ubuntu2 all
+util-linux 2.37.2-4ubuntu3.6 armhf
+zlib1g 1:1.2.11.dfsg-2ubuntu9.2 armhf
+PRETTY_NAME="Ubuntu 22.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="22.04"
+VERSION="22.04.5 LTS (Jammy Jellyfish)"
+VERSION_CODENAME=jammy
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=jammy
+Linux 87688ede4f05 7.0.0-1018-aws #19~24.04.1-Ubuntu SMP PREEMPT Thu Nov 12 17:51:09 UTC 2026 aarch64 aarch64 aarch64 GNU/Linux

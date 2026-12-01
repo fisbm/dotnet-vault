@@ -1,0 +1,481 @@
+
+VAULT_STAGE apt start
+Get:1 http://archive.debian.org/debian buster InRelease [122 kB]
+Get:2 http://archive.debian.org/debian-security buster/updates InRelease [34.8 kB]
+Get:3 http://archive.debian.org/debian buster/main amd64 Packages [7909 kB]
+Get:4 http://archive.debian.org/debian-security buster/updates/main amd64 Packages [610 kB]
+Fetched 8676 kB in 1s (5887 kB/s)
+Reading package lists...
+
+VAULT_STAGE apt pass
+
+VAULT_STAGE install start
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  ca-certificates jq libcurl4 libgssapi-krb5-2 libicu63 libjq1 libk5crypto3
+  libkeyutils1 libkrb5-3 libkrb5support0 libldap-2.4-2 libldap-common
+  libnghttp2-14 libonig5 libpsl5 librtmp1 libsasl2-2 libsasl2-modules-db
+  libssh2-1 libssl1.1 libunwind8 openssl
+Suggested packages:
+  krb5-doc krb5-user
+Recommended packages:
+  krb5-locales publicsuffix libsasl2-modules
+The following NEW packages will be installed:
+  aspnetcore-runtime-3.1 aspnetcore-targeting-pack-3.1 ca-certificates
+  dotnet-apphost-pack-3.1 dotnet-host-3.1 dotnet-hostfxr-3.1
+  dotnet-integration dotnet-runtime-3.1 dotnet-runtime-deps-3.1 dotnet-sdk-3.1
+  dotnet-targeting-pack-3.1 dotnet-templates-3.1 jq libcurl4 libgssapi-krb5-2
+  libicu63 libjq1 libk5crypto3 libkeyutils1 libkrb5-3 libkrb5support0
+  libldap-2.4-2 libldap-common libnghttp2-14 libonig5 libpsl5 librtmp1
+  libsasl2-2 libsasl2-modules-db libssh2-1 libssl1.1 libunwind8
+  netstandard-targeting-pack-2.1 openssl
+0 upgraded, 34 newly installed, 0 to remove and 2 not upgraded.
+Need to get 13.2 MB/182 MB of archives.
+After this operation, 470 MB of additional disk space will be used.
+Get:1 /packages/dotnet-integration_1-1+dotnet-vault+debian10_all.deb dotnet-integration all 1-1+dotnet-vault+debian10 [12.9 kB]
+Get:2 /packages/dotnet-runtime-deps-3.1_3.1.32-1+dotnet-vault+debian10_amd64.deb dotnet-runtime-deps-3.1 amd64 3.1.32-1+dotnet-vault+debian10 [1846 B]
+Get:3 /packages/dotnet-host-3.1_3.1.32-1+dotnet-vault+debian10_amd64.deb dotnet-host-3.1 amd64 3.1.32-1+dotnet-vault+debian10 [49.0 kB]
+Get:4 /packages/dotnet-hostfxr-3.1_3.1.32-1+dotnet-vault+debian10_amd64.deb dotnet-hostfxr-3.1 amd64 3.1.32-1+dotnet-vault+debian10 [345 kB]
+Get:5 http://archive.debian.org/debian-security buster/updates/main amd64 libssl1.1 amd64 1.1.1n-0+deb10u6 [1552 kB]
+Get:6 http://archive.debian.org/debian buster/main amd64 libkeyutils1 amd64 1.6-6 [15.0 kB]
+Get:7 http://archive.debian.org/debian-security buster/updates/main amd64 libkrb5support0 amd64 1.17-3+deb10u6 [66.1 kB]
+Get:8 http://archive.debian.org/debian-security buster/updates/main amd64 libk5crypto3 amd64 1.17-3+deb10u6 [122 kB]
+Get:9 http://archive.debian.org/debian-security buster/updates/main amd64 libkrb5-3 amd64 1.17-3+deb10u6 [369 kB]
+Get:10 http://archive.debian.org/debian-security buster/updates/main amd64 libgssapi-krb5-2 amd64 1.17-3+deb10u6 [159 kB]
+Get:11 http://archive.debian.org/debian buster/main amd64 libonig5 amd64 6.9.1-1 [171 kB]
+Get:12 http://archive.debian.org/debian buster/main amd64 libjq1 amd64 1.5+dfsg-2+b1 [124 kB]
+Get:13 http://archive.debian.org/debian buster/main amd64 jq amd64 1.5+dfsg-2+b1 [59.4 kB]
+Get:14 http://archive.debian.org/debian-security buster/updates/main amd64 openssl amd64 1.1.1n-0+deb10u6 [855 kB]
+Get:15 http://archive.debian.org/debian buster/main amd64 ca-certificates all 20200601~deb10u2 [166 kB]
+Get:16 http://archive.debian.org/debian buster/main amd64 libsasl2-modules-db amd64 2.1.27+dfsg-1+deb10u2 [69.2 kB]
+Get:17 http://archive.debian.org/debian buster/main amd64 libsasl2-2 amd64 2.1.27+dfsg-1+deb10u2 [106 kB]
+Get:18 http://archive.debian.org/debian buster/main amd64 libldap-common all 2.4.47+dfsg-3+deb10u7 [90.1 kB]
+Get:19 http://archive.debian.org/debian buster/main amd64 libldap-2.4-2 amd64 2.4.47+dfsg-3+deb10u7 [224 kB]
+Get:20 http://archive.debian.org/debian-security buster/updates/main amd64 libnghttp2-14 amd64 1.36.0-2+deb10u3 [86.1 kB]
+Get:21 http://archive.debian.org/debian buster/main amd64 libpsl5 amd64 0.20.2-2 [53.7 kB]
+Get:22 http://archive.debian.org/debian buster/main amd64 librtmp1 amd64 2.4+20151223.gitfa8646d.1-2 [60.5 kB]
+Get:23 http://archive.debian.org/debian-security buster/updates/main amd64 libssh2-1 amd64 1.8.0-2.1+deb10u1 [141 kB]
+Get:24 http://archive.debian.org/debian-security buster/updates/main amd64 libcurl4 amd64 7.64.0-4+deb10u9 [336 kB]
+Get:25 http://archive.debian.org/debian buster/main amd64 libicu63 amd64 63.1-6+deb10u3 [8293 kB]
+Get:26 http://archive.debian.org/debian buster/main amd64 libunwind8 amd64 1.2.1-10~deb10u1 [51.1 kB]
+Get:27 /packages/dotnet-runtime-3.1_3.1.32-1+dotnet-vault+debian10_amd64.deb dotnet-runtime-3.1 amd64 3.1.32-1+dotnet-vault+debian10 [65.6 MB]
+Get:28 /packages/aspnetcore-runtime-3.1_3.1.32-1+dotnet-vault+debian10_amd64.deb aspnetcore-runtime-3.1 amd64 3.1.32-1+dotnet-vault+debian10 [17.0 MB]
+Get:29 /packages/aspnetcore-targeting-pack-3.1_3.1.10-1+dotnet-vault+debian10_amd64.deb aspnetcore-targeting-pack-3.1 amd64 3.1.10-1+dotnet-vault+debian10 [2709 kB]
+Get:30 /packages/dotnet-apphost-pack-3.1_3.1.32-1+dotnet-vault+debian10_amd64.deb dotnet-apphost-pack-3.1 amd64 3.1.32-1+dotnet-vault+debian10 [161 kB]
+Get:31 /packages/dotnet-targeting-pack-3.1_3.1.0-1+dotnet-vault+debian10_amd64.deb dotnet-targeting-pack-3.1 amd64 3.1.0-1+dotnet-vault+debian10 [4593 kB]
+Get:32 /packages/dotnet-templates-3.1_3.1.120-1+dotnet-vault+debian10_amd64.deb dotnet-templates-3.1 amd64 3.1.120-1+dotnet-vault+debian10 [4184 kB]
+Get:33 /packages/netstandard-targeting-pack-2.1_2.1.0-1+dotnet-vault+debian10_amd64.deb netstandard-targeting-pack-2.1 amd64 2.1.0-1+dotnet-vault+debian10 [3021 kB]
+Get:34 /packages/dotnet-sdk-3.1_3.1.120-1+dotnet-vault+debian10_amd64.deb dotnet-sdk-3.1 amd64 3.1.120-1+dotnet-vault+debian10 [71.2 MB]
+debconf: delaying package configuration, since apt-utils is not installed
+Fetched 13.2 MB in 2s (7354 kB/s)
+Selecting previously unselected package libssl1.1:amd64.
+(Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 6650 files and directories currently installed.)
+Preparing to unpack .../00-libssl1.1_1.1.1n-0+deb10u6_amd64.deb ...
+Unpacking libssl1.1:amd64 (1.1.1n-0+deb10u6) ...
+Selecting previously unselected package libkeyutils1:amd64.
+Preparing to unpack .../01-libkeyutils1_1.6-6_amd64.deb ...
+Unpacking libkeyutils1:amd64 (1.6-6) ...
+Selecting previously unselected package libkrb5support0:amd64.
+Preparing to unpack .../02-libkrb5support0_1.17-3+deb10u6_amd64.deb ...
+Unpacking libkrb5support0:amd64 (1.17-3+deb10u6) ...
+Selecting previously unselected package libk5crypto3:amd64.
+Preparing to unpack .../03-libk5crypto3_1.17-3+deb10u6_amd64.deb ...
+Unpacking libk5crypto3:amd64 (1.17-3+deb10u6) ...
+Selecting previously unselected package libkrb5-3:amd64.
+Preparing to unpack .../04-libkrb5-3_1.17-3+deb10u6_amd64.deb ...
+Unpacking libkrb5-3:amd64 (1.17-3+deb10u6) ...
+Selecting previously unselected package libgssapi-krb5-2:amd64.
+Preparing to unpack .../05-libgssapi-krb5-2_1.17-3+deb10u6_amd64.deb ...
+Unpacking libgssapi-krb5-2:amd64 (1.17-3+deb10u6) ...
+Selecting previously unselected package libonig5:amd64.
+Preparing to unpack .../06-libonig5_6.9.1-1_amd64.deb ...
+Unpacking libonig5:amd64 (6.9.1-1) ...
+Selecting previously unselected package libjq1:amd64.
+Preparing to unpack .../07-libjq1_1.5+dfsg-2+b1_amd64.deb ...
+Unpacking libjq1:amd64 (1.5+dfsg-2+b1) ...
+Selecting previously unselected package jq.
+Preparing to unpack .../08-jq_1.5+dfsg-2+b1_amd64.deb ...
+Unpacking jq (1.5+dfsg-2+b1) ...
+Selecting previously unselected package dotnet-integration.
+Preparing to unpack .../09-dotnet-integration_1-1+dotnet-vault+debian10_all.deb ...
+Unpacking dotnet-integration (1-1+dotnet-vault+debian10) ...
+Selecting previously unselected package openssl.
+Preparing to unpack .../10-openssl_1.1.1n-0+deb10u6_amd64.deb ...
+Unpacking openssl (1.1.1n-0+deb10u6) ...
+Selecting previously unselected package ca-certificates.
+Preparing to unpack .../11-ca-certificates_20200601~deb10u2_all.deb ...
+Unpacking ca-certificates (20200601~deb10u2) ...
+Selecting previously unselected package libsasl2-modules-db:amd64.
+Preparing to unpack .../12-libsasl2-modules-db_2.1.27+dfsg-1+deb10u2_amd64.deb ...
+Unpacking libsasl2-modules-db:amd64 (2.1.27+dfsg-1+deb10u2) ...
+Selecting previously unselected package libsasl2-2:amd64.
+Preparing to unpack .../13-libsasl2-2_2.1.27+dfsg-1+deb10u2_amd64.deb ...
+Unpacking libsasl2-2:amd64 (2.1.27+dfsg-1+deb10u2) ...
+Selecting previously unselected package libldap-common.
+Preparing to unpack .../14-libldap-common_2.4.47+dfsg-3+deb10u7_all.deb ...
+Unpacking libldap-common (2.4.47+dfsg-3+deb10u7) ...
+Selecting previously unselected package libldap-2.4-2:amd64.
+Preparing to unpack .../15-libldap-2.4-2_2.4.47+dfsg-3+deb10u7_amd64.deb ...
+Unpacking libldap-2.4-2:amd64 (2.4.47+dfsg-3+deb10u7) ...
+Selecting previously unselected package libnghttp2-14:amd64.
+Preparing to unpack .../16-libnghttp2-14_1.36.0-2+deb10u3_amd64.deb ...
+Unpacking libnghttp2-14:amd64 (1.36.0-2+deb10u3) ...
+Selecting previously unselected package libpsl5:amd64.
+Preparing to unpack .../17-libpsl5_0.20.2-2_amd64.deb ...
+Unpacking libpsl5:amd64 (0.20.2-2) ...
+Selecting previously unselected package librtmp1:amd64.
+Preparing to unpack .../18-librtmp1_2.4+20151223.gitfa8646d.1-2_amd64.deb ...
+Unpacking librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2) ...
+Selecting previously unselected package libssh2-1:amd64.
+Preparing to unpack .../19-libssh2-1_1.8.0-2.1+deb10u1_amd64.deb ...
+Unpacking libssh2-1:amd64 (1.8.0-2.1+deb10u1) ...
+Selecting previously unselected package libcurl4:amd64.
+Preparing to unpack .../20-libcurl4_7.64.0-4+deb10u9_amd64.deb ...
+Unpacking libcurl4:amd64 (7.64.0-4+deb10u9) ...
+Selecting previously unselected package libicu63:amd64.
+Preparing to unpack .../21-libicu63_63.1-6+deb10u3_amd64.deb ...
+Unpacking libicu63:amd64 (63.1-6+deb10u3) ...
+Selecting previously unselected package libunwind8:amd64.
+Preparing to unpack .../22-libunwind8_1.2.1-10~deb10u1_amd64.deb ...
+Unpacking libunwind8:amd64 (1.2.1-10~deb10u1) ...
+Selecting previously unselected package dotnet-runtime-deps-3.1.
+Preparing to unpack .../23-dotnet-runtime-deps-3.1_3.1.32-1+dotnet-vault+debian10_amd64.deb ...
+Unpacking dotnet-runtime-deps-3.1 (3.1.32-1+dotnet-vault+debian10) ...
+Selecting previously unselected package dotnet-host-3.1.
+Preparing to unpack .../24-dotnet-host-3.1_3.1.32-1+dotnet-vault+debian10_amd64.deb ...
+Unpacking dotnet-host-3.1 (3.1.32-1+dotnet-vault+debian10) ...
+Selecting previously unselected package dotnet-hostfxr-3.1.
+Preparing to unpack .../25-dotnet-hostfxr-3.1_3.1.32-1+dotnet-vault+debian10_amd64.deb ...
+Unpacking dotnet-hostfxr-3.1 (3.1.32-1+dotnet-vault+debian10) ...
+Selecting previously unselected package dotnet-runtime-3.1.
+Preparing to unpack .../26-dotnet-runtime-3.1_3.1.32-1+dotnet-vault+debian10_amd64.deb ...
+Unpacking dotnet-runtime-3.1 (3.1.32-1+dotnet-vault+debian10) ...
+Selecting previously unselected package aspnetcore-runtime-3.1.
+Preparing to unpack .../27-aspnetcore-runtime-3.1_3.1.32-1+dotnet-vault+debian10_amd64.deb ...
+Unpacking aspnetcore-runtime-3.1 (3.1.32-1+dotnet-vault+debian10) ...
+Selecting previously unselected package aspnetcore-targeting-pack-3.1.
+Preparing to unpack .../28-aspnetcore-targeting-pack-3.1_3.1.10-1+dotnet-vault+debian10_amd64.deb ...
+Unpacking aspnetcore-targeting-pack-3.1 (3.1.10-1+dotnet-vault+debian10) ...
+Selecting previously unselected package dotnet-apphost-pack-3.1.
+Preparing to unpack .../29-dotnet-apphost-pack-3.1_3.1.32-1+dotnet-vault+debian10_amd64.deb ...
+Unpacking dotnet-apphost-pack-3.1 (3.1.32-1+dotnet-vault+debian10) ...
+Selecting previously unselected package dotnet-targeting-pack-3.1.
+Preparing to unpack .../30-dotnet-targeting-pack-3.1_3.1.0-1+dotnet-vault+debian10_amd64.deb ...
+Unpacking dotnet-targeting-pack-3.1 (3.1.0-1+dotnet-vault+debian10) ...
+Selecting previously unselected package dotnet-templates-3.1.
+Preparing to unpack .../31-dotnet-templates-3.1_3.1.120-1+dotnet-vault+debian10_amd64.deb ...
+Unpacking dotnet-templates-3.1 (3.1.120-1+dotnet-vault+debian10) ...
+Selecting previously unselected package netstandard-targeting-pack-2.1.
+Preparing to unpack .../32-netstandard-targeting-pack-2.1_2.1.0-1+dotnet-vault+debian10_amd64.deb ...
+Unpacking netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+debian10) ...
+Selecting previously unselected package dotnet-sdk-3.1.
+Preparing to unpack .../33-dotnet-sdk-3.1_3.1.120-1+dotnet-vault+debian10_amd64.deb ...
+Unpacking dotnet-sdk-3.1 (3.1.120-1+dotnet-vault+debian10) ...
+Setting up libkeyutils1:amd64 (1.6-6) ...
+Setting up libpsl5:amd64 (0.20.2-2) ...
+Setting up libssl1.1:amd64 (1.1.1n-0+deb10u6) ...
+Setting up libnghttp2-14:amd64 (1.36.0-2+deb10u3) ...
+Setting up libldap-common (2.4.47+dfsg-3+deb10u7) ...
+Setting up libunwind8:amd64 (1.2.1-10~deb10u1) ...
+Setting up libicu63:amd64 (63.1-6+deb10u3) ...
+Setting up libkrb5support0:amd64 (1.17-3+deb10u6) ...
+Setting up libsasl2-modules-db:amd64 (2.1.27+dfsg-1+deb10u2) ...
+Setting up librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2) ...
+Setting up libk5crypto3:amd64 (1.17-3+deb10u6) ...
+Setting up libsasl2-2:amd64 (2.1.27+dfsg-1+deb10u2) ...
+Setting up libssh2-1:amd64 (1.8.0-2.1+deb10u1) ...
+Setting up libkrb5-3:amd64 (1.17-3+deb10u6) ...
+Setting up openssl (1.1.1n-0+deb10u6) ...
+Setting up libonig5:amd64 (6.9.1-1) ...
+Setting up libjq1:amd64 (1.5+dfsg-2+b1) ...
+Setting up libldap-2.4-2:amd64 (2.4.47+dfsg-3+deb10u7) ...
+Setting up ca-certificates (20200601~deb10u2) ...
+Updating certificates in /etc/ssl/certs...
+137 added, 0 removed; done.
+Setting up libgssapi-krb5-2:amd64 (1.17-3+deb10u6) ...
+Setting up jq (1.5+dfsg-2+b1) ...
+Setting up libcurl4:amd64 (7.64.0-4+deb10u9) ...
+Setting up dotnet-integration (1-1+dotnet-vault+debian10) ...
+Setting up dotnet-apphost-pack-3.1 (3.1.32-1+dotnet-vault+debian10) ...
+Setting up netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+debian10) ...
+Setting up dotnet-targeting-pack-3.1 (3.1.0-1+dotnet-vault+debian10) ...
+Setting up aspnetcore-targeting-pack-3.1 (3.1.10-1+dotnet-vault+debian10) ...
+Setting up dotnet-runtime-deps-3.1 (3.1.32-1+dotnet-vault+debian10) ...
+Setting up dotnet-templates-3.1 (3.1.120-1+dotnet-vault+debian10) ...
+Setting up dotnet-host-3.1 (3.1.32-1+dotnet-vault+debian10) ...
+Setting up dotnet-hostfxr-3.1 (3.1.32-1+dotnet-vault+debian10) ...
+Setting up dotnet-runtime-3.1 (3.1.32-1+dotnet-vault+debian10) ...
+Setting up aspnetcore-runtime-3.1 (3.1.32-1+dotnet-vault+debian10) ...
+Setting up dotnet-sdk-3.1 (3.1.120-1+dotnet-vault+debian10) ...
+Processing triggers for libc-bin (2.28-10+deb10u3) ...
+Processing triggers for ca-certificates (20200601~deb10u2) ...
+Updating certificates in /etc/ssl/certs...
+0 added, 0 removed; done.
+Running hooks in /etc/ca-certificates/update.d...
+done.
+
+VAULT_STAGE install pass
+
+VAULT_STAGE host start
+.NET Core SDK (reflecting any global.json):
+ Version:   3.1.120
+ Commit:    6f5755c372
+
+Runtime Environment:
+ OS Name:     debian
+ OS Version:  10
+ OS Platform: Linux
+ RID:         debian.10-x64
+ Base Path:   /usr/lib/dotnet/.packages/dotnet-sdk-3.1/sdk/3.1.120/
+
+Host (useful for support):
+  Version: 3.1.32
+  Commit:  f94bb2c3ff
+
+.NET Core SDKs installed:
+  3.1.120 [/usr/lib/dotnet/sdk]
+
+.NET Core runtimes installed:
+  Microsoft.AspNetCore.App 3.1.20 [/usr/lib/dotnet/shared/Microsoft.AspNetCore.App]
+  Microsoft.AspNetCore.App 3.1.32 [/usr/lib/dotnet/shared/Microsoft.AspNetCore.App]
+  Microsoft.NETCore.App 3.1.20 [/usr/lib/dotnet/shared/Microsoft.NETCore.App]
+  Microsoft.NETCore.App 3.1.32 [/usr/lib/dotnet/shared/Microsoft.NETCore.App]
+
+To install additional .NET Core runtimes or SDKs:
+  https://aka.ms/dotnet-download
+
+VAULT_STAGE host pass
+
+VAULT_STAGE template start
+
+Welcome to .NET Core 3.1!
+---------------------
+SDK Version: 3.1.120
+
+----------------
+Explore documentation: https://aka.ms/dotnet-docs
+Report issues and find source on GitHub: https://github.com/dotnet/core
+Find out what's new: https://aka.ms/dotnet-whats-new
+Learn about the installed HTTPS developer cert: https://aka.ms/aspnet-core-https
+Use 'dotnet --help' to see available commands or visit: https://aka.ms/dotnet-cli-docs
+Write your first app: https://aka.ms/first-net-core-app
+--------------------------------------------------------------------------------------
+Getting ready...
+The template "Console Application" was created successfully.
+
+VAULT_STAGE template pass
+
+VAULT_STAGE restore start
+  Restore completed in 82.08 ms for /application-test/application-test.csproj.
+
+VAULT_STAGE restore pass
+
+VAULT_STAGE build start
+Microsoft (R) Build Engine version 16.4.0+e901037fe for .NET Core
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+  application-test -> /application-test/bin/Debug/netcoreapp3.1/application-test.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:03.83
+
+VAULT_STAGE build pass
+
+VAULT_STAGE run start
+vault-probe-ok
+
+VAULT_STAGE run pass
+
+VAULT_STAGE publish start
+Microsoft (R) Build Engine version 16.4.0+e901037fe for .NET Core
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+  application-test -> /application-test/bin/Debug/netcoreapp3.1/application-test.dll
+  application-test -> /published/
+
+VAULT_STAGE publish pass
+
+VAULT_STAGE runtime-only start
+dpkg: warning: ignoring request to remove dotnet-common which isn't installed
+dpkg: warning: ignoring request to remove dotnet-host which isn't installed
+(Reading database ... 10214 files and directories currently installed.)
+Removing dotnet-sdk-3.1 (3.1.120-1+dotnet-vault+debian10) ...
+Purging configuration files for dotnet-sdk-3.1 (3.1.120-1+dotnet-vault+debian10) ...
+Removing dotnet-targeting-pack-3.1 (3.1.0-1+dotnet-vault+debian10) ...
+Purging configuration files for dotnet-targeting-pack-3.1 (3.1.0-1+dotnet-vault+debian10) ...
+Removing dotnet-templates-3.1 (3.1.120-1+dotnet-vault+debian10) ...
+Purging configuration files for dotnet-templates-3.1 (3.1.120-1+dotnet-vault+debian10) ...
+Removing netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+debian10) ...
+Purging configuration files for netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+debian10) ...
+Removing aspnetcore-runtime-3.1 (3.1.32-1+dotnet-vault+debian10) ...
+Purging configuration files for aspnetcore-runtime-3.1 (3.1.32-1+dotnet-vault+debian10) ...
+Removing aspnetcore-targeting-pack-3.1 (3.1.10-1+dotnet-vault+debian10) ...
+Purging configuration files for aspnetcore-targeting-pack-3.1 (3.1.10-1+dotnet-vault+debian10) ...
+Removing dotnet-apphost-pack-3.1 (3.1.32-1+dotnet-vault+debian10) ...
+Purging configuration files for dotnet-apphost-pack-3.1 (3.1.32-1+dotnet-vault+debian10) ...
+vault-probe-ok
+
+VAULT_STAGE runtime-only pass
+
+VAULT_STAGE purge start
+(Reading database ... 7555 files and directories currently installed.)
+Removing dotnet-runtime-3.1 (3.1.32-1+dotnet-vault+debian10) ...
+Purging configuration files for dotnet-runtime-3.1 (3.1.32-1+dotnet-vault+debian10) ...
+Removing dotnet-hostfxr-3.1 (3.1.32-1+dotnet-vault+debian10) ...
+Purging configuration files for dotnet-hostfxr-3.1 (3.1.32-1+dotnet-vault+debian10) ...
+Removing dotnet-host-3.1 (3.1.32-1+dotnet-vault+debian10) ...
+Purging configuration files for dotnet-host-3.1 (3.1.32-1+dotnet-vault+debian10) ...
+Removing dotnet-runtime-deps-3.1 (3.1.32-1+dotnet-vault+debian10) ...
+Removing dotnet-integration (1-1+dotnet-vault+debian10) ...
+Purging configuration files for dotnet-integration (1-1+dotnet-vault+debian10) ...
+
+VAULT_STAGE purge pass
+adduser 3.118 all
+apt 1.8.2.3 amd64
+base-files 10.3+deb10u13 amd64
+base-passwd 3.5.46 amd64
+bash 5.0-4 amd64
+bsdutils 1:2.33.1-0.1+deb10u1 amd64
+ca-certificates 20200601~deb10u2 all
+coreutils 8.30-3 amd64
+dash 0.5.10.2-5 amd64
+debconf 1.5.71+deb10u1 all
+debian-archive-keyring 2019.1+deb10u2 all
+debianutils 4.8.6.1 amd64
+diffutils 1:3.7-3 amd64
+dpkg 1.19.8 amd64
+e2fsprogs 1.44.5-1+deb10u3 amd64
+fdisk 2.33.1-0.1+deb10u1 amd64
+findutils 4.6.0+git+20190209-2 amd64
+gcc-8-base 8.3.0-6 amd64
+gpgv 2.2.12-1+deb10u2 amd64
+grep 3.3-1 amd64
+gzip 1.9-3+deb10u1 amd64
+hostname 3.21 amd64
+init-system-helpers 1.56+nmu1 all
+iproute2 4.20.0-2+deb10u1 amd64
+iputils-ping 3:20180629-2+deb10u2 amd64
+jq 1.5+dfsg-2+b1 amd64
+libacl1 2.2.53-4 amd64
+libapt-pkg5.0 1.8.2.3 amd64
+libattr1 1:2.4.48-4 amd64
+libaudit-common 1:2.8.4-3 all
+libaudit1 1:2.8.4-3 amd64
+libblkid1 2.33.1-0.1+deb10u1 amd64
+libbz2-1.0 1.0.6-9.2~deb10u2 amd64
+libc-bin 2.28-10+deb10u3 amd64
+libc6 2.28-10+deb10u3 amd64
+libcap-ng0 0.7.9-2 amd64
+libcap2 1:2.25-2 amd64
+libcap2-bin 1:2.25-2 amd64
+libcom-err2 1.44.5-1+deb10u3 amd64
+libcurl4 7.64.0-4+deb10u9 amd64
+libdb5.3 5.3.28+dfsg1-0.5 amd64
+libdebconfclient0 0.249 amd64
+libelf1 0.176-1.1+deb10u1 amd64
+libext2fs2 1.44.5-1+deb10u3 amd64
+libfdisk1 2.33.1-0.1+deb10u1 amd64
+libffi6 3.2.1-9 amd64
+libgcc1 1:8.3.0-6 amd64
+libgcrypt20 1.8.4-5+deb10u1 amd64
+libgmp10 2:6.1.2+dfsg-4+deb10u1 amd64
+libgnutls30 3.6.7-4+deb10u12 amd64
+libgpg-error0 1.35-1 amd64
+libgssapi-krb5-2 1.17-3+deb10u6 amd64
+libhogweed4 3.4.1-1+deb10u1 amd64
+libicu63 63.1-6+deb10u3 amd64
+libidn2-0 2.0.5-1+deb10u1 amd64
+libjq1 1.5+dfsg-2+b1 amd64
+libk5crypto3 1.17-3+deb10u6 amd64
+libkeyutils1 1.6-6 amd64
+libkrb5-3 1.17-3+deb10u6 amd64
+libkrb5support0 1.17-3+deb10u6 amd64
+libldap-2.4-2 2.4.47+dfsg-3+deb10u7 amd64
+libldap-common 2.4.47+dfsg-3+deb10u7 all
+liblz4-1 1.8.3-1+deb10u1 amd64
+liblzma5 5.2.4-1+deb10u1 amd64
+libmnl0 1.0.4-2 amd64
+libmount1 2.33.1-0.1+deb10u1 amd64
+libncursesw6 6.1+20181013-2+deb10u5 amd64
+libnettle6 3.4.1-1+deb10u1 amd64
+libnghttp2-14 1.36.0-2+deb10u3 amd64
+libonig5 6.9.1-1 amd64
+libp11-kit0 0.23.15-2+deb10u1 amd64
+libpam-modules 1.3.1-5 amd64
+libpam-modules-bin 1.3.1-5 amd64
+libpam-runtime 1.3.1-5 all
+libpam0g 1.3.1-5 amd64
+libpcre3 2:8.39-12 amd64
+libpsl5 0.20.2-2 amd64
+librtmp1 2.4+20151223.gitfa8646d.1-2 amd64
+libsasl2-2 2.1.27+dfsg-1+deb10u2 amd64
+libsasl2-modules-db 2.1.27+dfsg-1+deb10u2 amd64
+libseccomp2 2.3.3-4 amd64
+libselinux1 2.8-1+b1 amd64
+libsemanage-common 2.8-2 all
+libsemanage1 2.8-2 amd64
+libsepol1 2.8-1 amd64
+libsmartcols1 2.33.1-0.1+deb10u1 amd64
+libss2 1.44.5-1+deb10u3 amd64
+libssh2-1 1.8.0-2.1+deb10u1 amd64
+libssl1.1 1.1.1n-0+deb10u6 amd64
+libstdc++6 8.3.0-6 amd64
+libsystemd0 241-7~deb10u10 amd64
+libtasn1-6 4.13-3+deb10u1 amd64
+libtinfo6 6.1+20181013-2+deb10u5 amd64
+libudev1 241-7~deb10u10 amd64
+libunistring2 0.9.10-1 amd64
+libunwind8 1.2.1-10~deb10u1 amd64
+libuuid1 2.33.1-0.1+deb10u1 amd64
+libxtables12 1.8.2-4 amd64
+libzstd1 1.3.8+dfsg-3+deb10u2 amd64
+login 1:4.5-1.1 amd64
+mawk 1.3.3-17+b3 amd64
+mount 2.33.1-0.1+deb10u1 amd64
+ncurses-base 6.1+20181013-2+deb10u5 all
+ncurses-bin 6.1+20181013-2+deb10u5 amd64
+openssl 1.1.1n-0+deb10u6 amd64
+passwd 1:4.5-1.1 amd64
+perl-base 5.28.1-6+deb10u1 amd64
+sed 4.7-1 amd64
+sysvinit-utils 2.93-8 amd64
+tar 1.30+dfsg-6+deb10u1 amd64
+tzdata 2024a-0+deb10u1 all
+util-linux 2.33.1-0.1+deb10u1 amd64
+zlib1g 1:1.2.11.dfsg-1+deb10u2 amd64
+PRETTY_NAME="Debian GNU/Linux 10 (buster)"
+NAME="Debian GNU/Linux"
+VERSION_ID="10"
+VERSION="10 (buster)"
+VERSION_CODENAME=buster
+ID=debian
+HOME_URL="https://www.debian.org/"
+SUPPORT_URL="https://www.debian.org/support"
+BUG_REPORT_URL="https://bugs.debian.org/"
+Linux 9f8e0fdba55a 7.0.0-44-generic #44-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov  6 02:38:04 UTC 2026 x86_64 GNU/Linux

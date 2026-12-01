@@ -1,3 +1,4 @@
+import hashlib
 import html
 import json
 from pathlib import Path
@@ -62,6 +63,33 @@ class CompatibilitySiteTests(unittest.TestCase):
             untested = next(r for r in data if r['status'] == 'not-run')
             self.assertIn('No test was executed', (root / 'site' / untested['detail']).read_text())
 
+    def test_signed_inventory_distinguishes_absent_sdks_from_untested_sdks(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            run = self.make_run(root)
+            rows = json.loads((run / 'results.json').read_text())
+            rows[0]['status'] = 'missing-packages'
+            (run / 'results.json').write_text(json.dumps(rows))
+            config = root / 'config.json'
+            config.write_text(json.dumps({
+                'systems': [
+                    {'id': 'ubuntu22', 'image': 'ubuntu:22.04', 'architecture': 'amd64'},
+                    {'id': 'ubuntu24', 'image': 'ubuntu:24.04', 'architecture': 'amd64'},
+                ],
+                'package_sets': [],
+                'site_package_sets': {'sdk10': {'target': 'debian13', 'current': True}},
+                'published_sdks': {'debian13': [], 'ubuntu22': ['dotnet-sdk-10.0'], 'ubuntu24': []},
+            }))
+            output = root / 'site'
+            build_site([run], output, config)
+            grid = (output / 'compatibility.html').read_text()
+            self.assertIn('<strong>1</strong>No published SDK', grid)
+            self.assertIn('<strong>1</strong>Not tested', grid)
+            self.assertIn('aria-label="No published SDK"', grid.split('data-search="ubuntu24"')[1].split('</tr>')[0])
+            self.assertIn('Not tested', grid.split('data-search="ubuntu22"')[1].split('</tr>')[0])
+            recorded, = json.loads((output / 'results.json').read_text())['results']
+            self.assertIn(recorded['detail'], grid.split('data-search="debian13"')[1].split('</tr>')[0])
+
     def test_main_grid_excludes_cross_target_failures(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
@@ -86,6 +114,43 @@ class CompatibilitySiteTests(unittest.TestCase):
             self.assertNotIn('badge failed', main.split('<tbody>', 1)[1])
             self.assertIn('badge failed', experiments)
             self.assertIn('No matching package test supplied', main)
+
+    def test_matrix_case_and_log_urls_survive_package_revisions(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            run = self.make_run(root)
+            original, = json.loads((run / 'results.json').read_text())
+            config = root / 'config.json'
+            rows = []
+            urls = []
+            for revision in (2, 1):
+                package_id = f'debian13-sdk10.0-r{revision}-baseline'
+                ident = f'debian13-amd64--{package_id}'
+                row = {**original, 'id': ident, 'status': 'pass',
+                       'system': {**original['system'], 'id': 'debian13-amd64'},
+                       'packages': {**original['packages'], 'id': package_id}}
+                row.pop('error')
+                rows.append(row)
+                (run / ident).mkdir()
+                (run / ident / 'probe.log').write_text(f'tested revision {revision}')
+                for name in ('plan.json', 'results.json'):
+                    (run / name).write_text(json.dumps(rows))
+                config.write_text(json.dumps({'systems': [], 'package_sets': [],
+                    'site_package_sets': {
+                        item['packages']['id']: {'target': 'debian13-amd64',
+                                                'current': item['id'] == ident}
+                        for item in rows
+                    }}))
+                output = root / f'site-r{revision}'
+                build_site([run], output, config)
+                by_case = {item['case']: item['detail']
+                           for item in json.loads((output / 'results.json').read_text())['results']}
+                self.assertEqual(len(set(by_case.values())), len(rows))
+                urls.append(by_case[ident])
+                log = output / 'logs' / Path(by_case[ident]).with_suffix('.txt').name
+                self.assertEqual(log.read_text(), f'tested revision {revision}')
+            token = hashlib.sha256(rows[0]['id'].encode()).hexdigest()[:24]
+            self.assertEqual(urls, [f'cases/{token}.html'] * 2)
 
     def test_targeted_export_omits_only_unexecuted_foreign_pairings(self):
         with tempfile.TemporaryDirectory() as temp:

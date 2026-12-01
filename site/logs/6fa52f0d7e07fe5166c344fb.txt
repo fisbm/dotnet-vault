@@ -1,0 +1,448 @@
+
+VAULT_STAGE apt start
+Get:1 http://deb.debian.org/debian trixie InRelease [140 kB]
+Get:2 http://deb.debian.org/debian trixie-updates InRelease [47.3 kB]
+Get:3 http://deb.debian.org/debian-security trixie-security InRelease [43.4 kB]
+Get:4 http://deb.debian.org/debian trixie/main armhf Packages [9247 kB]
+Get:5 http://deb.debian.org/debian trixie-updates/main armhf Packages [1108 B]
+Get:6 http://deb.debian.org/debian-security trixie-security/main armhf Packages [273 kB]
+Fetched 9752 kB in 3s (3839 kB/s)
+Reading package lists...
+
+VAULT_STAGE apt pass
+
+VAULT_STAGE install start
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  ca-certificates jq libbrotli1 libcom-err2 libcurl4t64 libffi8 libgnutls30t64
+  libgssapi-krb5-2 libicu76 libidn2-0 libjq1 libk5crypto3 libkeyutils1
+  libkrb5-3 libkrb5support0 libldap2 libnghttp2-14 libnghttp3-9 libonig5
+  libp11-kit0 libpsl5t64 librtmp1 libsasl2-2 libsasl2-modules-db libssh2-1t64
+  libssl3t64 libtasn1-6 libunistring5 libunwind8 openssl
+  openssl-provider-legacy
+Suggested packages:
+  gnutls-bin krb5-doc krb5-user
+Recommended packages:
+  krb5-locales libldap-common publicsuffix libsasl2-modules
+The following NEW packages will be installed:
+  aspnetcore-runtime-2.2 ca-certificates dotnet-host-2.2 dotnet-hostfxr-2.2
+  dotnet-integration dotnet-runtime-2.2 dotnet-runtime-deps-2.2 dotnet-sdk-2.2
+  jq libbrotli1 libcom-err2 libcurl4t64 libffi8 libgnutls30t64
+  libgssapi-krb5-2 libicu76 libidn2-0 libjq1 libk5crypto3 libkeyutils1
+  libkrb5-3 libkrb5support0 libldap2 libnghttp2-14 libnghttp3-9 libonig5
+  libp11-kit0 libpsl5t64 librtmp1 libsasl2-2 libsasl2-modules-db libssh2-1t64
+  libtasn1-6 libunistring5 libunwind8 openssl
+The following packages will be upgraded:
+  libssl3t64 openssl-provider-legacy
+2 upgraded, 36 newly installed, 0 to remove and 7 not upgraded.
+Need to get 18.0 MB/162 MB of archives.
+After this operation, 376 MB of additional disk space will be used.
+Get:1 /packages/dotnet-integration_1-1+dotnet-vault+debian13_all.deb dotnet-integration all 1-1+dotnet-vault+debian13 [12.9 kB]
+Get:2 /packages/dotnet-runtime-deps-2.2_2.2.8-1+dotnet-vault+debian13_armhf.deb dotnet-runtime-deps-2.2 armhf 2.2.8-1+dotnet-vault+debian13 [1670 B]
+Get:3 /packages/dotnet-host-2.2_2.2.8-1+dotnet-vault+debian13_armhf.deb dotnet-host-2.2 armhf 2.2.8-1+dotnet-vault+debian13 [51.0 kB]
+Get:4 /packages/dotnet-hostfxr-2.2_2.2.8-1+dotnet-vault+debian13_armhf.deb dotnet-hostfxr-2.2 armhf 2.2.8-1+dotnet-vault+debian13 [396 kB]
+Get:5 /packages/dotnet-runtime-2.2_2.2.8-1+dotnet-vault+debian13_armhf.deb dotnet-runtime-2.2 armhf 2.2.8-1+dotnet-vault+debian13 [61.2 MB]
+Get:6 http://deb.debian.org/debian trixie/main armhf openssl-provider-legacy armhf 3.5.9-1~deb13u1 [314 kB]
+Get:7 http://deb.debian.org/debian trixie/main armhf libssl3t64 armhf 3.5.9-1~deb13u1 [2010 kB]
+Get:8 http://deb.debian.org/debian trixie/main armhf openssl armhf 3.5.9-1~deb13u1 [1487 kB]
+Get:9 http://deb.debian.org/debian trixie/main armhf ca-certificates all 20250419+deb13u1 [161 kB]
+Get:10 http://deb.debian.org/debian trixie/main armhf libonig5 armhf 6.9.9-1+b1 [168 kB]
+Get:11 http://deb.debian.org/debian trixie/main armhf libjq1 armhf 1.7.1-6+deb13u4 [161 kB]
+Get:12 http://deb.debian.org/debian trixie/main armhf jq armhf 1.7.1-6+deb13u4 [79.0 kB]
+Get:13 http://deb.debian.org/debian trixie/main armhf libbrotli1 armhf 1.1.0-2+deb13u1 [283 kB]
+Get:14 http://deb.debian.org/debian-security trixie-security/main armhf libkrb5support0 armhf 1.21.3-5+deb13u2 [31.3 kB]
+Get:15 http://deb.debian.org/debian trixie/main armhf libcom-err2 armhf 1.47.2-3+b12 [24.3 kB]
+Get:16 http://deb.debian.org/debian-security trixie-security/main armhf libk5crypto3 armhf 1.21.3-5+deb13u2 [76.8 kB]
+Get:17 http://deb.debian.org/debian trixie/main armhf libkeyutils1 armhf 1.6.3-6 [8568 B]
+Get:18 http://deb.debian.org/debian-security trixie-security/main armhf libkrb5-3 armhf 1.21.3-5+deb13u2 [285 kB]
+Get:19 http://deb.debian.org/debian-security trixie-security/main armhf libgssapi-krb5-2 armhf 1.21.3-5+deb13u2 [116 kB]
+Get:20 http://deb.debian.org/debian trixie/main armhf libunistring5 armhf 1.3-2 [441 kB]
+Get:21 http://deb.debian.org/debian trixie/main armhf libidn2-0 armhf 2.3.8-2 [105 kB]
+Get:22 http://deb.debian.org/debian trixie/main armhf libsasl2-modules-db armhf 2.1.28+dfsg1-9 [18.5 kB]
+Get:23 http://deb.debian.org/debian trixie/main armhf libsasl2-2 armhf 2.1.28+dfsg1-9 [50.4 kB]
+Get:24 http://deb.debian.org/debian trixie/main armhf libldap2 armhf 2.6.10+dfsg-1 [168 kB]
+Get:25 http://deb.debian.org/debian trixie/main armhf libnghttp2-14 armhf 1.64.0-1.1+deb13u2 [63.3 kB]
+Get:26 http://deb.debian.org/debian trixie/main armhf libnghttp3-9 armhf 1.8.0-1 [59.9 kB]
+Get:27 http://deb.debian.org/debian trixie/main armhf libpsl5t64 armhf 0.21.2-1.1+b1 [55.8 kB]
+Get:28 http://deb.debian.org/debian trixie/main armhf libffi8 armhf 3.4.8-2 [20.4 kB]
+Get:29 http://deb.debian.org/debian trixie/main armhf libp11-kit0 armhf 0.25.5-3 [385 kB]
+Get:30 http://deb.debian.org/debian trixie/main armhf libtasn1-6 armhf 4.20.0-2+deb13u1 [44.4 kB]
+Get:31 http://deb.debian.org/debian trixie/main armhf libgnutls30t64 armhf 3.8.9-3+deb13u4 [1386 kB]
+Get:32 http://deb.debian.org/debian trixie/main armhf librtmp1 armhf 2.4+20151223.gitfa8646d.1-2+b5 [53.2 kB]
+Get:33 http://deb.debian.org/debian trixie/main armhf libssh2-1t64 armhf 1.11.1-1+deb13u2 [228 kB]
+Get:34 http://deb.debian.org/debian trixie/main armhf libcurl4t64 armhf 8.14.1-2+deb13u7 [339 kB]
+Get:35 http://deb.debian.org/debian trixie/main armhf libicu76 armhf 76.1-4 [9365 kB]
+Get:36 http://deb.debian.org/debian trixie/main armhf libunwind8 armhf 1.8.1-0.1 [48.8 kB]
+Get:37 /packages/aspnetcore-runtime-2.2_2.2.7-1+dotnet-vault+debian13_armhf.deb aspnetcore-runtime-2.2 armhf 2.2.7-1+dotnet-vault+debian13 [35.8 MB]
+Get:38 /packages/dotnet-sdk-2.2_2.2.402-1+dotnet-vault+debian13_armhf.deb dotnet-sdk-2.2 armhf 2.2.402-1+dotnet-vault+debian13 [46.9 MB]
+Preconfiguring packages ...
+Fetched 18.0 MB in 1s (14.3 MB/s)
+(Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 4946 files and directories currently installed.)
+Preparing to unpack .../openssl-provider-legacy_3.5.9-1~deb13u1_armhf.deb ...
+Unpacking openssl-provider-legacy (3.5.9-1~deb13u1) over (3.5.7-1~deb13u3) ...
+Setting up openssl-provider-legacy (3.5.9-1~deb13u1) ...
+(Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 4946 files and directories currently installed.)
+Preparing to unpack .../libssl3t64_3.5.9-1~deb13u1_armhf.deb ...
+Unpacking libssl3t64:armhf (3.5.9-1~deb13u1) over (3.5.7-1~deb13u3) ...
+Setting up libssl3t64:armhf (3.5.9-1~deb13u1) ...
+Selecting previously unselected package openssl.
+(Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 4946 files and directories currently installed.)
+Preparing to unpack .../00-openssl_3.5.9-1~deb13u1_armhf.deb ...
+Unpacking openssl (3.5.9-1~deb13u1) ...
+Selecting previously unselected package ca-certificates.
+Preparing to unpack .../01-ca-certificates_20250419+deb13u1_all.deb ...
+Unpacking ca-certificates (20250419+deb13u1) ...
+Selecting previously unselected package libonig5:armhf.
+Preparing to unpack .../02-libonig5_6.9.9-1+b1_armhf.deb ...
+Unpacking libonig5:armhf (6.9.9-1+b1) ...
+Selecting previously unselected package libjq1:armhf.
+Preparing to unpack .../03-libjq1_1.7.1-6+deb13u4_armhf.deb ...
+Unpacking libjq1:armhf (1.7.1-6+deb13u4) ...
+Selecting previously unselected package jq.
+Preparing to unpack .../04-jq_1.7.1-6+deb13u4_armhf.deb ...
+Unpacking jq (1.7.1-6+deb13u4) ...
+Selecting previously unselected package dotnet-integration.
+Preparing to unpack .../05-dotnet-integration_1-1+dotnet-vault+debian13_all.deb ...
+Unpacking dotnet-integration (1-1+dotnet-vault+debian13) ...
+Selecting previously unselected package libbrotli1:armhf.
+Preparing to unpack .../06-libbrotli1_1.1.0-2+deb13u1_armhf.deb ...
+Unpacking libbrotli1:armhf (1.1.0-2+deb13u1) ...
+Selecting previously unselected package libkrb5support0:armhf.
+Preparing to unpack .../07-libkrb5support0_1.21.3-5+deb13u2_armhf.deb ...
+Unpacking libkrb5support0:armhf (1.21.3-5+deb13u2) ...
+Selecting previously unselected package libcom-err2:armhf.
+Preparing to unpack .../08-libcom-err2_1.47.2-3+b12_armhf.deb ...
+Unpacking libcom-err2:armhf (1.47.2-3+b12) ...
+Selecting previously unselected package libk5crypto3:armhf.
+Preparing to unpack .../09-libk5crypto3_1.21.3-5+deb13u2_armhf.deb ...
+Unpacking libk5crypto3:armhf (1.21.3-5+deb13u2) ...
+Selecting previously unselected package libkeyutils1:armhf.
+Preparing to unpack .../10-libkeyutils1_1.6.3-6_armhf.deb ...
+Unpacking libkeyutils1:armhf (1.6.3-6) ...
+Selecting previously unselected package libkrb5-3:armhf.
+Preparing to unpack .../11-libkrb5-3_1.21.3-5+deb13u2_armhf.deb ...
+Unpacking libkrb5-3:armhf (1.21.3-5+deb13u2) ...
+Selecting previously unselected package libgssapi-krb5-2:armhf.
+Preparing to unpack .../12-libgssapi-krb5-2_1.21.3-5+deb13u2_armhf.deb ...
+Unpacking libgssapi-krb5-2:armhf (1.21.3-5+deb13u2) ...
+Selecting previously unselected package libunistring5:armhf.
+Preparing to unpack .../13-libunistring5_1.3-2_armhf.deb ...
+Unpacking libunistring5:armhf (1.3-2) ...
+Selecting previously unselected package libidn2-0:armhf.
+Preparing to unpack .../14-libidn2-0_2.3.8-2_armhf.deb ...
+Unpacking libidn2-0:armhf (2.3.8-2) ...
+Selecting previously unselected package libsasl2-modules-db:armhf.
+Preparing to unpack .../15-libsasl2-modules-db_2.1.28+dfsg1-9_armhf.deb ...
+Unpacking libsasl2-modules-db:armhf (2.1.28+dfsg1-9) ...
+Selecting previously unselected package libsasl2-2:armhf.
+Preparing to unpack .../16-libsasl2-2_2.1.28+dfsg1-9_armhf.deb ...
+Unpacking libsasl2-2:armhf (2.1.28+dfsg1-9) ...
+Selecting previously unselected package libldap2:armhf.
+Preparing to unpack .../17-libldap2_2.6.10+dfsg-1_armhf.deb ...
+Unpacking libldap2:armhf (2.6.10+dfsg-1) ...
+Selecting previously unselected package libnghttp2-14:armhf.
+Preparing to unpack .../18-libnghttp2-14_1.64.0-1.1+deb13u2_armhf.deb ...
+Unpacking libnghttp2-14:armhf (1.64.0-1.1+deb13u2) ...
+Selecting previously unselected package libnghttp3-9:armhf.
+Preparing to unpack .../19-libnghttp3-9_1.8.0-1_armhf.deb ...
+Unpacking libnghttp3-9:armhf (1.8.0-1) ...
+Selecting previously unselected package libpsl5t64:armhf.
+Preparing to unpack .../20-libpsl5t64_0.21.2-1.1+b1_armhf.deb ...
+Unpacking libpsl5t64:armhf (0.21.2-1.1+b1) ...
+Selecting previously unselected package libffi8:armhf.
+Preparing to unpack .../21-libffi8_3.4.8-2_armhf.deb ...
+Unpacking libffi8:armhf (3.4.8-2) ...
+Selecting previously unselected package libp11-kit0:armhf.
+Preparing to unpack .../22-libp11-kit0_0.25.5-3_armhf.deb ...
+Unpacking libp11-kit0:armhf (0.25.5-3) ...
+Selecting previously unselected package libtasn1-6:armhf.
+Preparing to unpack .../23-libtasn1-6_4.20.0-2+deb13u1_armhf.deb ...
+Unpacking libtasn1-6:armhf (4.20.0-2+deb13u1) ...
+Selecting previously unselected package libgnutls30t64:armhf.
+Preparing to unpack .../24-libgnutls30t64_3.8.9-3+deb13u4_armhf.deb ...
+Unpacking libgnutls30t64:armhf (3.8.9-3+deb13u4) ...
+Selecting previously unselected package librtmp1:armhf.
+Preparing to unpack .../25-librtmp1_2.4+20151223.gitfa8646d.1-2+b5_armhf.deb ...
+Unpacking librtmp1:armhf (2.4+20151223.gitfa8646d.1-2+b5) ...
+Selecting previously unselected package libssh2-1t64:armhf.
+Preparing to unpack .../26-libssh2-1t64_1.11.1-1+deb13u2_armhf.deb ...
+Unpacking libssh2-1t64:armhf (1.11.1-1+deb13u2) ...
+Selecting previously unselected package libcurl4t64:armhf.
+Preparing to unpack .../27-libcurl4t64_8.14.1-2+deb13u7_armhf.deb ...
+Unpacking libcurl4t64:armhf (8.14.1-2+deb13u7) ...
+Selecting previously unselected package libicu76:armhf.
+Preparing to unpack .../28-libicu76_76.1-4_armhf.deb ...
+Unpacking libicu76:armhf (76.1-4) ...
+Selecting previously unselected package libunwind8:armhf.
+Preparing to unpack .../29-libunwind8_1.8.1-0.1_armhf.deb ...
+Unpacking libunwind8:armhf (1.8.1-0.1) ...
+Selecting previously unselected package dotnet-runtime-deps-2.2.
+Preparing to unpack .../30-dotnet-runtime-deps-2.2_2.2.8-1+dotnet-vault+debian13_armhf.deb ...
+Unpacking dotnet-runtime-deps-2.2 (2.2.8-1+dotnet-vault+debian13) ...
+Selecting previously unselected package dotnet-host-2.2.
+Preparing to unpack .../31-dotnet-host-2.2_2.2.8-1+dotnet-vault+debian13_armhf.deb ...
+Unpacking dotnet-host-2.2 (2.2.8-1+dotnet-vault+debian13) ...
+Selecting previously unselected package dotnet-hostfxr-2.2.
+Preparing to unpack .../32-dotnet-hostfxr-2.2_2.2.8-1+dotnet-vault+debian13_armhf.deb ...
+Unpacking dotnet-hostfxr-2.2 (2.2.8-1+dotnet-vault+debian13) ...
+Selecting previously unselected package dotnet-runtime-2.2.
+Preparing to unpack .../33-dotnet-runtime-2.2_2.2.8-1+dotnet-vault+debian13_armhf.deb ...
+Unpacking dotnet-runtime-2.2 (2.2.8-1+dotnet-vault+debian13) ...
+Selecting previously unselected package aspnetcore-runtime-2.2.
+Preparing to unpack .../34-aspnetcore-runtime-2.2_2.2.7-1+dotnet-vault+debian13_armhf.deb ...
+Unpacking aspnetcore-runtime-2.2 (2.2.7-1+dotnet-vault+debian13) ...
+Selecting previously unselected package dotnet-sdk-2.2.
+Preparing to unpack .../35-dotnet-sdk-2.2_2.2.402-1+dotnet-vault+debian13_armhf.deb ...
+Unpacking dotnet-sdk-2.2 (2.2.402-1+dotnet-vault+debian13) ...
+Setting up libkeyutils1:armhf (1.6.3-6) ...
+Setting up libbrotli1:armhf (1.1.0-2+deb13u1) ...
+Setting up libnghttp2-14:armhf (1.64.0-1.1+deb13u2) ...
+Setting up libcom-err2:armhf (1.47.2-3+b12) ...
+Setting up libunwind8:armhf (1.8.1-0.1) ...
+Setting up libkrb5support0:armhf (1.21.3-5+deb13u2) ...
+Setting up libsasl2-modules-db:armhf (2.1.28+dfsg1-9) ...
+Setting up libunistring5:armhf (1.3-2) ...
+Setting up libk5crypto3:armhf (1.21.3-5+deb13u2) ...
+Setting up libsasl2-2:armhf (2.1.28+dfsg1-9) ...
+Setting up libnghttp3-9:armhf (1.8.0-1) ...
+Setting up libffi8:armhf (3.4.8-2) ...
+Setting up libtasn1-6:armhf (4.20.0-2+deb13u1) ...
+Setting up libkrb5-3:armhf (1.21.3-5+deb13u2) ...
+Setting up libicu76:armhf (76.1-4) ...
+Setting up libssh2-1t64:armhf (1.11.1-1+deb13u2) ...
+Setting up openssl (3.5.9-1~deb13u1) ...
+Setting up libldap2:armhf (2.6.10+dfsg-1) ...
+Setting up libonig5:armhf (6.9.9-1+b1) ...
+Setting up libjq1:armhf (1.7.1-6+deb13u4) ...
+Setting up libidn2-0:armhf (2.3.8-2) ...
+Setting up ca-certificates (20250419+deb13u1) ...
+Updating certificates in /etc/ssl/certs...
+148 added, 0 removed; done.
+Setting up libp11-kit0:armhf (0.25.5-3) ...
+Setting up libgssapi-krb5-2:armhf (1.21.3-5+deb13u2) ...
+Setting up jq (1.7.1-6+deb13u4) ...
+Setting up dotnet-integration (1-1+dotnet-vault+debian13) ...
+Setting up libgnutls30t64:armhf (3.8.9-3+deb13u4) ...
+Setting up libpsl5t64:armhf (0.21.2-1.1+b1) ...
+Setting up librtmp1:armhf (2.4+20151223.gitfa8646d.1-2+b5) ...
+Setting up libcurl4t64:armhf (8.14.1-2+deb13u7) ...
+Setting up dotnet-runtime-deps-2.2 (2.2.8-1+dotnet-vault+debian13) ...
+Setting up dotnet-host-2.2 (2.2.8-1+dotnet-vault+debian13) ...
+Setting up dotnet-hostfxr-2.2 (2.2.8-1+dotnet-vault+debian13) ...
+Setting up dotnet-runtime-2.2 (2.2.8-1+dotnet-vault+debian13) ...
+Setting up aspnetcore-runtime-2.2 (2.2.7-1+dotnet-vault+debian13) ...
+Setting up dotnet-sdk-2.2 (2.2.402-1+dotnet-vault+debian13) ...
+Processing triggers for libc-bin (2.41-12+deb13u4) ...
+Processing triggers for ca-certificates (20250419+deb13u1) ...
+Updating certificates in /etc/ssl/certs...
+0 added, 0 removed; done.
+Running hooks in /etc/ca-certificates/update.d...
+done.
+
+VAULT_STAGE install pass
+
+VAULT_STAGE host start
+FailFast:
+Couldn't find a valid ICU package installed on the system. Set the configuration flag System.Globalization.Invariant to true if you want to run with no globalization support.
+
+   at System.Environment.FailFast(System.String)
+   at System.Globalization.GlobalizationMode.GetGlobalizationInvariantMode()
+   at System.Globalization.GlobalizationMode..cctor()
+   at System.Globalization.CultureData.CreateCultureWithInvariantData()
+   at System.Globalization.CultureData.get_Invariant()
+   at System.Globalization.CultureInfo..cctor()
+   at System.StringComparer..cctor()
+   at System.AppDomain.InitializeCompatibilityFlags()
+   at System.AppDomain.CreateAppDomainManager()
+   at System.AppDomain.Setup(System.Object)
+Aborted (core dumped)
+apt 3.0.4 armhf
+aspnetcore-runtime-2.2 2.2.7-1+dotnet-vault+debian13 armhf
+base-files 13.8+deb13u7 armhf
+base-passwd 3.6.7 armhf
+bash 5.2.37-2+b10 armhf
+bsdutils 1:2.41.5-0+deb13u1 armhf
+ca-certificates 20250419+deb13u1 all
+coreutils 9.7-3 armhf
+dash 0.5.12-12 armhf
+debconf 1.5.91 all
+debian-archive-keyring 2025.1 all
+debianutils 5.23.2 armhf
+diffutils 1:3.10-4 armhf
+dotnet-host-2.2 2.2.8-1+dotnet-vault+debian13 armhf
+dotnet-hostfxr-2.2 2.2.8-1+dotnet-vault+debian13 armhf
+dotnet-integration 1-1+dotnet-vault+debian13 all
+dotnet-runtime-2.2 2.2.8-1+dotnet-vault+debian13 armhf
+dotnet-runtime-deps-2.2 2.2.8-1+dotnet-vault+debian13 armhf
+dotnet-sdk-2.2 2.2.402-1+dotnet-vault+debian13 armhf
+dpkg 1.22.22 armhf
+findutils 4.10.0-3 armhf
+gcc-14-base 14.2.0-19 armhf
+grep 3.11-4 armhf
+gzip 1.13-1+deb13u1 armhf
+hostname 3.25 armhf
+init-system-helpers 1.69~deb13u1 all
+jq 1.7.1-6+deb13u4 armhf
+libacl1 2.3.2-2+b1 armhf
+libapt-pkg7.0 3.0.4 armhf
+libattr1 1:2.5.2-3 armhf
+libaudit-common 1:4.0.2-2+deb13u1 all
+libaudit1 1:4.0.2-2+deb13u1 armhf
+libblkid1 2.41.5-0+deb13u1 armhf
+libbrotli1 1.1.0-2+deb13u1 armhf
+libbsd0 0.12.2-2 armhf
+libbz2-1.0 1.0.8-6 armhf
+libc-bin 2.41-12+deb13u4 armhf
+libc6 2.41-12+deb13u4 armhf
+libcap-ng0 0.8.5-4+b1 armhf
+libcap2 1:2.75-10+deb13u1+b3 armhf
+libcom-err2 1.47.2-3+b12 armhf
+libcrypt1 1:4.4.38-1 armhf
+libcurl4t64 8.14.1-2+deb13u7 armhf
+libdb5.3t64 5.3.28+dfsg2-9 armhf
+libdebconfclient0 0.280 armhf
+libffi8 3.4.8-2 armhf
+libgcc-s1 14.2.0-19 armhf
+libgmp10 2:6.3.0+dfsg-3 armhf
+libgnutls30t64 3.8.9-3+deb13u4 armhf
+libgssapi-krb5-2 1.21.3-5+deb13u2 armhf
+libhogweed6t64 3.10.1-1 armhf
+libicu76 76.1-4 armhf
+libidn2-0 2.3.8-2 armhf
+libjq1 1.7.1-6+deb13u4 armhf
+libk5crypto3 1.21.3-5+deb13u2 armhf
+libkeyutils1 1.6.3-6 armhf
+libkrb5-3 1.21.3-5+deb13u2 armhf
+libkrb5support0 1.21.3-5+deb13u2 armhf
+liblastlog2-2 2.41.5-0+deb13u1 armhf
+libldap2 2.6.10+dfsg-1 armhf
+liblz4-1 1.10.0-4 armhf
+liblzma5 5.8.1-1+deb13u2 armhf
+libmd0 1.1.0-2+b1 armhf
+libmount1 2.41.5-0+deb13u1 armhf
+libnettle8t64 3.10.1-1 armhf
+libnghttp2-14 1.64.0-1.1+deb13u2 armhf
+libnghttp3-9 1.8.0-1 armhf
+libonig5 6.9.9-1+b1 armhf
+libp11-kit0 0.25.5-3 armhf
+libpam-modules 1.7.0-5 armhf
+libpam-modules-bin 1.7.0-5 armhf
+libpam-runtime 1.7.0-5 all
+libpam0g 1.7.0-5 armhf
+libpcre2-8-0 10.46-1~deb13u3 armhf
+libpsl5t64 0.21.2-1.1+b1 armhf
+librtmp1 2.4+20151223.gitfa8646d.1-2+b5 armhf
+libsasl2-2 2.1.28+dfsg1-9 armhf
+libsasl2-modules-db 2.1.28+dfsg1-9 armhf
+libseccomp2 2.6.0-2 armhf
+libselinux1 3.8.1-1 armhf
+libsemanage-common 3.8.1-1 all
+libsemanage2 3.8.1-1 armhf
+libsepol2 3.8.1-1 armhf
+libsmartcols1 2.41.5-0+deb13u1 armhf
+libsqlite3-0 3.46.1-7+deb13u2 armhf
+libssh2-1t64 1.11.1-1+deb13u2 armhf
+libssl3t64 3.5.9-1~deb13u1 armhf
+libstdc++6 14.2.0-19 armhf
+libsystemd0 257.13-1~deb13u1 armhf
+libtasn1-6 4.20.0-2+deb13u1 armhf
+libtinfo6 6.5+20250216-2 armhf
+libudev1 257.13-1~deb13u1 armhf
+libunistring5 1.3-2 armhf
+libunwind8 1.8.1-0.1 armhf
+libuuid1 2.41.5-0+deb13u1 armhf
+libxxhash0 0.8.3-2 armhf
+libzstd1 1.5.7+dfsg-1 armhf
+login 1:4.16.0-2+really2.41.5-0+deb13u1 armhf
+login.defs 1:4.17.4-2 all
+mawk 1.3.4.20250131-1 armhf
+mount 2.41.5-0+deb13u1 armhf
+ncurses-base 6.5+20250216-2 all
+ncurses-bin 6.5+20250216-2 armhf
+openssl 3.5.9-1~deb13u1 armhf
+openssl-provider-legacy 3.5.9-1~deb13u1 armhf
+passwd 1:4.17.4-2 armhf
+perl-base 5.40.1-6+deb13u1 armhf
+sed 4.9-2+deb13u1 armhf
+sqv 1.3.0-3+b2 armhf
+sysvinit-utils 3.14-4 armhf
+tar 1.35+dfsg-3.1 armhf
+tzdata 2026f-0+deb13u1 all
+util-linux 2.41.5-0+deb13u1 armhf
+zlib1g 1:1.3.dfsg+really1.3.1-1+b1 armhf
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+NAME="Debian GNU/Linux"
+VERSION_ID="13"
+VERSION="13 (trixie)"
+VERSION_CODENAME=trixie
+DEBIAN_VERSION_FULL=13.7
+ID=debian
+HOME_URL="https://www.debian.org/"
+SUPPORT_URL="https://www.debian.org/support"
+BUG_REPORT_URL="https://bugs.debian.org/"
+Linux c7408643222c 7.0.0-1018-aws #19~24.04.1-Ubuntu SMP PREEMPT Thu Nov 12 17:51:09 UTC 2026 aarch64 GNU/Linux

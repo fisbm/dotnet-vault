@@ -1,0 +1,653 @@
+
+VAULT_STAGE apt start
+Get:1 http://ports.ubuntu.com/ubuntu-ports focal InRelease [265 kB]
+Get:2 http://ports.ubuntu.com/ubuntu-ports focal-updates InRelease [128 kB]
+Get:3 http://ports.ubuntu.com/ubuntu-ports focal-backports InRelease [128 kB]
+Get:4 http://ports.ubuntu.com/ubuntu-ports focal-security InRelease [128 kB]
+Get:5 http://ports.ubuntu.com/ubuntu-ports focal/multiverse arm64 Packages [139 kB]
+Get:6 http://ports.ubuntu.com/ubuntu-ports focal/universe arm64 Packages [11.1 MB]
+Get:7 http://ports.ubuntu.com/ubuntu-ports focal/restricted arm64 Packages [1317 B]
+Get:8 http://ports.ubuntu.com/ubuntu-ports focal/main arm64 Packages [1234 kB]
+Get:9 http://ports.ubuntu.com/ubuntu-ports focal-updates/restricted arm64 Packages [80.6 kB]
+Get:10 http://ports.ubuntu.com/ubuntu-ports focal-updates/multiverse arm64 Packages [14.7 kB]
+Get:11 http://ports.ubuntu.com/ubuntu-ports focal-updates/main arm64 Packages [3774 kB]
+Get:12 http://ports.ubuntu.com/ubuntu-ports focal-updates/universe arm64 Packages [1494 kB]
+Get:13 http://ports.ubuntu.com/ubuntu-ports focal-backports/main arm64 Packages [54.3 kB]
+Get:14 http://ports.ubuntu.com/ubuntu-ports focal-backports/universe arm64 Packages [27.6 kB]
+Get:15 http://ports.ubuntu.com/ubuntu-ports focal-security/multiverse arm64 Packages [8028 B]
+Get:16 http://ports.ubuntu.com/ubuntu-ports focal-security/restricted arm64 Packages [74.9 kB]
+Get:17 http://ports.ubuntu.com/ubuntu-ports focal-security/main arm64 Packages [3383 kB]
+Get:18 http://ports.ubuntu.com/ubuntu-ports focal-security/universe arm64 Packages [1207 kB]
+Fetched 23.3 MB in 3s (8128 kB/s)
+Reading package lists...
+
+VAULT_STAGE apt pass
+
+VAULT_STAGE install start
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  ca-certificates jq libasn1-8-heimdal libbrotli1 libcurl4 libgssapi-krb5-2
+  libgssapi3-heimdal libhcrypto4-heimdal libheimbase1-heimdal
+  libheimntlm0-heimdal libhx509-5-heimdal libicu66 libjq1 libk5crypto3
+  libkeyutils1 libkrb5-26-heimdal libkrb5-3 libkrb5support0 libldap-2.4-2
+  libldap-common libnghttp2-14 libonig5 libpsl5 libroken18-heimdal librtmp1
+  libsasl2-2 libsasl2-modules-db libsqlite3-0 libssh-4 libssl1.1 libunwind8
+  libwind0-heimdal openssl tzdata
+Suggested packages:
+  krb5-doc krb5-user
+Recommended packages:
+  krb5-locales publicsuffix libsasl2-modules
+The following NEW packages will be installed:
+  aspnetcore-runtime-9.0 aspnetcore-targeting-pack-9.0 ca-certificates
+  dotnet-apphost-pack-9.0 dotnet-host-9.0 dotnet-hostfxr-9.0
+  dotnet-integration dotnet-runtime-9.0 dotnet-runtime-deps-9.0 dotnet-sdk-9.0
+  dotnet-targeting-pack-9.0 dotnet-templates-9.0 jq libasn1-8-heimdal
+  libbrotli1 libcurl4 libgssapi-krb5-2 libgssapi3-heimdal libhcrypto4-heimdal
+  libheimbase1-heimdal libheimntlm0-heimdal libhx509-5-heimdal libicu66 libjq1
+  libk5crypto3 libkeyutils1 libkrb5-26-heimdal libkrb5-3 libkrb5support0
+  libldap-2.4-2 libldap-common libnghttp2-14 libonig5 libpsl5
+  libroken18-heimdal librtmp1 libsasl2-2 libsasl2-modules-db libsqlite3-0
+  libssh-4 libssl1.1 libunwind8 libwind0-heimdal
+  netstandard-targeting-pack-2.1 openssl tzdata
+0 upgraded, 46 newly installed, 0 to remove and 5 not upgraded.
+Need to get 13.8 MB/242 MB of archives.
+After this operation, 656 MB of additional disk space will be used.
+Get:1 /packages/dotnet-integration_1-1+dotnet-vault+ubuntu20.04_all.deb dotnet-integration all 1-1+dotnet-vault+ubuntu20.04 [12.9 kB]
+Get:2 /packages/dotnet-runtime-deps-9.0_9.0.23-1+dotnet-vault+ubuntu20.04_arm64.deb dotnet-runtime-deps-9.0 arm64 9.0.23-1+dotnet-vault+ubuntu20.04 [1992 B]
+Get:3 /packages/dotnet-host-9.0_9.0.23-1+dotnet-vault+ubuntu20.04_arm64.deb dotnet-host-9.0 arm64 9.0.23-1+dotnet-vault+ubuntu20.04 [64.8 kB]
+Get:4 /packages/dotnet-hostfxr-9.0_9.0.23-1+dotnet-vault+ubuntu20.04_arm64.deb dotnet-hostfxr-9.0 arm64 9.0.23-1+dotnet-vault+ubuntu20.04 [170 kB]
+Get:5 http://ports.ubuntu.com/ubuntu-ports focal-updates/main arm64 libssl1.1 arm64 1.1.1f-1ubuntu2.24 [1159 kB]
+Get:6 /packages/dotnet-runtime-9.0_9.0.23-1+dotnet-vault+ubuntu20.04_arm64.deb dotnet-runtime-9.0 arm64 9.0.23-1+dotnet-vault+ubuntu20.04 [34.5 MB]
+Get:7 /packages/aspnetcore-runtime-9.0_9.0.23-1+dotnet-vault+ubuntu20.04_arm64.deb aspnetcore-runtime-9.0 arm64 9.0.23-1+dotnet-vault+ubuntu20.04 [11.6 MB]
+Get:8 /packages/aspnetcore-targeting-pack-9.0_9.0.23-1+dotnet-vault+ubuntu20.04_arm64.deb aspnetcore-targeting-pack-9.0 arm64 9.0.23-1+dotnet-vault+ubuntu20.04 [4798 kB]
+Get:9 /packages/dotnet-apphost-pack-9.0_9.0.23-1+dotnet-vault+ubuntu20.04_arm64.deb dotnet-apphost-pack-9.0 arm64 9.0.23-1+dotnet-vault+ubuntu20.04 [5475 kB]
+Get:10 /packages/dotnet-targeting-pack-9.0_9.0.23-1+dotnet-vault+ubuntu20.04_arm64.deb dotnet-targeting-pack-9.0 arm64 9.0.23-1+dotnet-vault+ubuntu20.04 [7985 kB]
+Get:11 /packages/dotnet-templates-9.0_9.0.124-1+dotnet-vault+ubuntu20.04_arm64.deb dotnet-templates-9.0 arm64 9.0.124-1+dotnet-vault+ubuntu20.04 [9866 kB]
+Get:12 /packages/netstandard-targeting-pack-2.1_2.1.0-1+dotnet-vault+ubuntu20.04_arm64.deb netstandard-targeting-pack-2.1 arm64 2.1.0-1+dotnet-vault+ubuntu20.04 [3039 kB]
+Get:13 http://ports.ubuntu.com/ubuntu-ports focal-updates/main arm64 openssl arm64 1.1.1f-1ubuntu2.24 [600 kB]
+Get:14 http://ports.ubuntu.com/ubuntu-ports focal-updates/main arm64 ca-certificates all 20240203~20.04.1 [159 kB]
+Get:15 http://ports.ubuntu.com/ubuntu-ports focal-updates/main arm64 tzdata all 2025b-0ubuntu0.20.04.1 [300 kB]
+Get:16 http://ports.ubuntu.com/ubuntu-ports focal-updates/main arm64 libicu66 arm64 66.1-2ubuntu2.1 [8360 kB]
+Get:17 http://ports.ubuntu.com/ubuntu-ports focal-updates/main arm64 libsqlite3-0 arm64 3.31.1-4ubuntu0.7 [506 kB]
+Get:18 http://ports.ubuntu.com/ubuntu-ports focal-updates/main arm64 libkrb5support0 arm64 1.17-6ubuntu4.11 [31.0 kB]
+Get:19 http://ports.ubuntu.com/ubuntu-ports focal-updates/main arm64 libk5crypto3 arm64 1.17-6ubuntu4.11 [80.4 kB]
+Get:20 http://ports.ubuntu.com/ubuntu-ports focal-updates/main arm64 libkeyutils1 arm64 1.6-6ubuntu1.1 [10.1 kB]
+Get:21 http://ports.ubuntu.com/ubuntu-ports focal-updates/main arm64 libkrb5-3 arm64 1.17-6ubuntu4.11 [312 kB]
+Get:22 http://ports.ubuntu.com/ubuntu-ports focal-updates/main arm64 libgssapi-krb5-2 arm64 1.17-6ubuntu4.11 [113 kB]
+Get:23 http://ports.ubuntu.com/ubuntu-ports focal/main arm64 libpsl5 arm64 0.21.0-1ubuntu1 [51.3 kB]
+Get:24 http://ports.ubuntu.com/ubuntu-ports focal/universe arm64 libonig5 arm64 6.9.4-1 [134 kB]
+Get:25 http://ports.ubuntu.com/ubuntu-ports focal-updates/main arm64 libjq1 arm64 1.6-1ubuntu0.20.04.1 [107 kB]
+Get:26 http://ports.ubuntu.com/ubuntu-ports focal-updates/main arm64 jq arm64 1.6-1ubuntu0.20.04.1 [49.6 kB]
+Get:27 http://ports.ubuntu.com/ubuntu-ports focal-updates/main arm64 libbrotli1 arm64 1.0.7-6ubuntu0.1 [257 kB]
+Get:28 http://ports.ubuntu.com/ubuntu-ports focal-updates/main arm64 libroken18-heimdal arm64 7.7.0+dfsg-1ubuntu1.4 [40.1 kB]
+Get:29 http://ports.ubuntu.com/ubuntu-ports focal-updates/main arm64 libasn1-8-heimdal arm64 7.7.0+dfsg-1ubuntu1.4 [150 kB]
+Get:30 http://ports.ubuntu.com/ubuntu-ports focal-updates/main arm64 libheimbase1-heimdal arm64 7.7.0+dfsg-1ubuntu1.4 [28.7 kB]
+Get:31 http://ports.ubuntu.com/ubuntu-ports focal-updates/main arm64 libhcrypto4-heimdal arm64 7.7.0+dfsg-1ubuntu1.4 [84.7 kB]
+Get:32 http://ports.ubuntu.com/ubuntu-ports focal-updates/main arm64 libwind0-heimdal arm64 7.7.0+dfsg-1ubuntu1.4 [47.5 kB]
+Get:33 http://ports.ubuntu.com/ubuntu-ports focal-updates/main arm64 libhx509-5-heimdal arm64 7.7.0+dfsg-1ubuntu1.4 [98.9 kB]
+Get:34 http://ports.ubuntu.com/ubuntu-ports focal-updates/main arm64 libkrb5-26-heimdal arm64 7.7.0+dfsg-1ubuntu1.4 [192 kB]
+Get:35 http://ports.ubuntu.com/ubuntu-ports focal-updates/main arm64 libheimntlm0-heimdal arm64 7.7.0+dfsg-1ubuntu1.4 [14.7 kB]
+Get:36 http://ports.ubuntu.com/ubuntu-ports focal-updates/main arm64 libgssapi3-heimdal arm64 7.7.0+dfsg-1ubuntu1.4 [88.4 kB]
+Get:37 http://ports.ubuntu.com/ubuntu-ports focal-updates/main arm64 libsasl2-modules-db arm64 2.1.27+dfsg-2ubuntu0.1 [14.9 kB]
+Get:38 http://ports.ubuntu.com/ubuntu-ports focal-updates/main arm64 libsasl2-2 arm64 2.1.27+dfsg-2ubuntu0.1 [48.4 kB]
+Get:39 http://ports.ubuntu.com/ubuntu-ports focal-updates/main arm64 libldap-common all 2.4.49+dfsg-2ubuntu1.10 [16.5 kB]
+Get:40 http://ports.ubuntu.com/ubuntu-ports focal-updates/main arm64 libldap-2.4-2 arm64 2.4.49+dfsg-2ubuntu1.10 [145 kB]
+Get:41 http://ports.ubuntu.com/ubuntu-ports focal-updates/main arm64 libnghttp2-14 arm64 1.40.0-1ubuntu0.3 [75.5 kB]
+Get:42 http://ports.ubuntu.com/ubuntu-ports focal/main arm64 librtmp1 arm64 2.4+20151223.gitfa8646d.1-2build1 [53.3 kB]
+Get:43 http://ports.ubuntu.com/ubuntu-ports focal-updates/main arm64 libssh-4 arm64 0.9.3-2ubuntu2.5 [160 kB]
+Get:44 http://ports.ubuntu.com/ubuntu-ports focal-updates/main arm64 libcurl4 arm64 7.68.0-1ubuntu2.25 [216 kB]
+Get:45 /packages/dotnet-sdk-9.0_9.0.124-1+dotnet-vault+ubuntu20.04_arm64.deb dotnet-sdk-9.0 arm64 9.0.124-1+dotnet-vault+ubuntu20.04 [151 MB]
+Get:46 http://ports.ubuntu.com/ubuntu-ports focal-updates/main arm64 libunwind8 arm64 1.2.1-9ubuntu0.1 [45.2 kB]
+debconf: delaying package configuration, since apt-utils is not installed
+Fetched 13.8 MB in 2s (8310 kB/s)
+Selecting previously unselected package libssl1.1:arm64.
+(Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 4117 files and directories currently installed.)
+Preparing to unpack .../00-libssl1.1_1.1.1f-1ubuntu2.24_arm64.deb ...
+Unpacking libssl1.1:arm64 (1.1.1f-1ubuntu2.24) ...
+Selecting previously unselected package openssl.
+Preparing to unpack .../01-openssl_1.1.1f-1ubuntu2.24_arm64.deb ...
+Unpacking openssl (1.1.1f-1ubuntu2.24) ...
+Selecting previously unselected package ca-certificates.
+Preparing to unpack .../02-ca-certificates_20240203~20.04.1_all.deb ...
+Unpacking ca-certificates (20240203~20.04.1) ...
+Selecting previously unselected package tzdata.
+Preparing to unpack .../03-tzdata_2025b-0ubuntu0.20.04.1_all.deb ...
+Unpacking tzdata (2025b-0ubuntu0.20.04.1) ...
+Selecting previously unselected package libicu66:arm64.
+Preparing to unpack .../04-libicu66_66.1-2ubuntu2.1_arm64.deb ...
+Unpacking libicu66:arm64 (66.1-2ubuntu2.1) ...
+Selecting previously unselected package libsqlite3-0:arm64.
+Preparing to unpack .../05-libsqlite3-0_3.31.1-4ubuntu0.7_arm64.deb ...
+Unpacking libsqlite3-0:arm64 (3.31.1-4ubuntu0.7) ...
+Selecting previously unselected package libkrb5support0:arm64.
+Preparing to unpack .../06-libkrb5support0_1.17-6ubuntu4.11_arm64.deb ...
+Unpacking libkrb5support0:arm64 (1.17-6ubuntu4.11) ...
+Selecting previously unselected package libk5crypto3:arm64.
+Preparing to unpack .../07-libk5crypto3_1.17-6ubuntu4.11_arm64.deb ...
+Unpacking libk5crypto3:arm64 (1.17-6ubuntu4.11) ...
+Selecting previously unselected package libkeyutils1:arm64.
+Preparing to unpack .../08-libkeyutils1_1.6-6ubuntu1.1_arm64.deb ...
+Unpacking libkeyutils1:arm64 (1.6-6ubuntu1.1) ...
+Selecting previously unselected package libkrb5-3:arm64.
+Preparing to unpack .../09-libkrb5-3_1.17-6ubuntu4.11_arm64.deb ...
+Unpacking libkrb5-3:arm64 (1.17-6ubuntu4.11) ...
+Selecting previously unselected package libgssapi-krb5-2:arm64.
+Preparing to unpack .../10-libgssapi-krb5-2_1.17-6ubuntu4.11_arm64.deb ...
+Unpacking libgssapi-krb5-2:arm64 (1.17-6ubuntu4.11) ...
+Selecting previously unselected package libpsl5:arm64.
+Preparing to unpack .../11-libpsl5_0.21.0-1ubuntu1_arm64.deb ...
+Unpacking libpsl5:arm64 (0.21.0-1ubuntu1) ...
+Selecting previously unselected package libonig5:arm64.
+Preparing to unpack .../12-libonig5_6.9.4-1_arm64.deb ...
+Unpacking libonig5:arm64 (6.9.4-1) ...
+Selecting previously unselected package libjq1:arm64.
+Preparing to unpack .../13-libjq1_1.6-1ubuntu0.20.04.1_arm64.deb ...
+Unpacking libjq1:arm64 (1.6-1ubuntu0.20.04.1) ...
+Selecting previously unselected package jq.
+Preparing to unpack .../14-jq_1.6-1ubuntu0.20.04.1_arm64.deb ...
+Unpacking jq (1.6-1ubuntu0.20.04.1) ...
+Selecting previously unselected package dotnet-integration.
+Preparing to unpack .../15-dotnet-integration_1-1+dotnet-vault+ubuntu20.04_all.deb ...
+Unpacking dotnet-integration (1-1+dotnet-vault+ubuntu20.04) ...
+Selecting previously unselected package libbrotli1:arm64.
+Preparing to unpack .../16-libbrotli1_1.0.7-6ubuntu0.1_arm64.deb ...
+Unpacking libbrotli1:arm64 (1.0.7-6ubuntu0.1) ...
+Selecting previously unselected package libroken18-heimdal:arm64.
+Preparing to unpack .../17-libroken18-heimdal_7.7.0+dfsg-1ubuntu1.4_arm64.deb ...
+Unpacking libroken18-heimdal:arm64 (7.7.0+dfsg-1ubuntu1.4) ...
+Selecting previously unselected package libasn1-8-heimdal:arm64.
+Preparing to unpack .../18-libasn1-8-heimdal_7.7.0+dfsg-1ubuntu1.4_arm64.deb ...
+Unpacking libasn1-8-heimdal:arm64 (7.7.0+dfsg-1ubuntu1.4) ...
+Selecting previously unselected package libheimbase1-heimdal:arm64.
+Preparing to unpack .../19-libheimbase1-heimdal_7.7.0+dfsg-1ubuntu1.4_arm64.deb ...
+Unpacking libheimbase1-heimdal:arm64 (7.7.0+dfsg-1ubuntu1.4) ...
+Selecting previously unselected package libhcrypto4-heimdal:arm64.
+Preparing to unpack .../20-libhcrypto4-heimdal_7.7.0+dfsg-1ubuntu1.4_arm64.deb ...
+Unpacking libhcrypto4-heimdal:arm64 (7.7.0+dfsg-1ubuntu1.4) ...
+Selecting previously unselected package libwind0-heimdal:arm64.
+Preparing to unpack .../21-libwind0-heimdal_7.7.0+dfsg-1ubuntu1.4_arm64.deb ...
+Unpacking libwind0-heimdal:arm64 (7.7.0+dfsg-1ubuntu1.4) ...
+Selecting previously unselected package libhx509-5-heimdal:arm64.
+Preparing to unpack .../22-libhx509-5-heimdal_7.7.0+dfsg-1ubuntu1.4_arm64.deb ...
+Unpacking libhx509-5-heimdal:arm64 (7.7.0+dfsg-1ubuntu1.4) ...
+Selecting previously unselected package libkrb5-26-heimdal:arm64.
+Preparing to unpack .../23-libkrb5-26-heimdal_7.7.0+dfsg-1ubuntu1.4_arm64.deb ...
+Unpacking libkrb5-26-heimdal:arm64 (7.7.0+dfsg-1ubuntu1.4) ...
+Selecting previously unselected package libheimntlm0-heimdal:arm64.
+Preparing to unpack .../24-libheimntlm0-heimdal_7.7.0+dfsg-1ubuntu1.4_arm64.deb ...
+Unpacking libheimntlm0-heimdal:arm64 (7.7.0+dfsg-1ubuntu1.4) ...
+Selecting previously unselected package libgssapi3-heimdal:arm64.
+Preparing to unpack .../25-libgssapi3-heimdal_7.7.0+dfsg-1ubuntu1.4_arm64.deb ...
+Unpacking libgssapi3-heimdal:arm64 (7.7.0+dfsg-1ubuntu1.4) ...
+Selecting previously unselected package libsasl2-modules-db:arm64.
+Preparing to unpack .../26-libsasl2-modules-db_2.1.27+dfsg-2ubuntu0.1_arm64.deb ...
+Unpacking libsasl2-modules-db:arm64 (2.1.27+dfsg-2ubuntu0.1) ...
+Selecting previously unselected package libsasl2-2:arm64.
+Preparing to unpack .../27-libsasl2-2_2.1.27+dfsg-2ubuntu0.1_arm64.deb ...
+Unpacking libsasl2-2:arm64 (2.1.27+dfsg-2ubuntu0.1) ...
+Selecting previously unselected package libldap-common.
+Preparing to unpack .../28-libldap-common_2.4.49+dfsg-2ubuntu1.10_all.deb ...
+Unpacking libldap-common (2.4.49+dfsg-2ubuntu1.10) ...
+Selecting previously unselected package libldap-2.4-2:arm64.
+Preparing to unpack .../29-libldap-2.4-2_2.4.49+dfsg-2ubuntu1.10_arm64.deb ...
+Unpacking libldap-2.4-2:arm64 (2.4.49+dfsg-2ubuntu1.10) ...
+Selecting previously unselected package libnghttp2-14:arm64.
+Preparing to unpack .../30-libnghttp2-14_1.40.0-1ubuntu0.3_arm64.deb ...
+Unpacking libnghttp2-14:arm64 (1.40.0-1ubuntu0.3) ...
+Selecting previously unselected package librtmp1:arm64.
+Preparing to unpack .../31-librtmp1_2.4+20151223.gitfa8646d.1-2build1_arm64.deb ...
+Unpacking librtmp1:arm64 (2.4+20151223.gitfa8646d.1-2build1) ...
+Selecting previously unselected package libssh-4:arm64.
+Preparing to unpack .../32-libssh-4_0.9.3-2ubuntu2.5_arm64.deb ...
+Unpacking libssh-4:arm64 (0.9.3-2ubuntu2.5) ...
+Selecting previously unselected package libcurl4:arm64.
+Preparing to unpack .../33-libcurl4_7.68.0-1ubuntu2.25_arm64.deb ...
+Unpacking libcurl4:arm64 (7.68.0-1ubuntu2.25) ...
+Selecting previously unselected package libunwind8:arm64.
+Preparing to unpack .../34-libunwind8_1.2.1-9ubuntu0.1_arm64.deb ...
+Unpacking libunwind8:arm64 (1.2.1-9ubuntu0.1) ...
+Selecting previously unselected package dotnet-runtime-deps-9.0.
+Preparing to unpack .../35-dotnet-runtime-deps-9.0_9.0.23-1+dotnet-vault+ubuntu20.04_arm64.deb ...
+Unpacking dotnet-runtime-deps-9.0 (9.0.23-1+dotnet-vault+ubuntu20.04) ...
+Selecting previously unselected package dotnet-host-9.0.
+Preparing to unpack .../36-dotnet-host-9.0_9.0.23-1+dotnet-vault+ubuntu20.04_arm64.deb ...
+Unpacking dotnet-host-9.0 (9.0.23-1+dotnet-vault+ubuntu20.04) ...
+Selecting previously unselected package dotnet-hostfxr-9.0.
+Preparing to unpack .../37-dotnet-hostfxr-9.0_9.0.23-1+dotnet-vault+ubuntu20.04_arm64.deb ...
+Unpacking dotnet-hostfxr-9.0 (9.0.23-1+dotnet-vault+ubuntu20.04) ...
+Selecting previously unselected package dotnet-runtime-9.0.
+Preparing to unpack .../38-dotnet-runtime-9.0_9.0.23-1+dotnet-vault+ubuntu20.04_arm64.deb ...
+Unpacking dotnet-runtime-9.0 (9.0.23-1+dotnet-vault+ubuntu20.04) ...
+Selecting previously unselected package aspnetcore-runtime-9.0.
+Preparing to unpack .../39-aspnetcore-runtime-9.0_9.0.23-1+dotnet-vault+ubuntu20.04_arm64.deb ...
+Unpacking aspnetcore-runtime-9.0 (9.0.23-1+dotnet-vault+ubuntu20.04) ...
+Selecting previously unselected package aspnetcore-targeting-pack-9.0.
+Preparing to unpack .../40-aspnetcore-targeting-pack-9.0_9.0.23-1+dotnet-vault+ubuntu20.04_arm64.deb ...
+Unpacking aspnetcore-targeting-pack-9.0 (9.0.23-1+dotnet-vault+ubuntu20.04) ...
+Selecting previously unselected package dotnet-apphost-pack-9.0.
+Preparing to unpack .../41-dotnet-apphost-pack-9.0_9.0.23-1+dotnet-vault+ubuntu20.04_arm64.deb ...
+Unpacking dotnet-apphost-pack-9.0 (9.0.23-1+dotnet-vault+ubuntu20.04) ...
+Selecting previously unselected package dotnet-targeting-pack-9.0.
+Preparing to unpack .../42-dotnet-targeting-pack-9.0_9.0.23-1+dotnet-vault+ubuntu20.04_arm64.deb ...
+Unpacking dotnet-targeting-pack-9.0 (9.0.23-1+dotnet-vault+ubuntu20.04) ...
+Selecting previously unselected package dotnet-templates-9.0.
+Preparing to unpack .../43-dotnet-templates-9.0_9.0.124-1+dotnet-vault+ubuntu20.04_arm64.deb ...
+Unpacking dotnet-templates-9.0 (9.0.124-1+dotnet-vault+ubuntu20.04) ...
+Selecting previously unselected package netstandard-targeting-pack-2.1.
+Preparing to unpack .../44-netstandard-targeting-pack-2.1_2.1.0-1+dotnet-vault+ubuntu20.04_arm64.deb ...
+Unpacking netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+ubuntu20.04) ...
+Selecting previously unselected package dotnet-sdk-9.0.
+Preparing to unpack .../45-dotnet-sdk-9.0_9.0.124-1+dotnet-vault+ubuntu20.04_arm64.deb ...
+Unpacking dotnet-sdk-9.0 (9.0.124-1+dotnet-vault+ubuntu20.04) ...
+Setting up libkeyutils1:arm64 (1.6-6ubuntu1.1) ...
+Setting up libpsl5:arm64 (0.21.0-1ubuntu1) ...
+Setting up libssl1.1:arm64 (1.1.1f-1ubuntu2.24) ...
+Setting up libbrotli1:arm64 (1.0.7-6ubuntu0.1) ...
+Setting up libsqlite3-0:arm64 (3.31.1-4ubuntu0.7) ...
+Setting up libnghttp2-14:arm64 (1.40.0-1ubuntu0.3) ...
+Setting up libldap-common (2.4.49+dfsg-2ubuntu1.10) ...
+Setting up libunwind8:arm64 (1.2.1-9ubuntu0.1) ...
+Setting up libkrb5support0:arm64 (1.17-6ubuntu4.11) ...
+Setting up libsasl2-modules-db:arm64 (2.1.27+dfsg-2ubuntu0.1) ...
+Setting up tzdata (2025b-0ubuntu0.20.04.1) ...
+
+Current default time zone: 'Etc/UTC'
+Local time is now:      Tue Dec  1 09:39:18 UTC 2026.
+Universal Time is now:  Tue Dec  1 09:39:18 UTC 2026.
+Run 'dpkg-reconfigure tzdata' if you wish to change it.
+
+Setting up librtmp1:arm64 (2.4+20151223.gitfa8646d.1-2build1) ...
+Setting up libk5crypto3:arm64 (1.17-6ubuntu4.11) ...
+Setting up libsasl2-2:arm64 (2.1.27+dfsg-2ubuntu0.1) ...
+Setting up libroken18-heimdal:arm64 (7.7.0+dfsg-1ubuntu1.4) ...
+Setting up libkrb5-3:arm64 (1.17-6ubuntu4.11) ...
+Setting up openssl (1.1.1f-1ubuntu2.24) ...
+Setting up libonig5:arm64 (6.9.4-1) ...
+Setting up libheimbase1-heimdal:arm64 (7.7.0+dfsg-1ubuntu1.4) ...
+Setting up libjq1:arm64 (1.6-1ubuntu0.20.04.1) ...
+Setting up libicu66:arm64 (66.1-2ubuntu2.1) ...
+Setting up libasn1-8-heimdal:arm64 (7.7.0+dfsg-1ubuntu1.4) ...
+Setting up libhcrypto4-heimdal:arm64 (7.7.0+dfsg-1ubuntu1.4) ...
+Setting up ca-certificates (20240203~20.04.1) ...
+Updating certificates in /etc/ssl/certs...
+146 added, 0 removed; done.
+Setting up libwind0-heimdal:arm64 (7.7.0+dfsg-1ubuntu1.4) ...
+Setting up libgssapi-krb5-2:arm64 (1.17-6ubuntu4.11) ...
+Setting up libssh-4:arm64 (0.9.3-2ubuntu2.5) ...
+Setting up jq (1.6-1ubuntu0.20.04.1) ...
+Setting up dotnet-integration (1-1+dotnet-vault+ubuntu20.04) ...
+Setting up netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+ubuntu20.04) ...
+Setting up dotnet-templates-9.0 (9.0.124-1+dotnet-vault+ubuntu20.04) ...
+Setting up libhx509-5-heimdal:arm64 (7.7.0+dfsg-1ubuntu1.4) ...
+Setting up dotnet-targeting-pack-9.0 (9.0.23-1+dotnet-vault+ubuntu20.04) ...
+Setting up dotnet-apphost-pack-9.0 (9.0.23-1+dotnet-vault+ubuntu20.04) ...
+Setting up aspnetcore-targeting-pack-9.0 (9.0.23-1+dotnet-vault+ubuntu20.04) ...
+Setting up libkrb5-26-heimdal:arm64 (7.7.0+dfsg-1ubuntu1.4) ...
+Setting up libheimntlm0-heimdal:arm64 (7.7.0+dfsg-1ubuntu1.4) ...
+Setting up libgssapi3-heimdal:arm64 (7.7.0+dfsg-1ubuntu1.4) ...
+Setting up libldap-2.4-2:arm64 (2.4.49+dfsg-2ubuntu1.10) ...
+Setting up libcurl4:arm64 (7.68.0-1ubuntu2.25) ...
+Setting up dotnet-runtime-deps-9.0 (9.0.23-1+dotnet-vault+ubuntu20.04) ...
+Setting up dotnet-host-9.0 (9.0.23-1+dotnet-vault+ubuntu20.04) ...
+Setting up dotnet-hostfxr-9.0 (9.0.23-1+dotnet-vault+ubuntu20.04) ...
+Setting up dotnet-runtime-9.0 (9.0.23-1+dotnet-vault+ubuntu20.04) ...
+Setting up aspnetcore-runtime-9.0 (9.0.23-1+dotnet-vault+ubuntu20.04) ...
+Setting up dotnet-sdk-9.0 (9.0.124-1+dotnet-vault+ubuntu20.04) ...
+Processing triggers for libc-bin (2.31-0ubuntu9.17) ...
+Processing triggers for ca-certificates (20240203~20.04.1) ...
+Updating certificates in /etc/ssl/certs...
+0 added, 0 removed; done.
+Running hooks in /etc/ca-certificates/update.d...
+done.
+
+VAULT_STAGE install pass
+
+VAULT_STAGE host start
+.NET SDK:
+ Version:           9.0.124
+ Commit:            697fab31b7
+ Workload version:  9.0.100-manifests.7a6b3a52
+ MSBuild version:   17.12.77+2a6130a29
+
+Runtime Environment:
+ OS Name:     ubuntu
+ OS Version:  20.04
+ OS Platform: Linux
+ RID:         linux-arm64
+ Base Path:   /usr/lib/dotnet/.packages/dotnet-sdk-9.0/sdk/9.0.124/
+
+.NET workloads installed:
+There are no installed workloads to display.
+Configured to use loose manifests when installing new manifests.
+
+Host:
+  Version:      9.0.23
+  Architecture: arm64
+  Commit:       9d2830390d
+
+.NET SDKs installed:
+  9.0.124 [/usr/lib/dotnet/sdk]
+
+.NET runtimes installed:
+  Microsoft.AspNetCore.App 9.0.23 [/usr/lib/dotnet/shared/Microsoft.AspNetCore.App]
+  Microsoft.NETCore.App 9.0.23 [/usr/lib/dotnet/shared/Microsoft.NETCore.App]
+
+Other architectures found:
+  None
+
+Environment variables:
+  Not set
+
+global.json file:
+  Not found
+
+Learn more:
+  https://aka.ms/dotnet/info
+
+Download .NET:
+  https://aka.ms/dotnet/download
+
+VAULT_STAGE host pass
+
+VAULT_STAGE template start
+The template "Console App" was created successfully.
+
+The template "ASP.NET Core Empty" was created successfully.
+
+
+VAULT_STAGE template pass
+
+VAULT_STAGE restore start
+  Determining projects to restore...
+  Restored /application-test/application-test.csproj (in 105 ms).
+  Determining projects to restore...
+  Restored /web-test/web-test.csproj (in 111 ms).
+
+VAULT_STAGE restore pass
+
+VAULT_STAGE build start
+  application-test -> /application-test/bin/Debug/net9.0/application-test.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:04.16
+  web-test -> /web-test/bin/Debug/net9.0/web-test.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:02.71
+
+VAULT_STAGE build pass
+
+VAULT_STAGE run start
+vault-probe-ok
+Using launch settings from /web-test/Properties/launchSettings.json...
+warn: Microsoft.AspNetCore.Server.Kestrel[0]
+      Overriding address(es) 'http://localhost:5289'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://127.0.0.1:5080
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: https://127.0.0.1:5443
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /web-test
+Verified local HTTPS using Tls12
+Verified local HTTPS using Tls13
+vault-http-tls-ok
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+
+VAULT_STAGE run pass
+
+VAULT_STAGE publish start
+  application-test -> /application-test/bin/Release/net9.0/application-test.dll
+  application-test -> /published/
+  web-test -> /web-test/bin/Release/net9.0/web-test.dll
+  web-test -> /published-web/
+
+VAULT_STAGE publish pass
+
+VAULT_STAGE runtime-only start
+dpkg: warning: ignoring request to remove dotnet-common which isn't installed
+dpkg: warning: ignoring request to remove dotnet-host which isn't installed
+(Reading database ... 12153 files and directories currently installed.)
+Removing dotnet-sdk-9.0 (9.0.124-1+dotnet-vault+ubuntu20.04) ...
+Purging configuration files for dotnet-sdk-9.0 (9.0.124-1+dotnet-vault+ubuntu20.04) ...
+Removing dotnet-targeting-pack-9.0 (9.0.23-1+dotnet-vault+ubuntu20.04) ...
+Purging configuration files for dotnet-targeting-pack-9.0 (9.0.23-1+dotnet-vault+ubuntu20.04) ...
+Removing dotnet-templates-9.0 (9.0.124-1+dotnet-vault+ubuntu20.04) ...
+Purging configuration files for dotnet-templates-9.0 (9.0.124-1+dotnet-vault+ubuntu20.04) ...
+Removing netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+ubuntu20.04) ...
+Purging configuration files for netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+ubuntu20.04) ...
+Removing aspnetcore-targeting-pack-9.0 (9.0.23-1+dotnet-vault+ubuntu20.04) ...
+Purging configuration files for aspnetcore-targeting-pack-9.0 (9.0.23-1+dotnet-vault+ubuntu20.04) ...
+Removing dotnet-apphost-pack-9.0 (9.0.23-1+dotnet-vault+ubuntu20.04) ...
+Purging configuration files for dotnet-apphost-pack-9.0 (9.0.23-1+dotnet-vault+ubuntu20.04) ...
+vault-probe-ok
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://127.0.0.1:5080
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: https://127.0.0.1:5443
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /application-test
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5080/probe - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'HTTP: GET /probe'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'HTTP: GET /probe'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5080/probe - 200 - text/plain;+charset=utf-8 58.8878ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET https://127.0.0.1:5443/probe - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'HTTP: GET /probe'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'HTTP: GET /probe'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET https://127.0.0.1:5443/probe - 200 - text/plain;+charset=utf-8 1.8120ms
+Verified local HTTPS using Tls12
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET https://127.0.0.1:5443/probe - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'HTTP: GET /probe'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'HTTP: GET /probe'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET https://127.0.0.1:5443/probe - 200 - text/plain;+charset=utf-8 0.1723ms
+Verified local HTTPS using Tls13
+vault-http-tls-ok
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+
+VAULT_STAGE runtime-only pass
+
+VAULT_STAGE purge start
+(Reading database ... 6968 files and directories currently installed.)
+Removing aspnetcore-runtime-9.0 (9.0.23-1+dotnet-vault+ubuntu20.04) ...
+Purging configuration files for aspnetcore-runtime-9.0 (9.0.23-1+dotnet-vault+ubuntu20.04) ...
+Removing dotnet-runtime-9.0 (9.0.23-1+dotnet-vault+ubuntu20.04) ...
+Purging configuration files for dotnet-runtime-9.0 (9.0.23-1+dotnet-vault+ubuntu20.04) ...
+Removing dotnet-hostfxr-9.0 (9.0.23-1+dotnet-vault+ubuntu20.04) ...
+Purging configuration files for dotnet-hostfxr-9.0 (9.0.23-1+dotnet-vault+ubuntu20.04) ...
+Removing dotnet-host-9.0 (9.0.23-1+dotnet-vault+ubuntu20.04) ...
+Purging configuration files for dotnet-host-9.0 (9.0.23-1+dotnet-vault+ubuntu20.04) ...
+dpkg: warning: while removing dotnet-host-9.0, directory '/usr/lib/dotnet' not empty so not removed
+Removing dotnet-runtime-deps-9.0 (9.0.23-1+dotnet-vault+ubuntu20.04) ...
+Removing dotnet-integration (1-1+dotnet-vault+ubuntu20.04) ...
+Purging configuration files for dotnet-integration (1-1+dotnet-vault+ubuntu20.04) ...
+
+VAULT_STAGE purge pass
+adduser 3.118ubuntu2 all
+apt 2.0.10 arm64
+base-files 11ubuntu5.8 arm64
+base-passwd 3.5.47 arm64
+bash 5.0-6ubuntu1.2 arm64
+bsdutils 1:2.34-0.1ubuntu9.6 arm64
+bzip2 1.0.8-2 arm64
+ca-certificates 20240203~20.04.1 all
+coreutils 8.30-3ubuntu2 arm64
+dash 0.5.10.2-6 arm64
+debconf 1.5.73 all
+debianutils 4.9.1 arm64
+diffutils 1:3.7-3 arm64
+dpkg 1.19.7ubuntu3.2 arm64
+e2fsprogs 1.45.5-2ubuntu1.2 arm64
+fdisk 2.34-0.1ubuntu9.6 arm64
+findutils 4.7.0-1ubuntu1 arm64
+gcc-10-base 10.5.0-1ubuntu1~20.04 arm64
+gpgv 2.2.19-3ubuntu2.4 arm64
+grep 3.4-1 arm64
+gzip 1.10-0ubuntu4.1 arm64
+hostname 3.23 arm64
+init-system-helpers 1.57 all
+jq 1.6-1ubuntu0.20.04.1 arm64
+libacl1 2.2.53-6 arm64
+libapt-pkg6.0 2.0.10 arm64
+libasn1-8-heimdal 7.7.0+dfsg-1ubuntu1.4 arm64
+libattr1 1:2.4.48-5 arm64
+libaudit-common 1:2.8.5-2ubuntu6 all
+libaudit1 1:2.8.5-2ubuntu6 arm64
+libblkid1 2.34-0.1ubuntu9.6 arm64
+libbrotli1 1.0.7-6ubuntu0.1 arm64
+libbz2-1.0 1.0.8-2 arm64
+libc-bin 2.31-0ubuntu9.17 arm64
+libc6 2.31-0ubuntu9.17 arm64
+libcap-ng0 0.7.9-2.1build1 arm64
+libcom-err2 1.45.5-2ubuntu1.2 arm64
+libcrypt1 1:4.4.10-10ubuntu4 arm64
+libcurl4 7.68.0-1ubuntu2.25 arm64
+libdb5.3 5.3.28+dfsg1-0.6ubuntu2 arm64
+libdebconfclient0 0.251ubuntu1 arm64
+libext2fs2 1.45.5-2ubuntu1.2 arm64
+libfdisk1 2.34-0.1ubuntu9.6 arm64
+libffi7 3.3-4 arm64
+libgcc-s1 10.5.0-1ubuntu1~20.04 arm64
+libgcrypt20 1.8.5-5ubuntu1.1 arm64
+libgmp10 2:6.2.0+dfsg-4ubuntu0.1 arm64
+libgnutls30 3.6.13-2ubuntu1.12 arm64
+libgpg-error0 1.37-1 arm64
+libgssapi-krb5-2 1.17-6ubuntu4.11 arm64
+libgssapi3-heimdal 7.7.0+dfsg-1ubuntu1.4 arm64
+libhcrypto4-heimdal 7.7.0+dfsg-1ubuntu1.4 arm64
+libheimbase1-heimdal 7.7.0+dfsg-1ubuntu1.4 arm64
+libheimntlm0-heimdal 7.7.0+dfsg-1ubuntu1.4 arm64
+libhogweed5 3.5.1+really3.5.1-2ubuntu0.2 arm64
+libhx509-5-heimdal 7.7.0+dfsg-1ubuntu1.4 arm64
+libicu66 66.1-2ubuntu2.1 arm64
+libidn2-0 2.2.0-2 arm64
+libjq1 1.6-1ubuntu0.20.04.1 arm64
+libk5crypto3 1.17-6ubuntu4.11 arm64
+libkeyutils1 1.6-6ubuntu1.1 arm64
+libkrb5-26-heimdal 7.7.0+dfsg-1ubuntu1.4 arm64
+libkrb5-3 1.17-6ubuntu4.11 arm64
+libkrb5support0 1.17-6ubuntu4.11 arm64
+libldap-2.4-2 2.4.49+dfsg-2ubuntu1.10 arm64
+libldap-common 2.4.49+dfsg-2ubuntu1.10 all
+liblz4-1 1.9.2-2ubuntu0.20.04.1 arm64
+liblzma5 5.2.4-1ubuntu1.1 arm64
+libmount1 2.34-0.1ubuntu9.6 arm64
+libncurses6 6.2-0ubuntu2.1 arm64
+libncursesw6 6.2-0ubuntu2.1 arm64
+libnettle7 3.5.1+really3.5.1-2ubuntu0.2 arm64
+libnghttp2-14 1.40.0-1ubuntu0.3 arm64
+libonig5 6.9.4-1 arm64
+libp11-kit0 0.23.20-1ubuntu0.1 arm64
+libpam-modules 1.3.1-5ubuntu4.7 arm64
+libpam-modules-bin 1.3.1-5ubuntu4.7 arm64
+libpam-runtime 1.3.1-5ubuntu4.7 all
+libpam0g 1.3.1-5ubuntu4.7 arm64
+libpcre2-8-0 10.34-7ubuntu0.1 arm64
+libpcre3 2:8.39-12ubuntu0.1 arm64
+libprocps8 2:3.3.16-1ubuntu2.4 arm64
+libpsl5 0.21.0-1ubuntu1 arm64
+libroken18-heimdal 7.7.0+dfsg-1ubuntu1.4 arm64
+librtmp1 2.4+20151223.gitfa8646d.1-2build1 arm64
+libsasl2-2 2.1.27+dfsg-2ubuntu0.1 arm64
+libsasl2-modules-db 2.1.27+dfsg-2ubuntu0.1 arm64
+libseccomp2 2.5.1-1ubuntu1~20.04.2 arm64
+libselinux1 3.0-1build2 arm64
+libsemanage-common 3.0-1build2 all
+libsemanage1 3.0-1build2 arm64
+libsepol1 3.0-1ubuntu0.1 arm64
+libsmartcols1 2.34-0.1ubuntu9.6 arm64
+libsqlite3-0 3.31.1-4ubuntu0.7 arm64
+libss2 1.45.5-2ubuntu1.2 arm64
+libssh-4 0.9.3-2ubuntu2.5 arm64
+libssl1.1 1.1.1f-1ubuntu2.24 arm64
+libstdc++6 10.5.0-1ubuntu1~20.04 arm64
+libsystemd0 245.4-4ubuntu3.24 arm64
+libtasn1-6 4.16.0-2ubuntu0.1 arm64
+libtinfo6 6.2-0ubuntu2.1 arm64
+libudev1 245.4-4ubuntu3.24 arm64
+libunistring2 0.9.10-2 arm64
+libunwind8 1.2.1-9ubuntu0.1 arm64
+libuuid1 2.34-0.1ubuntu9.6 arm64
+libwind0-heimdal 7.7.0+dfsg-1ubuntu1.4 arm64
+libzstd1 1.4.4+dfsg-3ubuntu0.1 arm64
+login 1:4.8.1-1ubuntu5.20.04.5 arm64
+logsave 1.45.5-2ubuntu1.2 arm64
+lsb-base 11.1.0ubuntu2 all
+mawk 1.3.4.20200120-2 arm64
+mount 2.34-0.1ubuntu9.6 arm64
+ncurses-base 6.2-0ubuntu2.1 all
+ncurses-bin 6.2-0ubuntu2.1 arm64
+openssl 1.1.1f-1ubuntu2.24 arm64
+passwd 1:4.8.1-1ubuntu5.20.04.5 arm64
+perl-base 5.30.0-9ubuntu0.5 arm64
+procps 2:3.3.16-1ubuntu2.4 arm64
+sed 4.7-1 arm64
+sensible-utils 0.0.12+nmu1 all
+sysvinit-utils 2.96-2.1ubuntu1 arm64
+tar 1.30+dfsg-7ubuntu0.20.04.4 arm64
+tzdata 2025b-0ubuntu0.20.04.1 all
+ubuntu-keyring 2020.02.11.4 all
+util-linux 2.34-0.1ubuntu9.6 arm64
+zlib1g 1:1.2.11.dfsg-2ubuntu1.5 arm64
+NAME="Ubuntu"
+VERSION="20.04.6 LTS (Focal Fossa)"
+ID=ubuntu
+ID_LIKE=debian
+PRETTY_NAME="Ubuntu 20.04.6 LTS"
+VERSION_ID="20.04"
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+VERSION_CODENAME=focal
+UBUNTU_CODENAME=focal
+Linux 5145ba0b512e 7.0.0-1018-aws #19~24.04.1-Ubuntu SMP PREEMPT Thu Nov 12 17:51:09 UTC 2026 aarch64 aarch64 aarch64 GNU/Linux

@@ -48,8 +48,10 @@ The version suffix `+dotnet-vault+shared.<fingerprint>` identifies the packaged
 files, provenance and control fields. Different variants get distinct paths.
 Native dependency packages, metapackages and the integration package keep their
 distro target. Retain admitted upstream provenance and lifecycle metadata.
-Increase the Debian build revision when replacing a payload at the same upstream
-version in a suite. This gives APT a monotonic upgrade order.
+Increase the Debian build revision only when preparing an imminent APT release
+that replaces a payload at the same upstream version in a suite. This gives APT
+a monotonic upgrade order. Use the current revision for isolated test runs and
+keep their build outputs in separate directories.
 
 Review a JSON manifest mapping each suite to the complete list of its `.deb`
 paths. Use paths relative to the manifest (such as a file under `debian13/`)

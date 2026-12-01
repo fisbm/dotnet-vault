@@ -1,0 +1,501 @@
+
+VAULT_STAGE apt start
+Get:1 http://deb.debian.org/debian bookworm InRelease [151 kB]
+Get:2 http://deb.debian.org/debian bookworm-updates InRelease [55.4 kB]
+Get:3 http://deb.debian.org/debian-security bookworm-security InRelease [34.8 kB]
+Get:4 http://deb.debian.org/debian bookworm/main arm64 Packages [8689 kB]
+Get:5 http://deb.debian.org/debian bookworm-updates/main arm64 Packages [6936 B]
+Get:6 http://deb.debian.org/debian-security bookworm-security/main arm64 Packages [384 kB]
+Fetched 9322 kB in 3s (3728 kB/s)
+Reading package lists...
+
+VAULT_STAGE apt pass
+
+VAULT_STAGE install start
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  ca-certificates jq libgssapi-krb5-2 libicu72 libjq1 libk5crypto3
+  libkeyutils1 libkrb5-3 libkrb5support0 libonig5 libssl3 openssl
+Suggested packages:
+  krb5-doc krb5-user
+Recommended packages:
+  krb5-locales
+The following NEW packages will be installed:
+  aspnetcore-runtime-8.0 aspnetcore-targeting-pack-8.0 ca-certificates
+  dotnet-apphost-pack-8.0 dotnet-host-8.0 dotnet-hostfxr-8.0
+  dotnet-integration dotnet-runtime-8.0 dotnet-runtime-deps-8.0 dotnet-sdk-8.0
+  dotnet-sdk-8.0-feature dotnet-targeting-pack-8.0 dotnet-templates-8.0
+  dotnet-templates-8.0-feature jq libgssapi-krb5-2 libicu72 libjq1
+  libk5crypto3 libkeyutils1 libkrb5-3 libkrb5support0 libonig5 libssl3
+  netstandard-targeting-pack-2.1 openssl
+0 upgraded, 26 newly installed, 0 to remove and 6 not upgraded.
+Need to get 13.5 MB/416 MB of archives.
+After this operation, 1093 MB of additional disk space will be used.
+Get:1 /packages/dotnet-integration_1-1+dotnet-vault+debian12_all.deb dotnet-integration all 1-1+dotnet-vault+debian12 [12.9 kB]
+Get:2 /packages/dotnet-runtime-deps-8.0_8.0.34-1+dotnet-vault+debian12_arm64.deb dotnet-runtime-deps-8.0 arm64 8.0.34-1+dotnet-vault+debian12 [1738 B]
+Get:3 /packages/dotnet-host-8.0_8.0.34-1+dotnet-vault+debian12_arm64.deb dotnet-host-8.0 arm64 8.0.34-1+dotnet-vault+debian12 [69.9 kB]
+Get:4 /packages/dotnet-hostfxr-8.0_8.0.34-1+dotnet-vault+debian12_arm64.deb dotnet-hostfxr-8.0 arm64 8.0.34-1+dotnet-vault+debian12 [174 kB]
+Get:5 http://deb.debian.org/debian-security bookworm-security/main arm64 libssl3 arm64 3.0.22-1~deb12u2 [1829 kB]
+Get:6 http://deb.debian.org/debian-security bookworm-security/main arm64 openssl arm64 3.0.22-1~deb12u2 [1410 kB]
+Get:7 http://deb.debian.org/debian-security bookworm-security/main arm64 ca-certificates all 20250419~deb12u2 [161 kB]
+Get:8 http://deb.debian.org/debian bookworm/main arm64 libonig5 arm64 6.9.8-1 [179 kB]
+Get:9 http://deb.debian.org/debian-security bookworm-security/main arm64 libjq1 arm64 1.6-2.1+deb12u3 [122 kB]
+Get:10 http://deb.debian.org/debian-security bookworm-security/main arm64 jq arm64 1.6-2.1+deb12u3 [64.0 kB]
+Get:11 http://deb.debian.org/debian bookworm/main arm64 libkrb5support0 arm64 1.20.1-2+deb12u5 [32.6 kB]
+Get:12 http://deb.debian.org/debian bookworm/main arm64 libk5crypto3 arm64 1.20.1-2+deb12u5 [79.9 kB]
+Get:13 http://deb.debian.org/debian bookworm/main arm64 libkeyutils1 arm64 1.6.3-2 [8844 B]
+Get:14 http://deb.debian.org/debian bookworm/main arm64 libkrb5-3 arm64 1.20.1-2+deb12u5 [316 kB]
+Get:15 http://deb.debian.org/debian bookworm/main arm64 libgssapi-krb5-2 arm64 1.20.1-2+deb12u5 [124 kB]
+Get:16 http://deb.debian.org/debian bookworm/main arm64 libicu72 arm64 72.1-3+deb12u1 [9202 kB]
+Get:17 /packages/dotnet-runtime-8.0_8.0.34-1+dotnet-vault+debian12_arm64.deb dotnet-runtime-8.0 arm64 8.0.34-1+dotnet-vault+debian12 [32.4 MB]
+Get:18 /packages/aspnetcore-runtime-8.0_8.0.34-1+dotnet-vault+debian12_arm64.deb aspnetcore-runtime-8.0 arm64 8.0.34-1+dotnet-vault+debian12 [11.5 MB]
+Get:19 /packages/aspnetcore-targeting-pack-8.0_8.0.34-1+dotnet-vault+debian12_arm64.deb aspnetcore-targeting-pack-8.0 arm64 8.0.34-1+dotnet-vault+debian12 [4636 kB]
+Get:20 /packages/dotnet-apphost-pack-8.0_8.0.34-1+dotnet-vault+debian12_arm64.deb dotnet-apphost-pack-8.0 arm64 8.0.34-1+dotnet-vault+debian12 [5096 kB]
+Get:21 /packages/dotnet-targeting-pack-8.0_8.0.34-1+dotnet-vault+debian12_arm64.deb dotnet-targeting-pack-8.0 arm64 8.0.34-1+dotnet-vault+debian12 [7725 kB]
+Get:22 /packages/dotnet-templates-8.0_8.0.134-1+dotnet-vault+debian12_arm64.deb dotnet-templates-8.0 arm64 8.0.134-1+dotnet-vault+debian12 [5765 kB]
+Get:23 /packages/netstandard-targeting-pack-2.1_2.1.0-1+dotnet-vault+debian12_arm64.deb netstandard-targeting-pack-2.1 arm64 2.1.0-1+dotnet-vault+debian12 [3045 kB]
+Get:24 /packages/dotnet-sdk-8.0_8.0.134-1+dotnet-vault+debian12_arm64.deb dotnet-sdk-8.0 arm64 8.0.134-1+dotnet-vault+debian12 [161 MB]
+Get:25 /packages/dotnet-templates-8.0-feature_8.0.428-1+dotnet-vault+debian12_arm64.deb dotnet-templates-8.0-feature arm64 8.0.428-1+dotnet-vault+debian12 [5761 kB]
+Get:26 /packages/dotnet-sdk-8.0-feature_8.0.428-1+dotnet-vault+debian12_arm64.deb dotnet-sdk-8.0-feature arm64 8.0.428-1+dotnet-vault+debian12 [165 MB]
+debconf: delaying package configuration, since apt-utils is not installed
+Fetched 13.5 MB in 3s (5063 kB/s)
+Selecting previously unselected package libssl3:arm64.
+(Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 6090 files and directories currently installed.)
+Preparing to unpack .../00-libssl3_3.0.22-1~deb12u2_arm64.deb ...
+Unpacking libssl3:arm64 (3.0.22-1~deb12u2) ...
+Selecting previously unselected package openssl.
+Preparing to unpack .../01-openssl_3.0.22-1~deb12u2_arm64.deb ...
+Unpacking openssl (3.0.22-1~deb12u2) ...
+Selecting previously unselected package ca-certificates.
+Preparing to unpack .../02-ca-certificates_20250419~deb12u2_all.deb ...
+Unpacking ca-certificates (20250419~deb12u2) ...
+Selecting previously unselected package libonig5:arm64.
+Preparing to unpack .../03-libonig5_6.9.8-1_arm64.deb ...
+Unpacking libonig5:arm64 (6.9.8-1) ...
+Selecting previously unselected package libjq1:arm64.
+Preparing to unpack .../04-libjq1_1.6-2.1+deb12u3_arm64.deb ...
+Unpacking libjq1:arm64 (1.6-2.1+deb12u3) ...
+Selecting previously unselected package jq.
+Preparing to unpack .../05-jq_1.6-2.1+deb12u3_arm64.deb ...
+Unpacking jq (1.6-2.1+deb12u3) ...
+Selecting previously unselected package dotnet-integration.
+Preparing to unpack .../06-dotnet-integration_1-1+dotnet-vault+debian12_all.deb ...
+Unpacking dotnet-integration (1-1+dotnet-vault+debian12) ...
+Selecting previously unselected package libkrb5support0:arm64.
+Preparing to unpack .../07-libkrb5support0_1.20.1-2+deb12u5_arm64.deb ...
+Unpacking libkrb5support0:arm64 (1.20.1-2+deb12u5) ...
+Selecting previously unselected package libk5crypto3:arm64.
+Preparing to unpack .../08-libk5crypto3_1.20.1-2+deb12u5_arm64.deb ...
+Unpacking libk5crypto3:arm64 (1.20.1-2+deb12u5) ...
+Selecting previously unselected package libkeyutils1:arm64.
+Preparing to unpack .../09-libkeyutils1_1.6.3-2_arm64.deb ...
+Unpacking libkeyutils1:arm64 (1.6.3-2) ...
+Selecting previously unselected package libkrb5-3:arm64.
+Preparing to unpack .../10-libkrb5-3_1.20.1-2+deb12u5_arm64.deb ...
+Unpacking libkrb5-3:arm64 (1.20.1-2+deb12u5) ...
+Selecting previously unselected package libgssapi-krb5-2:arm64.
+Preparing to unpack .../11-libgssapi-krb5-2_1.20.1-2+deb12u5_arm64.deb ...
+Unpacking libgssapi-krb5-2:arm64 (1.20.1-2+deb12u5) ...
+Selecting previously unselected package libicu72:arm64.
+Preparing to unpack .../12-libicu72_72.1-3+deb12u1_arm64.deb ...
+Unpacking libicu72:arm64 (72.1-3+deb12u1) ...
+Selecting previously unselected package dotnet-runtime-deps-8.0.
+Preparing to unpack .../13-dotnet-runtime-deps-8.0_8.0.34-1+dotnet-vault+debian12_arm64.deb ...
+Unpacking dotnet-runtime-deps-8.0 (8.0.34-1+dotnet-vault+debian12) ...
+Selecting previously unselected package dotnet-host-8.0.
+Preparing to unpack .../14-dotnet-host-8.0_8.0.34-1+dotnet-vault+debian12_arm64.deb ...
+Unpacking dotnet-host-8.0 (8.0.34-1+dotnet-vault+debian12) ...
+Selecting previously unselected package dotnet-hostfxr-8.0.
+Preparing to unpack .../15-dotnet-hostfxr-8.0_8.0.34-1+dotnet-vault+debian12_arm64.deb ...
+Unpacking dotnet-hostfxr-8.0 (8.0.34-1+dotnet-vault+debian12) ...
+Selecting previously unselected package dotnet-runtime-8.0.
+Preparing to unpack .../16-dotnet-runtime-8.0_8.0.34-1+dotnet-vault+debian12_arm64.deb ...
+Unpacking dotnet-runtime-8.0 (8.0.34-1+dotnet-vault+debian12) ...
+Selecting previously unselected package aspnetcore-runtime-8.0.
+Preparing to unpack .../17-aspnetcore-runtime-8.0_8.0.34-1+dotnet-vault+debian12_arm64.deb ...
+Unpacking aspnetcore-runtime-8.0 (8.0.34-1+dotnet-vault+debian12) ...
+Selecting previously unselected package aspnetcore-targeting-pack-8.0.
+Preparing to unpack .../18-aspnetcore-targeting-pack-8.0_8.0.34-1+dotnet-vault+debian12_arm64.deb ...
+Unpacking aspnetcore-targeting-pack-8.0 (8.0.34-1+dotnet-vault+debian12) ...
+Selecting previously unselected package dotnet-apphost-pack-8.0.
+Preparing to unpack .../19-dotnet-apphost-pack-8.0_8.0.34-1+dotnet-vault+debian12_arm64.deb ...
+Unpacking dotnet-apphost-pack-8.0 (8.0.34-1+dotnet-vault+debian12) ...
+Selecting previously unselected package dotnet-targeting-pack-8.0.
+Preparing to unpack .../20-dotnet-targeting-pack-8.0_8.0.34-1+dotnet-vault+debian12_arm64.deb ...
+Unpacking dotnet-targeting-pack-8.0 (8.0.34-1+dotnet-vault+debian12) ...
+Selecting previously unselected package dotnet-templates-8.0.
+Preparing to unpack .../21-dotnet-templates-8.0_8.0.134-1+dotnet-vault+debian12_arm64.deb ...
+Unpacking dotnet-templates-8.0 (8.0.134-1+dotnet-vault+debian12) ...
+Selecting previously unselected package netstandard-targeting-pack-2.1.
+Preparing to unpack .../22-netstandard-targeting-pack-2.1_2.1.0-1+dotnet-vault+debian12_arm64.deb ...
+Unpacking netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+debian12) ...
+Selecting previously unselected package dotnet-sdk-8.0.
+Preparing to unpack .../23-dotnet-sdk-8.0_8.0.134-1+dotnet-vault+debian12_arm64.deb ...
+Unpacking dotnet-sdk-8.0 (8.0.134-1+dotnet-vault+debian12) ...
+Selecting previously unselected package dotnet-templates-8.0-feature.
+Preparing to unpack .../24-dotnet-templates-8.0-feature_8.0.428-1+dotnet-vault+debian12_arm64.deb ...
+Unpacking dotnet-templates-8.0-feature (8.0.428-1+dotnet-vault+debian12) ...
+Selecting previously unselected package dotnet-sdk-8.0-feature.
+Preparing to unpack .../25-dotnet-sdk-8.0-feature_8.0.428-1+dotnet-vault+debian12_arm64.deb ...
+Unpacking dotnet-sdk-8.0-feature (8.0.428-1+dotnet-vault+debian12) ...
+Setting up libkeyutils1:arm64 (1.6.3-2) ...
+Setting up libicu72:arm64 (72.1-3+deb12u1) ...
+Setting up libssl3:arm64 (3.0.22-1~deb12u2) ...
+Setting up libkrb5support0:arm64 (1.20.1-2+deb12u5) ...
+Setting up libk5crypto3:arm64 (1.20.1-2+deb12u5) ...
+Setting up libkrb5-3:arm64 (1.20.1-2+deb12u5) ...
+Setting up openssl (3.0.22-1~deb12u2) ...
+Setting up libonig5:arm64 (6.9.8-1) ...
+Setting up libjq1:arm64 (1.6-2.1+deb12u3) ...
+Setting up ca-certificates (20250419~deb12u2) ...
+Updating certificates in /etc/ssl/certs...
+148 added, 0 removed; done.
+Setting up libgssapi-krb5-2:arm64 (1.20.1-2+deb12u5) ...
+Setting up jq (1.6-2.1+deb12u3) ...
+Setting up dotnet-integration (1-1+dotnet-vault+debian12) ...
+Setting up dotnet-targeting-pack-8.0 (8.0.34-1+dotnet-vault+debian12) ...
+Setting up dotnet-templates-8.0-feature (8.0.428-1+dotnet-vault+debian12) ...
+Setting up netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+debian12) ...
+Setting up aspnetcore-targeting-pack-8.0 (8.0.34-1+dotnet-vault+debian12) ...
+Setting up dotnet-templates-8.0 (8.0.134-1+dotnet-vault+debian12) ...
+Setting up dotnet-apphost-pack-8.0 (8.0.34-1+dotnet-vault+debian12) ...
+Setting up dotnet-runtime-deps-8.0 (8.0.34-1+dotnet-vault+debian12) ...
+Setting up dotnet-host-8.0 (8.0.34-1+dotnet-vault+debian12) ...
+Setting up dotnet-hostfxr-8.0 (8.0.34-1+dotnet-vault+debian12) ...
+Setting up dotnet-runtime-8.0 (8.0.34-1+dotnet-vault+debian12) ...
+Setting up aspnetcore-runtime-8.0 (8.0.34-1+dotnet-vault+debian12) ...
+Setting up dotnet-sdk-8.0 (8.0.134-1+dotnet-vault+debian12) ...
+Setting up dotnet-sdk-8.0-feature (8.0.428-1+dotnet-vault+debian12) ...
+Processing triggers for libc-bin (2.36-9+deb12u14) ...
+Processing triggers for ca-certificates (20250419~deb12u2) ...
+Updating certificates in /etc/ssl/certs...
+0 added, 0 removed; done.
+Running hooks in /etc/ca-certificates/update.d...
+done.
+
+VAULT_STAGE install pass
+
+VAULT_STAGE host start
+.NET SDK:
+ Version:           8.0.428
+ Commit:            742a7a66c3
+ Workload version:  8.0.400-manifests.a830daf1
+ MSBuild version:   17.11.71+2613e0705
+
+Runtime Environment:
+ OS Name:     debian
+ OS Version:  12
+ OS Platform: Linux
+ RID:         linux-arm64
+ Base Path:   /usr/lib/dotnet/.packages/dotnet-sdk-8.0-feature/sdk/8.0.428/
+
+.NET workloads installed:
+Configured to use loose manifests when installing new manifests.
+There are no installed workloads to display.
+
+Host:
+  Version:      8.0.34
+  Architecture: arm64
+  Commit:       b455eab3a0
+
+.NET SDKs installed:
+  8.0.134 [/usr/lib/dotnet/sdk]
+  8.0.428 [/usr/lib/dotnet/sdk]
+
+.NET runtimes installed:
+  Microsoft.AspNetCore.App 8.0.34 [/usr/lib/dotnet/shared/Microsoft.AspNetCore.App]
+  Microsoft.NETCore.App 8.0.34 [/usr/lib/dotnet/shared/Microsoft.NETCore.App]
+
+Other architectures found:
+  None
+
+Environment variables:
+  Not set
+
+global.json file:
+  Not found
+
+Learn more:
+  https://aka.ms/dotnet/info
+
+Download .NET:
+  https://aka.ms/dotnet/download
+
+VAULT_STAGE host pass
+
+VAULT_STAGE template start
+The template "Console App" was created successfully.
+
+The template "ASP.NET Core Empty" was created successfully.
+
+
+VAULT_STAGE template pass
+
+VAULT_STAGE restore start
+  Determining projects to restore...
+  Restored /application-test/application-test.csproj (in 107 ms).
+  Determining projects to restore...
+  Restored /web-test/web-test.csproj (in 117 ms).
+
+VAULT_STAGE restore pass
+
+VAULT_STAGE build start
+  application-test -> /application-test/bin/Debug/net8.0/application-test.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:04.01
+  web-test -> /web-test/bin/Debug/net8.0/web-test.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:02.71
+
+VAULT_STAGE build pass
+
+VAULT_STAGE run start
+vault-probe-ok
+warn: Microsoft.AspNetCore.Server.Kestrel[0]
+      Overriding address(es) 'http://localhost:5230'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://127.0.0.1:5080
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: https://127.0.0.1:5443
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /web-test
+Verified local HTTPS using Tls12
+Verified local HTTPS using Tls13
+vault-http-tls-ok
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+
+VAULT_STAGE run pass
+
+VAULT_STAGE publish start
+  application-test -> /application-test/bin/Release/net8.0/application-test.dll
+  application-test -> /published/
+  web-test -> /web-test/bin/Release/net8.0/web-test.dll
+  web-test -> /published-web/
+
+VAULT_STAGE publish pass
+
+VAULT_STAGE runtime-only start
+dpkg: warning: ignoring request to remove dotnet-common which isn't installed
+dpkg: warning: ignoring request to remove dotnet-host which isn't installed
+(Reading database ... 16593 files and directories currently installed.)
+Removing dotnet-sdk-8.0 (8.0.134-1+dotnet-vault+debian12) ...
+Purging configuration files for dotnet-sdk-8.0 (8.0.134-1+dotnet-vault+debian12) ...
+Removing dotnet-sdk-8.0-feature (8.0.428-1+dotnet-vault+debian12) ...
+Purging configuration files for dotnet-sdk-8.0-feature (8.0.428-1+dotnet-vault+debian12) ...
+Removing dotnet-targeting-pack-8.0 (8.0.34-1+dotnet-vault+debian12) ...
+Purging configuration files for dotnet-targeting-pack-8.0 (8.0.34-1+dotnet-vault+debian12) ...
+Removing dotnet-templates-8.0 (8.0.134-1+dotnet-vault+debian12) ...
+Purging configuration files for dotnet-templates-8.0 (8.0.134-1+dotnet-vault+debian12) ...
+Removing dotnet-templates-8.0-feature (8.0.428-1+dotnet-vault+debian12) ...
+Purging configuration files for dotnet-templates-8.0-feature (8.0.428-1+dotnet-vault+debian12) ...
+Removing netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+debian12) ...
+Purging configuration files for netstandard-targeting-pack-2.1 (2.1.0-1+dotnet-vault+debian12) ...
+Removing aspnetcore-targeting-pack-8.0 (8.0.34-1+dotnet-vault+debian12) ...
+Purging configuration files for aspnetcore-targeting-pack-8.0 (8.0.34-1+dotnet-vault+debian12) ...
+Removing dotnet-apphost-pack-8.0 (8.0.34-1+dotnet-vault+debian12) ...
+Purging configuration files for dotnet-apphost-pack-8.0 (8.0.34-1+dotnet-vault+debian12) ...
+vault-probe-ok
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://127.0.0.1:5080
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: https://127.0.0.1:5443
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /application-test
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5080/probe - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'HTTP: GET /probe'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'HTTP: GET /probe'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5080/probe - 200 - text/plain;+charset=utf-8 70.8827ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET https://127.0.0.1:5443/probe - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'HTTP: GET /probe'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'HTTP: GET /probe'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET https://127.0.0.1:5443/probe - 200 - text/plain;+charset=utf-8 2.2450ms
+Verified local HTTPS using Tls12
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET https://127.0.0.1:5443/probe - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'HTTP: GET /probe'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'HTTP: GET /probe'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET https://127.0.0.1:5443/probe - 200 - text/plain;+charset=utf-8 0.2437ms
+Verified local HTTPS using Tls13
+vault-http-tls-ok
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+
+VAULT_STAGE runtime-only pass
+
+VAULT_STAGE purge start
+(Reading database ... 7033 files and directories currently installed.)
+Removing aspnetcore-runtime-8.0 (8.0.34-1+dotnet-vault+debian12) ...
+Purging configuration files for aspnetcore-runtime-8.0 (8.0.34-1+dotnet-vault+debian12) ...
+Removing dotnet-runtime-8.0 (8.0.34-1+dotnet-vault+debian12) ...
+Purging configuration files for dotnet-runtime-8.0 (8.0.34-1+dotnet-vault+debian12) ...
+Removing dotnet-hostfxr-8.0 (8.0.34-1+dotnet-vault+debian12) ...
+Purging configuration files for dotnet-hostfxr-8.0 (8.0.34-1+dotnet-vault+debian12) ...
+Removing dotnet-host-8.0 (8.0.34-1+dotnet-vault+debian12) ...
+Purging configuration files for dotnet-host-8.0 (8.0.34-1+dotnet-vault+debian12) ...
+dpkg: warning: while removing dotnet-host-8.0, directory '/usr/lib/dotnet' not empty so not removed
+Removing dotnet-runtime-deps-8.0 (8.0.34-1+dotnet-vault+debian12) ...
+Removing dotnet-integration (1-1+dotnet-vault+debian12) ...
+Purging configuration files for dotnet-integration (1-1+dotnet-vault+debian12) ...
+
+VAULT_STAGE purge pass
+adduser 3.134 all
+apt 2.6.2 arm64
+base-files 12.4+deb12u15 arm64
+base-passwd 3.6.1 arm64
+bash 5.2.15-2+b13 arm64
+bsdutils 1:2.38.1-5+deb12u3 arm64
+ca-certificates 20250419~deb12u2 all
+coreutils 9.1-1 arm64
+dash 0.5.12-2 arm64
+debconf 1.5.82 all
+debian-archive-keyring 2023.3+deb12u2 all
+debianutils 5.7-0.5~deb12u1 arm64
+diffutils 1:3.8-4 arm64
+dpkg 1.21.23 arm64
+e2fsprogs 1.47.0-2+b2 arm64
+findutils 4.9.0-4 arm64
+gcc-12-base 12.2.0-14+deb12u1 arm64
+gpgv 2.2.40-1.1+deb12u2 arm64
+grep 3.8-5 arm64
+gzip 1.12-1 arm64
+hostname 3.23+nmu1 arm64
+init-system-helpers 1.65.2+deb12u1 all
+jq 1.6-2.1+deb12u3 arm64
+libacl1 2.3.1-3 arm64
+libapt-pkg6.0 2.6.2 arm64
+libattr1 1:2.5.1-4 arm64
+libaudit-common 1:3.0.9-1 all
+libaudit1 1:3.0.9-1 arm64
+libblkid1 2.38.1-5+deb12u3 arm64
+libbz2-1.0 1.0.8-5+b1 arm64
+libc-bin 2.36-9+deb12u14 arm64
+libc6 2.36-9+deb12u14 arm64
+libcap-ng0 0.8.3-1+b3 arm64
+libcap2 1:2.66-4+deb12u3+b1 arm64
+libcom-err2 1.47.0-2+b2 arm64
+libcrypt1 1:4.4.33-2 arm64
+libdb5.3 5.3.28+dfsg2-1 arm64
+libdebconfclient0 0.270 arm64
+libext2fs2 1.47.0-2+b2 arm64
+libffi8 3.4.4-1 arm64
+libgcc-s1 12.2.0-14+deb12u1 arm64
+libgcrypt20 1.10.1-3+deb12u1 arm64
+libgmp10 2:6.2.1+dfsg1-1.1 arm64
+libgnutls30 3.7.9-2+deb12u7 arm64
+libgpg-error0 1.46-1 arm64
+libgssapi-krb5-2 1.20.1-2+deb12u5 arm64
+libhogweed6 3.8.1-2 arm64
+libicu72 72.1-3+deb12u1 arm64
+libidn2-0 2.3.3-1+b1 arm64
+libjq1 1.6-2.1+deb12u3 arm64
+libk5crypto3 1.20.1-2+deb12u5 arm64
+libkeyutils1 1.6.3-2 arm64
+libkrb5-3 1.20.1-2+deb12u5 arm64
+libkrb5support0 1.20.1-2+deb12u5 arm64
+liblz4-1 1.9.4-1 arm64
+liblzma5 5.4.1-1+deb12u2 arm64
+libmd0 1.0.4-2 arm64
+libmount1 2.38.1-5+deb12u3 arm64
+libnettle8 3.8.1-2 arm64
+libonig5 6.9.8-1 arm64
+libp11-kit0 0.24.1-2 arm64
+libpam-modules 1.5.2-6+deb12u2 arm64
+libpam-modules-bin 1.5.2-6+deb12u2 arm64
+libpam-runtime 1.5.2-6+deb12u2 all
+libpam0g 1.5.2-6+deb12u2 arm64
+libpcre2-8-0 10.42-1+deb12u2 arm64
+libseccomp2 2.5.4-1+deb12u1 arm64
+libselinux1 3.4-1+b6 arm64
+libsemanage-common 3.4-1 all
+libsemanage2 3.4-1+b5 arm64
+libsepol2 3.4-2.1 arm64
+libsmartcols1 2.38.1-5+deb12u3 arm64
+libss2 1.47.0-2+b2 arm64
+libssl3 3.0.22-1~deb12u2 arm64
+libstdc++6 12.2.0-14+deb12u1 arm64
+libsystemd0 252.39-1~deb12u2 arm64
+libtasn1-6 4.19.0-2+deb12u1 arm64
+libtinfo6 6.4-4 arm64
+libudev1 252.39-1~deb12u2 arm64
+libunistring2 1.0-2 arm64
+libuuid1 2.38.1-5+deb12u3 arm64
+libxxhash0 0.8.1-1 arm64
+libzstd1 1.5.4+dfsg2-5 arm64
+login 1:4.13+dfsg1-1+deb12u2 arm64
+logsave 1.47.0-2+b2 arm64
+mawk 1.3.4.20200120-3.1 arm64
+mount 2.38.1-5+deb12u3 arm64
+ncurses-base 6.4-4 all
+ncurses-bin 6.4-4 arm64
+openssl 3.0.22-1~deb12u2 arm64
+passwd 1:4.13+dfsg1-1+deb12u2 arm64
+perl-base 5.36.0-7+deb12u4 arm64
+sed 4.9-1+deb12u1 arm64
+sysvinit-utils 3.06-4 arm64
+tar 1.34+dfsg-1.2+deb12u1 arm64
+tzdata 2026f-0+deb12u1 all
+usr-is-merged 37~deb12u1 all
+util-linux 2.38.1-5+deb12u3 arm64
+util-linux-extra 2.38.1-5+deb12u3 arm64
+zlib1g 1:1.2.13.dfsg-1 arm64
+PRETTY_NAME="Debian GNU/Linux 12 (bookworm)"
+NAME="Debian GNU/Linux"
+VERSION_ID="12"
+VERSION="12 (bookworm)"
+VERSION_CODENAME=bookworm
+ID=debian
+HOME_URL="https://www.debian.org/"
+SUPPORT_URL="https://www.debian.org/support"
+BUG_REPORT_URL="https://bugs.debian.org/"
+Linux d2066b4b694d 7.0.0-1018-aws #19~24.04.1-Ubuntu SMP PREEMPT Thu Nov 12 17:51:09 UTC 2026 aarch64 GNU/Linux

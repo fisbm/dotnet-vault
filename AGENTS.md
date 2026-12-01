@@ -22,6 +22,7 @@ This project takes responsibility for delivering Microsoft's upstream .NET SDK/r
 - Retain catalog snapshots, upstream metadata, hashes, build/preservation receipts and test logs after payload cleanup. Preserve unresolved/quarantined checksum evidence, OS container images used for testing, signing material and unrelated selected legacy lines. Historical receipts describe historical state; do not rewrite them to claim deleted payloads remain available.
 - Once APT goes live, keep published package versions in the APT pool and indexes and retain their provenance and signing records for reproducibility and rollback. This does not require backfilling Microsoft patch versions we never published.
 - User decision on **2026-11-26**: replace the preliminary launch indexes with the same package inventory at Debian revision 1. Retain signed preliminary release records and immutable pool and index objects. Treat revision 1 as the public retention baseline. Export only revision 1 evidence for the reset compatibility matrix.
+- User decision on **2026-12-01**: increment the Debian build revision only for an imminent APT release. Use the current release revision for compatibility reruns and isolated candidate builds. Use a new run directory to separate their evidence. Public logs must record the revision actually tested. The baseline is revision 1, and the next package release uses revision 2.
 - Publish the compatibility website as rolling updates at stable paths, with the matrix at `/compatibility.html`. Keep the case pages and logs referenced by the current matrix. Do not create hash-named website snapshots.
 - Cleanup is a separate, explicit operation using a reviewed allowlist of superseded objects and local files, never a whole-tree sync/delete or blanket S3 lifecycle expiration. In versioned S3, distinguish hiding current objects with delete markers from permanently removing object versions. Record what was removed and which verified replacements justify it. Do not delete anything during acquisition or as a fallback for upload conflicts.
 - This supersedes earlier blanket retention of superseded pre-launch development payloads. Preserve them until the replacement/validation conditions above are met.
@@ -96,7 +97,7 @@ The newest installed upstream host (including previews) supplies the main comman
 
 `artifacts/debs/` and the original receipts document the superseded private-layout revision-2 experiment. Preserve the receipts; old experimental package binaries are eligible only for explicit pre-launch cleanup under the retention policy above. New packages go in `artifacts/debs-shared/` and new receipts; old smoke evidence does not validate the shared layout.
 
-Use distro-specific dependency profiles, root-owned package contents, safe tar extraction and compression readable by old dpkg. Do not overwrite an existing package; increase the Debian revision when packaging changes.
+Use distro-specific dependency profiles, root-owned package contents, safe tar extraction and compression readable by old dpkg. Build into a fresh output directory and keep existing package files intact. Increase the Debian revision for packaging changes being prepared for an imminent release.
 
 Distinguish these claims in code and documentation:
 
